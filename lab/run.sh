@@ -48,5 +48,10 @@ case "${LAB_TASK:-headless}" in
  melee-adapt-v09) run melee-adapt-v09;;
  melee-donors-v09) run melee-donors-v09;;
  melee-payoff-v09) run melee-payoff-v09;;
+ integrate-v10) run integrate-v10;;
+ final-v10) run final-v10;;
+ recheck-v10) run recheck-v10;;
+ repair-g2-v10) run repair-g2-v10;;
+ verify-v10) run verify-v10;;
  *) echo "Unknown LAB_TASK"; exit 1;;
 esac
