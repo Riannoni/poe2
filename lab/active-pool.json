@@ -1,16 +1,16 @@
 {
   "selected": [
-    "MM-02A",
+    "MM-07B",
     "MM-01B",
     "MM-03B",
-    "MM-03A",
-    "MM-06B",
-    "MM-07A",
-    "MM-07B"
+    "MM-02A",
+    "MM-06B"
   ],
   "archived": [
-    "MM-06"
+    "MM-06",
+    "MM-03A",
+    "MM-07A"
   ],
   "research": [],
-  "notes": "All seven explicitly adopted by user as the base comparison pool in revision 0.7; MM-06 remains archived. Rankings do not automatically remove builds."
+  "notes": "User selected these five in revision 1.0. Two-handed variants remain archived with historical reports; no deletion of prior data. Rank/order does not remove candidates."
 }
