@@ -25,6 +25,13 @@
 - https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tree/v0.26.0
 - https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-hotfix-tracker
 
+## Ревизия 0.6 — выбор из семи кандидатов
+
+- **[Отчёт, ограничения, выбор персонажа и повторение](lab/results/v0.6/README.md)**; **[сравнительный планировщик 0.6](planner-v0.6.html)** (Raw, открыть локально).
+- [Сводка](lab/results/v0.6/summary.csv), [сценарии боя](lab/results/v0.6/rotation.csv), [экипировка](lab/results/v0.6/gear-sensitivity.csv), [защита](lab/results/v0.6/defence.csv), [условия](lab/results/v0.6/conditions.csv). 165 native snapshots, 143 action rows, 123 gear/gem outcomes, 88 scenario rotations; специальные тесты и сырые данные в отчёте.
+- Рекомендация: MM-07B Stormlich dual для первого игрового теста, MM-03B Chrono dual как альтернатива, MM-01B как кандидат на проверку Eclipse. Не менять active-pool автоматически. Урон нормализован без ручного Despair; высокий потенциал кинжалов условен. Реальные цены и клиент не подтверждены.
+- В новом чате читать сначала отчёт 0.6, затем active-pool.json и прошлые ревизии. Исходные XML 0.4/0.5 не изменены.
+
 ## Ревизия 0.5 — Witch с мечами, основной пул
 
 - **[Отчёт 0.5](lab/results/v0.5/README.md)** и **[сравнительный планировщик 0.5](planner-v0.5.html)** (Raw, открыть локально).

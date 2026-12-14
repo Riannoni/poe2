@@ -1,0 +1,89 @@
+id,scenario,move_pct,grim,eclipse_enabled,optimized_secondaries,high_alert,dps,direct_dps,secondary_dps,min_mana_pct,stalls,ambushes,eclipses,eclipse_s,darkness_cap,shade_cap,shade_duration_s,max_shades,actions,sands_speed_proxy
+MM-01B,direct,20,False,True,False,True,11907.68,11907.68,0.0,94.34,0,0,0,0.0,40.0,5,9.9,0,"{""primary"":174}",1
+MM-01B,utility-low,20,False,True,False,True,10788.33,9493.82,1294.51,92.81,0,6,0,0.0,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":6,""Shadow Assault"":6,""Blade of Night"":114}",1
+MM-01B,utility-mid,20,False,True,False,True,10782.56,8029.45,2753.12,92.81,0,6,0,0.0,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":6,""Blade of Night"":84}",1
+MM-01B,utility-high,20,False,True,False,True,14692.53,7339.55,7352.98,92.81,0,6,0,0.0,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":12,""Blade of Night"":66}",1
+MM-01B,direct,40,False,True,False,True,9033.41,9033.41,0.0,94.34,0,0,0,0.0,40.0,5,9.9,0,"{""primary"":132}",1
+MM-01B,utility-low,40,False,True,False,True,7503.46,6208.94,1294.51,92.81,0,6,0,0.0,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":6,""Shadow Assault"":6,""Blade of Night"":66}",1
+MM-01B,utility-mid,40,False,True,False,True,7998.45,6225.54,1772.92,92.81,0,6,0,0.0,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":6,""Shadow Assault"":6,""Blade of Night"":66}",1
+MM-01B,utility-high,40,False,True,False,True,10054.75,5173.05,4881.7,92.81,0,6,0,0.0,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":6,""Blade of Night"":42}",1
+MM-02A,direct,20,False,True,False,True,7622.27,7622.27,0.0,97.22,0,0,0,0.0,40.0,5,9.9,0,"{""primary"":156}",1
+MM-02A,utility-low,20,False,True,False,True,8625.42,7500.23,1125.19,92.78,0,6,0,0.0,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":9,""Shadow Assault"":6,""Blade of Night"":126}",1.2244
+MM-02A,utility-mid,20,False,True,False,True,9049.59,7127.25,1922.34,93.02,0,6,0,0.0,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":6,""Blade of Night"":114}",1.2244
+MM-02A,utility-high,20,False,True,False,True,11745.31,6605.92,5139.39,92.85,0,6,0,0.0,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":12,""Blade of Night"":96}",1.2244
+MM-02A,direct,40,False,True,False,True,5570.12,5570.12,0.0,97.22,0,0,0,0.0,40.0,5,9.9,0,"{""primary"":114}",1
+MM-02A,utility-low,40,False,True,False,True,6455.16,5551.06,904.1,93.02,0,6,0,0.0,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":6,""Shadow Assault"":6,""Blade of Night"":90}",1.2244
+MM-02A,utility-mid,40,False,True,False,True,6802.36,5562.64,1239.71,93.02,0,6,0,0.0,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":6,""Shadow Assault"":6,""Blade of Night"":90}",1.2244
+MM-02A,utility-high,40,False,True,False,True,8198.17,4794.4,3403.76,93.02,0,6,0,0.0,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":6,""Blade of Night"":66}",1.2244
+MM-03A,direct,20,False,True,False,True,14408.72,14408.72,0.0,97.72,0,0,0,0.0,,,,,"{""primary"":156}",1
+MM-03A,utility-low,20,False,True,False,True,11260.86,11180.92,79.94,93.78,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":6,""Blade Plunge"":5,""Charged Slash"":112}",1.1675
+MM-03A,utility-mid,20,False,True,False,True,13558.26,12734.48,823.79,93.78,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":6,""Blade Plunge"":5,""Charged Slash"":112}",1.1675
+MM-03A,utility-high,20,False,True,False,True,14779.09,13752.32,1026.77,93.78,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":6,""Blade Plunge"":5,""Charged Slash"":112}",1.1675
+MM-03A,direct,40,False,True,False,True,11083.63,11083.63,0.0,97.72,0,0,0,0.0,,,,,"{""primary"":120}",1
+MM-03A,utility-low,40,False,True,False,True,7993.07,7913.13,79.94,93.78,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":4,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":79}",1.1675
+MM-03A,utility-mid,40,False,True,False,True,9459.57,8850.62,608.95,93.78,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":4,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":79}",1.1675
+MM-03A,utility-high,40,False,True,False,True,10358.97,9547.04,811.93,93.78,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":4,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":79}",1.1675
+MM-03B,direct,20,False,True,False,True,17896.76,17896.76,0.0,97.73,0,0,0,0.0,,,,,"{""primary"":186}",1
+MM-03B,utility-low,20,False,True,False,True,16435.71,16417.03,18.68,93.2,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":6,""Charged Slash"":162}",1.1675
+MM-03B,utility-mid,20,False,True,False,True,17522.41,16941.43,580.98,93.2,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":6,""Charged Slash"":144}",1.1675
+MM-03B,utility-high,20,False,True,False,True,18992.23,18336.6,655.62,93.2,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":6,""Charged Slash"":144}",1.1675
+MM-03B,direct,40,False,True,False,True,13278.24,13278.24,0.0,97.73,0,0,0,0.0,,,,,"{""primary"":138}",1
+MM-03B,utility-low,40,False,True,False,True,11779.19,11760.51,18.68,93.2,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":115}",1.1675
+MM-03B,utility-mid,40,False,True,False,True,12553.69,12053.98,499.71,93.2,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":97}",1.1675
+MM-03B,utility-high,40,False,True,False,True,13242.2,12667.86,574.35,93.2,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":97}",1.1675
+MM-06B,direct,20,False,True,False,True,22843.68,22843.68,0.0,96.56,0,0,0,0.0,,,,,"{""primary"":180}",1
+MM-06B,utility-low,20,False,True,False,True,17151.23,17123.69,27.54,89.55,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":6,""Charged Slash"":126}",1
+MM-06B,utility-mid,20,False,True,False,True,18921.73,18143.79,777.94,89.55,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":5,""Charged Slash"":116}",1
+MM-06B,utility-high,20,False,True,False,True,19830.65,18943.32,887.32,89.55,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":5,""Charged Slash"":116}",1
+MM-06B,direct,40,False,True,False,True,16752.03,16752.03,0.0,96.56,0,0,0,0.0,,,,,"{""primary"":132}",1
+MM-06B,utility-low,40,False,True,False,True,11891.94,11864.41,27.54,89.55,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":86}",1
+MM-06B,utility-mid,40,False,True,False,True,13007.61,12336.51,671.1,89.55,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":75}",1
+MM-06B,utility-high,40,False,True,False,True,13543.41,12762.92,780.49,89.55,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":75}",1
+MM-07A,direct,20,False,True,False,True,18175.46,18175.46,0.0,96.14,0,0,0,0.0,,,,,"{""primary"":120}",1
+MM-07A,utility-low,20,False,True,False,True,12030.05,11780.61,249.44,94.11,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":68}",1
+MM-07A,utility-mid,20,False,True,False,True,14559.26,13317.95,1241.31,94.11,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":68}",1
+MM-07A,utility-high,20,False,True,False,True,16077.12,14372.13,1705.0,94.11,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":68}",1
+MM-07A,direct,40,False,True,False,True,13631.59,13631.59,0.0,96.14,0,0,0,0.0,,,,,"{""primary"":90}",1
+MM-07A,utility-low,40,False,True,False,True,7486.18,7236.74,249.44,94.11,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":4,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":39}",1
+MM-07A,utility-mid,40,False,True,False,True,9012.84,7939.53,1073.31,94.11,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":4,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":39}",1
+MM-07A,utility-high,40,False,True,False,True,10091.47,8554.47,1537.01,94.11,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":4,""Rending Dash"":5,""Blade Plunge"":5,""Charged Slash"":39}",1
+MM-07B,direct,20,False,True,False,True,27379.52,27379.52,0.0,93.65,0,0,0,0.0,,,,,"{""primary"":180}",1
+MM-07B,utility-low,20,False,True,False,True,20807.74,20746.07,61.67,90.34,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":6,""Charged Slash"":126}",1
+MM-07B,utility-mid,20,False,True,False,True,23486.77,22573.6,913.17,90.34,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":5,""Charged Slash"":116}",1
+MM-07B,utility-high,20,False,True,False,True,24932.51,23896.94,1035.56,90.34,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":6,""Readied Spin"":6,""Rending Dash"":5,""Charged Slash"":116}",1
+MM-07B,direct,40,False,True,False,True,20078.31,20078.31,0.0,93.65,0,0,0,0.0,,,,,"{""primary"":132}",1
+MM-07B,utility-low,40,False,True,False,True,14472.94,14411.26,61.67,90.34,0,0,0,0.0,,,,,"{""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":86}",1
+MM-07B,utility-mid,40,False,True,False,True,16158.16,15366.5,791.66,90.34,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":75}",1
+MM-07B,utility-high,40,False,True,False,True,16986.33,16072.29,914.05,90.34,0,0,0,0.0,,,,,"{""Parry (successful scenario)"":6,""Earthrend"":6,""Sand Scour"":5,""Readied Spin"":5,""Rending Dash"":5,""Charged Slash"":75}",1
+MM-01B,utility-mid,20,True,True,False,True,15616.91,10800.33,4816.58,92.81,0,28,1,5.33,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":28,""Shadow Extraction"":10,""Shadow Assault"":5,""Blade of Night"":73,""Eclipse"":1}",1
+MM-01B,utility-mid,20,True,False,False,True,11083.02,8212.58,2870.43,92.81,0,6,0,0.0,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":6,""Blade of Night"":84}",1
+MM-01B,utility-mid,20,True,True,True,True,17889.2,12257.18,5632.02,92.41,0,28,1,5.33,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":28,""Shadow Extraction"":10,""Shadow Assault"":5,""Blade of Night"":83,""Eclipse"":1}",1
+MM-01B,utility-mid,20,True,True,True,False,22371.54,15745.63,6625.91,92.41,0,28,1,5.33,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":28,""Shadow Extraction"":10,""Shadow Assault"":5,""Blade of Night"":83,""Eclipse"":1}",1
+MM-01B,utility-high,20,True,True,False,True,23124.17,9445.29,13678.87,92.81,0,19,1,5.17,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":19,""Shadow Extraction"":12,""Shadow Assault"":10,""Blade of Night"":58,""Eclipse"":1}",1
+MM-01B,utility-high,20,True,False,False,True,15679.71,7625.52,8054.19,92.81,0,6,0,0.0,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":12,""Blade of Night"":66}",1
+MM-01B,utility-high,20,True,True,True,True,27321.58,11269.46,16052.12,92.41,0,19,1,5.14,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":19,""Shadow Extraction"":12,""Shadow Assault"":10,""Blade of Night"":69,""Eclipse"":1}",1
+MM-01B,utility-high,20,True,True,True,False,31370.1,13589.67,17780.42,92.41,0,19,1,5.14,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":19,""Shadow Extraction"":12,""Shadow Assault"":10,""Blade of Night"":69,""Eclipse"":1}",1
+MM-01B,utility-mid,40,True,True,False,True,11009.08,8387.26,2621.82,92.81,0,24,1,5.27,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":24,""Shadow Extraction"":5,""Shadow Assault"":5,""Blade of Night"":54,""Eclipse"":1}",1
+MM-01B,utility-mid,40,True,False,False,True,8236.27,6405.02,1831.25,92.81,0,6,0,0.0,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":6,""Shadow Assault"":6,""Blade of Night"":66}",1
+MM-01B,utility-mid,40,True,True,True,True,12474.02,9242.25,3231.77,92.41,0,24,1,5.27,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":24,""Shadow Extraction"":5,""Shadow Assault"":5,""Blade of Night"":59,""Eclipse"":1}",1
+MM-01B,utility-mid,40,True,True,True,False,15540.7,11889.07,3651.64,92.41,0,24,1,5.27,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":24,""Shadow Extraction"":5,""Shadow Assault"":5,""Blade of Night"":59,""Eclipse"":1}",1
+MM-01B,utility-high,40,True,True,False,True,19990.28,9052.17,10938.11,92.81,0,25,1,5.61,40.0,5,9.9,4,"{""Shroud"":5,""Ambush"":25,""Shadow Extraction"":10,""Shadow Assault"":5,""Blade of Night"":35,""Eclipse"":1}",1
+MM-01B,utility-high,40,True,False,False,True,10902.37,5459.02,5443.35,92.81,0,6,0,0.0,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":6,""Blade of Night"":42}",1
+MM-01B,utility-high,40,True,True,True,True,22792.5,10509.02,12283.48,92.41,0,25,1,5.61,40.0,5,9.9,4,"{""Shroud"":5,""Ambush"":25,""Shadow Extraction"":10,""Shadow Assault"":5,""Blade of Night"":45,""Eclipse"":1}",1
+MM-01B,utility-high,40,True,True,True,False,24481.62,11795.77,12685.85,92.41,0,25,1,5.61,40.0,5,9.9,4,"{""Shroud"":5,""Ambush"":25,""Shadow Extraction"":10,""Shadow Assault"":5,""Blade of Night"":45,""Eclipse"":1}",1
+MM-02A,utility-mid,20,True,True,False,True,12713.27,9053.82,3659.45,86.93,0,30,1,5.32,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":30,""Shadow Extraction"":10,""Shadow Assault"":6,""Blade of Night"":97,""Eclipse"":1}",1.2244
+MM-02A,utility-mid,20,True,False,False,True,9259.38,7255.08,2004.3,93.02,0,6,0,0.0,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":6,""Blade of Night"":114}",1.2244
+MM-02A,utility-mid,20,True,True,True,True,14507.41,10001.96,4505.46,86.54,0,30,1,5.32,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":30,""Shadow Extraction"":10,""Shadow Assault"":6,""Blade of Night"":102,""Eclipse"":1}",1.2244
+MM-02A,utility-mid,20,True,True,True,False,16099.75,11259.66,4840.09,86.54,0,30,1,5.32,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":30,""Shadow Extraction"":10,""Shadow Assault"":6,""Blade of Night"":102,""Eclipse"":1}",1.2244
+MM-02A,utility-high,20,True,True,False,True,17206.59,7814.31,9392.28,92.68,0,20,2,7.19,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":20,""Shadow Extraction"":12,""Shadow Assault"":10,""Blade of Night"":84,""Eclipse"":2}",1.2244
+MM-02A,utility-high,20,True,False,False,True,12433.58,6805.07,5628.5,92.85,0,6,0,0.0,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":12,""Blade of Night"":96}",1.2244
+MM-02A,utility-high,20,True,True,True,True,21043.17,9163.49,11879.68,92.35,0,19,2,7.36,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":19,""Shadow Extraction"":12,""Shadow Assault"":11,""Blade of Night"":92,""Eclipse"":2}",1.2244
+MM-02A,utility-high,20,True,True,True,False,22529.09,10070.76,12458.32,92.35,0,19,2,7.36,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":19,""Shadow Extraction"":12,""Shadow Assault"":11,""Blade of Night"":92,""Eclipse"":2}",1.2244
+MM-02A,utility-mid,40,True,True,False,True,9148.12,7206.07,1942.05,92.35,0,27,1,5.28,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":27,""Shadow Extraction"":5,""Shadow Assault"":5,""Blade of Night"":74,""Eclipse"":1}",1.2244
+MM-02A,utility-mid,40,True,False,False,True,6968.36,5687.93,1280.43,93.02,0,6,0,0.0,40.0,5,9.9,3,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":6,""Shadow Assault"":6,""Blade of Night"":90}",1.2244
+MM-02A,utility-mid,40,True,True,True,True,10423.99,7902.99,2521.0,92.35,0,27,1,5.28,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":27,""Shadow Extraction"":5,""Shadow Assault"":5,""Blade of Night"":79,""Eclipse"":1}",1.2244
+MM-02A,utility-mid,40,True,True,True,False,11593.46,8925.09,2668.37,92.35,0,27,1,5.28,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":27,""Shadow Extraction"":5,""Shadow Assault"":5,""Blade of Night"":79,""Eclipse"":1}",1.2244
+MM-02A,utility-high,40,True,True,False,True,14796.04,7248.78,7547.25,91.86,0,28,1,5.61,40.0,5,9.9,4,"{""Shroud"":5,""Ambush"":28,""Shadow Extraction"":10,""Shadow Assault"":5,""Blade of Night"":55,""Eclipse"":1}",1.2244
+MM-02A,utility-high,40,True,False,False,True,8789.05,4993.56,3795.49,93.02,0,6,0,0.0,40.0,5,9.9,4,"{""Shroud"":6,""Ambush"":6,""Shadow Extraction"":12,""Shadow Assault"":6,""Blade of Night"":66}",1.2244
+MM-02A,utility-high,40,True,True,True,True,13070.14,6457.62,6612.52,92.39,0,11,1,5.14,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":11,""Shadow Extraction"":11,""Shadow Assault"":6,""Blade of Night"":69,""Eclipse"":1}",1.2244
+MM-02A,utility-high,40,True,True,True,False,13847.25,7049.54,6797.71,92.39,0,11,1,5.14,40.0,5,9.9,5,"{""Shroud"":6,""Ambush"":11,""Shadow Extraction"":11,""Shadow Assault"":6,""Blade of Night"":69,""Eclipse"":1}",1.2244

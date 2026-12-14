@@ -38,5 +38,9 @@ case "${LAB_TASK:-headless}" in
  witch-tree-v05) run witch-tree-v05;;
  witch-bases-v05) run witch-bases-v05;;
  witch-final-v05) run witch-final-v05;;
+ probe-v06) run probe-v06;;
+ audit-v06) run audit-v06;;
+ sweep-v06) run sweep-v06;;
+ special-v06) run special-v06;;
  *) echo "Unknown LAB_TASK"; exit 1;;
 esac
