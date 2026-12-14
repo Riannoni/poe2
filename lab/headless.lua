@@ -166,11 +166,11 @@ local function run(p,v)
 end
 local report={engine="Path of Building PoE2 v0.26.0",results={},errors={}}
 for _,p in ipairs(cfg.profiles) do if not os.getenv("LAB_PROFILE") or os.getenv("LAB_PROFILE")==p.id then
- for _,v in ipairs(cfg.variants) do if not os.getenv("LAB_VARIANT") or os.getenv("LAB_VARIANT")==v.id then
+ for _,v in ipairs(cfg.variants) do if (not os.getenv("LAB_VARIANT") or os.getenv("LAB_VARIANT")==v.id) and (not os.getenv("LAB_VARIANTS") or (","..os.getenv("LAB_VARIANTS")..","):find(","..v.id..",",1,true)) then
   local ok,res=xpcall(function() return run(p,v) end,debug.traceback)
   if ok then report.results[#report.results+1]=res;print("LAB_OK",p.id,v.id,res.requirements.valid,res.baseline.TotalDPS,res.baseline.Life,res.baseline.EnergyShield)
   else report.errors[#report.errors+1]={profile=p.id,variant=v.id,error=res};print("LAB_ERROR",p.id,v.id,res) end
  end end
 end end
-write(outdir.."/report-"..(os.getenv("LAB_PROFILE") or "all")..(os.getenv("LAB_VARIANT") and "-"..os.getenv("LAB_VARIANT") or "")..".json",json.encode(report,{indent=true}).."\n")
+write(outdir.."/report-"..(os.getenv("LAB_PROFILE") or "all")..(os.getenv("LAB_VARIANT") and "-"..os.getenv("LAB_VARIANT") or "")..(os.getenv("LAB_VARIANTS") and "-retry" or "")..".json",json.encode(report,{indent=true}).."\n")
 if #report.errors>0 then os.exit(1) end
