@@ -1,0 +1,1530 @@
+{
+  "class": "Witch",
+  "ascendancyId": "Witch3",
+  "root": {
+    "hash": "54447",
+    "x": 0.005,
+    "y": -1490.58
+  },
+  "treeBlob": "6f16e7be770d4de3afacd0962a3177099e817019",
+  "stage_counts": [
+    15,
+    30,
+    50,
+    75,
+    90,
+    110
+  ],
+  "order": [
+    {
+      "point": 1,
+      "hash": "44871",
+      "id": "energy_shield15",
+      "name": "Energy Shield",
+      "stats": [
+        "+10 to maximum [EnergyShield|Energy Shield]"
+      ],
+      "parent": "54447",
+      "x": 136,
+      "y": -1695
+    },
+    {
+      "point": 2,
+      "hash": "56216",
+      "id": "intelligence21",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "44871",
+      "x": 472,
+      "y": -2158
+    },
+    {
+      "point": 3,
+      "hash": "9485",
+      "id": "intelligence20",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "56216",
+      "x": 757,
+      "y": -2538
+    },
+    {
+      "point": 4,
+      "hash": "60685",
+      "id": "intelligence19",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "9485",
+      "x": 1090,
+      "y": -3001
+    },
+    {
+      "point": 5,
+      "hash": "42736",
+      "id": "attributes39",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "60685",
+      "x": 1485,
+      "y": -2827
+    },
+    {
+      "point": 6,
+      "hash": "4203",
+      "id": "intelligence81",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "42736",
+      "x": 1715,
+      "y": -2970
+    },
+    {
+      "point": 7,
+      "hash": "30555",
+      "id": "attributes40",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "4203",
+      "x": 1696,
+      "y": -2698
+    },
+    {
+      "point": 8,
+      "hash": "53960",
+      "id": "intelligence5",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "30555",
+      "x": 2047,
+      "y": -2330
+    },
+    {
+      "point": 9,
+      "hash": "49220",
+      "id": "shadow_monk_notable1",
+      "name": "Flow Like Water",
+      "stats": [
+        "8% increased [SkillSpeed|Skill Speed]",
+        "+5 to [Dexterity|Dexterity] and [Intelligence|Intelligence]"
+      ],
+      "parent": "53960",
+      "x": 2244,
+      "y": -1447
+    },
+    {
+      "point": 10,
+      "hash": "33866",
+      "id": "attack_damage3",
+      "name": "Attack Damage",
+      "stats": [
+        "8% increased [Attack] Damage"
+      ],
+      "parent": "49220",
+      "x": 1963,
+      "y": -1285
+    },
+    {
+      "point": 11,
+      "hash": "7576",
+      "id": "attack_damage1",
+      "name": "Attack Damage",
+      "stats": [
+        "8% increased [Attack] Damage"
+      ],
+      "parent": "33866",
+      "x": 1821,
+      "y": -1203
+    },
+    {
+      "point": 12,
+      "hash": "4157",
+      "id": "criticals11",
+      "name": "Critical Damage",
+      "stats": [
+        "15% increased [CriticalDamageBonus|Critical Damage Bonus]"
+      ],
+      "parent": "49220",
+      "x": 2445,
+      "y": -2104
+    },
+    {
+      "point": 13,
+      "hash": "34168",
+      "id": "criticals3",
+      "name": "Crashing Wave",
+      "stats": [
+        "35% increased Damage if you've dealt a [Critical|Critical Hit] in the past 8 seconds"
+      ],
+      "parent": "4157",
+      "x": 2570,
+      "y": -2320
+    },
+    {
+      "point": 14,
+      "hash": "21336",
+      "id": "evasion_and_energy_shield26",
+      "name": "Evasion and Energy Shield",
+      "stats": [
+        "12% increased [Evasion|Evasion Rating]",
+        "12% increased maximum [EnergyShield|Energy Shield]"
+      ],
+      "parent": "49220",
+      "x": 2777,
+      "y": -1737
+    },
+    {
+      "point": 15,
+      "hash": "62984",
+      "id": "evasion_and_energy_shield35_",
+      "name": "Mindful Awareness",
+      "stats": [
+        "24% increased [Evasion|Evasion Rating]",
+        "24% increased maximum [EnergyShield|Energy Shield]"
+      ],
+      "parent": "21336",
+      "x": 3078,
+      "y": -1777
+    },
+    {
+      "point": 16,
+      "hash": "55088",
+      "id": "criticals12",
+      "name": "Critical Damage",
+      "stats": [
+        "15% increased [CriticalDamageBonus|Critical Damage Bonus]"
+      ],
+      "parent": "34168",
+      "x": 2820,
+      "y": -2320
+    },
+    {
+      "point": 17,
+      "hash": "61196",
+      "id": "intelligence10",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "55088",
+      "x": 3299,
+      "y": -2406
+    },
+    {
+      "point": 18,
+      "hash": "56045",
+      "id": "dexterity6",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "61196",
+      "x": 3857,
+      "y": -2227
+    },
+    {
+      "point": 19,
+      "hash": "11604",
+      "id": "attributes28",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "56045",
+      "x": 4671,
+      "y": -2697
+    },
+    {
+      "point": 20,
+      "hash": "21713",
+      "id": "accuracy12",
+      "name": "Accuracy",
+      "stats": [
+        "8% increased [Accuracy] Rating"
+      ],
+      "parent": "11604",
+      "x": 4670,
+      "y": -2895
+    },
+    {
+      "point": 21,
+      "hash": "13367",
+      "id": "accuracy1",
+      "name": "Accuracy",
+      "stats": [
+        "8% increased [Accuracy] Rating"
+      ],
+      "parent": "21713",
+      "x": 4834,
+      "y": -3059
+    },
+    {
+      "point": 22,
+      "hash": "38969",
+      "id": "accuracy16",
+      "name": "Finesse",
+      "stats": [
+        "10% increased [Accuracy] Rating",
+        "Gain Accuracy Rating equal to your [Intelligence]"
+      ],
+      "parent": "13367",
+      "x": 4670,
+      "y": -3059
+    },
+    {
+      "point": 23,
+      "hash": "49046",
+      "id": "attributes38",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "4203",
+      "x": 2215,
+      "y": -3836
+    },
+    {
+      "point": 24,
+      "hash": "8569",
+      "id": "intelligence79",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "49046",
+      "x": 2712,
+      "y": -4697
+    },
+    {
+      "point": 25,
+      "hash": "46034",
+      "id": "attributes69",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "8569",
+      "x": 3255,
+      "y": -5629
+    },
+    {
+      "point": 26,
+      "hash": "41029",
+      "id": "attributes68",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "46034",
+      "x": 3542,
+      "y": -6134
+    },
+    {
+      "point": 27,
+      "hash": "25557",
+      "id": "intelligence62",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "41029",
+      "x": 4273,
+      "y": -7412
+    },
+    {
+      "point": 28,
+      "hash": "24165",
+      "id": "attributes56",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "25557",
+      "x": 5409,
+      "y": -6761
+    },
+    {
+      "point": 29,
+      "hash": "55901",
+      "id": "shadow_stealth39",
+      "name": "Shade Damage",
+      "stats": [
+        "12% increased damage with [Shade|Shades]"
+      ],
+      "parent": "24165",
+      "x": 5267,
+      "y": -6560
+    },
+    {
+      "point": 30,
+      "hash": "64340",
+      "id": "shadow_impale23_",
+      "name": "Shade Damage",
+      "stats": [
+        "12% increased damage with [Shade|Shades]"
+      ],
+      "parent": "55901",
+      "x": 5310,
+      "y": -6401
+    },
+    {
+      "point": 31,
+      "hash": "21877",
+      "id": "shadow_stealth45",
+      "name": "Whispers from the Dark",
+      "stats": [
+        "Enemies within 2 metres of your [Shade|Shades] are [Haunted]"
+      ],
+      "parent": "64340",
+      "x": 5151,
+      "y": -6280
+    },
+    {
+      "point": 32,
+      "hash": "17088",
+      "id": "intelligence7",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "11604",
+      "x": 5446,
+      "y": -3144
+    },
+    {
+      "point": 33,
+      "hash": "16387",
+      "id": "attributes41",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "17088",
+      "x": 6172,
+      "y": -3564
+    },
+    {
+      "point": 34,
+      "hash": "24958",
+      "id": "dexterity44",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "16387",
+      "x": 6592,
+      "y": -2837
+    },
+    {
+      "point": 35,
+      "hash": "41877",
+      "id": "dexterity43",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "24958",
+      "x": 7274,
+      "y": -2313
+    },
+    {
+      "point": 36,
+      "hash": "33463",
+      "id": "attributes75",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "41877",
+      "x": 7994,
+      "y": -1874
+    },
+    {
+      "point": 37,
+      "hash": "46442",
+      "id": "shadow_impale18",
+      "name": "Shade Life",
+      "stats": [
+        "[Shade|Shades] have 15% increased maximum Life"
+      ],
+      "parent": "33463",
+      "x": 8195,
+      "y": -1606
+    },
+    {
+      "point": 38,
+      "hash": "52533",
+      "id": "shadow_impale19",
+      "name": "Shade Life",
+      "stats": [
+        "[Shade|Shades] have 15% increased maximum Life"
+      ],
+      "parent": "46442",
+      "x": 8135,
+      "y": -1382
+    },
+    {
+      "point": 39,
+      "hash": "7207",
+      "id": "shadow_stealth20",
+      "name": "Shade Duration",
+      "stats": [
+        "15% increased [Shade] duration"
+      ],
+      "parent": "52533",
+      "x": 8359,
+      "y": -1322
+    },
+    {
+      "point": 40,
+      "hash": "19206",
+      "id": "shadow_stealth5",
+      "name": "Deceptive Coin",
+      "stats": [
+        "+1 to [Shade] Limit",
+        "25% chance for Damage of Enemies [Hit|Hitting] you to be [Unlucky]"
+      ],
+      "parent": "7207",
+      "x": 8277,
+      "y": -1464
+    },
+    {
+      "point": 41,
+      "hash": "51741",
+      "id": "intelligence25",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "16387",
+      "x": 6899,
+      "y": -3983
+    },
+    {
+      "point": 42,
+      "hash": "57821",
+      "id": "dexterity9",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "51741",
+      "x": 8175,
+      "y": -4725
+    },
+    {
+      "point": 43,
+      "hash": "31765",
+      "id": "dexterity7",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "57821",
+      "x": 9513,
+      "y": -5497
+    },
+    {
+      "point": 44,
+      "hash": "31840",
+      "id": "shadow_stealth21",
+      "name": "Shade Life",
+      "stats": [
+        "[Shade|Shades] have 15% increased maximum Life"
+      ],
+      "parent": "31765",
+      "x": 9792,
+      "y": -5463
+    },
+    {
+      "point": 45,
+      "hash": "34814",
+      "id": "shadow_stealth19",
+      "name": "Shade Duration",
+      "stats": [
+        "15% increased [Shade] duration"
+      ],
+      "parent": "31840",
+      "x": 10126,
+      "y": -5299
+    },
+    {
+      "point": 46,
+      "hash": "63084",
+      "id": "shadow_stealth11",
+      "name": "Shade Duration",
+      "stats": [
+        "15% increased [Shade] duration"
+      ],
+      "parent": "34814",
+      "x": 10290,
+      "y": -5463
+    },
+    {
+      "point": 47,
+      "hash": "5207",
+      "id": "shadow_stealth4",
+      "name": "Dissimulation",
+      "stats": [
+        "15% increased [LightRadius|Light Radius]",
+        "+1 to [Shade] Limit",
+        "[Shade|Shades] have 25% increased maximum Life"
+      ],
+      "parent": "63084",
+      "x": 10126,
+      "y": -5463
+    },
+    {
+      "point": 48,
+      "hash": "24647",
+      "id": "dexterity5",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "56045",
+      "x": 3718,
+      "y": -1679
+    },
+    {
+      "point": 49,
+      "hash": "43691",
+      "id": "dexterity10",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "24647",
+      "x": 4459,
+      "y": -726
+    },
+    {
+      "point": 50,
+      "hash": "21746",
+      "id": "dexterity11",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "43691",
+      "x": 4767,
+      "y": -419
+    },
+    {
+      "point": 51,
+      "hash": "32701",
+      "id": "dexterity39",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "21746",
+      "x": 4879,
+      "y": 0
+    },
+    {
+      "point": 52,
+      "hash": "43877",
+      "id": "attack_speed57",
+      "name": "Attack Speed",
+      "stats": [
+        "3% increased [Attack] Speed"
+      ],
+      "parent": "32701",
+      "x": 5022,
+      "y": -138
+    },
+    {
+      "point": 53,
+      "hash": "47895",
+      "id": "attack_speed59",
+      "name": "Evasion Rating on Hit Recently",
+      "stats": [
+        "20% increased [Evasion|Evasion Rating] if you have Hit an Enemy [Recently]"
+      ],
+      "parent": "43877",
+      "x": 5227,
+      "y": -209
+    },
+    {
+      "point": 54,
+      "hash": "56493",
+      "id": "attack_speed60_",
+      "name": "Agile Succession",
+      "stats": [
+        "6% increased [Attack] Speed",
+        "30% increased [Evasion|Evasion Rating] if you have Hit an Enemy [Recently]"
+      ],
+      "parent": "47895",
+      "x": 5299,
+      "y": -445
+    },
+    {
+      "point": 55,
+      "hash": "4328",
+      "id": "intelligence64",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "24165",
+      "x": 5749,
+      "y": -6288
+    },
+    {
+      "point": 56,
+      "hash": "44628",
+      "id": "attack_speed26",
+      "name": "Attack Speed",
+      "stats": [
+        "3% increased [Attack] Speed"
+      ],
+      "parent": "4328",
+      "x": 5998,
+      "y": -6168
+    },
+    {
+      "point": 57,
+      "hash": "20820",
+      "id": "attack_speed10",
+      "name": "Attack Speed",
+      "stats": [
+        "3% increased [Attack] Speed"
+      ],
+      "parent": "44628",
+      "x": 6140,
+      "y": -5922
+    },
+    {
+      "point": 58,
+      "hash": "40166",
+      "id": "attack_speed36",
+      "name": "Deep Trance",
+      "stats": [
+        "8% increased [Attack] Speed",
+        "15% increased Cost [Efficiency]"
+      ],
+      "parent": "20820",
+      "x": 6282,
+      "y": -6168
+    },
+    {
+      "point": 59,
+      "hash": "2254",
+      "id": "witch_sorceress_notable2",
+      "name": "Pure Energy",
+      "stats": [
+        "30% increased maximum [EnergyShield|Energy Shield]",
+        "+10 to [Intelligence]"
+      ],
+      "parent": "60685",
+      "x": 487,
+      "y": -3030
+    },
+    {
+      "point": 60,
+      "hash": "14666",
+      "id": "energy_shield10_",
+      "name": "Stun and Ailment Threshold from Energy Shield",
+      "stats": [
+        "Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+        "Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"
+      ],
+      "parent": "2254",
+      "x": 146,
+      "y": -3752
+    },
+    {
+      "point": 61,
+      "hash": "9642",
+      "id": "energy_shield37",
+      "name": "Dampening Shield",
+      "stats": [
+        "28% increased maximum [EnergyShield|Energy Shield]",
+        "Add 12% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+        "Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"
+      ],
+      "parent": "14666",
+      "x": 304,
+      "y": -3929
+    },
+    {
+      "point": 62,
+      "hash": "52464",
+      "id": "life_on_kill5",
+      "name": "Life on Kill",
+      "stats": [
+        "Recover 1% of maximum Life on Kill"
+      ],
+      "parent": "24958",
+      "x": 6899,
+      "y": -3144
+    },
+    {
+      "point": 63,
+      "hash": "8045",
+      "id": "mana_leech8",
+      "name": "Mana Leech",
+      "stats": [
+        "10% increased amount of Mana [ManaLeech|Leeched]"
+      ],
+      "parent": "52464",
+      "x": 7389,
+      "y": -3238
+    },
+    {
+      "point": 64,
+      "hash": "51871",
+      "id": "mana_leech20",
+      "name": "Immortal Thirst",
+      "stats": [
+        "15% increased maximum [EnergyShield|Energy Shield]",
+        "25% increased amount of Mana [ManaLeech|Leeched]"
+      ],
+      "parent": "8045",
+      "x": 7066,
+      "y": -3324
+    },
+    {
+      "point": 65,
+      "hash": "11871",
+      "id": "blind18",
+      "name": "Damage vs Blinded",
+      "stats": [
+        "15% increased Damage with [Hit|Hits] against [Blind|Blinded] Enemies"
+      ],
+      "parent": "17088",
+      "x": 5391,
+      "y": -2848
+    },
+    {
+      "point": 66,
+      "hash": "53471",
+      "id": "blind16",
+      "name": "Critical vs Blinded",
+      "stats": [
+        "15% increased Damage with [Hit|Hits] against [Blind|Blinded] Enemies"
+      ],
+      "parent": "11871",
+      "x": 5521,
+      "y": -2650
+    },
+    {
+      "point": 67,
+      "hash": "11836",
+      "id": "blind14",
+      "name": "Critical vs Blinded",
+      "stats": [
+        "15% increased Damage with [Hit|Hits] against [Blind|Blinded] Enemies"
+      ],
+      "parent": "53471",
+      "x": 5463,
+      "y": -2483
+    },
+    {
+      "point": 68,
+      "hash": "32721",
+      "id": "blind12",
+      "name": "Distracted Target",
+      "stats": [
+        "20% increased Damage with [Hit|Hits] against [Blind|Blinded] Enemies",
+        "20% increased Damage with [Ambushing] Skills"
+      ],
+      "parent": "11836",
+      "x": 5369,
+      "y": -2284
+    },
+    {
+      "point": 69,
+      "hash": "60184",
+      "id": "shadow_stealth24",
+      "name": "Ambush Damage",
+      "stats": [
+        "15% increased Damage with [Ambushing] Skills"
+      ],
+      "parent": "57821",
+      "x": 8084,
+      "y": -4388
+    },
+    {
+      "point": 70,
+      "hash": "50587",
+      "id": "shadow_stealth10",
+      "name": "Maximum Darkness",
+      "stats": [
+        "+3 to Maximum [Darkness]"
+      ],
+      "parent": "60184",
+      "x": 7883,
+      "y": -4272
+    },
+    {
+      "point": 71,
+      "hash": "162",
+      "id": "shadow_stealth23_",
+      "name": "Ambush Damage and Maximum Darkness",
+      "stats": [
+        "8% increased Damage with [Ambushing] Skills",
+        "+2 to Maximum [Darkness]"
+      ],
+      "parent": "50587",
+      "x": 7955,
+      "y": -3907
+    },
+    {
+      "point": 72,
+      "hash": "47569",
+      "id": "shadow_stealth6",
+      "name": "A Debt to Darkness",
+      "stats": [
+        "+5 to Maximum [Darkness]",
+        "20% increased [Shade] duration"
+      ],
+      "parent": "162",
+      "x": 8042,
+      "y": -4230
+    },
+    {
+      "point": 73,
+      "hash": "722",
+      "id": "dexterity46",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "31765",
+      "x": 9756,
+      "y": -4566
+    },
+    {
+      "point": 74,
+      "hash": "3419",
+      "id": "dagger4",
+      "name": "Dagger Damage",
+      "stats": [
+        "12% increased Damage with [Dagger|Daggers]"
+      ],
+      "parent": "722",
+      "x": 10039,
+      "y": -4728
+    },
+    {
+      "point": 75,
+      "hash": "30973",
+      "id": "dagger11",
+      "name": "Dagger Damage",
+      "stats": [
+        "12% increased Damage with [Dagger|Daggers]"
+      ],
+      "parent": "3419",
+      "x": 10235,
+      "y": -4753
+    },
+    {
+      "point": 76,
+      "hash": "49320",
+      "id": "dagger10_",
+      "name": "Dagger Damage",
+      "stats": [
+        "12% increased Damage with [Dagger|Daggers]"
+      ],
+      "parent": "30973",
+      "x": 10444,
+      "y": -4819
+    },
+    {
+      "point": 77,
+      "hash": "52215",
+      "id": "dagger9",
+      "name": "Dagger Damage",
+      "stats": [
+        "12% increased Damage with [Dagger|Daggers]"
+      ],
+      "parent": "49320",
+      "x": 10792,
+      "y": -5031
+    },
+    {
+      "point": 78,
+      "hash": "56366",
+      "id": "dagger13",
+      "name": "Perandus Heirloom",
+      "stats": [
+        "+0.4 metres to [Melee] [Strike] Range with [Dagger|Daggers]",
+        "20% increased [Projectile|Projectile] Speed while wielding a [Dagger|Dagger]"
+      ],
+      "parent": "52215",
+      "x": 10756,
+      "y": -5169
+    },
+    {
+      "point": 79,
+      "hash": "35755",
+      "id": "dagger15",
+      "name": "Dagger Critical Damage",
+      "stats": [
+        "20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"
+      ],
+      "parent": "56366",
+      "x": 10904,
+      "y": -5254
+    },
+    {
+      "point": 80,
+      "hash": "54058",
+      "id": "dagger14",
+      "name": "Dagger Critical Damage",
+      "stats": [
+        "20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"
+      ],
+      "parent": "35755",
+      "x": 11046,
+      "y": -5336
+    },
+    {
+      "point": 81,
+      "hash": "4423",
+      "id": "dagger17",
+      "name": "Blighted Blade",
+      "stats": [
+        "50% chance to [Withered|Wither] on [Hit] for 4 seconds with [Ambushing] [Dagger] Skills"
+      ],
+      "parent": "54058",
+      "x": 11204,
+      "y": -5293
+    },
+    {
+      "point": 82,
+      "hash": "16705",
+      "id": "intelligence66",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "16387",
+      "x": 5753,
+      "y": -4290
+    },
+    {
+      "point": 83,
+      "hash": "34621",
+      "id": "criticals10",
+      "name": "Critical Damage",
+      "stats": [
+        "15% increased [CriticalDamageBonus|Critical Damage Bonus]"
+      ],
+      "parent": "16705",
+      "x": 5325,
+      "y": -4514
+    },
+    {
+      "point": 84,
+      "hash": "535",
+      "id": "criticals45",
+      "name": "Ambush Damage",
+      "stats": [
+        "15% increased Damage with [Ambushing] Skills"
+      ],
+      "parent": "34621",
+      "x": 5193,
+      "y": -4743
+    },
+    {
+      "point": 85,
+      "hash": "20677",
+      "id": "criticals29",
+      "name": "Oath of the Brotherhood",
+      "stats": [
+        "Collect all [Remnant|Remnants] in your [Presence] when [Stealth] breaks",
+        "[Remnant|Remnants] you create have 20% increased effect"
+      ],
+      "parent": "535",
+      "x": 5061,
+      "y": -4971
+    },
+    {
+      "point": 86,
+      "hash": "4346",
+      "id": "criticals13",
+      "name": "Ambush Damage",
+      "stats": [
+        "15% increased Damage with [Ambushing] Skills"
+      ],
+      "parent": "20677",
+      "x": 4745,
+      "y": -4974
+    },
+    {
+      "point": 87,
+      "hash": "20236",
+      "id": "criticals19",
+      "name": "Movement Speed while Stealthed",
+      "stats": [
+        "3% increased Movement Speed while in [Stealth]"
+      ],
+      "parent": "4346",
+      "x": 4572,
+      "y": -4689
+    },
+    {
+      "point": 88,
+      "hash": "13724",
+      "id": "criticals50",
+      "name": "Silent Steps",
+      "stats": [
+        "40% increased [CriticalDamageBonus|Critical Damage Bonus] with [Ambushing] Skills",
+        "8% increased Movement Speed while in [Stealth]"
+      ],
+      "parent": "20236",
+      "x": 4414,
+      "y": -4974
+    },
+    {
+      "point": 89,
+      "hash": "55668",
+      "id": "intelligence63__",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "25557",
+      "x": 3267,
+      "y": -8000
+    },
+    {
+      "point": 90,
+      "hash": "58002",
+      "id": "physical10",
+      "name": "Physical Damage",
+      "stats": [
+        "10% increased [Physical] Damage"
+      ],
+      "parent": "55668",
+      "x": 2827,
+      "y": -7560
+    },
+    {
+      "point": 91,
+      "hash": "55575",
+      "id": "physical11",
+      "name": "Physical as Extra Chaos Damage",
+      "stats": [
+        "[Gain] 3% of [Physical|Physical] Damage as extra [Chaos|Chaos] Damage"
+      ],
+      "parent": "58002",
+      "x": 2707,
+      "y": -7208
+    },
+    {
+      "point": 92,
+      "hash": "34520",
+      "id": "physical13",
+      "name": "Physical Damage",
+      "stats": [
+        "10% increased [Physical] Damage"
+      ],
+      "parent": "55575",
+      "x": 2414,
+      "y": -7147
+    },
+    {
+      "point": 93,
+      "hash": "23738",
+      "id": "physical33",
+      "name": "Madness in the Bones",
+      "stats": [
+        "[Gain] 8% of [Physical|Physical] Damage as extra [Chaos|Chaos] Damage"
+      ],
+      "parent": "34520",
+      "x": 2591,
+      "y": -7324
+    },
+    {
+      "point": 94,
+      "hash": "517",
+      "id": "energy_shield11",
+      "name": "Stun and Ailment Threshold from Energy Shield",
+      "stats": [
+        "Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+        "Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"
+      ],
+      "parent": "9642",
+      "x": 419,
+      "y": -4284
+    },
+    {
+      "point": 95,
+      "hash": "39037",
+      "id": "intelligence17",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "517",
+      "x": 487,
+      "y": -4704
+    },
+    {
+      "point": 96,
+      "hash": "57710",
+      "id": "intelligence16",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "39037",
+      "x": 0,
+      "y": -5539
+    },
+    {
+      "point": 97,
+      "hash": "56935",
+      "id": "intelligence15",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "57710",
+      "x": -478,
+      "y": -4704
+    },
+    {
+      "point": 98,
+      "hash": "39886",
+      "id": "intelligence14",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "56935",
+      "x": -1309,
+      "y": -3299
+    },
+    {
+      "point": 99,
+      "hash": "47555",
+      "id": "intelligence13",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "39886",
+      "x": -1104,
+      "y": -3007
+    },
+    {
+      "point": 100,
+      "hash": "53697",
+      "id": "intelligence26",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "47555",
+      "x": -1389,
+      "y": -2872
+    },
+    {
+      "point": 101,
+      "hash": "3041",
+      "id": "attributes2",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "53697",
+      "x": -1725,
+      "y": -3005
+    },
+    {
+      "point": 102,
+      "hash": "858",
+      "id": "chaos13",
+      "name": "Chaos Damage",
+      "stats": [
+        "13% increased [Chaos] Damage"
+      ],
+      "parent": "3041",
+      "x": -1801,
+      "y": -3480
+    },
+    {
+      "point": 103,
+      "hash": "58387",
+      "id": "chaos14",
+      "name": "Chaos Damage",
+      "stats": [
+        "13% increased [Chaos] Damage"
+      ],
+      "parent": "858",
+      "x": -2214,
+      "y": -3902
+    },
+    {
+      "point": 104,
+      "hash": "52454",
+      "id": "chaos15",
+      "name": "Chaos Damage",
+      "stats": [
+        "13% increased [Chaos] Damage"
+      ],
+      "parent": "58387",
+      "x": -2694,
+      "y": -3716
+    },
+    {
+      "point": 105,
+      "hash": "46604",
+      "id": "chaos17",
+      "name": "Chaos Damage",
+      "stats": [
+        "13% increased [Chaos] Damage"
+      ],
+      "parent": "52454",
+      "x": -2699,
+      "y": -3415
+    },
+    {
+      "point": 106,
+      "hash": "2138",
+      "id": "chaos34__",
+      "name": "Spiral into Insanity",
+      "stats": [
+        "29% increased [Chaos] Damage",
+        "20% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]"
+      ],
+      "parent": "46604",
+      "x": -2458,
+      "y": -3316
+    },
+    {
+      "point": 107,
+      "hash": "11672",
+      "id": "intelligence84",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "39037",
+      "x": 1563,
+      "y": -4704
+    },
+    {
+      "point": 108,
+      "hash": "65393",
+      "id": "mana_regeneration46",
+      "name": "Mana Cost Efficiency",
+      "stats": [
+        "8% increased Mana Cost [Efficiency]"
+      ],
+      "parent": "11672",
+      "x": 1604,
+      "y": -4953
+    },
+    {
+      "point": 109,
+      "hash": "2732",
+      "id": "mana_regeneration45",
+      "name": "Mana Cost Efficiency",
+      "stats": [
+        "8% increased Mana Cost [Efficiency]"
+      ],
+      "parent": "65393",
+      "x": 1705,
+      "y": -5106
+    },
+    {
+      "point": 110,
+      "hash": "16790",
+      "id": "mana_regeneration50_",
+      "name": "Efficient Casting",
+      "stats": [
+        "15% increased Mana Regeneration Rate",
+        "20% increased Mana Cost [Efficiency]"
+      ],
+      "parent": "2732",
+      "x": 1746,
+      "y": -5285
+    }
+  ],
+  "milestones": [
+    {
+      "point": 9,
+      "name": "Flow Like Water"
+    },
+    {
+      "point": 10,
+      "name": "Attack Damage"
+    },
+    {
+      "point": 11,
+      "name": "Attack Damage"
+    },
+    {
+      "point": 13,
+      "name": "Crashing Wave"
+    },
+    {
+      "point": 15,
+      "name": "Mindful Awareness"
+    },
+    {
+      "point": 22,
+      "name": "Finesse"
+    },
+    {
+      "point": 31,
+      "name": "Whispers from the Dark"
+    },
+    {
+      "point": 40,
+      "name": "Deceptive Coin"
+    },
+    {
+      "point": 47,
+      "name": "Dissimulation"
+    },
+    {
+      "point": 54,
+      "name": "Agile Succession"
+    },
+    {
+      "point": 58,
+      "name": "Deep Trance"
+    },
+    {
+      "point": 61,
+      "name": "Dampening Shield"
+    },
+    {
+      "point": 64,
+      "name": "Immortal Thirst"
+    },
+    {
+      "point": 68,
+      "name": "Distracted Target"
+    },
+    {
+      "point": 72,
+      "name": "A Debt to Darkness"
+    },
+    {
+      "point": 81,
+      "name": "Blighted Blade"
+    },
+    {
+      "point": 88,
+      "name": "Silent Steps"
+    },
+    {
+      "point": 93,
+      "name": "Madness in the Bones"
+    },
+    {
+      "point": 106,
+      "name": "Spiral into Insanity"
+    },
+    {
+      "point": 110,
+      "name": "Efficient Casting"
+    }
+  ],
+  "ascendancy": [
+    {
+      "point": 1,
+      "trial": 1,
+      "hash": "62797",
+      "id": "AscendancyWitch3Small2",
+      "name": "Curse Area",
+      "stats": [
+        "15% increased Area of Effect of [Curse|Curses]"
+      ]
+    },
+    {
+      "point": 2,
+      "trial": 1,
+      "hash": "23352",
+      "id": "AscendancyWitch3Notable2",
+      "name": "Rupture the Soul",
+      "stats": [
+        "[Curse|Cursed] Enemies killed by you, or by [Allies] in your [Presence], have a 33% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage"
+      ]
+    },
+    {
+      "point": 3,
+      "trial": 2,
+      "hash": "33141",
+      "id": "AscendancyWitch3Small6_",
+      "name": "Life",
+      "stats": [
+        "3% increased maximum Life"
+      ]
+    },
+    {
+      "point": 4,
+      "trial": 2,
+      "hash": "33570",
+      "id": "AscendancyWitch3Notable5",
+      "name": "Soulless Form",
+      "stats": [
+        "10% of Damage taken bypasses [EnergyShield|Energy Shield]",
+        "No inherent Mana Regeneration",
+        "Regenerate Mana equal to 6% of maximum Life per second"
+      ]
+    },
+    {
+      "point": 5,
+      "trial": 3,
+      "hash": "51142",
+      "id": "AscendancyWitch3Small4",
+      "name": "Mana",
+      "stats": [
+        "3% increased maximum Mana"
+      ]
+    },
+    {
+      "point": 6,
+      "trial": 3,
+      "hash": "26085",
+      "id": "AscendancyWitch3Notable3",
+      "name": "Necromantic Conduit",
+      "stats": [
+        "While you are not on [LowMana|Low Mana], you and [Allies] in your [Presence] have [UnholyMight|Unholy Might]",
+        "Lose 5% of maximum Mana per Second"
+      ]
+    },
+    {
+      "point": 7,
+      "trial": 4,
+      "hash": "36696",
+      "id": "AscendancyWitch3Small5",
+      "name": "Life",
+      "stats": [
+        "3% increased maximum Life"
+      ]
+    },
+    {
+      "point": 8,
+      "trial": 4,
+      "hash": "28431",
+      "id": "AscendancyWitch3Notable6",
+      "name": "Eternal Life",
+      "stats": [
+        "Your Life cannot change while you have [EnergyShield|Energy Shield]"
+      ]
+    }
+  ]
+}
