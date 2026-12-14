@@ -2,6 +2,8 @@
 -- Does not call the optimisation helpers or change any imported configuration.
 -- Input: [{id,path,expected?}]. expected may contain metrics, config, points,
 -- level, className, ascendClassName, mainSkill and numeric metric tolerances.
+-- allowedCustomMods is an exact array of {title,text} blocks; a boolean bypass
+-- is deliberately unsupported. Every listed block must be present exactly once.
 local json = require("dkjson")
 dofile("HeadlessWrapper.lua")
 
@@ -119,7 +121,57 @@ local function auditConfig(r,expected)
   if block.enabled~=false and block.text and block.text:match("%S") then r.config.customMods[#r.config.customMods+1]={title=block.title,text=block.text} end
  end
  if #r.config.customMods==0 and type(input.customMods)=="string" and input.customMods:match("%S") then r.config.customMods[1]={text=input.customMods} end
- check(r,"no_unaccounted_custom_modifiers",expected.allowCustomMods==true or #r.config.customMods==0,r.config.customMods)
+ local allowed=expected.allowedCustomMods or array()
+ local mismatches=array();local seen={};local valid=type(allowed)=="table"
+ if expected.allowCustomMods~=nil then mismatches[#mismatches+1]="allowCustomMods boolean bypass is unsupported; supply exact allowedCustomMods blocks" end
+ if not valid then mismatches[#mismatches+1]="allowedCustomMods must be an array";allowed=array() end
+ for key,block in pairs(allowed) do
+  if type(key)~="number" or key%1~=0 or key<1 or key>#allowed or type(block)~="table" or type(block.title)~="string" or type(block.text)~="string" or not block.text:match("%S") then
+   mismatches[#mismatches+1]={index=key,reason="whitelist entries require exact nonempty title/text blocks"}
+  else
+   local signature=block.title.."\0"..block.text
+   if seen[signature] then mismatches[#mismatches+1]={index=key,reason="duplicate whitelist block"} end
+   seen[signature]=true
+  end
+ end
+ local matched={}
+ for index,block in ipairs(r.config.customMods) do
+  local found=nil
+  for j,want in ipairs(allowed) do
+   if type(want)=="table" and not matched[j] and block.title==want.title and block.text==want.text then found=j;break end
+  end
+  if found then matched[found]=true else mismatches[#mismatches+1]={index=index,reason="unapproved or changed enabled custom modifier block",actual=block} end
+ end
+ for index,block in ipairs(allowed) do
+  if not matched[index] then mismatches[#mismatches+1]={index=index,reason="required approved block missing",expected=block} end
+ end
+ r.config.customModPolicy="exact-block-whitelist"
+ r.config.allowedCustomMods=allowed
+ check(r,"no_unaccounted_custom_modifiers",#mismatches==0,{actual=r.config.customMods,allowed=allowed,mismatches=mismatches})
+ local parseRows,parseErrors=array(),array()
+ for blockIndex,block in ipairs(r.config.customMods) do
+  local lineNumber=0
+  for line in block.text:gmatch("([^\n]*)\n?") do
+   lineNumber=lineNumber+1
+   -- Match ConfigTab:BuildModList's actual custom-modifier parser path. A
+   -- whitelisted sentence is insufficient if this pinned parser ignores it.
+   local strippedLine=StripEscapes(line):match("^%s*(.-)%s*$")
+   if strippedLine:match("%S") then
+    local ok,mods,extra=pcall(modLib.parseMod,strippedLine)
+    local count=ok and type(mods)=="table" and #mods or 0
+    local parsed=ok and count>0 and not extra
+    local row={blockIndex=blockIndex,lineNumber=lineNumber,line=strippedLine,parsed=not not parsed,modCount=count,extra=extra or json.null,mods=array()}
+    if ok and type(mods)=="table" then
+     for _,mod in ipairs(mods) do row.mods[#row.mods+1]={name=mod.name,type=mod.type,value=mod.value} end
+    elseif not ok then row.error=tostring(mods) end
+    parseRows[#parseRows+1]=row
+    if not parsed then parseErrors[#parseErrors+1]=row end
+   end
+  end
+ end
+ r.config.customModifierLineParser="pinned-native-modLib.parseMod"
+ r.config.customModifierLines=parseRows
+ check(r,"custom_modifier_lines_parse",#parseErrors==0,{lines=parseRows,failures=parseErrors})
  local enabled=array()
  for key,def in pairs(definitions) do
   local value,source=effective(key)
@@ -166,37 +218,77 @@ local function auditRequirementsAndSkills(r,output)
  local env=assert(build.calcsTab.mainEnv);local player=assert(env.player)
  r.skills=array();r.items=array();r.requirements={level=build.characterLevel,gems=array(),items=array()}
  local effectByGroup={}
+ local function groupInfo(g)
+  local info=effectByGroup[g]
+  if not info then
+   info={supports={},effects=array(),operationalEffects={},assignedEffects=array()}
+   effectByGroup[g]=info
+  end
+  return info
+ end
  local function collect(context)
   if not context or not context.player then return end
   for _,skill in ipairs(context.weaponSetValidationSkillList or context.player.activeSkillList or {}) do
    local g=skill.socketGroup
    if g then
-    local info=effectByGroup[g] or {supports={},effects=array()};effectByGroup[g]=info
-    for _,effect in ipairs(skill.effectList or {}) do
-     if effect.grantedEffect and effect.grantedEffect.support then info.supports[effect.grantedEffect.id or effect.grantedEffect.name]=true end
+    local info=groupInfo(g)
+    local assignedSet=build.skillsTab:GetSocketGroupWeaponSet(g)
+    if context.weaponSet==assignedSet then
+     for _,effect in ipairs(skill.effectList or {}) do
+      if effect.grantedEffect and effect.grantedEffect.support then info.supports[effect.grantedEffect.id or effect.grantedEffect.name]=true end
+     end
     end
     local effect=skill.activeEffect and skill.activeEffect.grantedEffect
-    info.effects[#info.effects+1]={name=effect and effect.name,id=effect and effect.id,weaponSet=context.weaponSet,disabled=skill.skillFlags and skill.skillFlags.disable or false,reason=skill.disableReason}
+    local sourceGem=skill.activeEffect and skill.activeEffect.srcInstance
+    local sourceEffect=sourceGem and (sourceGem.grantedEffect or sourceGem.gemData and sourceGem.gemData.grantedEffect)
+    local row={name=effect and effect.name,id=effect and effect.id,weaponSet=context.weaponSet,disabled=skill.skillFlags and skill.skillFlags.disable or false,reason=skill.disableReason,sourceGem=sourceGem and sourceGem.nameSpec,grantedBySupport=sourceEffect and sourceEffect.support or false}
+    info.effects[#info.effects+1]=row
+    -- Validate a skill in its assigned weapon set, not in an unrelated set
+    -- where a different weapon happens to make the same skill usable.
+    if context.weaponSet==assignedSet then
+     info.assignedEffects[#info.assignedEffects+1]=row
+     if effect and not row.disabled and not row.reason then info.operationalEffects[effect.id or effect.name]=true end
+    end
    end
   end
  end
  collect(env);for _,context in pairs(env.weaponSetEnvs or {}) do collect(context) end
  local unknown,unsupported,requirementErrors=array(),array(),array()
+ local unusable,socketErrors,familyErrors=array(),array(),array()
  local levelKnown=true
  for i,g in ipairs(build.skillsTab.socketGroupList or {}) do
   local enabled=g.enabled~=false or i==build.mainSocketGroup
-  local info=effectByGroup[g] or {supports={},effects=array()}
+  local info=groupInfo(g)
   local row={index=i,source=g.source,enabled=enabled,weaponSet=build.skillsTab:GetSocketGroupWeaponSet(g),gems=array(),effects=info.effects}
+  local supportCount,seenSupportIDs,seenFamilies=0,{},{}
+  local groupUnusableStart=#unusable
   for j,gem in ipairs(g.gemList or {}) do
    local ge=gem.grantedEffect or gem.gemData and gem.gemData.grantedEffect
    local granted=gem.fromItem or gem.fromNode or gem.fromTree or g.source~=nil
-   local gr={name=gem.nameSpec,id=ge and ge.id,enabled=gem.enabled~=false,level=gem.level,quality=gem.quality,support=ge and ge.support or false,granted=not not granted,requirementLevel=gem.reqLevel,requirementStr=gem.reqStr,requirementDex=gem.reqDex,requirementInt=gem.reqInt}
+   local gr={name=gem.nameSpec,id=ge and ge.id,enabled=gem.enabled~=false,level=gem.level,quality=gem.quality,support=ge and ge.support or false,granted=not not granted,requirementLevel=gem.reqLevel,requirementStr=gem.reqStr,requirementDex=gem.reqDex,requirementInt=gem.reqInt,families=ge and ge.gemFamily or nil}
    row.gems[#row.gems+1]=gr
    if enabled and gem.enabled~=false then
     if not ge then unknown[#unknown+1]={group=i,gem=j,name=gem.nameSpec,error=gem.errMsg} end
     if ge and ge.support then
      gr.applied=info.supports[ge.id or ge.name]==true
      if not gr.applied then unsupported[#unsupported+1]={group=i,gem=j,name=gem.nameSpec,source=g.source,weaponSet=row.weaponSet} end
+     -- Hidden supports supplied by an active/meta gem are not physical
+     -- support sockets (e.g. Blasphemy's hidden aura conversion).
+     if not ge.hidden then
+      supportCount=supportCount+1
+      local supportID=ge.id or ge.name
+      if seenSupportIDs[supportID] then familyErrors[#familyErrors+1]={group=i,gem=j,name=gem.nameSpec,duplicateOf=seenSupportIDs[supportID],reason="duplicate support gem"} end
+      seenSupportIDs[supportID]=gem.nameSpec
+      -- These are the same gemFamily arrays used by native addBestSupport.
+      -- Compare all entries: some gems belong to more than one category.
+      for _,family in ipairs(ge.gemFamily or {}) do
+       if seenFamilies[family] then familyErrors[#familyErrors+1]={group=i,gem=j,name=gem.nameSpec,conflictsWith=seenFamilies[family],family=family} end
+       seenFamilies[family]=gem.nameSpec
+      end
+     end
+    elseif ge then
+     gr.operational=info.operationalEffects[ge.id or ge.name]==true
+     if not gr.operational then unusable[#unusable+1]={group=i,gem=j,name=gem.nameSpec,effect=ge.id,weaponSet=row.weaponSet,reason="enabled active gem has no usable primary effect in its assigned weapon set"} end
     end
     if not granted and ge then
      local req={group=i,name=gem.nameSpec,level=gem.reqLevel,Str=gem.reqStr,Dex=gem.reqDex,Int=gem.reqInt};r.requirements.gems[#r.requirements.gems+1]=req
@@ -209,10 +301,33 @@ local function auditRequirementsAndSkills(r,output)
     end
    end
   end
+  if enabled then
+   if #info.assignedEffects==0 then unusable[#unusable+1]={group=i,weaponSet=row.weaponSet,reason="enabled group has no active effects in its assigned weapon set"} end
+   for _,effect in ipairs(info.assignedEffects) do
+    -- A valid persistent shell must not conceal a disabled granted action
+    -- such as Convalescence's active effect. Trigger-support alternatives
+    -- are not primary equipped skills and are audited separately as effects.
+    if not effect.grantedBySupport and (effect.disabled or effect.reason) then unusable[#unusable+1]={group=i,name=effect.sourceGem,effect=effect.id,weaponSet=effect.weaponSet,reason=effect.reason or "native skillFlags.disable"} end
+   end
+   if supportCount>5 then socketErrors[#socketErrors+1]={group=i,used=supportCount,limit=5} end
+   row.operational=#unusable==groupUnusableStart
+  end
+  row.supportSlots={used=supportCount,limit=5}
   r.skills[#r.skills+1]=row
  end
  check(r,"all_enabled_skills_resolve",#unknown==0,unknown)
  check(r,"all_enabled_supports_apply",#unsupported==0,unsupported)
+ check(r,"all_enabled_auxiliary_skills_operational",#unusable==0,unusable)
+ check(r,"support_socket_limit",#socketErrors==0,socketErrors)
+ check(r,"support_family_exclusivity",#familyErrors==0,familyErrors)
+ build.skillsTab:UpdateGlobalGemCountAssignments()
+ r.skillSlots={used=GlobalGemAssignments.GemGroupCount,limit=player.modDB:Sum("BASE",nil,"SkillSlots")}
+ check(r,"skill_gem_slot_limit",finite(r.skillSlots.used) and finite(r.skillSlots.limit) and r.skillSlots.used>=0 and r.skillSlots.limit>=0 and r.skillSlots.used<=r.skillSlots.limit,r.skillSlots)
+ local lineageErrors=array();local lineageLimit=player.modDB:Sum("BASE",nil,"MaxLineageCount")
+ for name,info in pairs(GlobalGemAssignments) do
+  if type(info)=="table" and info.support and info.lineage and info.count>lineageLimit then lineageErrors[#lineageErrors+1]={name=name,used=info.count,limit=lineageLimit,groups=info.groups} end
+ end
+ check(r,"lineage_support_limits",#lineageErrors==0,lineageErrors)
  local unparsed=array()
  for slot,item in pairs(player.itemList or {}) do
   local req=item.requirements
@@ -271,12 +386,13 @@ local function audit(rec)
  return r
 end
 
-local report={schemaVersion=1,audit="fresh-native-reimport-v11",engineCommit="3d6df1a6600976d50131baa5698e606f31e51db5",input=INPUT,results=array(),errors=array(),limitations={
+local report={schemaVersion=1,audit="fresh-native-reimport-v11",auditRulesVersion=2,engineCommit="3d6df1a6600976d50131baa5698e606f31e51db5",input=INPUT,results=array(),errors=array(),limitations={
  "A native PoB import audit is not an in-game playtest or proof of market availability.",
  "Raw item parsing cannot prove affix spawn pools, tier provenance or acquisition budget; use the pinned gear fixture validation too.",
  "Native raw-item level requirements may omit affix-level provenance; endgame gear provenance must be checked separately.",
  "Mana margin covers only the selected spam action, not curse/warcry/trigger/Eclipse rotations or downtime.",
  "Native effectList proves support compatibility, not implementation completeness of every granted effect or passive.",
+ "Skill-slot, support-socket, family and lineage checks use the pinned engine definitions; active combat button count is a separate comfort choice, not a legality cap.",
  "Nonzero conditional placeholders can be gated off; they are not automatically asserted active.",
  "The 110 ordinary / 8 ascendancy cap is the controlled endgame cohort budget, not an independent campaign quest audit.",
 }}

@@ -1,0 +1,3552 @@
+{
+  "schemaVersion": 1,
+  "engineCommit": "3d6df1a6600976d50131baa5698e606f31e51db5",
+  "bridges": [
+    {
+      "id": "MM-01B",
+      "from": "M75",
+      "to": "practical90",
+      "ordinaryFrom": 96,
+      "ordinaryTo": 110,
+      "refundCount": 1,
+      "allocateCount": 15,
+      "netNewPoints": 14,
+      "refund": [
+        {
+          "id": 7576,
+          "name": "Attack Damage",
+          "type": "Normal",
+          "stats": [
+            "8% increased Attack Damage"
+          ]
+        }
+      ],
+      "allocate": [
+        {
+          "id": 858,
+          "name": "Chaos Damage",
+          "type": "Normal",
+          "stats": [
+            "13% increased Chaos Damage"
+          ]
+        },
+        {
+          "id": 2138,
+          "name": "Spiral into Insanity",
+          "type": "Notable",
+          "stats": [
+            "29% increased Chaos Damage",
+            "20% increased Armour, Evasion and Energy Shield"
+          ]
+        },
+        {
+          "id": 2732,
+          "name": "Mana Cost Efficiency",
+          "type": "Normal",
+          "stats": [
+            "8% increased Mana Cost Efficiency"
+          ]
+        },
+        {
+          "id": 3041,
+          "name": "Intelligence",
+          "type": "Normal",
+          "stats": [
+            "+5 to Intelligence"
+          ]
+        },
+        {
+          "id": 11672,
+          "name": "Intelligence",
+          "type": "Normal",
+          "stats": [
+            "+5 to Intelligence"
+          ]
+        },
+        {
+          "id": 16790,
+          "name": "Efficient Casting",
+          "type": "Notable",
+          "stats": [
+            "15% increased Mana Regeneration Rate",
+            "20% increased Mana Cost Efficiency"
+          ]
+        },
+        {
+          "id": 25809,
+          "name": "Jewel Socket",
+          "type": "Socket",
+          "stats": []
+        },
+        {
+          "id": 39886,
+          "name": "Strength",
+          "type": "Normal",
+          "stats": [
+            "+5 to Strength"
+          ]
+        },
+        {
+          "id": 46604,
+          "name": "Chaos Damage",
+          "type": "Normal",
+          "stats": [
+            "13% increased Chaos Damage"
+          ]
+        },
+        {
+          "id": 47555,
+          "name": "Strength",
+          "type": "Normal",
+          "stats": [
+            "+5 to Strength"
+          ]
+        },
+        {
+          "id": 52454,
+          "name": "Chaos Damage",
+          "type": "Normal",
+          "stats": [
+            "13% increased Chaos Damage"
+          ]
+        },
+        {
+          "id": 53697,
+          "name": "Strength",
+          "type": "Normal",
+          "stats": [
+            "+5 to Strength"
+          ]
+        },
+        {
+          "id": 56935,
+          "name": "Strength",
+          "type": "Normal",
+          "stats": [
+            "+5 to Strength"
+          ]
+        },
+        {
+          "id": 58387,
+          "name": "Chaos Damage",
+          "type": "Normal",
+          "stats": [
+            "13% increased Chaos Damage"
+          ]
+        },
+        {
+          "id": 65393,
+          "name": "Mana Cost Efficiency",
+          "type": "Normal",
+          "stats": [
+            "8% increased Mana Cost Efficiency"
+          ]
+        }
+      ],
+      "attributeChanges": [
+        {
+          "id": 722,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 4203,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 4328,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 8569,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 11604,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 16387,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 16705,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 17088,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 21746,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24165,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24647,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24958,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 25557,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 30555,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 31765,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 32701,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 33463,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 39037,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 41029,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 41877,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 42736,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 43691,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 46034,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 49046,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 51741,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 53960,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 55668,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 56045,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 61196,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        }
+      ],
+      "ascendancyFrom": 6,
+      "ascendancyTo": 8,
+      "ascendancyRefund": [],
+      "ascendancyAllocate": [
+        {
+          "id": 2877,
+          "name": "Blackened Heart",
+          "type": "Notable",
+          "stats": [
+            "4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana"
+          ]
+        },
+        {
+          "id": 20772,
+          "name": "Mana",
+          "type": "Normal",
+          "stats": [
+            "3% increased maximum Mana"
+          ]
+        }
+      ],
+      "connectivityCheckedSequence": [
+        {
+          "action": "refund",
+          "id": 7576,
+          "name": "Attack Damage",
+          "allocatedOrdinaryAfter": 95
+        },
+        {
+          "action": "allocate",
+          "id": 11672,
+          "name": "Intelligence",
+          "allocatedOrdinaryAfter": 96
+        },
+        {
+          "action": "allocate",
+          "id": 25809,
+          "name": "Jewel Socket",
+          "allocatedOrdinaryAfter": 97
+        },
+        {
+          "action": "allocate",
+          "id": 56935,
+          "name": "Strength",
+          "allocatedOrdinaryAfter": 98
+        },
+        {
+          "action": "allocate",
+          "id": 39886,
+          "name": "Strength",
+          "allocatedOrdinaryAfter": 99
+        },
+        {
+          "action": "allocate",
+          "id": 47555,
+          "name": "Strength",
+          "allocatedOrdinaryAfter": 100
+        },
+        {
+          "action": "allocate",
+          "id": 53697,
+          "name": "Strength",
+          "allocatedOrdinaryAfter": 101
+        },
+        {
+          "action": "allocate",
+          "id": 3041,
+          "name": "Intelligence",
+          "allocatedOrdinaryAfter": 102
+        },
+        {
+          "action": "allocate",
+          "id": 858,
+          "name": "Chaos Damage",
+          "allocatedOrdinaryAfter": 103
+        },
+        {
+          "action": "allocate",
+          "id": 58387,
+          "name": "Chaos Damage",
+          "allocatedOrdinaryAfter": 104
+        },
+        {
+          "action": "allocate",
+          "id": 52454,
+          "name": "Chaos Damage",
+          "allocatedOrdinaryAfter": 105
+        },
+        {
+          "action": "allocate",
+          "id": 46604,
+          "name": "Chaos Damage",
+          "allocatedOrdinaryAfter": 106
+        },
+        {
+          "action": "allocate",
+          "id": 2138,
+          "name": "Spiral into Insanity",
+          "allocatedOrdinaryAfter": 107
+        },
+        {
+          "action": "allocate",
+          "id": 65393,
+          "name": "Mana Cost Efficiency",
+          "allocatedOrdinaryAfter": 108
+        },
+        {
+          "action": "allocate",
+          "id": 2732,
+          "name": "Mana Cost Efficiency",
+          "allocatedOrdinaryAfter": 109
+        },
+        {
+          "action": "allocate",
+          "id": 16790,
+          "name": "Efficient Casting",
+          "allocatedOrdinaryAfter": 110
+        }
+      ],
+      "sequenceValid": true,
+      "scope": "Every ordinary intermediate tree stays connected using actual pinned edges and within target ordinary budget. Intermediate gear/gem requirements are not asserted; prepare target equipment and attributes before combat. Ascendancy deltas are listed separately."
+    },
+    {
+      "id": "MM-02A",
+      "from": "M75",
+      "to": "practical90",
+      "ordinaryFrom": 96,
+      "ordinaryTo": 110,
+      "refundCount": 1,
+      "allocateCount": 15,
+      "netNewPoints": 14,
+      "refund": [
+        {
+          "id": 7576,
+          "name": "Attack Damage",
+          "type": "Normal",
+          "stats": [
+            "8% increased Attack Damage"
+          ]
+        }
+      ],
+      "allocate": [
+        {
+          "id": 858,
+          "name": "Chaos Damage",
+          "type": "Normal",
+          "stats": [
+            "13% increased Chaos Damage"
+          ]
+        },
+        {
+          "id": 2138,
+          "name": "Spiral into Insanity",
+          "type": "Notable",
+          "stats": [
+            "29% increased Chaos Damage",
+            "20% increased Armour, Evasion and Energy Shield"
+          ]
+        },
+        {
+          "id": 2732,
+          "name": "Mana Cost Efficiency",
+          "type": "Normal",
+          "stats": [
+            "8% increased Mana Cost Efficiency"
+          ]
+        },
+        {
+          "id": 3041,
+          "name": "Intelligence",
+          "type": "Normal",
+          "stats": [
+            "+5 to Intelligence"
+          ]
+        },
+        {
+          "id": 11672,
+          "name": "Intelligence",
+          "type": "Normal",
+          "stats": [
+            "+5 to Intelligence"
+          ]
+        },
+        {
+          "id": 16790,
+          "name": "Efficient Casting",
+          "type": "Notable",
+          "stats": [
+            "15% increased Mana Regeneration Rate",
+            "20% increased Mana Cost Efficiency"
+          ]
+        },
+        {
+          "id": 25809,
+          "name": "Jewel Socket",
+          "type": "Socket",
+          "stats": []
+        },
+        {
+          "id": 27910,
+          "name": "Attack Damage",
+          "type": "Normal",
+          "stats": [
+            "10% increased Attack Damage"
+          ]
+        },
+        {
+          "id": 38676,
+          "name": "Attack Damage",
+          "type": "Normal",
+          "stats": [
+            "10% increased Attack Damage"
+          ]
+        },
+        {
+          "id": 42750,
+          "name": "Attack Damage",
+          "type": "Normal",
+          "stats": [
+            "10% increased Attack Damage"
+          ]
+        },
+        {
+          "id": 46604,
+          "name": "Chaos Damage",
+          "type": "Normal",
+          "stats": [
+            "13% increased Chaos Damage"
+          ]
+        },
+        {
+          "id": 52454,
+          "name": "Chaos Damage",
+          "type": "Normal",
+          "stats": [
+            "13% increased Chaos Damage"
+          ]
+        },
+        {
+          "id": 53697,
+          "name": "Intelligence",
+          "type": "Normal",
+          "stats": [
+            "+5 to Intelligence"
+          ]
+        },
+        {
+          "id": 58387,
+          "name": "Chaos Damage",
+          "type": "Normal",
+          "stats": [
+            "13% increased Chaos Damage"
+          ]
+        },
+        {
+          "id": 65393,
+          "name": "Mana Cost Efficiency",
+          "type": "Normal",
+          "stats": [
+            "8% increased Mana Cost Efficiency"
+          ]
+        }
+      ],
+      "attributeChanges": [
+        {
+          "id": 722,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 4203,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 4328,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 8569,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 11604,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 16387,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 16705,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 17088,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 21746,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24165,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24647,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24958,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 25557,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 30555,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 31765,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 32701,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 33463,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 39037,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 39886,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 41029,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 41877,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 42736,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 43691,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 46034,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 47555,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 49046,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 51741,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 53960,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 55668,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 56045,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 56935,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 57710,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 57821,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 60685,
+          "from": "Intelligence",
+          "to": "Dexterity"
+        }
+      ],
+      "ascendancyFrom": 6,
+      "ascendancyTo": 8,
+      "ascendancyRefund": [],
+      "ascendancyAllocate": [
+        {
+          "id": 27990,
+          "name": "Slow Effect",
+          "type": "Normal",
+          "stats": [
+            "Debuffs you inflict have 6% increased Slow Magnitude"
+          ]
+        },
+        {
+          "id": 49049,
+          "name": "Apex of the Moment",
+          "type": "Notable",
+          "stats": [
+            "Enemies in your Presence are Slowed by 20%"
+          ]
+        }
+      ],
+      "connectivityCheckedSequence": [
+        {
+          "action": "refund",
+          "id": 7576,
+          "name": "Attack Damage",
+          "allocatedOrdinaryAfter": 95
+        },
+        {
+          "action": "allocate",
+          "id": 11672,
+          "name": "Intelligence",
+          "allocatedOrdinaryAfter": 96
+        },
+        {
+          "action": "allocate",
+          "id": 25809,
+          "name": "Jewel Socket",
+          "allocatedOrdinaryAfter": 97
+        },
+        {
+          "action": "allocate",
+          "id": 38676,
+          "name": "Attack Damage",
+          "allocatedOrdinaryAfter": 98
+        },
+        {
+          "action": "allocate",
+          "id": 27910,
+          "name": "Attack Damage",
+          "allocatedOrdinaryAfter": 99
+        },
+        {
+          "action": "allocate",
+          "id": 42750,
+          "name": "Attack Damage",
+          "allocatedOrdinaryAfter": 100
+        },
+        {
+          "action": "allocate",
+          "id": 53697,
+          "name": "Intelligence",
+          "allocatedOrdinaryAfter": 101
+        },
+        {
+          "action": "allocate",
+          "id": 3041,
+          "name": "Intelligence",
+          "allocatedOrdinaryAfter": 102
+        },
+        {
+          "action": "allocate",
+          "id": 858,
+          "name": "Chaos Damage",
+          "allocatedOrdinaryAfter": 103
+        },
+        {
+          "action": "allocate",
+          "id": 58387,
+          "name": "Chaos Damage",
+          "allocatedOrdinaryAfter": 104
+        },
+        {
+          "action": "allocate",
+          "id": 52454,
+          "name": "Chaos Damage",
+          "allocatedOrdinaryAfter": 105
+        },
+        {
+          "action": "allocate",
+          "id": 46604,
+          "name": "Chaos Damage",
+          "allocatedOrdinaryAfter": 106
+        },
+        {
+          "action": "allocate",
+          "id": 2138,
+          "name": "Spiral into Insanity",
+          "allocatedOrdinaryAfter": 107
+        },
+        {
+          "action": "allocate",
+          "id": 65393,
+          "name": "Mana Cost Efficiency",
+          "allocatedOrdinaryAfter": 108
+        },
+        {
+          "action": "allocate",
+          "id": 2732,
+          "name": "Mana Cost Efficiency",
+          "allocatedOrdinaryAfter": 109
+        },
+        {
+          "action": "allocate",
+          "id": 16790,
+          "name": "Efficient Casting",
+          "allocatedOrdinaryAfter": 110
+        }
+      ],
+      "sequenceValid": true,
+      "scope": "Every ordinary intermediate tree stays connected using actual pinned edges and within target ordinary budget. Intermediate gear/gem requirements are not asserted; prepare target equipment and attributes before combat. Ascendancy deltas are listed separately."
+    },
+    {
+      "id": "MM-03B",
+      "from": "M75",
+      "to": "practical90",
+      "ordinaryFrom": 96,
+      "ordinaryTo": 110,
+      "refundCount": 1,
+      "allocateCount": 15,
+      "netNewPoints": 14,
+      "refund": [
+        {
+          "id": 7576,
+          "name": "Attack Damage",
+          "type": "Normal",
+          "stats": [
+            "8% increased Attack Damage"
+          ]
+        }
+      ],
+      "allocate": [
+        {
+          "id": 2254,
+          "name": "Pure Energy",
+          "type": "Notable",
+          "stats": [
+            "30% increased maximum Energy Shield",
+            "+10 to Intelligence"
+          ]
+        },
+        {
+          "id": 14725,
+          "name": "Skill Speed",
+          "type": "Normal",
+          "stats": [
+            "3% increased Skill Speed"
+          ]
+        },
+        {
+          "id": 18593,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 22613,
+          "name": "Jewel Socket",
+          "type": "Socket",
+          "stats": []
+        },
+        {
+          "id": 28982,
+          "name": "Intelligence",
+          "type": "Normal",
+          "stats": [
+            "+5 to Intelligence"
+          ]
+        },
+        {
+          "id": 32399,
+          "name": "Attack Speed",
+          "type": "Normal",
+          "stats": [
+            "2% increased Attack Speed",
+            "5% increased Cost Efficiency"
+          ]
+        },
+        {
+          "id": 34233,
+          "name": "Flow State",
+          "type": "Notable",
+          "stats": [
+            "5% increased Skill Speed",
+            "15% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 36479,
+          "name": "Essence of the Storm",
+          "type": "Notable",
+          "stats": [
+            "Gain 5% of Damage as Extra Lightning Damage",
+            "30% increased chance to Shock"
+          ]
+        },
+        {
+          "id": 36778,
+          "name": "Shock Chance",
+          "type": "Normal",
+          "stats": [
+            "15% increased chance to Shock"
+          ]
+        },
+        {
+          "id": 37113,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 47080,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 47387,
+          "name": "Stormkeeper",
+          "type": "Notable",
+          "stats": [
+            "20% increased Lightning Damage",
+            "30% reduced effect of Shock on you",
+            "15% increased Magnitude of Shock you inflict"
+          ]
+        },
+        {
+          "id": 55101,
+          "name": "Elemental Damage",
+          "type": "Normal",
+          "stats": [
+            "10% increased Elemental Damage"
+          ]
+        },
+        {
+          "id": 58016,
+          "name": "All Natural",
+          "type": "Notable",
+          "stats": [
+            "+5% to all Elemental Resistances",
+            "30% increased Elemental Damage"
+          ]
+        },
+        {
+          "id": 61027,
+          "name": "Mana Blessing",
+          "type": "Notable",
+          "stats": [
+            "+20 to maximum Mana",
+            "20% increased Mana Regeneration Rate"
+          ]
+        }
+      ],
+      "attributeChanges": [
+        {
+          "id": 1433,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 1826,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 3025,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 4203,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 4328,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 5314,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 8616,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 9485,
+          "from": "Intelligence",
+          "to": "Strength"
+        },
+        {
+          "id": 11248,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 11741,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 13411,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 14543,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 15782,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 17672,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 21568,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 24165,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24958,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 25557,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 26598,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29009,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29479,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29611,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 30494,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 30555,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 30979,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 32474,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 32701,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 34058,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 34136,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 35896,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 38732,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 39037,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 39131,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 41768,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 42736,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 53960,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 56216,
+          "from": "Intelligence",
+          "to": "Strength"
+        },
+        {
+          "id": 56935,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 57710,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 60685,
+          "from": "Intelligence",
+          "to": "Strength"
+        }
+      ],
+      "ascendancyFrom": 6,
+      "ascendancyTo": 8,
+      "ascendancyRefund": [],
+      "ascendancyAllocate": [
+        {
+          "id": 27990,
+          "name": "Slow Effect",
+          "type": "Normal",
+          "stats": [
+            "Debuffs you inflict have 6% increased Slow Magnitude"
+          ]
+        },
+        {
+          "id": 49049,
+          "name": "Apex of the Moment",
+          "type": "Notable",
+          "stats": [
+            "Enemies in your Presence are Slowed by 20%"
+          ]
+        }
+      ],
+      "connectivityCheckedSequence": [
+        {
+          "action": "refund",
+          "id": 7576,
+          "name": "Attack Damage",
+          "allocatedOrdinaryAfter": 95
+        },
+        {
+          "action": "allocate",
+          "id": 2254,
+          "name": "Pure Energy",
+          "allocatedOrdinaryAfter": 96
+        },
+        {
+          "action": "allocate",
+          "id": 14725,
+          "name": "Skill Speed",
+          "allocatedOrdinaryAfter": 97
+        },
+        {
+          "action": "allocate",
+          "id": 28982,
+          "name": "Intelligence",
+          "allocatedOrdinaryAfter": 98
+        },
+        {
+          "action": "allocate",
+          "id": 32399,
+          "name": "Attack Speed",
+          "allocatedOrdinaryAfter": 99
+        },
+        {
+          "action": "allocate",
+          "id": 22613,
+          "name": "Jewel Socket",
+          "allocatedOrdinaryAfter": 100
+        },
+        {
+          "action": "allocate",
+          "id": 34233,
+          "name": "Flow State",
+          "allocatedOrdinaryAfter": 101
+        },
+        {
+          "action": "allocate",
+          "id": 36778,
+          "name": "Shock Chance",
+          "allocatedOrdinaryAfter": 102
+        },
+        {
+          "action": "allocate",
+          "id": 36479,
+          "name": "Essence of the Storm",
+          "allocatedOrdinaryAfter": 103
+        },
+        {
+          "action": "allocate",
+          "id": 37113,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 104
+        },
+        {
+          "action": "allocate",
+          "id": 47080,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 105
+        },
+        {
+          "action": "allocate",
+          "id": 18593,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 106
+        },
+        {
+          "action": "allocate",
+          "id": 47387,
+          "name": "Stormkeeper",
+          "allocatedOrdinaryAfter": 107
+        },
+        {
+          "action": "allocate",
+          "id": 55101,
+          "name": "Elemental Damage",
+          "allocatedOrdinaryAfter": 108
+        },
+        {
+          "action": "allocate",
+          "id": 58016,
+          "name": "All Natural",
+          "allocatedOrdinaryAfter": 109
+        },
+        {
+          "action": "allocate",
+          "id": 61027,
+          "name": "Mana Blessing",
+          "allocatedOrdinaryAfter": 110
+        }
+      ],
+      "sequenceValid": true,
+      "scope": "Every ordinary intermediate tree stays connected using actual pinned edges and within target ordinary budget. Intermediate gear/gem requirements are not asserted; prepare target equipment and attributes before combat. Ascendancy deltas are listed separately."
+    },
+    {
+      "id": "MM-03B",
+      "from": "A1",
+      "to": "A2",
+      "ordinaryFrom": 18,
+      "ordinaryTo": 38,
+      "refundCount": 3,
+      "allocateCount": 23,
+      "netNewPoints": 20,
+      "refund": [
+        {
+          "id": 2254,
+          "name": "Pure Energy",
+          "type": "Notable",
+          "stats": [
+            "30% increased maximum Energy Shield",
+            "+10 to Intelligence"
+          ]
+        },
+        {
+          "id": 13769,
+          "name": "Mana Regeneration",
+          "type": "Normal",
+          "stats": [
+            "10% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 59636,
+          "name": "Open Mind",
+          "type": "Notable",
+          "stats": [
+            "25% increased Mana Regeneration Rate"
+          ]
+        }
+      ],
+      "allocate": [
+        {
+          "id": 1144,
+          "name": "Accuracy",
+          "type": "Normal",
+          "stats": [
+            "8% increased Accuracy Rating"
+          ]
+        },
+        {
+          "id": 1433,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 1826,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 3025,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 8616,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 11248,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 14543,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 15782,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 17672,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 22270,
+          "name": "Accuracy",
+          "type": "Normal",
+          "stats": [
+            "8% increased Accuracy Rating"
+          ]
+        },
+        {
+          "id": 30979,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 34058,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 38732,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 39037,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 42070,
+          "name": "Saqawal's Guidance",
+          "type": "Notable",
+          "stats": [
+            "20% increased Elemental Damage with Attacks",
+            "15% increased Accuracy Rating",
+            "+10 to Dexterity"
+          ]
+        },
+        {
+          "id": 44733,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 44872,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46358,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46628,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46819,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 56935,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 57710,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 59376,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        }
+      ],
+      "attributeChanges": [],
+      "ascendancyFrom": 0,
+      "ascendancyTo": 2,
+      "ascendancyRefund": [],
+      "ascendancyAllocate": [
+        {
+          "id": 10731,
+          "name": "Quicksand Hourglass",
+          "type": "Notable",
+          "stats": [
+            "Grants Sands of Time"
+          ]
+        },
+        {
+          "id": 43128,
+          "name": "Skill Speed and Area of Effect",
+          "type": "Normal",
+          "stats": [
+            "4% increased Skill Speed",
+            "6% increased Area of Effect"
+          ]
+        }
+      ],
+      "connectivityCheckedSequence": [
+        {
+          "action": "refund",
+          "id": 59636,
+          "name": "Open Mind",
+          "allocatedOrdinaryAfter": 17
+        },
+        {
+          "action": "refund",
+          "id": 13769,
+          "name": "Mana Regeneration",
+          "allocatedOrdinaryAfter": 16
+        },
+        {
+          "action": "refund",
+          "id": 2254,
+          "name": "Pure Energy",
+          "allocatedOrdinaryAfter": 15
+        },
+        {
+          "action": "allocate",
+          "id": 1826,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 16
+        },
+        {
+          "action": "allocate",
+          "id": 39037,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 17
+        },
+        {
+          "action": "allocate",
+          "id": 57710,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 18
+        },
+        {
+          "action": "allocate",
+          "id": 8616,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 19
+        },
+        {
+          "action": "allocate",
+          "id": 46819,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 20
+        },
+        {
+          "action": "allocate",
+          "id": 14543,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 21
+        },
+        {
+          "action": "allocate",
+          "id": 3025,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 22
+        },
+        {
+          "action": "allocate",
+          "id": 38732,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 23
+        },
+        {
+          "action": "allocate",
+          "id": 17672,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 24
+        },
+        {
+          "action": "allocate",
+          "id": 56935,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 25
+        },
+        {
+          "action": "allocate",
+          "id": 34058,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 26
+        },
+        {
+          "action": "allocate",
+          "id": 59376,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 27
+        },
+        {
+          "action": "allocate",
+          "id": 46358,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 28
+        },
+        {
+          "action": "allocate",
+          "id": 30979,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 29
+        },
+        {
+          "action": "allocate",
+          "id": 44733,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 30
+        },
+        {
+          "action": "allocate",
+          "id": 1433,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 31
+        },
+        {
+          "action": "allocate",
+          "id": 15782,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 32
+        },
+        {
+          "action": "allocate",
+          "id": 46628,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 33
+        },
+        {
+          "action": "allocate",
+          "id": 44872,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 34
+        },
+        {
+          "action": "allocate",
+          "id": 11248,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 35
+        },
+        {
+          "action": "allocate",
+          "id": 22270,
+          "name": "Accuracy",
+          "allocatedOrdinaryAfter": 36
+        },
+        {
+          "action": "allocate",
+          "id": 1144,
+          "name": "Accuracy",
+          "allocatedOrdinaryAfter": 37
+        },
+        {
+          "action": "allocate",
+          "id": 42070,
+          "name": "Saqawal's Guidance",
+          "allocatedOrdinaryAfter": 38
+        }
+      ],
+      "sequenceValid": true,
+      "scope": "Every ordinary intermediate tree stays connected using actual pinned edges and within target ordinary budget. Intermediate gear/gem requirements are not asserted; prepare target equipment and attributes before combat. Ascendancy deltas are listed separately."
+    },
+    {
+      "id": "MM-06B",
+      "from": "M75",
+      "to": "practical90",
+      "ordinaryFrom": 96,
+      "ordinaryTo": 110,
+      "refundCount": 1,
+      "allocateCount": 15,
+      "netNewPoints": 14,
+      "refund": [
+        {
+          "id": 7576,
+          "name": "Attack Damage",
+          "type": "Normal",
+          "stats": [
+            "8% increased Attack Damage"
+          ]
+        }
+      ],
+      "allocate": [
+        {
+          "id": 2254,
+          "name": "Pure Energy",
+          "type": "Notable",
+          "stats": [
+            "30% increased maximum Energy Shield",
+            "+10 to Intelligence"
+          ]
+        },
+        {
+          "id": 14725,
+          "name": "Skill Speed",
+          "type": "Normal",
+          "stats": [
+            "3% increased Skill Speed"
+          ]
+        },
+        {
+          "id": 18593,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 22613,
+          "name": "Jewel Socket",
+          "type": "Socket",
+          "stats": []
+        },
+        {
+          "id": 28982,
+          "name": "Intelligence",
+          "type": "Normal",
+          "stats": [
+            "+5 to Intelligence"
+          ]
+        },
+        {
+          "id": 32399,
+          "name": "Attack Speed",
+          "type": "Normal",
+          "stats": [
+            "2% increased Attack Speed",
+            "5% increased Cost Efficiency"
+          ]
+        },
+        {
+          "id": 34233,
+          "name": "Flow State",
+          "type": "Notable",
+          "stats": [
+            "5% increased Skill Speed",
+            "15% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 36479,
+          "name": "Essence of the Storm",
+          "type": "Notable",
+          "stats": [
+            "Gain 5% of Damage as Extra Lightning Damage",
+            "30% increased chance to Shock"
+          ]
+        },
+        {
+          "id": 36778,
+          "name": "Shock Chance",
+          "type": "Normal",
+          "stats": [
+            "15% increased chance to Shock"
+          ]
+        },
+        {
+          "id": 37113,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 47080,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 47387,
+          "name": "Stormkeeper",
+          "type": "Notable",
+          "stats": [
+            "20% increased Lightning Damage",
+            "30% reduced effect of Shock on you",
+            "15% increased Magnitude of Shock you inflict"
+          ]
+        },
+        {
+          "id": 55101,
+          "name": "Elemental Damage",
+          "type": "Normal",
+          "stats": [
+            "10% increased Elemental Damage"
+          ]
+        },
+        {
+          "id": 58016,
+          "name": "All Natural",
+          "type": "Notable",
+          "stats": [
+            "+5% to all Elemental Resistances",
+            "30% increased Elemental Damage"
+          ]
+        },
+        {
+          "id": 61027,
+          "name": "Mana Blessing",
+          "type": "Notable",
+          "stats": [
+            "+20 to maximum Mana",
+            "20% increased Mana Regeneration Rate"
+          ]
+        }
+      ],
+      "attributeChanges": [
+        {
+          "id": 1433,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 1826,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 3025,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 4203,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 4328,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 5314,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 8616,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 9485,
+          "from": "Intelligence",
+          "to": "Strength"
+        },
+        {
+          "id": 11248,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 11741,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 13411,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 14543,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 15782,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 17672,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 21568,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 24165,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24958,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 25557,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 26598,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29009,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29479,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29611,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 30494,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 30555,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 30979,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 32474,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 32701,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 34058,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 34136,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 35896,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 38732,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 39037,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 39131,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 41768,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 42736,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 53960,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 56216,
+          "from": "Intelligence",
+          "to": "Strength"
+        },
+        {
+          "id": 56935,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 57710,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 60685,
+          "from": "Intelligence",
+          "to": "Strength"
+        }
+      ],
+      "ascendancyFrom": 6,
+      "ascendancyTo": 8,
+      "ascendancyRefund": [],
+      "ascendancyAllocate": [
+        {
+          "id": 7246,
+          "name": "Mana Regeneration",
+          "type": "Normal",
+          "stats": [
+            "12% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 39204,
+          "name": "Force of Will",
+          "type": "Notable",
+          "stats": [
+            "20% of Damage is taken from Mana before Life",
+            "20% increased Effect of Arcane Surge on you per ten percent missing Mana"
+          ]
+        }
+      ],
+      "connectivityCheckedSequence": [
+        {
+          "action": "refund",
+          "id": 7576,
+          "name": "Attack Damage",
+          "allocatedOrdinaryAfter": 95
+        },
+        {
+          "action": "allocate",
+          "id": 2254,
+          "name": "Pure Energy",
+          "allocatedOrdinaryAfter": 96
+        },
+        {
+          "action": "allocate",
+          "id": 14725,
+          "name": "Skill Speed",
+          "allocatedOrdinaryAfter": 97
+        },
+        {
+          "action": "allocate",
+          "id": 28982,
+          "name": "Intelligence",
+          "allocatedOrdinaryAfter": 98
+        },
+        {
+          "action": "allocate",
+          "id": 32399,
+          "name": "Attack Speed",
+          "allocatedOrdinaryAfter": 99
+        },
+        {
+          "action": "allocate",
+          "id": 22613,
+          "name": "Jewel Socket",
+          "allocatedOrdinaryAfter": 100
+        },
+        {
+          "action": "allocate",
+          "id": 34233,
+          "name": "Flow State",
+          "allocatedOrdinaryAfter": 101
+        },
+        {
+          "action": "allocate",
+          "id": 36778,
+          "name": "Shock Chance",
+          "allocatedOrdinaryAfter": 102
+        },
+        {
+          "action": "allocate",
+          "id": 36479,
+          "name": "Essence of the Storm",
+          "allocatedOrdinaryAfter": 103
+        },
+        {
+          "action": "allocate",
+          "id": 37113,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 104
+        },
+        {
+          "action": "allocate",
+          "id": 47080,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 105
+        },
+        {
+          "action": "allocate",
+          "id": 18593,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 106
+        },
+        {
+          "action": "allocate",
+          "id": 47387,
+          "name": "Stormkeeper",
+          "allocatedOrdinaryAfter": 107
+        },
+        {
+          "action": "allocate",
+          "id": 55101,
+          "name": "Elemental Damage",
+          "allocatedOrdinaryAfter": 108
+        },
+        {
+          "action": "allocate",
+          "id": 58016,
+          "name": "All Natural",
+          "allocatedOrdinaryAfter": 109
+        },
+        {
+          "action": "allocate",
+          "id": 61027,
+          "name": "Mana Blessing",
+          "allocatedOrdinaryAfter": 110
+        }
+      ],
+      "sequenceValid": true,
+      "scope": "Every ordinary intermediate tree stays connected using actual pinned edges and within target ordinary budget. Intermediate gear/gem requirements are not asserted; prepare target equipment and attributes before combat. Ascendancy deltas are listed separately."
+    },
+    {
+      "id": "MM-06B",
+      "from": "A1",
+      "to": "A2",
+      "ordinaryFrom": 18,
+      "ordinaryTo": 38,
+      "refundCount": 3,
+      "allocateCount": 23,
+      "netNewPoints": 20,
+      "refund": [
+        {
+          "id": 2254,
+          "name": "Pure Energy",
+          "type": "Notable",
+          "stats": [
+            "30% increased maximum Energy Shield",
+            "+10 to Intelligence"
+          ]
+        },
+        {
+          "id": 13769,
+          "name": "Mana Regeneration",
+          "type": "Normal",
+          "stats": [
+            "10% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 59636,
+          "name": "Open Mind",
+          "type": "Notable",
+          "stats": [
+            "25% increased Mana Regeneration Rate"
+          ]
+        }
+      ],
+      "allocate": [
+        {
+          "id": 1144,
+          "name": "Accuracy",
+          "type": "Normal",
+          "stats": [
+            "8% increased Accuracy Rating"
+          ]
+        },
+        {
+          "id": 1433,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 1826,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 3025,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 8616,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 11248,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 14543,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 15782,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 17672,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 22270,
+          "name": "Accuracy",
+          "type": "Normal",
+          "stats": [
+            "8% increased Accuracy Rating"
+          ]
+        },
+        {
+          "id": 30979,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 34058,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 38732,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 39037,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 42070,
+          "name": "Saqawal's Guidance",
+          "type": "Notable",
+          "stats": [
+            "20% increased Elemental Damage with Attacks",
+            "15% increased Accuracy Rating",
+            "+10 to Dexterity"
+          ]
+        },
+        {
+          "id": 44733,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 44872,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46358,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46628,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46819,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 56935,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 57710,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 59376,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        }
+      ],
+      "attributeChanges": [],
+      "ascendancyFrom": 0,
+      "ascendancyTo": 2,
+      "ascendancyRefund": [],
+      "ascendancyAllocate": [
+        {
+          "id": 2857,
+          "name": "Strike Twice",
+          "type": "Notable",
+          "stats": [
+            "Targets can be affected by two of your Shocks at the same time",
+            "25% less Magnitude of Shock you inflict"
+          ]
+        },
+        {
+          "id": 49759,
+          "name": "Shock Chance",
+          "type": "Normal",
+          "stats": [
+            "20% increased chance to Shock"
+          ]
+        }
+      ],
+      "connectivityCheckedSequence": [
+        {
+          "action": "refund",
+          "id": 59636,
+          "name": "Open Mind",
+          "allocatedOrdinaryAfter": 17
+        },
+        {
+          "action": "refund",
+          "id": 13769,
+          "name": "Mana Regeneration",
+          "allocatedOrdinaryAfter": 16
+        },
+        {
+          "action": "refund",
+          "id": 2254,
+          "name": "Pure Energy",
+          "allocatedOrdinaryAfter": 15
+        },
+        {
+          "action": "allocate",
+          "id": 1826,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 16
+        },
+        {
+          "action": "allocate",
+          "id": 39037,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 17
+        },
+        {
+          "action": "allocate",
+          "id": 57710,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 18
+        },
+        {
+          "action": "allocate",
+          "id": 8616,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 19
+        },
+        {
+          "action": "allocate",
+          "id": 46819,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 20
+        },
+        {
+          "action": "allocate",
+          "id": 14543,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 21
+        },
+        {
+          "action": "allocate",
+          "id": 3025,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 22
+        },
+        {
+          "action": "allocate",
+          "id": 38732,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 23
+        },
+        {
+          "action": "allocate",
+          "id": 17672,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 24
+        },
+        {
+          "action": "allocate",
+          "id": 56935,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 25
+        },
+        {
+          "action": "allocate",
+          "id": 34058,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 26
+        },
+        {
+          "action": "allocate",
+          "id": 59376,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 27
+        },
+        {
+          "action": "allocate",
+          "id": 46358,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 28
+        },
+        {
+          "action": "allocate",
+          "id": 30979,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 29
+        },
+        {
+          "action": "allocate",
+          "id": 44733,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 30
+        },
+        {
+          "action": "allocate",
+          "id": 1433,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 31
+        },
+        {
+          "action": "allocate",
+          "id": 15782,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 32
+        },
+        {
+          "action": "allocate",
+          "id": 46628,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 33
+        },
+        {
+          "action": "allocate",
+          "id": 44872,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 34
+        },
+        {
+          "action": "allocate",
+          "id": 11248,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 35
+        },
+        {
+          "action": "allocate",
+          "id": 22270,
+          "name": "Accuracy",
+          "allocatedOrdinaryAfter": 36
+        },
+        {
+          "action": "allocate",
+          "id": 1144,
+          "name": "Accuracy",
+          "allocatedOrdinaryAfter": 37
+        },
+        {
+          "action": "allocate",
+          "id": 42070,
+          "name": "Saqawal's Guidance",
+          "allocatedOrdinaryAfter": 38
+        }
+      ],
+      "sequenceValid": true,
+      "scope": "Every ordinary intermediate tree stays connected using actual pinned edges and within target ordinary budget. Intermediate gear/gem requirements are not asserted; prepare target equipment and attributes before combat. Ascendancy deltas are listed separately."
+    },
+    {
+      "id": "MM-07B",
+      "from": "M75",
+      "to": "practical90",
+      "ordinaryFrom": 96,
+      "ordinaryTo": 110,
+      "refundCount": 2,
+      "allocateCount": 16,
+      "netNewPoints": 14,
+      "refund": [
+        {
+          "id": 4157,
+          "name": "Critical Damage",
+          "type": "Normal",
+          "stats": [
+            "15% increased Critical Damage Bonus"
+          ]
+        },
+        {
+          "id": 7576,
+          "name": "Attack Damage",
+          "type": "Normal",
+          "stats": [
+            "8% increased Attack Damage"
+          ]
+        }
+      ],
+      "allocate": [
+        {
+          "id": 2254,
+          "name": "Pure Energy",
+          "type": "Notable",
+          "stats": [
+            "30% increased maximum Energy Shield",
+            "+10 to Intelligence"
+          ]
+        },
+        {
+          "id": 14725,
+          "name": "Skill Speed",
+          "type": "Normal",
+          "stats": [
+            "3% increased Skill Speed"
+          ]
+        },
+        {
+          "id": 18593,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 22613,
+          "name": "Jewel Socket",
+          "type": "Socket",
+          "stats": []
+        },
+        {
+          "id": 32399,
+          "name": "Attack Speed",
+          "type": "Normal",
+          "stats": [
+            "2% increased Attack Speed",
+            "5% increased Cost Efficiency"
+          ]
+        },
+        {
+          "id": 34233,
+          "name": "Flow State",
+          "type": "Notable",
+          "stats": [
+            "5% increased Skill Speed",
+            "15% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 36479,
+          "name": "Essence of the Storm",
+          "type": "Notable",
+          "stats": [
+            "Gain 5% of Damage as Extra Lightning Damage",
+            "30% increased chance to Shock"
+          ]
+        },
+        {
+          "id": 36778,
+          "name": "Shock Chance",
+          "type": "Normal",
+          "stats": [
+            "15% increased chance to Shock"
+          ]
+        },
+        {
+          "id": 37113,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 47080,
+          "name": "Lightning Damage",
+          "type": "Normal",
+          "stats": [
+            "12% increased Lightning Damage"
+          ]
+        },
+        {
+          "id": 47387,
+          "name": "Stormkeeper",
+          "type": "Notable",
+          "stats": [
+            "20% increased Lightning Damage",
+            "30% reduced effect of Shock on you",
+            "15% increased Magnitude of Shock you inflict"
+          ]
+        },
+        {
+          "id": 51335,
+          "name": "Jagged Shards",
+          "type": "Notable",
+          "stats": [
+            "Gain 5% of Damage as Extra Physical Damage",
+            "20% increased Physical Damage"
+          ]
+        },
+        {
+          "id": 55101,
+          "name": "Elemental Damage",
+          "type": "Normal",
+          "stats": [
+            "10% increased Elemental Damage"
+          ]
+        },
+        {
+          "id": 58016,
+          "name": "All Natural",
+          "type": "Notable",
+          "stats": [
+            "+5% to all Elemental Resistances",
+            "30% increased Elemental Damage"
+          ]
+        },
+        {
+          "id": 58362,
+          "name": "Physical Damage",
+          "type": "Normal",
+          "stats": [
+            "10% increased Physical Damage"
+          ]
+        },
+        {
+          "id": 60230,
+          "name": "Spell and Minion Damage",
+          "type": "Normal",
+          "stats": [
+            "8% increased Spell Damage",
+            "Minions deal 8% increased Damage"
+          ]
+        }
+      ],
+      "attributeChanges": [
+        {
+          "id": 1433,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 1826,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 3025,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 4203,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 4328,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 5314,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 8616,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 9485,
+          "from": "Intelligence",
+          "to": "Strength"
+        },
+        {
+          "id": 11248,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 11741,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 13411,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 14543,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 15782,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 17672,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 21568,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 24165,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 24958,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 25557,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 26598,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 28982,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29009,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29479,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 29611,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 30494,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 30555,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 30979,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 32474,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 32701,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 34058,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 34136,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 35896,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 38732,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 39037,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 39131,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 41768,
+          "from": "Dexterity",
+          "to": "Intelligence"
+        },
+        {
+          "id": 42736,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 53960,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 56216,
+          "from": "Intelligence",
+          "to": "Strength"
+        },
+        {
+          "id": 56935,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 57710,
+          "from": "Dexterity",
+          "to": "Strength"
+        },
+        {
+          "id": 60685,
+          "from": "Intelligence",
+          "to": "Strength"
+        }
+      ],
+      "ascendancyFrom": 6,
+      "ascendancyTo": 8,
+      "ascendancyRefund": [],
+      "ascendancyAllocate": [
+        {
+          "id": 2877,
+          "name": "Blackened Heart",
+          "type": "Notable",
+          "stats": [
+            "4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana"
+          ]
+        },
+        {
+          "id": 20772,
+          "name": "Mana",
+          "type": "Normal",
+          "stats": [
+            "3% increased maximum Mana"
+          ]
+        }
+      ],
+      "connectivityCheckedSequence": [
+        {
+          "action": "refund",
+          "id": 7576,
+          "name": "Attack Damage",
+          "allocatedOrdinaryAfter": 95
+        },
+        {
+          "action": "refund",
+          "id": 4157,
+          "name": "Critical Damage",
+          "allocatedOrdinaryAfter": 94
+        },
+        {
+          "action": "allocate",
+          "id": 2254,
+          "name": "Pure Energy",
+          "allocatedOrdinaryAfter": 95
+        },
+        {
+          "action": "allocate",
+          "id": 14725,
+          "name": "Skill Speed",
+          "allocatedOrdinaryAfter": 96
+        },
+        {
+          "action": "allocate",
+          "id": 32399,
+          "name": "Attack Speed",
+          "allocatedOrdinaryAfter": 97
+        },
+        {
+          "action": "allocate",
+          "id": 22613,
+          "name": "Jewel Socket",
+          "allocatedOrdinaryAfter": 98
+        },
+        {
+          "action": "allocate",
+          "id": 34233,
+          "name": "Flow State",
+          "allocatedOrdinaryAfter": 99
+        },
+        {
+          "action": "allocate",
+          "id": 36778,
+          "name": "Shock Chance",
+          "allocatedOrdinaryAfter": 100
+        },
+        {
+          "action": "allocate",
+          "id": 36479,
+          "name": "Essence of the Storm",
+          "allocatedOrdinaryAfter": 101
+        },
+        {
+          "action": "allocate",
+          "id": 37113,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 102
+        },
+        {
+          "action": "allocate",
+          "id": 47080,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 103
+        },
+        {
+          "action": "allocate",
+          "id": 18593,
+          "name": "Lightning Damage",
+          "allocatedOrdinaryAfter": 104
+        },
+        {
+          "action": "allocate",
+          "id": 47387,
+          "name": "Stormkeeper",
+          "allocatedOrdinaryAfter": 105
+        },
+        {
+          "action": "allocate",
+          "id": 55101,
+          "name": "Elemental Damage",
+          "allocatedOrdinaryAfter": 106
+        },
+        {
+          "action": "allocate",
+          "id": 58016,
+          "name": "All Natural",
+          "allocatedOrdinaryAfter": 107
+        },
+        {
+          "action": "allocate",
+          "id": 60230,
+          "name": "Spell and Minion Damage",
+          "allocatedOrdinaryAfter": 108
+        },
+        {
+          "action": "allocate",
+          "id": 58362,
+          "name": "Physical Damage",
+          "allocatedOrdinaryAfter": 109
+        },
+        {
+          "action": "allocate",
+          "id": 51335,
+          "name": "Jagged Shards",
+          "allocatedOrdinaryAfter": 110
+        }
+      ],
+      "sequenceValid": true,
+      "scope": "Every ordinary intermediate tree stays connected using actual pinned edges and within target ordinary budget. Intermediate gear/gem requirements are not asserted; prepare target equipment and attributes before combat. Ascendancy deltas are listed separately."
+    },
+    {
+      "id": "MM-07B",
+      "from": "A1",
+      "to": "A2",
+      "ordinaryFrom": 18,
+      "ordinaryTo": 38,
+      "refundCount": 4,
+      "allocateCount": 24,
+      "netNewPoints": 20,
+      "refund": [
+        {
+          "id": 2254,
+          "name": "Pure Energy",
+          "type": "Notable",
+          "stats": [
+            "30% increased maximum Energy Shield",
+            "+10 to Intelligence"
+          ]
+        },
+        {
+          "id": 3242,
+          "name": "Mana Regeneration",
+          "type": "Normal",
+          "stats": [
+            "10% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 13769,
+          "name": "Mana Regeneration",
+          "type": "Normal",
+          "stats": [
+            "10% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 59636,
+          "name": "Open Mind",
+          "type": "Notable",
+          "stats": [
+            "25% increased Mana Regeneration Rate"
+          ]
+        }
+      ],
+      "allocate": [
+        {
+          "id": 1144,
+          "name": "Accuracy",
+          "type": "Normal",
+          "stats": [
+            "8% increased Accuracy Rating"
+          ]
+        },
+        {
+          "id": 1433,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 1826,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 3025,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 8616,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 11248,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 14543,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 15782,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 17672,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 22270,
+          "name": "Accuracy",
+          "type": "Normal",
+          "stats": [
+            "8% increased Accuracy Rating"
+          ]
+        },
+        {
+          "id": 30979,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 34058,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 35896,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 38732,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 39037,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 42070,
+          "name": "Saqawal's Guidance",
+          "type": "Notable",
+          "stats": [
+            "20% increased Elemental Damage with Attacks",
+            "15% increased Accuracy Rating",
+            "+10 to Dexterity"
+          ]
+        },
+        {
+          "id": 44733,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 44872,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46358,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46628,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 46819,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 56935,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 57710,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        },
+        {
+          "id": 59376,
+          "name": "Dexterity",
+          "type": "Normal",
+          "stats": [
+            "+5 to Dexterity"
+          ]
+        }
+      ],
+      "attributeChanges": [],
+      "ascendancyFrom": 0,
+      "ascendancyTo": 2,
+      "ascendancyRefund": [],
+      "ascendancyAllocate": [
+        {
+          "id": 33141,
+          "name": "Life",
+          "type": "Normal",
+          "stats": [
+            "3% increased maximum Life"
+          ]
+        },
+        {
+          "id": 33570,
+          "name": "Soulless Form",
+          "type": "Notable",
+          "stats": [
+            "10% of Damage taken bypasses Energy Shield",
+            "No inherent Mana Regeneration",
+            "Regenerate Mana equal to 6% of maximum Life per second"
+          ]
+        }
+      ],
+      "connectivityCheckedSequence": [
+        {
+          "action": "refund",
+          "id": 3242,
+          "name": "Mana Regeneration",
+          "allocatedOrdinaryAfter": 17
+        },
+        {
+          "action": "refund",
+          "id": 59636,
+          "name": "Open Mind",
+          "allocatedOrdinaryAfter": 16
+        },
+        {
+          "action": "refund",
+          "id": 13769,
+          "name": "Mana Regeneration",
+          "allocatedOrdinaryAfter": 15
+        },
+        {
+          "action": "refund",
+          "id": 2254,
+          "name": "Pure Energy",
+          "allocatedOrdinaryAfter": 14
+        },
+        {
+          "action": "allocate",
+          "id": 1826,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 15
+        },
+        {
+          "action": "allocate",
+          "id": 39037,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 16
+        },
+        {
+          "action": "allocate",
+          "id": 57710,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 17
+        },
+        {
+          "action": "allocate",
+          "id": 8616,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 18
+        },
+        {
+          "action": "allocate",
+          "id": 46819,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 19
+        },
+        {
+          "action": "allocate",
+          "id": 14543,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 20
+        },
+        {
+          "action": "allocate",
+          "id": 3025,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 21
+        },
+        {
+          "action": "allocate",
+          "id": 38732,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 22
+        },
+        {
+          "action": "allocate",
+          "id": 17672,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 23
+        },
+        {
+          "action": "allocate",
+          "id": 35896,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 24
+        },
+        {
+          "action": "allocate",
+          "id": 56935,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 25
+        },
+        {
+          "action": "allocate",
+          "id": 34058,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 26
+        },
+        {
+          "action": "allocate",
+          "id": 59376,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 27
+        },
+        {
+          "action": "allocate",
+          "id": 46358,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 28
+        },
+        {
+          "action": "allocate",
+          "id": 30979,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 29
+        },
+        {
+          "action": "allocate",
+          "id": 44733,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 30
+        },
+        {
+          "action": "allocate",
+          "id": 1433,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 31
+        },
+        {
+          "action": "allocate",
+          "id": 15782,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 32
+        },
+        {
+          "action": "allocate",
+          "id": 46628,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 33
+        },
+        {
+          "action": "allocate",
+          "id": 44872,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 34
+        },
+        {
+          "action": "allocate",
+          "id": 11248,
+          "name": "Dexterity",
+          "allocatedOrdinaryAfter": 35
+        },
+        {
+          "action": "allocate",
+          "id": 22270,
+          "name": "Accuracy",
+          "allocatedOrdinaryAfter": 36
+        },
+        {
+          "action": "allocate",
+          "id": 1144,
+          "name": "Accuracy",
+          "allocatedOrdinaryAfter": 37
+        },
+        {
+          "action": "allocate",
+          "id": 42070,
+          "name": "Saqawal's Guidance",
+          "allocatedOrdinaryAfter": 38
+        }
+      ],
+      "sequenceValid": true,
+      "scope": "Every ordinary intermediate tree stays connected using actual pinned edges and within target ordinary budget. Intermediate gear/gem requirements are not asserted; prepare target equipment and attributes before combat. Ascendancy deltas are listed separately."
+    }
+  ]
+}

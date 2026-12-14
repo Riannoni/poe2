@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101214" />
+    <meta name="description" content="Пять мили-билдов ведьмы и волшебницы в Path of Exile 2: сравнение, маршрут прокачки, навыки, экипировка и импорт в Path of Building." />
+    <title>Мили-маги · PoE 2</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к билдам</a>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Мили-маги — начало">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3 28 16 16 29 4 16 16 3Z" stroke="currentColor" stroke-width="1.5"/><path d="m10 22 12-12M10 10l12 12M16 8v16" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        <span>MELEE MAGES<span class="brand-subtitle">PATH OF EXILE 2</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Навигация по странице">
+        <a href="#comparison">Сравнение</a>
+        <a href="#build-detail">Гайды</a>
+        <a href="#methodology">Методика</a>
+        <a id="github-link" class="external-link" href="https://github.com/Riannoni/poe2" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> АВТОРСКИЕ БИЛДЫ · ВЕДЬМА И ВОЛШЕБНИЦА</div>
+          <h1 id="page-title">Магия в ближнем бою<span class="gold">.</span></h1>
+          <p>Пять билдов, их сильные стороны и маршрут от первого акта до эндгейма.</p>
+        </div>
+        <div id="meta-badges" class="meta-badges" aria-label="Версия исследования"></div>
+      </section>
+
+      <div id="load-state" class="load-state" role="status" aria-live="polite">
+        <span class="loading-ring" aria-hidden="true"></span>
+        <div><h2>Загружаем исследование</h2><p>Профили, расчёты и маршруты прокачки.</p></div>
+      </div>
+
+      <div id="app-content" hidden>
+        <section id="comparison" class="section comparison-section" aria-labelledby="comparison-title">
+          <div class="section-heading">
+            <div><span class="eyebrow">01 / ВЫБОР ПЕРСОНАЖА</span><h2 id="comparison-title">Какой билд вам подходит</h2></div>
+            <div class="segmented" aria-label="Режим сравнения">
+              <button type="button" class="is-active" data-compare-mode="ratings" aria-pressed="true">По стилю игры</button>
+              <button type="button" data-compare-mode="metrics" aria-pressed="false">Расчёты PoB</button>
+            </div>
+          </div>
+          <p id="comparison-caption" class="section-caption"></p>
+          <div id="comparison-content"></div>
+        </section>
+
+        <section class="section guide-section" aria-labelledby="guides-title">
+          <div class="section-heading">
+            <div><span class="eyebrow">02 / ПОДРОБНЫЕ ГАЙДЫ</span><h2 id="guides-title">Выберите свой стиль</h2></div>
+            <span class="quiet-label">Все пять билдов — с оружием в руках</span>
+          </div>
+          <div id="build-selector" class="build-selector" role="group" aria-label="Выбрать билд"></div>
+          <article id="build-detail" class="build-detail" aria-live="polite" aria-atomic="false"></article>
+        </section>
+
+        <section id="methodology" class="section methodology" aria-labelledby="methodology-title">
+          <div class="section-heading"><div><span class="eyebrow">03 / КАК ЧИТАТЬ РЕЗУЛЬТАТЫ</span><h2 id="methodology-title">Что означают эти числа</h2></div></div>
+          <div class="method-grid">
+            <article class="method-card"><span class="method-index">01</span><h3>Урон основного навыка</h3><p>Native DPS — расчёт Path of Building для выбранного профиля и его условий. Это не замер в игре и не сумма всей ротации. Время подготовки, перемещения и попадания дополнительных эффектов меняют реальный результат.</p></article>
+            <article class="method-card"><span class="method-index">02</span><h3>Рейтинг прохождения</h3><p>Места в кампании, на картах и по удобству — экспертная сравнительная оценка этих пяти билдов. Они не означают измеренное время прохождения или гарантированное превосходство при любом наборе вещей.</p></article>
+            <article class="method-card"><span class="method-index">03</span><h3>Защита и ресурсы</h3><p>Максимальный переносимый удар и баланс маны относятся к настройкам профиля. Энергетический щит, восстановление, контроль врагов и запас маны выполняют разные задачи; одно число не описывает всю выживаемость.</p></article>
+          </div>
+          <div id="data-notice" class="data-notice"></div>
+          <div class="sources-block"><h3>Источники и воспроизводимость</h3><div id="sources-list" class="sources-list"></div></div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer"><span>MELEE MAGES <span class="footer-dot">·</span> авторское исследование PoE 2</span><a href="#main">Наверх</a></footer>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <noscript><div class="noscript">Для выбора профилей и просмотра маршрутов включите JavaScript. Исходные материалы доступны в <a href="https://github.com/Riannoni/poe2">репозитории проекта</a>.</div></noscript>
+  </body>
+</html>

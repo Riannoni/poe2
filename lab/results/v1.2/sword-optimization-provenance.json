@@ -1,0 +1,448 @@
+{
+  "version": "1.2",
+  "createdUTC": "2026-12-14T18:35:13.348471+00:00",
+  "poBCommit": "3d6df1a6600976d50131baa5698e606f31e51db5",
+  "poBTrackedCleanAtPackaging": true,
+  "containerImage": "ghcr.io/pathofbuildingcommunity/pathofbuilding-tests@sha256:171dc3da232b8c874882e4ae3b3aa4a6e130a6c9450a31904b312435a6bf5daf",
+  "runtime": {
+    "cpusPerJob": 1,
+    "memory": "2g",
+    "network": "none",
+    "pinnedSourceMount": "read-only"
+  },
+  "profiles": [
+    {
+      "id": "MM-07B",
+      "mode": "universal",
+      "job": "ssh-mcp-60e9d95fd135428baaf8f9a57982f580",
+      "report": "out-swords-final-MM-07B-universal/ideal-swords-v12-finalize.json",
+      "campaign123": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-campaign123.xml",
+      "complete124": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-complete124.xml",
+      "innervateConditional": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-innervate-proc-sensitivity.xml",
+      "bannerOff": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-boss-banner-off.xml",
+      "bannerOnConditional": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-boss-banner-on-conditional.xml"
+    },
+    {
+      "id": "MM-07B",
+      "mode": "recovery",
+      "job": "ssh-mcp-fdfa0ee462794bb2b483ee4bd923237c",
+      "report": "out-swords-final-MM-07B-recovery/ideal-swords-v12-finalize.json",
+      "campaign123": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-campaign123.xml",
+      "complete124": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-complete124.xml",
+      "innervateConditional": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-innervate-proc-sensitivity.xml",
+      "bannerOff": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-boss-banner-off.xml",
+      "bannerOnConditional": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-boss-banner-on-conditional.xml"
+    },
+    {
+      "id": "MM-03B",
+      "mode": "universal",
+      "job": "ssh-mcp-3cde3ffc01fc479486e4db591047473b",
+      "report": "out-swords-final-MM-03B-universal/ideal-swords-v12-finalize.json",
+      "campaign123": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-campaign123.xml",
+      "complete124": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-complete124.xml",
+      "innervateConditional": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-innervate-proc-sensitivity.xml",
+      "bannerOff": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-boss-banner-off.xml",
+      "bannerOnConditional": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-boss-banner-on-conditional.xml"
+    },
+    {
+      "id": "MM-03B",
+      "mode": "recovery",
+      "job": "ssh-mcp-fc097da66bf74880abaa2c5059b5da01",
+      "report": "out-swords-final-MM-03B-recovery/ideal-swords-v12-finalize.json",
+      "campaign123": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-campaign123.xml",
+      "complete124": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-complete124.xml",
+      "innervateConditional": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-innervate-proc-sensitivity.xml",
+      "bannerOff": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-boss-banner-off.xml",
+      "bannerOnConditional": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-boss-banner-on-conditional.xml"
+    },
+    {
+      "id": "MM-06B",
+      "mode": "universal",
+      "job": "ssh-mcp-c8d7e9d1dbb74944ac51854b5595a014",
+      "report": "out-swords-final-MM-06B-universal/ideal-swords-v12-finalize.json",
+      "campaign123": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-campaign123.xml",
+      "complete124": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-complete124.xml",
+      "innervateConditional": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-innervate-proc-sensitivity.xml",
+      "bannerOff": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-boss-banner-off.xml",
+      "bannerOnConditional": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-boss-banner-on-conditional.xml"
+    },
+    {
+      "id": "MM-06B",
+      "mode": "recovery",
+      "job": "ssh-mcp-8aa31389131641f2afe9738857d1949d",
+      "report": "out-swords-final-MM-06B-recovery/ideal-swords-v12-finalize.json",
+      "campaign123": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-campaign123.xml",
+      "complete124": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-complete124.xml",
+      "innervateConditional": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-innervate-proc-sensitivity.xml",
+      "bannerOff": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-boss-banner-off.xml",
+      "bannerOnConditional": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-boss-banner-on-conditional.xml"
+    }
+  ],
+  "files": [
+    {
+      "path": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-boss-banner-off.xml",
+      "bytes": 116279,
+      "sha256": "acf8a69d9ae25e375027f5ed5bb9ebc7da14f685f39536574fe72be7df77b1b1"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-boss-banner-on-conditional.xml",
+      "bytes": 116352,
+      "sha256": "40e4d98e22b7b3357d095cbd80b80ee1fa1c31851c5a1a97617ead85e60807cd"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-campaign123.xml",
+      "bytes": 114770,
+      "sha256": "7cddb69033e67bb64f7e4b2802685c788a4094caf0be01720a90cffbf3aed189"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-complete124.xml",
+      "bytes": 114977,
+      "sha256": "423d4384438edb0b26aa3cd23b80517301a951cba96ac4618b86aedd6871f149"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-innervate-proc-sensitivity.xml",
+      "bytes": 115899,
+      "sha256": "64c9a7ef6ccdc970406dea5303b20ef3a26b3a92967bcd49233a79cf61106d19"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/V12-MM-03B-recovery-weapon-finish.xml",
+      "bytes": 108785,
+      "sha256": "eb621d10b2ff0d3c9d59c38fb606dabd746dd90c0aeb3bd2f3fc6e21d547e0a6"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/audit-inputs.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/finalize.log",
+      "bytes": 6360527,
+      "sha256": "21a7e12dfd9f87e0634f73469e4988738dc0f8a8e866ad2903a95aee5ef24a62"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/ideal-swords-v12-final-inputs.json",
+      "bytes": 524,
+      "sha256": "6dd6ecce4fb129cad716bbf47c7850ff04687d1f456eac28f2eabe2d44f205fa"
+    },
+    {
+      "path": "out-swords-final-MM-03B-recovery/ideal-swords-v12-finalize.json",
+      "bytes": 459330,
+      "sha256": "2ad7b2abeb8b5fda7b2cb70ffbb5daf8fe5addb9caca360ce3a1e274c06acad8"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-boss-banner-off.xml",
+      "bytes": 113974,
+      "sha256": "3177d6df12f36ae55118b84eb368cff48a84888a80c02e1b89bb3391c80b2634"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-boss-banner-on-conditional.xml",
+      "bytes": 114046,
+      "sha256": "3c2592275d0d8b83167cac1c4addceaa804ea250dcf06201b3cdfc1cf580b4d5"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-campaign123.xml",
+      "bytes": 112462,
+      "sha256": "e167c62db3dcc7fd28141b2e0be3a76165bd6cc6f2670f08bceaf40ed1a7477f"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-complete124.xml",
+      "bytes": 112672,
+      "sha256": "acaa9a2d57a78da9faaf0debc80b13d50bcdbfbe9ba8e536d7127a3c8c4f5ed1"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-innervate-proc-sensitivity.xml",
+      "bytes": 113594,
+      "sha256": "bbb2df520c3e9f92794c3f0f8549450a90fc11095687ae880f82f44234d88ad4"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/V12-MM-03B-universal-weapon-finish.xml",
+      "bytes": 107119,
+      "sha256": "8339ff77f981be9b92079ab756d098e78ff343c97cd248832400bc755f94a49d"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/audit-inputs.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/finalize.log",
+      "bytes": 6360527,
+      "sha256": "79e567ede8a7f20d1cc3b604e3a0f395143a72d53eb958dc0a5f8d8a0c04bde9"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/ideal-swords-v12-final-inputs.json",
+      "bytes": 527,
+      "sha256": "b7b81b8d45e671ab51209828852187b23b9b14ae52d5e3bf1c5fd130e5dcfea3"
+    },
+    {
+      "path": "out-swords-final-MM-03B-universal/ideal-swords-v12-finalize.json",
+      "bytes": 457357,
+      "sha256": "47eb317d581e58cfb52ea28920cb7b6986b43d5d0b6b123f2375449a459ec308"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-boss-banner-off.xml",
+      "bytes": 114324,
+      "sha256": "ebedb8f6ba6c026edeadb2216e020a779d70a3cdc8747b97a3b5d049cfda9183"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-boss-banner-on-conditional.xml",
+      "bytes": 114395,
+      "sha256": "777045ed18428073b19e09af43dce0958debf38a65d427cdce4941c43ff65c8c"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-campaign123.xml",
+      "bytes": 112814,
+      "sha256": "9313e3fcd06b353314f78026a3afd173a56ff7f0bdcc974d979a76a3f8d53312"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-complete124.xml",
+      "bytes": 113022,
+      "sha256": "c8f0731eae300747a82e9e075c06cc18c982cd9a1e2b7415903f6e8bbd66423e"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-innervate-proc-sensitivity.xml",
+      "bytes": 113944,
+      "sha256": "6d98196d14152064a61c557189a2da572a3ee6dfd3439f6452b4f82ef0a4d4fc"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/V12-MM-06B-recovery-weapon-finish.xml",
+      "bytes": 106839,
+      "sha256": "afa5b32fdeea7974d1082beb5c09555c499be732f24fad2f64fe03989478e968"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/audit-inputs.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/finalize.log",
+      "bytes": 6683555,
+      "sha256": "8d6ecf8b62aa254812a4786def3bf1f7448bf91e4b630f5eb73a86e08b7fba9a"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/ideal-swords-v12-final-inputs.json",
+      "bytes": 524,
+      "sha256": "e73c8ea5962e9acf7a728563984d2718982fd14930bd4fc1e3381e538f8cf8ff"
+    },
+    {
+      "path": "out-swords-final-MM-06B-recovery/ideal-swords-v12-finalize.json",
+      "bytes": 496950,
+      "sha256": "f36d8e90888bcc9d60d511748cab3d32d9dee3f1b217db2e4f2210aadf491acd"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-boss-banner-off.xml",
+      "bytes": 112015,
+      "sha256": "84965435178dc09235d40287a42b1fdb7ed41e3b69d67ba531788176e0984caa"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-boss-banner-on-conditional.xml",
+      "bytes": 112090,
+      "sha256": "9aa0bb4407fe1bde786e37af04e641957520e3368bcac8c0260af2f531fb8405"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-campaign123.xml",
+      "bytes": 110506,
+      "sha256": "ec5295ad7fb438a78ee7b569f9edba6dc45cb8a6f19eaf022796658ceae909ac"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-complete124.xml",
+      "bytes": 110713,
+      "sha256": "c6ff4cb68bbec754a190e89a00086556a2ea81b01babd218d6009d5b3e1bb888"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-innervate-proc-sensitivity.xml",
+      "bytes": 111635,
+      "sha256": "49f2c922b836b8c7953dba2411d896bdaf92da4ff5690f29b2889a4c14f9eb0a"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/V12-MM-06B-universal-weapon-finish.xml",
+      "bytes": 105177,
+      "sha256": "7e301732450cfbe31bb0f05c715b235b2176b977d111d4d7dc8450f8b49f6586"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/audit-inputs.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/finalize.log",
+      "bytes": 6683554,
+      "sha256": "09ca11e97b4fb454c82e5f9abdb054870c30328052b5b9228a528a324277a438"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/ideal-swords-v12-final-inputs.json",
+      "bytes": 527,
+      "sha256": "f49287850536f172acda2c1d894218e217d8b57557d12b104d9c204b44228854"
+    },
+    {
+      "path": "out-swords-final-MM-06B-universal/ideal-swords-v12-finalize.json",
+      "bytes": 495178,
+      "sha256": "c48f34e646d2be8df9a800b8d84058caf7508ca5d1e5ec62e46a3a8432bd14e8"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-boss-banner-off.xml",
+      "bytes": 112548,
+      "sha256": "b471cc73761d9dad7c612d4eb5c05ceb6f0a1a8dfe89f4461e7c7e2866894394"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-boss-banner-on-conditional.xml",
+      "bytes": 112621,
+      "sha256": "6eedab3286d47002b60d216cd81a57df15163233a49386754aaa9579e9773d05"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-campaign123.xml",
+      "bytes": 111037,
+      "sha256": "95fb1c6dbbac90c2d1e6cdd3d783a09cd8740a847154d9ff2fa1e202d01cf912"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-complete124.xml",
+      "bytes": 111246,
+      "sha256": "d4ad22711369fb578f80ef9c17e118e2e03e5b450eafa69ea531ff81947c756c"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-innervate-proc-sensitivity.xml",
+      "bytes": 112168,
+      "sha256": "aa0bb7358a992afda2171dc4432faf2223cd360b33ce949c69f88067bf136b07"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/V12-MM-07B-recovery-weapon-finish.xml",
+      "bytes": 106338,
+      "sha256": "82d0c48c574656e29cfba293ebfe0a721b7906803fc8a6e946bd676366d3aef7"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/audit-inputs.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/finalize.log",
+      "bytes": 5669324,
+      "sha256": "f9cbb335e34ba92f46fb655f5de9473da7f62324e0f987f22aeab01eb3d947d9"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/ideal-swords-v12-final-inputs.json",
+      "bytes": 524,
+      "sha256": "84ffa3d2b19e00f50a4b99b43a00ad15ee77e59bc17d95b507c5480973150156"
+    },
+    {
+      "path": "out-swords-final-MM-07B-recovery/ideal-swords-v12-finalize.json",
+      "bytes": 459878,
+      "sha256": "03bdb5954ba9c136e2e67aefd038d51e33308f26c1e83f64fbe4a59d9c134656"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-boss-banner-off.xml",
+      "bytes": 114492,
+      "sha256": "5aeffd2a516718aebb6272230395a14de0688eb951a621e37563e9332483347f"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-boss-banner-on-conditional.xml",
+      "bytes": 114565,
+      "sha256": "98a31fa13dc1f9ab25977de080ce09931f96323ca71e5c77be82698582e21466"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-campaign123.xml",
+      "bytes": 112980,
+      "sha256": "3575fdf233bfbcd05a9f41facff959c750070faabd7a5002e7c14b9afd25f1a4"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-complete124.xml",
+      "bytes": 113190,
+      "sha256": "37bd0917b511d0f20de6de38d32614f82f7644f0f3bfe8143f889c71983b8bc5"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-innervate-proc-sensitivity.xml",
+      "bytes": 114112,
+      "sha256": "39ad20722e7b3d05d3d5d8e239a3238bd3a276d156723ddf4b912f3db3109ccd"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/V12-MM-07B-universal-weapon-finish.xml",
+      "bytes": 108612,
+      "sha256": "67c2f72156b4db732f58e2896303f514fe84d063a001ac5cf5d8d1d6b9a4afd6"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/audit-inputs.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/finalize.log",
+      "bytes": 5669326,
+      "sha256": "9633c91555e7b06dfd8d56ffb7eceb17b7760195ff502571c55b7abdf97ffe4e"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/ideal-swords-v12-final-inputs.json",
+      "bytes": 527,
+      "sha256": "47dd873627b131f51e04ac9247602b47409d301c5388ffc4fcd7e81fd187a227"
+    },
+    {
+      "path": "out-swords-final-MM-07B-universal/ideal-swords-v12-finalize.json",
+      "bytes": 459924,
+      "sha256": "431594d313ff94f22454c5a8b2a6fdda73974c6b095dad452b2f6fb52f13db64"
+    },
+    {
+      "path": "out-swords-joint-selection.json",
+      "bytes": 1665,
+      "sha256": "b4f5fb832e922edc8d25afe5fa3b6777019298ff4fa17ffa0257f9ce925cc5a6"
+    },
+    {
+      "path": "out-swords-runes-MM-03B/ideal-swords-v12-rune-inputs.json",
+      "bytes": 602,
+      "sha256": "3af763165df338cca48b303ebf17f320e9b040287a042e26349193702bcc0b20"
+    },
+    {
+      "path": "out-swords-runes-MM-03B/ideal-swords-v12-runes.json",
+      "bytes": 1526416,
+      "sha256": "4f5ed150572de65917003072d7ce16639f1496a2b5ecb3889627e55c8e739bd8"
+    },
+    {
+      "path": "out-swords-runes-MM-06B/ideal-swords-v12-rune-inputs.json",
+      "bytes": 602,
+      "sha256": "9eb5c840eeca696ad6345905cead62c202c3c52ac972038795f3840be9a9e96b"
+    },
+    {
+      "path": "out-swords-runes-MM-06B/ideal-swords-v12-runes.json",
+      "bytes": 1532712,
+      "sha256": "cf7a45ebb90a5c65631e5f9dc451c18561a3f2fe8e98989ea6f7293ba21c4b99"
+    },
+    {
+      "path": "out-swords-runes-MM-07B/ideal-swords-v12-rune-inputs.json",
+      "bytes": 608,
+      "sha256": "a0ad79b1b8f34103928f5f70520adfefe504759b213d04b6b338cb84f45214cf"
+    },
+    {
+      "path": "out-swords-runes-MM-07B/ideal-swords-v12-runes.json",
+      "bytes": 1508721,
+      "sha256": "54fdf2ce4adbe7c35863cb3ecbf1b4b60569dcd5c2a71f0dc14492e3f57e43bb"
+    },
+    {
+      "path": "repo/lab/common-v06.lua",
+      "bytes": 7853,
+      "sha256": "331d295ddd47040bb0b2c3daab4b444e41b54b518d25b4ff0383fab31f3f24a0"
+    },
+    {
+      "path": "repo/lab/ideal-swords-v12-finalize-body.lua",
+      "bytes": 18814,
+      "sha256": "28e1ba6edf25044b4d01e113764da4711d142970f1b23101831e78c3e41f4149"
+    },
+    {
+      "path": "repo/lab/ideal-swords-v12-finalize.lua",
+      "bytes": 260,
+      "sha256": "6659eba76b4d73764954b1311c5aaee8fc19ab667c2066e27dd3e1e80de37210"
+    },
+    {
+      "path": "repo/lab/ideal-swords-v12-helpers.lua",
+      "bytes": 9967,
+      "sha256": "97e1e22f1d87dba13c6680492809317e263128f4749115aa6652c8dacd88f55e"
+    },
+    {
+      "path": "repo/lab/run-ideal-v12.sh",
+      "bytes": 1509,
+      "sha256": "75d899cf0fb91069c8dbed7aa4d30987c2bc21f462ce140afb09dc7b8dbd5977"
+    },
+    {
+      "path": "repo/lab/sword-resource-v12.lua",
+      "bytes": 3028,
+      "sha256": "81457b770aaae763b96127e38eb8a96efa2052d3edf7d653dfb096f4d9497c49"
+    }
+  ]
+}

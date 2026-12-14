@@ -1,0 +1,103 @@
+[
+  {
+    "id": "MM-07B",
+    "accepted": true,
+    "ordinaryPoints": 18,
+    "removed": [
+      1826,
+      39037,
+      56935,
+      57710
+    ],
+    "added": [
+      2254,
+      3242,
+      13769,
+      59636
+    ],
+    "before": {
+      "TotalDPS": 110.29326000531,
+      "EnergyShield": 103,
+      "PhysicalMaximumHitTaken": 569,
+      "ManaRegenRecovery": 11.6,
+      "ManaPerSecondCost": 17.6328,
+      "netNoLeech": -6.0328
+    },
+    "after": {
+      "TotalDPS": 110.29326000531,
+      "EnergyShield": 126,
+      "PhysicalMaximumHitTaken": 592,
+      "ManaRegenRecovery": 17,
+      "ManaPerSecondCost": 17.6328,
+      "netNoLeech": -0.6328
+    },
+    "resourceAdjustedDps60Before": 88.234608004251,
+    "resourceAdjustedDps60After": 88.234608004251
+  },
+  {
+    "id": "MM-03B",
+    "accepted": true,
+    "ordinaryPoints": 18,
+    "removed": [
+      1826,
+      39037,
+      57710
+    ],
+    "added": [
+      2254,
+      13769,
+      59636
+    ],
+    "before": {
+      "TotalDPS": 110.29326000531,
+      "EnergyShield": 103,
+      "PhysicalMaximumHitTaken": 569,
+      "ManaRegenRecovery": 11.6,
+      "ManaPerSecondCost": 17.6328,
+      "netNoLeech": -6.0328
+    },
+    "after": {
+      "TotalDPS": 110.29326000531,
+      "EnergyShield": 126,
+      "PhysicalMaximumHitTaken": 592,
+      "ManaRegenRecovery": 16,
+      "ManaPerSecondCost": 17.6328,
+      "netNoLeech": -1.6328
+    },
+    "resourceAdjustedDps60Before": 88.234608004251,
+    "resourceAdjustedDps60After": 88.234608004251
+  },
+  {
+    "id": "MM-06B",
+    "accepted": true,
+    "ordinaryPoints": 18,
+    "removed": [
+      1826,
+      39037,
+      57710
+    ],
+    "added": [
+      2254,
+      13769,
+      59636
+    ],
+    "before": {
+      "TotalDPS": 110.29326000531,
+      "EnergyShield": 103,
+      "PhysicalMaximumHitTaken": 569,
+      "ManaRegenRecovery": 11.6,
+      "ManaPerSecondCost": 17.6328,
+      "netNoLeech": -6.0328
+    },
+    "after": {
+      "TotalDPS": 110.29326000531,
+      "EnergyShield": 126,
+      "PhysicalMaximumHitTaken": 592,
+      "ManaRegenRecovery": 16,
+      "ManaPerSecondCost": 17.6328,
+      "netNoLeech": -1.6328
+    },
+    "resourceAdjustedDps60Before": 88.234608004251,
+    "resourceAdjustedDps60After": 88.234608004251
+  }
+]

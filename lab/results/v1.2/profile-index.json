@@ -1,0 +1,347 @@
+[
+  {
+    "id": "MM-01B",
+    "mode": "practical90",
+    "file": "profiles/MM-01B-practical90.xml",
+    "sha256": "21e2dbc18d7acf135c098fdd3a17c757d0807bf673f72fa5ff9bbd303bf8f665",
+    "bytes": 67035,
+    "level": 90,
+    "points": {
+      "asc": 8,
+      "ordinary": 110
+    },
+    "mainSkill": "Shadow Assault",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-01B",
+    "mode": "campaign100",
+    "file": "profiles/MM-01B-campaign100.xml",
+    "sha256": "8789e195a86405f873348dadb231acbb996aac5edec290680f0d97224c9e4f81",
+    "bytes": 90580,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 123
+    },
+    "mainSkill": "Shadow Assault",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-01B",
+    "mode": "ideal100",
+    "file": "profiles/MM-01B-ideal100.xml",
+    "sha256": "c2df9401742d3fd1120124e7f2a027a0ec097cb19678db307720e01b9c4fc36f",
+    "bytes": 90941,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Shadow Assault",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-02A",
+    "mode": "practical90",
+    "file": "profiles/MM-02A-practical90.xml",
+    "sha256": "94845a58da4e51739e4e50c2b2424ff5633bd45895142031e8915b02b3c888e1",
+    "bytes": 71882,
+    "level": 90,
+    "points": {
+      "asc": 8,
+      "ordinary": 110
+    },
+    "mainSkill": "Shadow Assault",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-02A",
+    "mode": "campaign100",
+    "file": "profiles/MM-02A-campaign100.xml",
+    "sha256": "cd70b1d6a32b11c5d8c01e3ecfeae698f98474613f7acdfee433e060270d35ca",
+    "bytes": 95837,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 123
+    },
+    "mainSkill": "Shadow Assault",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-02A",
+    "mode": "ideal100",
+    "file": "profiles/MM-02A-ideal100.xml",
+    "sha256": "1e8381d8bc6d813ed0eb039e4c1db4a605a88cf7dc19edc249d2913520377ff0",
+    "bytes": 96489,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Shadow Assault",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-01B",
+    "mode": "aura100",
+    "file": "profiles/MM-01B-aura100.xml",
+    "sha256": "37c1bcc7f906fecb8a89f68f54bbc9309b0207bcebe3ec584a388fde88551dd7",
+    "bytes": 93048,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Shadow Assault",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-02A",
+    "mode": "compact100",
+    "file": "profiles/MM-02A-compact100.xml",
+    "sha256": "4c59cc11243b0cbc222e1a43b628d6e97aee07788f5df8b59b28df1439c4b421",
+    "bytes": 94242,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Shadow Assault",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-07B",
+    "mode": "practical90",
+    "file": "profiles/MM-07B-practical90.xml",
+    "sha256": "732028bcd33e8e4e0776cbd5158acf0afcfe3903284ad622c9c4697ad7d794e0",
+    "bytes": 98621,
+    "level": 90,
+    "points": {
+      "asc": 8,
+      "ordinary": 110
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-07B",
+    "mode": "campaign100",
+    "file": "profiles/MM-07B-campaign100.xml",
+    "sha256": "da244b1591ea6eb39fa718ad235db09e299b36c56ea8272ed8efaedc30403898",
+    "bytes": 117131,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 123
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-07B",
+    "mode": "ideal100",
+    "file": "profiles/MM-07B-ideal100.xml",
+    "sha256": "0bf79654bb66fa2f19ab3a973eb3c6e5b9150f2ba5d1577fc7b932f94ab40e96",
+    "bytes": 117565,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-03B",
+    "mode": "practical90",
+    "file": "profiles/MM-03B-practical90.xml",
+    "sha256": "f479f6c187bea5232976ce95e2f049125e5d6f5439ebeddf9ce31e196b30f161",
+    "bytes": 97188,
+    "level": 90,
+    "points": {
+      "asc": 8,
+      "ordinary": 110
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-03B",
+    "mode": "campaign100",
+    "file": "profiles/MM-03B-campaign100.xml",
+    "sha256": "54b6e2fea586da260cb71155f27cf37648901eebf20140f1e6c52d23a7ba8f35",
+    "bytes": 116613,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 123
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-03B",
+    "mode": "ideal100",
+    "file": "profiles/MM-03B-ideal100.xml",
+    "sha256": "b60c5f61bf9c52c223e6307e2c963fe0134a5a077135fa4823f948f4e4134353",
+    "bytes": 117047,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-06B",
+    "mode": "practical90",
+    "file": "profiles/MM-06B-practical90.xml",
+    "sha256": "fffd92ddaad2e384a77d6b77e9d3dd40acd5582d2511277ef70a5abc1e8264be",
+    "bytes": 95235,
+    "level": 90,
+    "points": {
+      "asc": 8,
+      "ordinary": 110
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "MM-06B",
+    "mode": "campaign100",
+    "file": "profiles/MM-06B-campaign100.xml",
+    "sha256": "f01025fd88a72efa4655d4f73cec86a5d178016b4d1ba254261768eab2656d1f",
+    "bytes": 114657,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 123
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "MM-06B",
+    "mode": "ideal100",
+    "file": "profiles/MM-06B-ideal100.xml",
+    "sha256": "197bb178d0f2f6fb7417fb998bbf8149ace73de1033f7ecfba3306a11970565c",
+    "bytes": 115088,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "MM-07B",
+    "mode": "recovery-campaign100",
+    "file": "profiles/MM-07B-recovery-campaign100.xml",
+    "sha256": "198131a1275c84f5f055a22e0d15bfd8e042394ee6c7bccb54de4f8ea575e4bb",
+    "bytes": 115246,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 123
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-07B",
+    "mode": "recovery100",
+    "file": "profiles/MM-07B-recovery100.xml",
+    "sha256": "adb0c10c628d038057365c2f2559ae299ee60c027fd98fc7fb57dec032e5fc41",
+    "bytes": 115673,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Witch",
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "MM-03B",
+    "mode": "recovery-campaign100",
+    "file": "profiles/MM-03B-recovery-campaign100.xml",
+    "sha256": "f7f190cefbd805fd2538307bfbfa8e90f31b05e3941f13664d0bca900b01798d",
+    "bytes": 118979,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 123
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-03B",
+    "mode": "recovery100",
+    "file": "profiles/MM-03B-recovery100.xml",
+    "sha256": "f89390b933163c371c846c4454755e871116f805894628cc05a9cfc7212d929a",
+    "bytes": 119404,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "MM-06B",
+    "mode": "recovery-campaign100",
+    "file": "profiles/MM-06B-recovery-campaign100.xml",
+    "sha256": "4fb9c45e5596e395405fdd9b6509bde2d1f7830953806f1bf7104e6eb73e549e",
+    "bytes": 117023,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 123
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "MM-06B",
+    "mode": "recovery100",
+    "file": "profiles/MM-06B-recovery100.xml",
+    "sha256": "5fca311d381fab88584a5debfb37e7b723035c95eab9be160f245b83e9ac2047",
+    "bytes": 117449,
+    "level": 100,
+    "points": {
+      "asc": 8,
+      "ordinary": 124
+    },
+    "mainSkill": "Charged Slash",
+    "className": "Sorceress",
+    "ascendancy": "Stormweaver"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "status": "pass",
+  "engineCommit": "3d6df1a6600976d50131baa5698e606f31e51db5",
+  "profiles": 40,
+  "builds": 5,
+  "levels": [
+    5,
+    15,
+    31,
+    45,
+    53,
+    60,
+    65,
+    75
+  ],
+  "nativeErrors": 0,
+  "nativeFailures": 0,
+  "nativeWarnings": 0,
+  "XMLAndCodeRoundtrips": 40,
+  "lateResistanceAffixFixes": 10,
+  "earlyRoutesChanged": 3,
+  "connectedRespecSequences": 8,
+  "scope": "Fresh pinned-native campaign import, actual requirements, enabled effects, support families, level/tier/socket constraints, exact points, main mana/accuracy reporting, A6/M75 elemental cap, second native save/load. Not a game-client import/playtest."
+}
