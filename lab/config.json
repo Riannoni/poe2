@@ -1,0 +1,317 @@
+{
+  "profiles": [
+    {
+      "id": "P1",
+      "label": "Кампания",
+      "level": 36,
+      "points": 40,
+      "trials": 1,
+      "gem": 10,
+      "boss": "Boss",
+      "enemyLevel": 36,
+      "dagger": "Obsidian Dagger",
+      "sword": "Flourished Longsword",
+      "oneSword": "Slaughter Blade",
+      "dagAffix": [
+        70,
+        4,
+        8,
+        10,
+        10,
+        45
+      ],
+      "swordAffix": [
+        80,
+        8,
+        12,
+        10,
+        10,
+        45
+      ],
+      "oneAffix": [
+        60,
+        4,
+        8,
+        10,
+        10,
+        45
+      ],
+      "armour": [
+        "Anchorite Garb",
+        "Tribal Mask",
+        "Spiral Wraps",
+        "Hunting Shoes"
+      ],
+      "life": 40,
+      "es": 12,
+      "def": 40,
+      "res": 15,
+      "attr": 12,
+      "mana": 25,
+      "move": 15
+    },
+    {
+      "id": "P2",
+      "label": "Ранние карты",
+      "level": 64,
+      "points": 75,
+      "trials": 3,
+      "gem": 15,
+      "boss": "Boss",
+      "enemyLevel": 64,
+      "dagger": "Parrying Dagger",
+      "sword": "Regalia Longsword",
+      "oneSword": "Commander Sword",
+      "dagAffix": [
+        110,
+        10,
+        18,
+        15,
+        15,
+        100
+      ],
+      "swordAffix": [
+        130,
+        14,
+        26,
+        15,
+        15,
+        100
+      ],
+      "oneAffix": [
+        100,
+        10,
+        18,
+        15,
+        15,
+        100
+      ],
+      "armour": [
+        "Reckoner Jacket",
+        "Death Mask",
+        "Utility Wraps",
+        "Bladed Shoes"
+      ],
+      "life": 75,
+      "es": 24,
+      "def": 70,
+      "res": 24,
+      "attr": 20,
+      "mana": 45,
+      "move": 25
+    },
+    {
+      "id": "P3",
+      "label": "Поздние карты",
+      "level": 90,
+      "points": 110,
+      "trials": 4,
+      "gem": 20,
+      "boss": "Pinnacle",
+      "enemyLevel": 82,
+      "dagger": "Honed Dagger",
+      "sword": "Lithe Blade",
+      "oneSword": "Sabre",
+      "dagAffix": [
+        170,
+        20,
+        30,
+        20,
+        25,
+        200
+      ],
+      "swordAffix": [
+        190,
+        25,
+        45,
+        20,
+        25,
+        200
+      ],
+      "oneAffix": [
+        150,
+        20,
+        30,
+        20,
+        25,
+        200
+      ],
+      "armour": [
+        "Assassin Garb",
+        "Soaring Mask",
+        "Vaal Wraps",
+        "Quickslip Shoes"
+      ],
+      "life": 100,
+      "es": 45,
+      "def": 95,
+      "res": 35,
+      "attr": 30,
+      "mana": 65,
+      "move": 30
+    },
+    {
+      "id": "P4",
+      "label": "Улучшенная экипировка",
+      "level": 95,
+      "points": 110,
+      "trials": 4,
+      "gem": 20,
+      "boss": "Pinnacle",
+      "enemyLevel": 82,
+      "dagger": "Honed Dagger",
+      "sword": "Lithe Blade",
+      "oneSword": "Sabre",
+      "dagAffix": [
+        220,
+        28,
+        42,
+        25,
+        30,
+        280
+      ],
+      "swordAffix": [
+        230,
+        40,
+        60,
+        25,
+        30,
+        280
+      ],
+      "oneAffix": [
+        200,
+        28,
+        42,
+        25,
+        30,
+        280
+      ],
+      "armour": [
+        "Assassin Garb",
+        "Grinning Mask",
+        "Secured Wraps",
+        "Daggerfoot Shoes"
+      ],
+      "life": 125,
+      "es": 60,
+      "def": 120,
+      "res": 40,
+      "attr": 35,
+      "mana": 85,
+      "move": 35
+    }
+  ],
+  "variants": [
+    {
+      "id": "MM-01A",
+      "tree": "MM-01",
+      "asc": "Lich",
+      "weapon": "dagger"
+    },
+    {
+      "id": "MM-01B",
+      "tree": "MM-01",
+      "asc": "Lich",
+      "weapon": "dagger",
+      "nodes": [
+        33141,
+        33570,
+        36696,
+        28431,
+        51142,
+        26085,
+        20772,
+        2877
+      ]
+    },
+    {
+      "id": "MM-01C",
+      "tree": "MM-01",
+      "asc": "Lich",
+      "weapon": "dagger",
+      "nodes": [
+        62797,
+        23352,
+        51142,
+        26085,
+        20772,
+        2877,
+        58751,
+        17788
+      ],
+      "experimental": "Eclipse window not modelled; offense ascendancy comparison only, no phylactery jewel"
+    },
+    {
+      "id": "MM-02A",
+      "tree": "MM-02",
+      "asc": "Chronomancer",
+      "weapon": "dagger"
+    },
+    {
+      "id": "MM-02B",
+      "tree": "MM-02",
+      "asc": "Chronomancer",
+      "weapon": "dagger",
+      "nodes": [
+        43128,
+        10731,
+        1579,
+        3605,
+        32856,
+        58747,
+        27990,
+        49049
+      ]
+    },
+    {
+      "id": "MM-03A",
+      "tree": "MM-03",
+      "asc": "Chronomancer",
+      "weapon": "sword"
+    },
+    {
+      "id": "MM-03B",
+      "tree": "MM-03",
+      "asc": "Chronomancer",
+      "weapon": "oneSword"
+    },
+    {
+      "id": "MM-05",
+      "tree": "MM-01",
+      "asc": "Blood Mage",
+      "weapon": "dagger",
+      "nodes": [
+        8415,
+        3165,
+        56162,
+        50192,
+        31223,
+        62388,
+        26282,
+        30071
+      ],
+      "experimental": "7? Sanguimancy and life cost; eighth small curse node; not optimized"
+    },
+    {
+      "id": "MM-06",
+      "tree": "MM-03",
+      "asc": "Stormweaver",
+      "weapon": "sword",
+      "nodes": [
+        49759,
+        2857,
+        7998,
+        39640,
+        64789,
+        8867,
+        7246,
+        39204
+      ]
+    }
+  ],
+  "notes": [
+    "Synthetic affixes on real PoB base items, not verified legal tiers or market prices. Four profiles are controlled test points, not proof of exact quest-point availability.",
+    "MM-01C is an offensive Lich proxy, not a fully calculated Eclipse build. MM-05 early ascendancy allocation requires special handling: Sanguimancy path and mandatory cost.",
+    "Do not assume same market budget between weapon configurations. Compare same gear only across variants with same weapon type."
+  ]
+}
