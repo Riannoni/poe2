@@ -1,0 +1,1067 @@
+{
+  "name": "MM-01B · Бессмертный лич — кинжалы [0.2]",
+  "author": "Melee Mage Lab",
+  "link": "https://github.com/Riannoni/poe2",
+  "description": "Черновик 0.2. Проверен в расчётном PoB на синтетической экипировке; импорт в клиент не проверен. Очки — основной порядок, уровни ориентировочны. Атрибуты настроены для P3; на кампании соблюдай требования.",
+  "ascendancy": "Witch3",
+  "passives": [
+    {
+      "id": "energy_shield15",
+      "level_interval": [
+        2,
+        100
+      ],
+      "additional_text": "Очко 1/110 • Energy Shield"
+    },
+    {
+      "id": "intelligence21",
+      "level_interval": [
+        3,
+        100
+      ],
+      "additional_text": "Очко 2/110 • Attribute — Интеллект в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence20",
+      "level_interval": [
+        4,
+        100
+      ],
+      "additional_text": "Очко 3/110 • Attribute — Интеллект в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence19",
+      "level_interval": [
+        5,
+        100
+      ],
+      "additional_text": "Очко 4/110 • Attribute — Интеллект в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes39",
+      "level_interval": [
+        5,
+        100
+      ],
+      "additional_text": "Очко 5/110 • Attribute — Интеллект в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence81",
+      "level_interval": [
+        6,
+        100
+      ],
+      "additional_text": "Очко 6/110 • Attribute — Интеллект в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes40",
+      "level_interval": [
+        7,
+        100
+      ],
+      "additional_text": "Очко 7/110 • Attribute — Интеллект в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence5",
+      "level_interval": [
+        8,
+        100
+      ],
+      "additional_text": "Очко 8/110 • Attribute — Интеллект в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "level_interval": [
+        9,
+        100
+      ],
+      "additional_text": "Очко 9/110 • Flow Like Water"
+    },
+    {
+      "id": "attack_damage3",
+      "level_interval": [
+        10,
+        100
+      ],
+      "additional_text": "Очко 10/110 • Attack Damage"
+    },
+    {
+      "id": "attack_damage1",
+      "level_interval": [
+        11,
+        100
+      ],
+      "additional_text": "Очко 11/110 • Attack Damage"
+    },
+    {
+      "id": "criticals11",
+      "level_interval": [
+        12,
+        100
+      ],
+      "additional_text": "Очко 12/110 • Critical Damage"
+    },
+    {
+      "id": "criticals3",
+      "level_interval": [
+        12,
+        100
+      ],
+      "additional_text": "Очко 13/110 • Crashing Wave"
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "level_interval": [
+        13,
+        100
+      ],
+      "additional_text": "Очко 14/110 • Evasion and Energy Shield"
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "Очко 15/110 • Mindful Awareness"
+    },
+    {
+      "id": "criticals12",
+      "level_interval": [
+        15,
+        100
+      ],
+      "additional_text": "Очко 16/110 • Critical Damage"
+    },
+    {
+      "id": "intelligence10",
+      "level_interval": [
+        16,
+        100
+      ],
+      "additional_text": "Очко 17/110 • Attribute — Интеллект в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dexterity6",
+      "level_interval": [
+        17,
+        100
+      ],
+      "additional_text": "Очко 18/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes28",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Очко 19/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "accuracy12",
+      "level_interval": [
+        19,
+        100
+      ],
+      "additional_text": "Очко 20/110 • Accuracy"
+    },
+    {
+      "id": "accuracy1",
+      "level_interval": [
+        19,
+        100
+      ],
+      "additional_text": "Очко 21/110 • Accuracy"
+    },
+    {
+      "id": "accuracy16",
+      "level_interval": [
+        20,
+        100
+      ],
+      "additional_text": "Очко 22/110 • Finesse"
+    },
+    {
+      "id": "attributes38",
+      "level_interval": [
+        21,
+        100
+      ],
+      "additional_text": "Очко 23/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence79",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Очко 24/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes69",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "Очко 25/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes68",
+      "level_interval": [
+        24,
+        100
+      ],
+      "additional_text": "Очко 26/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence62",
+      "level_interval": [
+        25,
+        100
+      ],
+      "additional_text": "Очко 27/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes56",
+      "level_interval": [
+        26,
+        100
+      ],
+      "additional_text": "Очко 28/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "shadow_stealth39",
+      "level_interval": [
+        26,
+        100
+      ],
+      "additional_text": "Очко 29/110 • Shade Damage"
+    },
+    {
+      "id": "shadow_impale23_",
+      "level_interval": [
+        27,
+        100
+      ],
+      "additional_text": "Очко 30/110 • Shade Damage"
+    },
+    {
+      "id": "shadow_stealth45",
+      "level_interval": [
+        28,
+        100
+      ],
+      "additional_text": "Очко 31/110 • Whispers from the Dark"
+    },
+    {
+      "id": "intelligence7",
+      "level_interval": [
+        29,
+        100
+      ],
+      "additional_text": "Очко 32/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes41",
+      "level_interval": [
+        30,
+        100
+      ],
+      "additional_text": "Очко 33/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dexterity44",
+      "level_interval": [
+        31,
+        100
+      ],
+      "additional_text": "Очко 34/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dexterity43",
+      "level_interval": [
+        32,
+        100
+      ],
+      "additional_text": "Очко 35/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes75",
+      "level_interval": [
+        33,
+        100
+      ],
+      "additional_text": "Очко 36/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "shadow_impale18",
+      "level_interval": [
+        33,
+        100
+      ],
+      "additional_text": "Очко 37/110 • Shade Life"
+    },
+    {
+      "id": "shadow_impale19",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "Очко 38/110 • Shade Life"
+    },
+    {
+      "id": "shadow_stealth20",
+      "level_interval": [
+        35,
+        100
+      ],
+      "additional_text": "Очко 39/110 • Shade Duration"
+    },
+    {
+      "id": "shadow_stealth5",
+      "level_interval": [
+        36,
+        100
+      ],
+      "additional_text": "Очко 40/110 • Deceptive Coin"
+    },
+    {
+      "id": "intelligence25",
+      "level_interval": [
+        37,
+        100
+      ],
+      "additional_text": "Очко 41/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dexterity9",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Очко 42/110 • Attribute — Ловкость в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dexterity7",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Очко 43/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "shadow_stealth21",
+      "level_interval": [
+        39,
+        100
+      ],
+      "additional_text": "Очко 44/110 • Shade Life"
+    },
+    {
+      "id": "shadow_stealth19",
+      "level_interval": [
+        40,
+        100
+      ],
+      "additional_text": "Очко 45/110 • Shade Duration"
+    },
+    {
+      "id": "shadow_stealth11",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "Очко 46/110 • Shade Duration"
+    },
+    {
+      "id": "shadow_stealth4",
+      "level_interval": [
+        42,
+        100
+      ],
+      "additional_text": "Очко 47/110 • Dissimulation"
+    },
+    {
+      "id": "dexterity5",
+      "level_interval": [
+        42,
+        100
+      ],
+      "additional_text": "Очко 48/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dexterity10",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "Очко 49/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dexterity11",
+      "level_interval": [
+        44,
+        100
+      ],
+      "additional_text": "Очко 50/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dexterity39",
+      "level_interval": [
+        45,
+        100
+      ],
+      "additional_text": "Очко 51/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attack_speed57",
+      "level_interval": [
+        46,
+        100
+      ],
+      "additional_text": "Очко 52/110 • Attack Speed"
+    },
+    {
+      "id": "attack_speed59",
+      "level_interval": [
+        46,
+        100
+      ],
+      "additional_text": "Очко 53/110 • Evasion Rating on Hit Recently"
+    },
+    {
+      "id": "attack_speed60_",
+      "level_interval": [
+        47,
+        100
+      ],
+      "additional_text": "Очко 54/110 • Agile Succession"
+    },
+    {
+      "id": "intelligence64",
+      "level_interval": [
+        48,
+        100
+      ],
+      "additional_text": "Очко 55/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attack_speed26",
+      "level_interval": [
+        49,
+        100
+      ],
+      "additional_text": "Очко 56/110 • Attack Speed"
+    },
+    {
+      "id": "attack_speed10",
+      "level_interval": [
+        50,
+        100
+      ],
+      "additional_text": "Очко 57/110 • Attack Speed"
+    },
+    {
+      "id": "attack_speed36",
+      "level_interval": [
+        50,
+        100
+      ],
+      "additional_text": "Очко 58/110 • Deep Trance"
+    },
+    {
+      "id": "witch_sorceress_notable2",
+      "level_interval": [
+        51,
+        100
+      ],
+      "additional_text": "Очко 59/110 • Pure Energy"
+    },
+    {
+      "id": "energy_shield10_",
+      "level_interval": [
+        52,
+        100
+      ],
+      "additional_text": "Очко 60/110 • Stun and Ailment Threshold from Energy Shield"
+    },
+    {
+      "id": "energy_shield37",
+      "level_interval": [
+        53,
+        100
+      ],
+      "additional_text": "Очко 61/110 • Dampening Shield"
+    },
+    {
+      "id": "life_on_kill5",
+      "level_interval": [
+        54,
+        100
+      ],
+      "additional_text": "Очко 62/110 • Life on Kill"
+    },
+    {
+      "id": "mana_leech8",
+      "level_interval": [
+        54,
+        100
+      ],
+      "additional_text": "Очко 63/110 • Mana Leech"
+    },
+    {
+      "id": "mana_leech20",
+      "level_interval": [
+        55,
+        100
+      ],
+      "additional_text": "Очко 64/110 • Immortal Thirst"
+    },
+    {
+      "id": "blind18",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "Очко 65/110 • Damage vs Blinded"
+    },
+    {
+      "id": "blind16",
+      "level_interval": [
+        57,
+        100
+      ],
+      "additional_text": "Очко 66/110 • Critical vs Blinded"
+    },
+    {
+      "id": "blind14",
+      "level_interval": [
+        58,
+        100
+      ],
+      "additional_text": "Очко 67/110 • Critical vs Blinded"
+    },
+    {
+      "id": "blind12",
+      "level_interval": [
+        58,
+        100
+      ],
+      "additional_text": "Очко 68/110 • Distracted Target"
+    },
+    {
+      "id": "shadow_stealth24",
+      "level_interval": [
+        59,
+        100
+      ],
+      "additional_text": "Очко 69/110 • Ambush Damage"
+    },
+    {
+      "id": "shadow_stealth10",
+      "level_interval": [
+        60,
+        100
+      ],
+      "additional_text": "Очко 70/110 • Maximum Darkness"
+    },
+    {
+      "id": "shadow_stealth23_",
+      "level_interval": [
+        61,
+        100
+      ],
+      "additional_text": "Очко 71/110 • Ambush Damage and Maximum Darkness"
+    },
+    {
+      "id": "shadow_stealth6",
+      "level_interval": [
+        62,
+        100
+      ],
+      "additional_text": "Очко 72/110 • A Debt to Darkness"
+    },
+    {
+      "id": "dexterity46",
+      "level_interval": [
+        62,
+        100
+      ],
+      "additional_text": "Очко 73/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "dagger4",
+      "level_interval": [
+        63,
+        100
+      ],
+      "additional_text": "Очко 74/110 • Dagger Damage"
+    },
+    {
+      "id": "dagger11",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Очко 75/110 • Dagger Damage"
+    },
+    {
+      "id": "dagger10_",
+      "level_interval": [
+        65,
+        100
+      ],
+      "additional_text": "Очко 76/110 • Dagger Damage"
+    },
+    {
+      "id": "dagger9",
+      "level_interval": [
+        65,
+        100
+      ],
+      "additional_text": "Очко 77/110 • Dagger Damage"
+    },
+    {
+      "id": "dagger13",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "Очко 78/110 • Perandus Heirloom"
+    },
+    {
+      "id": "dagger15",
+      "level_interval": [
+        67,
+        100
+      ],
+      "additional_text": "Очко 79/110 • Dagger Critical Damage"
+    },
+    {
+      "id": "dagger14",
+      "level_interval": [
+        68,
+        100
+      ],
+      "additional_text": "Очко 80/110 • Dagger Critical Damage"
+    },
+    {
+      "id": "dagger17",
+      "level_interval": [
+        68,
+        100
+      ],
+      "additional_text": "Очко 81/110 • Blighted Blade"
+    },
+    {
+      "id": "intelligence66",
+      "level_interval": [
+        69,
+        100
+      ],
+      "additional_text": "Очко 82/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "criticals10",
+      "level_interval": [
+        70,
+        100
+      ],
+      "additional_text": "Очко 83/110 • Critical Damage"
+    },
+    {
+      "id": "criticals45",
+      "level_interval": [
+        71,
+        100
+      ],
+      "additional_text": "Очко 84/110 • Ambush Damage"
+    },
+    {
+      "id": "criticals29",
+      "level_interval": [
+        71,
+        100
+      ],
+      "additional_text": "Очко 85/110 • Oath of the Brotherhood"
+    },
+    {
+      "id": "criticals13",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "Очко 86/110 • Ambush Damage"
+    },
+    {
+      "id": "criticals19",
+      "level_interval": [
+        73,
+        100
+      ],
+      "additional_text": "Очко 87/110 • Movement Speed while Stealthed"
+    },
+    {
+      "id": "criticals50",
+      "level_interval": [
+        74,
+        100
+      ],
+      "additional_text": "Очко 88/110 • Silent Steps"
+    },
+    {
+      "id": "intelligence63__",
+      "level_interval": [
+        74,
+        100
+      ],
+      "additional_text": "Очко 89/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "physical10",
+      "level_interval": [
+        75,
+        100
+      ],
+      "additional_text": "Очко 90/110 • Physical Damage"
+    },
+    {
+      "id": "physical11",
+      "level_interval": [
+        76,
+        100
+      ],
+      "additional_text": "Очко 91/110 • Physical as Extra Chaos Damage"
+    },
+    {
+      "id": "physical13",
+      "level_interval": [
+        77,
+        100
+      ],
+      "additional_text": "Очко 92/110 • Physical Damage"
+    },
+    {
+      "id": "physical33",
+      "level_interval": [
+        77,
+        100
+      ],
+      "additional_text": "Очко 93/110 • Madness in the Bones"
+    },
+    {
+      "id": "energy_shield11",
+      "level_interval": [
+        78,
+        100
+      ],
+      "additional_text": "Очко 94/110 • Stun and Ailment Threshold from Energy Shield"
+    },
+    {
+      "id": "intelligence17",
+      "level_interval": [
+        79,
+        100
+      ],
+      "additional_text": "Очко 95/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence16",
+      "level_interval": [
+        80,
+        100
+      ],
+      "additional_text": "Очко 96/110 • Attribute — Ловкость в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence15",
+      "level_interval": [
+        80,
+        100
+      ],
+      "additional_text": "Очко 97/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence14",
+      "level_interval": [
+        81,
+        100
+      ],
+      "additional_text": "Очко 98/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence13",
+      "level_interval": [
+        82,
+        100
+      ],
+      "additional_text": "Очко 99/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "intelligence26",
+      "level_interval": [
+        83,
+        100
+      ],
+      "additional_text": "Очко 100/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "attributes2",
+      "level_interval": [
+        83,
+        100
+      ],
+      "additional_text": "Очко 101/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "chaos13",
+      "level_interval": [
+        84,
+        100
+      ],
+      "additional_text": "Очко 102/110 • Chaos Damage"
+    },
+    {
+      "id": "chaos14",
+      "level_interval": [
+        85,
+        100
+      ],
+      "additional_text": "Очко 103/110 • Chaos Damage"
+    },
+    {
+      "id": "chaos15",
+      "level_interval": [
+        86,
+        100
+      ],
+      "additional_text": "Очко 104/110 • Chaos Damage"
+    },
+    {
+      "id": "chaos17",
+      "level_interval": [
+        86,
+        100
+      ],
+      "additional_text": "Очко 105/110 • Chaos Damage"
+    },
+    {
+      "id": "chaos34__",
+      "level_interval": [
+        87,
+        100
+      ],
+      "additional_text": "Очко 106/110 • Spiral into Insanity"
+    },
+    {
+      "id": "intelligence84",
+      "level_interval": [
+        88,
+        100
+      ],
+      "additional_text": "Очко 107/110 • Attribute — Сила в тесте P3; при прокачке по требованиям."
+    },
+    {
+      "id": "mana_regeneration46",
+      "level_interval": [
+        89,
+        100
+      ],
+      "additional_text": "Очко 108/110 • Mana Cost Efficiency"
+    },
+    {
+      "id": "mana_regeneration45",
+      "level_interval": [
+        89,
+        100
+      ],
+      "additional_text": "Очко 109/110 • Mana Cost Efficiency"
+    },
+    {
+      "id": "mana_regeneration50_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Очко 110/110 • Efficient Casting"
+    },
+    {
+      "id": "AscendancyWitch3Small6_",
+      "additional_text": "Испытание 1 • Life"
+    },
+    {
+      "id": "AscendancyWitch3Notable5",
+      "additional_text": "Испытание 1 • Soulless Form"
+    },
+    {
+      "id": "AscendancyWitch3Small5",
+      "additional_text": "Испытание 2 • Life"
+    },
+    {
+      "id": "AscendancyWitch3Notable6",
+      "additional_text": "Испытание 2 • Eternal Life"
+    },
+    {
+      "id": "AscendancyWitch3Small4",
+      "additional_text": "Испытание 3 • Mana"
+    },
+    {
+      "id": "AscendancyWitch3Notable3",
+      "additional_text": "Испытание 3 • Necromantic Conduit"
+    },
+    {
+      "id": "AscendancyWitch3Small3",
+      "additional_text": "Испытание 4 • Mana"
+    },
+    {
+      "id": "AscendancyWitch3Notable4",
+      "additional_text": "Испытание 4 • Blackened Heart"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemEtherealKnives",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Бесплотные ножи: старт и дистанция; позднее опционально.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "additional_text": "Magnified Area I — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemViperStrike",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Удар гадюки: временный стартовый навык, до Клинка ночи.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Покров: мобильность, скрытность, тень. Не основной DPS.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemConceal",
+          "additional_text": "Conceal — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+      "level_interval": [
+        6,
+        100
+      ],
+      "additional_text": "Клинок ночи: основная атака и наложение тьмы.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "additional_text": "Ближний бой II (Close Combat II) — целевая связка после получения нужного ранга."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "additional_text": "Эффективность I (Efficiency I) — целевая связка после получения нужного ранга."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "Шёпот проклятых: боевой клич, не проклятие. Усиливает следующие атаки.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "Нападение из тени: серия ударов и атаки теней.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemLifeThief",
+          "additional_text": "Life Leech I — проверить совместимость и требования ранга в клиенте."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSoulThief",
+          "additional_text": "Mana Leech — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShadowExtraction",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Извлечение тени: после Клинка ночи по цели с тьмой.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "additional_text": "Efficiency I — проверить совместимость и требования ранга в клиенте."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemWitheringTouch",
+          "additional_text": "Withering Touch — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEclipse",
+      "level_interval": [
+        52,
+        100
+      ],
+      "additional_text": "Затмение: опционально, только когда стабильно набирается тьма.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "level_interval": [
+        31,
+        100
+      ],
+      "additional_text": "Отчаяние: настоящее проклятие для взрывов Rupture the Soul. Можно заменить ручное применение на Blasphemy при наличии духа.",
+      "support_skills": []
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "additional_text": "Два кинжала с сопоставимым физическим DPS, высокой скоростью, критом; проверять оба."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "additional_text": "Энергетический щит и уклонение; сопротивления и жизнь до перехода на полноценный ES."
+    },
+    {
+      "inventory_id": "Boots1",
+      "additional_text": "Скорость передвижения, сопротивления, энергетический щит и уклонение."
+    },
+    {
+      "inventory_id": "Helm1",
+      "additional_text": "Энергетический щит, сопротивления, атрибуты."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "additional_text": "Скорость атаки, плоский урон атак, точность, защита."
+    },
+    {
+      "inventory_id": "Offhand1",
+      "additional_text": "Второй кинжал, сравнимый по физическому DPS."
+    }
+  ]
+}
