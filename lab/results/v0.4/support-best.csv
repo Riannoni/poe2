@@ -1,0 +1,9 @@
+variant,skill,tests,base_dps,selected_dps,net_no_leech,supports
+MM-01B,Blade of Night,78,6002.7426320186,9537.1393681898,65.12696,Chaos Attunement + Close Combat II + Heft + Rapid Attacks II + Supercritical
+MM-02A,Blade of Night,91,2424.3575572352,4438.5978393976,27.35088,Chaos Attunement + Close Combat II + Efficiency II + Pinpoint Critical + Supercritical
+MM-02A,Shadow Extraction,91,1425.7025581206,2588.9877891625,24.7419,Chaos Attunement + Close Combat II + Efficiency II + Pinpoint Critical + Supercritical
+MM-02A,Shadow Assault,99,1667.9213593834,3864.8549108532,22.6002,Chaos Attunement + Close Combat II + Efficiency II + Heft + Rapid Attacks II
+MM-03A,Charged Slash,85,10905.264693877,15352.742098545,30.953,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II
+MM-03B,Charged Slash,93,12891.95135613,18030.423510677,30.8276,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+MM-06,Charged Slash,78,10670.742872504,15313.207842414,34.9785,Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II + Supercritical
+MM-06B,Charged Slash,78,12614.705090407,17685.343634874,77.762,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II

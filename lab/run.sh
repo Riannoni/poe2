@@ -25,5 +25,12 @@ case "${LAB_TASK:-headless}" in
  tuned) run save-tuned;;
  audit) run audit-v03;;
  gear-v03) run gear-sweep-v03;;
+ compare-v04) run compare-v04;;
+ support-v04) run support-v04;;
+ offence-v04) run offence-sweep-v04;;
+ attributes-v04) run attributes-v04;;
+ phantom-passives-v04) run phantom-passives-v04;;
+ spirit-v04) run spirit-v04;;
+ audit-v04) run audit-v04;;
  *) echo "Unknown LAB_TASK"; exit 1;;
 esac

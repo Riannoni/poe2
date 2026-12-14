@@ -1,0 +1,1106 @@
+{
+  "name": "MM-01B · Shadowblade Lich — кинжалы [0.4]",
+  "author": "Melee Mage Lab",
+  "link": "https://github.com/Riannoni/poe2",
+  "description": "Конечный профиль P3 (90/110+8), не план прокачки. Нативный PoB v0.26.0, импорт в клиент не проверен. Атрибуты выбрать вручную по пометкам. Дух 90/100. Все предметы и точные камни — в XML/планировщике. Навыки Восхождения получаются из дерева, не покупаются.",
+  "ascendancy": "Witch3",
+  "passives": [
+    {
+      "id": "energy_shield15",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Energy Shield"
+    },
+    {
+      "id": "intelligence21",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence20",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence19",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes39",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence81",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes40",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Flow Like Water"
+    },
+    {
+      "id": "attack_damage3",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Damage"
+    },
+    {
+      "id": "attack_damage1",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Damage"
+    },
+    {
+      "id": "criticals11",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Critical Damage"
+    },
+    {
+      "id": "criticals3",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Crashing Wave"
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Evasion and Energy Shield"
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mindful Awareness"
+    },
+    {
+      "id": "criticals12",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Critical Damage"
+    },
+    {
+      "id": "intelligence10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dexterity6",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "attributes28",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "accuracy12",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Accuracy"
+    },
+    {
+      "id": "accuracy1",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Accuracy"
+    },
+    {
+      "id": "accuracy16",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Finesse"
+    },
+    {
+      "id": "attributes38",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence79",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes69",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "attributes68",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence62",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes56",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "shadow_stealth39",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shade Damage"
+    },
+    {
+      "id": "shadow_impale23_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shade Damage"
+    },
+    {
+      "id": "shadow_stealth45",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Whispers from the Dark"
+    },
+    {
+      "id": "intelligence7",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes41",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dexterity44",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dexterity43",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "attributes75",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "shadow_impale18",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shade Life"
+    },
+    {
+      "id": "shadow_impale19",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shade Life"
+    },
+    {
+      "id": "shadow_stealth20",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shade Duration"
+    },
+    {
+      "id": "shadow_stealth5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Deceptive Coin"
+    },
+    {
+      "id": "intelligence25",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "dexterity9",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "dexterity7",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "shadow_stealth21",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shade Life"
+    },
+    {
+      "id": "shadow_stealth19",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shade Duration"
+    },
+    {
+      "id": "shadow_stealth11",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shade Duration"
+    },
+    {
+      "id": "shadow_stealth4",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dissimulation"
+    },
+    {
+      "id": "dexterity5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dexterity10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "dexterity11",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dexterity39",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attack_speed57",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Speed"
+    },
+    {
+      "id": "attack_speed59",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Evasion Rating on Hit Recently"
+    },
+    {
+      "id": "attack_speed60_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Agile Succession"
+    },
+    {
+      "id": "intelligence64",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attack_speed26",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Speed"
+    },
+    {
+      "id": "attack_speed10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Speed"
+    },
+    {
+      "id": "attack_speed36",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Deep Trance"
+    },
+    {
+      "id": "witch_sorceress_notable2",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Pure Energy"
+    },
+    {
+      "id": "energy_shield10_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Stun and Ailment Threshold from Energy Shield"
+    },
+    {
+      "id": "energy_shield37",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dampening Shield"
+    },
+    {
+      "id": "life_on_kill5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Life on Kill"
+    },
+    {
+      "id": "mana_leech8",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana Leech"
+    },
+    {
+      "id": "mana_leech20",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Immortal Thirst"
+    },
+    {
+      "id": "blind18",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Damage vs Blinded"
+    },
+    {
+      "id": "blind16",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Critical vs Blinded"
+    },
+    {
+      "id": "blind14",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Critical vs Blinded"
+    },
+    {
+      "id": "blind12",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Distracted Target"
+    },
+    {
+      "id": "shadow_stealth24",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Ambush Damage"
+    },
+    {
+      "id": "shadow_stealth10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Maximum Darkness"
+    },
+    {
+      "id": "shadow_stealth23_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Ambush Damage and Maximum Darkness"
+    },
+    {
+      "id": "shadow_stealth6",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "A Debt to Darkness"
+    },
+    {
+      "id": "dexterity46",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dagger4",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dagger Damage"
+    },
+    {
+      "id": "dagger11",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dagger Damage"
+    },
+    {
+      "id": "dagger10_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dagger Damage"
+    },
+    {
+      "id": "dagger9",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dagger Damage"
+    },
+    {
+      "id": "dagger13",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Perandus Heirloom"
+    },
+    {
+      "id": "dagger15",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dagger Critical Damage"
+    },
+    {
+      "id": "dagger14",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dagger Critical Damage"
+    },
+    {
+      "id": "dagger17",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Blighted Blade"
+    },
+    {
+      "id": "intelligence66",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "criticals10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Critical Damage"
+    },
+    {
+      "id": "criticals45",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Ambush Damage"
+    },
+    {
+      "id": "criticals29",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Oath of the Brotherhood"
+    },
+    {
+      "id": "criticals13",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Ambush Damage"
+    },
+    {
+      "id": "criticals19",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Movement Speed while Stealthed"
+    },
+    {
+      "id": "criticals50",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Silent Steps"
+    },
+    {
+      "id": "intelligence63__",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "physical10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Physical Damage"
+    },
+    {
+      "id": "physical11",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Physical as Extra Chaos Damage"
+    },
+    {
+      "id": "physical13",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Physical Damage"
+    },
+    {
+      "id": "physical33",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Madness in the Bones"
+    },
+    {
+      "id": "energy_shield11",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Stun and Ailment Threshold from Energy Shield"
+    },
+    {
+      "id": "intelligence17",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence16",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "intelligence15",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence14",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence13",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence26",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "attributes2",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "chaos13",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Chaos Damage"
+    },
+    {
+      "id": "chaos14",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Chaos Damage"
+    },
+    {
+      "id": "chaos15",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Chaos Damage"
+    },
+    {
+      "id": "chaos17",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Chaos Damage"
+    },
+    {
+      "id": "chaos34__",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Spiral into Insanity"
+    },
+    {
+      "id": "intelligence84",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "mana_regeneration46",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana Cost Efficiency"
+    },
+    {
+      "id": "mana_regeneration45",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana Cost Efficiency"
+    },
+    {
+      "id": "mana_regeneration50_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Efficient Casting"
+    },
+    {
+      "id": "AscendancyWitch3Small6_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Life"
+    },
+    {
+      "id": "AscendancyWitch3Notable5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Soulless Form"
+    },
+    {
+      "id": "AscendancyWitch3Small4",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana"
+    },
+    {
+      "id": "AscendancyWitch3Notable3",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Necromantic Conduit"
+    },
+    {
+      "id": "AscendancyWitch3Small5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Life"
+    },
+    {
+      "id": "AscendancyWitch3Notable6",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Eternal Life"
+    },
+    {
+      "id": "AscendancyWitch3Notable4",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Blackened Heart"
+    },
+    {
+      "id": "AscendancyWitch3Small3",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Blade of Night (ур. 20) — конечная связка PoB.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+          "additional_text": "Chaos Attunement — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "additional_text": "Close Combat II — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemHeft",
+          "additional_text": "Heft — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "additional_text": "Rapid Attacks II — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSupercritical",
+          "additional_text": "Supercritical — конечная связка PoB."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShadowExtraction",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shadow Extraction (ур. 20) — конечная связка PoB.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "additional_text": "Efficiency I — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemWitheringTouch",
+          "additional_text": "Withering Touch — конечная связка PoB."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shadow Assault (ур. 20) — конечная связка PoB.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemLifeThief",
+          "additional_text": "Life Leech I — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSoulThief",
+          "additional_text": "Mana Leech — конечная связка PoB."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shroud (ур. 1) — конечная связка PoB.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemConceal",
+          "additional_text": "Conceal — конечная связка PoB."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Whispers of the Damned (ур. 20) — конечная связка PoB.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Despair (ур. 20) — конечная связка PoB.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Wind Dancer (ур. 10) — конечная связка PoB.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Ghost Dance (ур. 10) — конечная связка PoB.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Time of Need (ур. 10) — конечная связка PoB.",
+      "support_skills": []
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "additional_text": "Rarity: RARE\nLab Weapon 1\nHoned Dagger\nItem Level: 85\nQuality: 0\nLevelReq: 72\nImplicits: 0\n144% increased Physical Damage\nAdds 26 to 44 Physical Damage\n69% increased Physical Damage\n+162 to Accuracy Rating\n24% increased Attack Speed\n51% increased Critical Hit Chance\n+3 to Level of all Melee Skills"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "additional_text": "Rarity: RARE\nLab Weapon 2\nHoned Dagger\nItem Level: 85\nQuality: 0\nLevelReq: 72\nImplicits: 0\n144% increased Physical Damage\nAdds 26 to 44 Physical Damage\n69% increased Physical Damage\n+162 to Accuracy Rating\n24% increased Attack Speed\n51% increased Critical Hit Chance\n+3 to Level of all Melee Skills"
+    },
+    {
+      "inventory_id": "Helm1",
+      "additional_text": "Rarity: RARE\nLab Helmet\nSoaring Mask\nEvasion: 519\nEnergy Shield: 161\nItem Level: 85\nQuality: 0\nLevelReq: 75\nImplicits: 0\n96% increased Evasion and Energy Shield\n+169 to maximum Life\n+86 to Evasion Rating\n+27 to maximum Energy Shield\n+33% to Fire Resistance\n+33% to Cold Resistance\n+33% to Lightning Resistance"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "additional_text": "Rarity: RARE\nLab Body Armour\nAssassin Garb\nEvasion: 737\nEnergy Shield: 226\nItem Level: 85\nQuality: 0\nLevelReq: 73\nImplicits: 0\n96% increased Evasion and Energy Shield\n+189 to maximum Life\n+34 to Evasion Rating\n+11 to maximum Energy Shield\n35% increased Evasion and Energy Shield\n+35% to Fire Resistance\n+35% to Cold Resistance\n+33% to Lightning Resistance"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "additional_text": "Rarity: RARE\nLab Gloves\nVaal Wraps\nEvasion: 316\nEnergy Shield: 98\nItem Level: 85\nQuality: 0\nLevelReq: 75\nImplicits: 0\n96% increased Evasion and Energy Shield\n+149 to maximum Life\n+71 to Evasion Rating\n+23 to maximum Energy Shield\n+33% to Fire Resistance\n+33% to Lightning Resistance\n+21% to Chaos Resistance"
+    },
+    {
+      "inventory_id": "Boots1",
+      "additional_text": "Rarity: RARE\nLab Boots\nQuickslip Shoes\nEvasion: 263\nEnergy Shield: 80\nItem Level: 85\nQuality: 0\nLevelReq: 75\nImplicits: 0\n96% increased Evasion and Energy Shield\n+149 to maximum Life\n30% increased Movement Speed\n+33% to Cold Resistance\n+33% to Lightning Resistance\n+21% to Chaos Resistance"
+    }
+  ]
+}

@@ -1,0 +1,1085 @@
+{
+  "name": "MM-06 · Stormweaver — двуручный меч [0.4]",
+  "author": "Melee Mage Lab",
+  "link": "https://github.com/Riannoni/poe2",
+  "description": "Конечный профиль P3 (90/110+8), не план прокачки. Нативный PoB v0.26.0, импорт в клиент не проверен. Атрибуты выбрать вручную по пометкам. Дух 90/100. Все предметы и точные камни — в XML/планировщике. Навыки Восхождения получаются из дерева, не покупаются.",
+  "ascendancy": "Sorceress1",
+  "passives": [
+    {
+      "id": "energy_shield15",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Energy Shield"
+    },
+    {
+      "id": "intelligence21",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence20",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence19",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "attributes39",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence81",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "attributes40",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Flow Like Water"
+    },
+    {
+      "id": "attack_damage3",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Damage"
+    },
+    {
+      "id": "attack_damage1",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Damage"
+    },
+    {
+      "id": "criticals11",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Critical Damage"
+    },
+    {
+      "id": "criticals3",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Crashing Wave"
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Evasion and Energy Shield"
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mindful Awareness"
+    },
+    {
+      "id": "intelligence18",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence17",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence16",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence15",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Сила"
+    },
+    {
+      "id": "intelligence35_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence83",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "intelligence37",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "intelligence38",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence2",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "intelligence49",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes53",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence76",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "attributes79",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "intelligence75_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "accuracy50",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Accuracy"
+    },
+    {
+      "id": "accuracy51",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Accuracy"
+    },
+    {
+      "id": "accuracy54_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Saqawal's Guidance"
+    },
+    {
+      "id": "intelligence6",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes21",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "attributes57",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence43",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence44",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes77_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence36_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "lightning7",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Skill Speed"
+    },
+    {
+      "id": "lightning9",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Skill Speed"
+    },
+    {
+      "id": "lightning16",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Skill Speed"
+    },
+    {
+      "id": "lightning10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Skill Speed"
+    },
+    {
+      "id": "lightning39",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Quick"
+    },
+    {
+      "id": "elemental12",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Elemental Damage"
+    },
+    {
+      "id": "elemental13",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Elemental Damage"
+    },
+    {
+      "id": "elemental37_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Breaking Point"
+    },
+    {
+      "id": "elemental4",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Elemental Penetration"
+    },
+    {
+      "id": "elemental1",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Elemental Penetration"
+    },
+    {
+      "id": "elemental2",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Elemental Penetration"
+    },
+    {
+      "id": "elemental33",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Stormcharged"
+    },
+    {
+      "id": "evasion_and_energy_shield27",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Evasion and Energy Shield"
+    },
+    {
+      "id": "shadow_monk_notable2",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Step Like Mist"
+    },
+    {
+      "id": "dexterity3",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dexterity8",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dexterity87",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes66",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "dexterity39",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "dexterity40",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "shock8",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "shock7",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "shock12",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "General Electric"
+    },
+    {
+      "id": "intelligence57",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence56",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence45",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "intelligence58",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "lightning17",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "lightning19",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "lightning20__",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "lightning_penetration12",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Penetration"
+    },
+    {
+      "id": "lightning_penetration15_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Penetration"
+    },
+    {
+      "id": "lightning_penetration27",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Electric Amplification"
+    },
+    {
+      "id": "intelligence63__",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "intelligence62",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes56",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence64",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attack_speed26",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Speed"
+    },
+    {
+      "id": "attack_speed10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attack Speed"
+    },
+    {
+      "id": "attack_speed36",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Deep Trance"
+    },
+    {
+      "id": "energy_shield11",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Stun and Ailment Threshold from Energy Shield"
+    },
+    {
+      "id": "energy_shield37",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Dampening Shield"
+    },
+    {
+      "id": "shock9",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "shock10",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "dexterity43",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "dexterity44",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "life_on_kill5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Life on Kill"
+    },
+    {
+      "id": "mana_leech8",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana Leech"
+    },
+    {
+      "id": "mana_leech20",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Immortal Thirst"
+    },
+    {
+      "id": "attributes52",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "attributes49",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence74",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "strength44",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "intelligence8",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Ловкость"
+    },
+    {
+      "id": "attributes4",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "strength46",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "strength47",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "strength48",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Attribute — Интеллект"
+    },
+    {
+      "id": "lightning50",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "lightning60",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "lightning61",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Lightning Damage"
+    },
+    {
+      "id": "lightning68",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Stormkeeper"
+    },
+    {
+      "id": "lightning42",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shock Chance"
+    },
+    {
+      "id": "lightning41",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Essence of the Storm"
+    },
+    {
+      "id": "witch_sorceress_notable2",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Pure Energy"
+    },
+    {
+      "id": "mana18",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana Blessing"
+    },
+    {
+      "id": "attack_speed46",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Skill Speed"
+    },
+    {
+      "id": "attack_speed37",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Flow State"
+    },
+    {
+      "id": "elemental11_",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Elemental Damage"
+    },
+    {
+      "id": "elemental39",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "All Natural"
+    },
+    {
+      "id": "elemental15",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Elemental Damage"
+    },
+    {
+      "id": "AscendancySorceress1Notable5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Strike Twice"
+    },
+    {
+      "id": "AscendancySorceress1Small2",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana Regeneration"
+    },
+    {
+      "id": "AscendancySorceress1Small6",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shock Chance"
+    },
+    {
+      "id": "AscendancySorceress1Notable1",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Constant Gale"
+    },
+    {
+      "id": "AscendancySorceress1Notable2",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Force of Will"
+    },
+    {
+      "id": "AscendancySorceress1Notable6",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shaper of Storms"
+    },
+    {
+      "id": "AscendancySorceress1Small5",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Shock Chance"
+    },
+    {
+      "id": "AscendancySorceress1Small1",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Mana Regeneration"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemChargedSlash",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Charged Slash (ур. 20) — конечная связка PoB.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "additional_text": "Close Combat II — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "additional_text": "Elemental Armament II — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningMastery",
+          "additional_text": "Lightning Mastery — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "additional_text": "Rapid Attacks II — конечная связка PoB."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSupercritical",
+          "additional_text": "Supercritical — конечная связка PoB."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEarthrend",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Earthrend (ур. 20) — конечная связка PoB.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "additional_text": "Efficiency I — конечная связка PoB."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSandScour",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Sand Scour (ур. 20) — конечная связка PoB.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "additional_text": "Magnified Area I — конечная связка PoB."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemRendingDash",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Rending Dash (ур. 20) — конечная связка PoB.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladePlunge",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Blade Plunge (ур. 20) — конечная связка PoB.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+          "additional_text": "Close Combat I — конечная связка PoB."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Wind Dancer (ур. 15) — конечная связка PoB.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Ghost Dance (ур. 15) — конечная связка PoB.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+      "level_interval": [
+        90,
+        100
+      ],
+      "additional_text": "Time of Need (ур. 15) — конечная связка PoB.",
+      "support_skills": []
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "additional_text": "Rarity: RARE\nLab Weapon 1\nLithe Blade\nItem Level: 85\nQuality: 0\nLevelReq: 72\nImplicits: 0\n144% increased Physical Damage\nAdds 34 to 57 Physical Damage\n69% increased Physical Damage\n+162 to Accuracy Rating\n24% increased Attack Speed\n51% increased Critical Hit Chance\n+21% to Critical Damage Bonus"
+    },
+    {
+      "inventory_id": "Helm1",
+      "additional_text": "Rarity: RARE\nLab Helmet\nSoaring Mask\nEvasion: 519\nEnergy Shield: 161\nItem Level: 85\nQuality: 0\nLevelReq: 75\nImplicits: 0\n96% increased Evasion and Energy Shield\n+169 to maximum Life\n+86 to Evasion Rating\n+27 to maximum Energy Shield\n+33% to Fire Resistance\n+33% to Cold Resistance\n+33% to Lightning Resistance"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "additional_text": "Rarity: RARE\nLab Body Armour\nAssassin Garb\nEvasion: 737\nEnergy Shield: 226\nItem Level: 85\nQuality: 0\nLevelReq: 73\nImplicits: 0\n96% increased Evasion and Energy Shield\n+189 to maximum Life\n+34 to Evasion Rating\n+11 to maximum Energy Shield\n35% increased Evasion and Energy Shield\n+35% to Fire Resistance\n+35% to Cold Resistance\n+33% to Lightning Resistance"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "additional_text": "Rarity: RARE\nLab Gloves\nVaal Wraps\nEvasion: 316\nEnergy Shield: 98\nItem Level: 85\nQuality: 0\nLevelReq: 75\nImplicits: 0\n96% increased Evasion and Energy Shield\n+149 to maximum Life\n+71 to Evasion Rating\n+23 to maximum Energy Shield\n+33% to Fire Resistance\n+33% to Lightning Resistance\n+21% to Chaos Resistance"
+    },
+    {
+      "inventory_id": "Boots1",
+      "additional_text": "Rarity: RARE\nLab Boots\nQuickslip Shoes\nEvasion: 263\nEnergy Shield: 80\nItem Level: 85\nQuality: 0\nLevelReq: 75\nImplicits: 0\n96% increased Evasion and Energy Shield\n+149 to maximum Life\n30% increased Movement Speed\n+33% to Cold Resistance\n+33% to Lightning Resistance\n+21% to Chaos Resistance"
+    }
+  ]
+}

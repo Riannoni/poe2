@@ -1,0 +1,97 @@
+variant,group,effect,stat_index,label,native_average_damage,assumed_events_per_10s,isolated_contribution_per_s
+MM-01B,Blade of Night,Grasp of Darkness,1,Grasp of Darkness,3301.1008224311,0,0.0
+MM-01B,Blade of Night,Grasp of Darkness,1,Grasp of Darkness,3301.1008224311,1,330.11008224311
+MM-01B,Blade of Night,Grasp of Darkness,1,Grasp of Darkness,3301.1008224311,2,660.22016448622
+MM-01B,Blade of Night,Grasp of Darkness,1,Grasp of Darkness,3301.1008224311,3,990.3302467293299
+MM-01B,Shadow Extraction,Backstab,1,Backstab,3063.0966423859,0,0.0
+MM-01B,Shadow Extraction,Backstab,1,Backstab,3063.0966423859,1,306.30966423859
+MM-01B,Shadow Extraction,Backstab,1,Backstab,3063.0966423859,2,612.61932847718
+MM-01B,Shadow Extraction,Backstab,1,Backstab,3063.0966423859,3,918.92899271577
+MM-01B,Shadow Assault,Shade Dash,1,Shade Dash,4929.0313066973,0,0.0
+MM-01B,Shadow Assault,Shade Dash,1,Shade Dash,4929.0313066973,1,492.90313066973005
+MM-01B,Shadow Assault,Shade Dash,1,Shade Dash,4929.0313066973,2,985.8062613394601
+MM-01B,Shadow Assault,Shade Dash,1,Shade Dash,4929.0313066973,3,1478.7093920091902
+MM-01B,Wind Dancer,Gale Force,1,Gale Force,358.9586286069,0,0.0
+MM-01B,Wind Dancer,Gale Force,1,Gale Force,358.9586286069,1,35.89586286069
+MM-01B,Wind Dancer,Gale Force,1,Gale Force,358.9586286069,2,71.79172572138
+MM-01B,Wind Dancer,Gale Force,1,Gale Force,358.9586286069,3,107.68758858206999
+MM-02A,Blade of Night,Grasp of Darkness,1,Grasp of Darkness,2038.5609026158,0,0.0
+MM-02A,Blade of Night,Grasp of Darkness,1,Grasp of Darkness,2038.5609026158,1,203.85609026158
+MM-02A,Blade of Night,Grasp of Darkness,1,Grasp of Darkness,2038.5609026158,2,407.71218052316
+MM-02A,Blade of Night,Grasp of Darkness,1,Grasp of Darkness,2038.5609026158,3,611.56827078474
+MM-02A,Shadow Extraction,Backstab,1,Backstab,1848.9474742867,0,0.0
+MM-02A,Shadow Extraction,Backstab,1,Backstab,1848.9474742867,1,184.89474742867
+MM-02A,Shadow Extraction,Backstab,1,Backstab,1848.9474742867,2,369.78949485734
+MM-02A,Shadow Extraction,Backstab,1,Backstab,1848.9474742867,3,554.68424228601
+MM-02A,Shadow Assault,Shade Dash,1,Shade Dash,3079.3473692046,0,0.0
+MM-02A,Shadow Assault,Shade Dash,1,Shade Dash,3079.3473692046,1,307.93473692046
+MM-02A,Shadow Assault,Shade Dash,1,Shade Dash,3079.3473692046,2,615.86947384092
+MM-02A,Shadow Assault,Shade Dash,1,Shade Dash,3079.3473692046,3,923.8042107613801
+MM-02A,Wind Dancer,Gale Force,1,Gale Force,153.89842221801,0,0.0
+MM-02A,Wind Dancer,Gale Force,1,Gale Force,153.89842221801,1,15.389842221801
+MM-02A,Wind Dancer,Gale Force,1,Gale Force,153.89842221801,2,30.779684443602
+MM-02A,Wind Dancer,Gale Force,1,Gale Force,153.89842221801,3,46.169526665403005
+MM-03A,Earthrend,Buried Blade,1,Eruption,281.1704501328,0,0.0
+MM-03A,Earthrend,Buried Blade,1,Eruption,281.1704501328,1,28.11704501328
+MM-03A,Earthrend,Buried Blade,1,Eruption,281.1704501328,2,56.23409002656
+MM-03A,Earthrend,Buried Blade,1,Eruption,281.1704501328,3,84.35113503984
+MM-03A,Earthrend,Buried Blade,2,Charged Blades,993.345555,0,0.0
+MM-03A,Earthrend,Buried Blade,2,Charged Blades,993.345555,1,99.3345555
+MM-03A,Earthrend,Buried Blade,2,Charged Blades,993.345555,2,198.669111
+MM-03A,Earthrend,Buried Blade,2,Charged Blades,993.345555,3,298.0036665
+MM-03A,Blade Plunge,Buried Blade,1,Eruption,329.93259440967,0,0.0
+MM-03A,Blade Plunge,Buried Blade,1,Eruption,329.93259440967,1,32.993259440967
+MM-03A,Blade Plunge,Buried Blade,1,Eruption,329.93259440967,2,65.986518881934
+MM-03A,Blade Plunge,Buried Blade,1,Eruption,329.93259440967,3,98.97977832290101
+MM-03A,Blade Plunge,Buried Blade,2,Charged Blades,1112.1271425,0,0.0
+MM-03A,Blade Plunge,Buried Blade,2,Charged Blades,1112.1271425,1,111.21271425
+MM-03A,Blade Plunge,Buried Blade,2,Charged Blades,1112.1271425,2,222.4254285
+MM-03A,Blade Plunge,Buried Blade,2,Charged Blades,1112.1271425,3,333.63814275
+MM-03A,Wind Dancer,Gale Force,1,Gale Force,155.45214924893,0,0.0
+MM-03A,Wind Dancer,Gale Force,1,Gale Force,155.45214924893,1,15.545214924893
+MM-03A,Wind Dancer,Gale Force,1,Gale Force,155.45214924893,2,31.090429849786
+MM-03A,Wind Dancer,Gale Force,1,Gale Force,155.45214924893,3,46.635644774678994
+MM-03B,Earthrend,Buried Blade,1,Eruption,186.77520140227,0,0.0
+MM-03B,Earthrend,Buried Blade,1,Eruption,186.77520140227,1,18.677520140227
+MM-03B,Earthrend,Buried Blade,1,Eruption,186.77520140227,2,37.355040280454
+MM-03B,Earthrend,Buried Blade,1,Eruption,186.77520140227,3,56.032560420681
+MM-03B,Earthrend,Buried Blade,2,Charged Blades,746.3903475,0,0.0
+MM-03B,Earthrend,Buried Blade,2,Charged Blades,746.3903475,1,74.63903475
+MM-03B,Earthrend,Buried Blade,2,Charged Blades,746.3903475,2,149.2780695
+MM-03B,Earthrend,Buried Blade,2,Charged Blades,746.3903475,3,223.91710425000002
+MM-03B,Wind Dancer,Gale Force,1,Gale Force,174.39873134733,0,0.0
+MM-03B,Wind Dancer,Gale Force,1,Gale Force,174.39873134733,1,17.439873134733
+MM-03B,Wind Dancer,Gale Force,1,Gale Force,174.39873134733,2,34.879746269466
+MM-03B,Wind Dancer,Gale Force,1,Gale Force,174.39873134733,3,52.319619404199
+MM-06,Earthrend,Buried Blade,1,Eruption,281.1704501328,0,0.0
+MM-06,Earthrend,Buried Blade,1,Eruption,281.1704501328,1,28.11704501328
+MM-06,Earthrend,Buried Blade,1,Eruption,281.1704501328,2,56.23409002656
+MM-06,Earthrend,Buried Blade,1,Eruption,281.1704501328,3,84.35113503984
+MM-06,Earthrend,Buried Blade,2,Charged Blades,993.345555,0,0.0
+MM-06,Earthrend,Buried Blade,2,Charged Blades,993.345555,1,99.3345555
+MM-06,Earthrend,Buried Blade,2,Charged Blades,993.345555,2,198.669111
+MM-06,Earthrend,Buried Blade,2,Charged Blades,993.345555,3,298.0036665
+MM-06,Blade Plunge,Buried Blade,1,Eruption,329.93259440967,0,0.0
+MM-06,Blade Plunge,Buried Blade,1,Eruption,329.93259440967,1,32.993259440967
+MM-06,Blade Plunge,Buried Blade,1,Eruption,329.93259440967,2,65.986518881934
+MM-06,Blade Plunge,Buried Blade,1,Eruption,329.93259440967,3,98.97977832290101
+MM-06,Blade Plunge,Buried Blade,2,Charged Blades,1112.1271425,0,0.0
+MM-06,Blade Plunge,Buried Blade,2,Charged Blades,1112.1271425,1,111.21271425
+MM-06,Blade Plunge,Buried Blade,2,Charged Blades,1112.1271425,2,222.4254285
+MM-06,Blade Plunge,Buried Blade,2,Charged Blades,1112.1271425,3,333.63814275
+MM-06,Wind Dancer,Gale Force,1,Gale Force,155.45214924893,0,0.0
+MM-06,Wind Dancer,Gale Force,1,Gale Force,155.45214924893,1,15.545214924893
+MM-06,Wind Dancer,Gale Force,1,Gale Force,155.45214924893,2,31.090429849786
+MM-06,Wind Dancer,Gale Force,1,Gale Force,155.45214924893,3,46.635644774678994
+MM-06B,Earthrend,Buried Blade,1,Eruption,275.36779988399,0,0.0
+MM-06B,Earthrend,Buried Blade,1,Eruption,275.36779988399,1,27.536779988399
+MM-06B,Earthrend,Buried Blade,1,Eruption,275.36779988399,2,55.073559976798
+MM-06B,Earthrend,Buried Blade,1,Eruption,275.36779988399,3,82.610339965197
+MM-06B,Earthrend,Buried Blade,2,Charged Blades,1093.8893625,0,0.0
+MM-06B,Earthrend,Buried Blade,2,Charged Blades,1093.8893625,1,109.38893625
+MM-06B,Earthrend,Buried Blade,2,Charged Blades,1093.8893625,2,218.7778725
+MM-06B,Earthrend,Buried Blade,2,Charged Blades,1093.8893625,3,328.16680875000003
+MM-06B,Wind Dancer,Gale Force,1,Gale Force,169.10292551799,0,0.0
+MM-06B,Wind Dancer,Gale Force,1,Gale Force,169.10292551799,1,16.910292551799
+MM-06B,Wind Dancer,Gale Force,1,Gale Force,169.10292551799,2,33.820585103598
+MM-06B,Wind Dancer,Gale Force,1,Gale Force,169.10292551799,3,50.730877655397
