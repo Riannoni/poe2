@@ -1275,88 +1275,91 @@
     },
     {
       "point": 104,
-      "hash": "20874",
-      "id": "attributes84",
-      "name": "Attribute",
+      "hash": "2254",
+      "id": "witch_sorceress_notable2",
+      "name": "Pure Energy",
       "stats": [
-        "+5 to any [Attributes|Attribute]"
+        "30% increased maximum [EnergyShield|Energy Shield]",
+        "+10 to [Intelligence]"
       ],
-      "parent": "28982",
-      "x": -10939,
-      "y": 6
+      "parent": "60685",
+      "x": 487,
+      "y": -3030
     },
     {
       "point": 105,
-      "hash": "1200",
-      "id": "attributes70",
-      "name": "Attribute",
+      "hash": "61027",
+      "id": "mana18",
+      "name": "Mana Blessing",
       "stats": [
-        "+5 to any [Attributes|Attribute]"
+        "+20 to maximum Mana",
+        "20% increased Mana Regeneration Rate"
       ],
-      "parent": "20874",
-      "x": -10683,
-      "y": 933
+      "parent": "517",
+      "x": 480,
+      "y": -3752
     },
     {
       "point": 106,
-      "hash": "18353",
-      "id": "oracle_rust_king1",
-      "name": "Physical and Lightning Damage",
+      "hash": "14725",
+      "id": "attack_speed46",
+      "name": "Skill Speed",
       "stats": [
-        "12% increased [Lightning] Damage",
-        "12% increased [Physical] Damage"
+        "3% increased [SkillSpeed|Skill Speed]"
       ],
-      "parent": "1200",
-      "x": -11172,
-      "y": -50
+      "parent": "49220",
+      "x": 2589,
+      "y": -2002
     },
     {
       "point": 107,
-      "hash": "3544",
-      "id": "oracle_rust_king5_",
-      "name": "Lightning Damage",
+      "hash": "34233",
+      "id": "attack_speed37",
+      "name": "Flow State",
       "stats": [
-        "15% increased [Lightning] Damage"
+        "5% increased [SkillSpeed|Skill Speed]",
+        "15% increased Mana Regeneration Rate"
       ],
-      "parent": "18353",
-      "x": -11711,
-      "y": 237
+      "parent": "14725",
+      "x": 2671,
+      "y": -2144
     },
     {
       "point": 108,
-      "hash": "19953",
-      "id": "oracle_rust_king6",
-      "name": "Lightning Damage",
+      "hash": "55101",
+      "id": "elemental11_",
+      "name": "Elemental Damage",
       "stats": [
-        "15% increased [Lightning] Damage"
+        "10% increased [ElementalDamage|Elemental Damage]"
       ],
-      "parent": "3544",
-      "x": -11961,
-      "y": -13
+      "parent": "43893",
+      "x": -5913,
+      "y": -7336
     },
     {
       "point": 109,
-      "hash": "50142",
-      "id": "oracle_rust_king7",
-      "name": "Lightning Damage",
+      "hash": "58016",
+      "id": "elemental39",
+      "name": "All Natural",
       "stats": [
-        "15% increased [Lightning] Damage"
+        "+5% to all [ElementalDamage|Elemental] [Resistances]",
+        "30% increased [ElementalDamage|Elemental Damage]"
       ],
-      "parent": "19953",
-      "x": -12441,
-      "y": 322
+      "parent": "55101",
+      "x": -6157,
+      "y": -7247
     },
     {
       "point": 110,
-      "hash": "58197",
-      "id": "oracle_rust_king8",
-      "name": "Unquenchable Iron",
+      "hash": "60230",
+      "id": "elemental15",
+      "name": "Elemental Damage",
       "stats": [
-        "[Gain] 18% of [Physical] Damage as Extra [Lightning] Damage"
+        "8% increased [ElementalDamage|Elemental Damage]"
       ],
-      "parent": "50142",
-      "x": -12800,
-      "y": 237
+      "parent": "56935",
+      "x": -478,
+      "y": -4409
     }
   ],
   "milestones": [
@@ -1421,8 +1424,24 @@
       "name": "Essence of the Storm"
     },
     {
+      "point": 104,
+      "name": "Pure Energy"
+    },
+    {
+      "point": 105,
+      "name": "Mana Blessing"
+    },
+    {
+      "point": 107,
+      "name": "Flow State"
+    },
+    {
+      "point": 109,
+      "name": "All Natural"
+    },
+    {
       "point": 110,
-      "name": "Unquenchable Iron"
+      "name": "Elemental Damage"
     }
   ],
   "ascendancy": [
