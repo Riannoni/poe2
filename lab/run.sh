@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Usage: bash lab/run.sh /path/to/PoB checkout-results [profile]
+# Run from a clone of this repository, with Docker permissions.
+set -euo pipefail
+LAB=$(cd "$(dirname "$0")/.." && pwd)
+POB=$(cd "${1:?pass PoB v0.26.0 checkout}" && pwd)
+OUT=$(mkdir -p "${2:?pass results directory}" && cd "$2" && pwd)
+PROFILE=${3:-}
+IMG=ghcr.io/pathofbuildingcommunity/pathofbuilding-tests@sha256:171dc3da232b8c874882e4ae3b3aa4a6e130a6c9450a31904b312435a6bf5daf
+EXPECTED=3d6df1a6600976d50131baa5698e606f31e51db5
+test "$(git -C "$POB" rev-parse HEAD)" = "$EXPECTED" || { echo "Wrong PoB checkout"; exit 1; }
+args=()
+if [ -n "$PROFILE" ]; then args+=(-e "LAB_PROFILE=$PROFILE"); fi
+if [ -n "${LAB_VARIANTS:-}" ]; then args+=(-e "LAB_VARIANTS=$LAB_VARIANTS"); fi
+run() {
+ docker run --rm --network none --security-opt no-new-privileges --memory 3g --cpus 2 -e HOME=/tmp -e 'LUA_PATH=../runtime/lua/?.lua;../runtime/lua/?/init.lua;;' "${args[@]}" -v "$POB:/workdir:ro" -v "$LAB:/lab:ro" -v "$OUT:/out" -w /workdir/src "$IMG" luajit "/lab/lab/$1.lua"
+}
+# Full matrix can be split by profile; reruns use LAB_VARIANTS=comma,separated list.
+case "${LAB_TASK:-headless}" in
+ headless) run headless;;
+ supports) run support-sweep;;
+ passives) run passive-sweep;;
+ resources) run resource-sweep;;
+ tuned) run save-tuned;;
+ *) echo "Unknown LAB_TASK"; exit 1;;
+esac
