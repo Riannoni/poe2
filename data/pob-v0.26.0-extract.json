@@ -1,0 +1,5331 @@
+{
+  "version": "v0.26.0",
+  "source": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "skills": {
+    "BladeOfNightPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Blade of Night",
+      "weaponTypes": [
+        "Dagger"
+      ],
+      "levels": {
+        "1": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.55,
+          "levelRequirement": 0,
+          "Mana": 6
+        },
+        "2": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.6,
+          "levelRequirement": 3,
+          "Mana": 7
+        },
+        "3": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.67,
+          "levelRequirement": 6,
+          "Mana": 8
+        },
+        "4": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.73,
+          "levelRequirement": 10,
+          "Mana": 9
+        },
+        "5": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.78,
+          "levelRequirement": 14,
+          "Mana": 10
+        },
+        "6": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.84,
+          "levelRequirement": 18,
+          "Mana": 11
+        },
+        "7": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.9,
+          "levelRequirement": 22,
+          "Mana": 13
+        },
+        "8": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.96,
+          "levelRequirement": 26,
+          "Mana": 14
+        },
+        "9": {
+          "attackSpeedMultiplier": -20,
+          "levelRequirement": 31,
+          "Mana": 16
+        },
+        "10": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.05,
+          "levelRequirement": 36,
+          "Mana": 18
+        },
+        "11": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.11,
+          "levelRequirement": 41,
+          "Mana": 19
+        },
+        "12": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.16,
+          "levelRequirement": 46,
+          "Mana": 21
+        },
+        "13": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.22,
+          "levelRequirement": 52,
+          "Mana": 23
+        },
+        "14": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.28,
+          "levelRequirement": 58,
+          "Mana": 26
+        },
+        "15": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.34,
+          "levelRequirement": 64,
+          "Mana": 28
+        },
+        "16": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.41,
+          "levelRequirement": 66,
+          "Mana": 30
+        },
+        "17": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.48,
+          "levelRequirement": 72,
+          "Mana": 33
+        },
+        "18": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.56,
+          "levelRequirement": 78,
+          "Mana": 36
+        },
+        "19": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.63,
+          "levelRequirement": 84,
+          "Mana": 39
+        },
+        "20": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 1.72,
+          "levelRequirement": 90,
+          "Mana": 42
+        }
+      },
+      "sets": [
+        {
+          "label": "Normal Strikes",
+          "constants": {
+            "base_melee_dash_range": 78,
+            "melee_range_+": 5,
+            "melee_dash_placement_added_range": -4,
+            "melee_conditional_step_distance": 10,
+            "active_skill_attack_speed_+%_final_while_dual_wielding": 30
+          },
+          "flags": [
+            "is_area_damage"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Ambushing",
+          "constants": {
+            "base_melee_dash_range": 78,
+            "melee_range_+": 5,
+            "melee_dash_placement_added_range": -4,
+            "melee_conditional_step_distance": 10,
+            "active_skill_damage_+%_final_while_dual_wielding": -35,
+            "active_skill_attack_speed_+%_final": 40
+          },
+          "flags": [
+            "is_area_damage",
+            "display_skill_hits_with_both_weapons_when_dual_wielding"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "ShadowAssaultPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Shadow Assault",
+      "weaponTypes": [
+        "Dagger"
+      ],
+      "levels": {
+        "1": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.4,
+          "levelRequirement": 0,
+          "Mana": 4
+        },
+        "2": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.44,
+          "levelRequirement": 3,
+          "Mana": 5
+        },
+        "3": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.48,
+          "levelRequirement": 6,
+          "Mana": 6
+        },
+        "4": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.53,
+          "levelRequirement": 10,
+          "Mana": 6
+        },
+        "5": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.57,
+          "levelRequirement": 14,
+          "Mana": 7
+        },
+        "6": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.61,
+          "levelRequirement": 18,
+          "Mana": 8
+        },
+        "7": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.66,
+          "levelRequirement": 22,
+          "Mana": 9
+        },
+        "8": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.69,
+          "levelRequirement": 26,
+          "Mana": 10
+        },
+        "9": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.73,
+          "levelRequirement": 31,
+          "Mana": 12
+        },
+        "10": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.77,
+          "levelRequirement": 36,
+          "Mana": 13
+        },
+        "11": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.8,
+          "levelRequirement": 41,
+          "Mana": 14
+        },
+        "12": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.84,
+          "levelRequirement": 46,
+          "Mana": 15
+        },
+        "13": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.89,
+          "levelRequirement": 52,
+          "Mana": 17
+        },
+        "14": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.93,
+          "levelRequirement": 58,
+          "Mana": 19
+        },
+        "15": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 0.98,
+          "levelRequirement": 64,
+          "Mana": 20
+        },
+        "16": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 1.03,
+          "levelRequirement": 66,
+          "Mana": 22
+        },
+        "17": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 1.08,
+          "levelRequirement": 72,
+          "Mana": 24
+        },
+        "18": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 1.13,
+          "levelRequirement": 78,
+          "Mana": 26
+        },
+        "19": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 1.19,
+          "levelRequirement": 84,
+          "Mana": 28
+        },
+        "20": {
+          "attackSpeedMultiplier": 10,
+          "baseMultiplier": 1.25,
+          "levelRequirement": 90,
+          "Mana": 31
+        }
+      },
+      "sets": [
+        {
+          "label": "Strikes",
+          "constants": {
+            "melee_conditional_step_distance": 10,
+            "base_melee_dash_range": 68,
+            "display_attack_X_hits_with_both_weapons_while_dual_wielding": 13,
+            "statset_index_for_third_animation_combo_index": 1,
+            "base_skill_shade_duplicant_art_variation": 2
+          },
+          "flags": [
+            "skill_shade_base_maximum_life",
+            "is_area_damage",
+            "precise_cursor_targeting_uses_contact_point_height_offset",
+            "active_skill_skips_to_final_strike_when_ambushing"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "ShadowAssaultShadeStabPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Shade Dash",
+      "weaponTypes": [
+        "Dagger"
+      ],
+      "levels": {
+        "1": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.9,
+          "levelRequirement": 0
+        },
+        "2": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.99,
+          "levelRequirement": 0
+        },
+        "3": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.09,
+          "levelRequirement": 0
+        },
+        "4": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.19,
+          "levelRequirement": 0
+        },
+        "5": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.28,
+          "levelRequirement": 0
+        },
+        "6": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.38,
+          "levelRequirement": 0
+        },
+        "7": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.47,
+          "levelRequirement": 0
+        },
+        "8": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.56,
+          "levelRequirement": 0
+        },
+        "9": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.64,
+          "levelRequirement": 0
+        },
+        "10": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.72,
+          "levelRequirement": 0
+        },
+        "11": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.81,
+          "levelRequirement": 0
+        },
+        "12": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.9,
+          "levelRequirement": 0
+        },
+        "13": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.99,
+          "levelRequirement": 0
+        },
+        "14": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.09,
+          "levelRequirement": 0
+        },
+        "15": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.2,
+          "levelRequirement": 0
+        },
+        "16": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.31,
+          "levelRequirement": 0
+        },
+        "17": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.42,
+          "levelRequirement": 0
+        },
+        "18": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.55,
+          "levelRequirement": 0
+        },
+        "19": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.67,
+          "levelRequirement": 0
+        },
+        "20": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.81,
+          "levelRequirement": 0
+        }
+      },
+      "sets": [
+        {
+          "label": "Shade Dash",
+          "constants": {
+            "melee_conditional_step_distance": 10,
+            "base_melee_dash_range": 60
+          },
+          "flags": [
+            "is_area_damage",
+            "is_final_strike",
+            "display_skill_hits_with_both_weapons_when_dual_wielding",
+            "skill_duplicants_ignore_inherent_damage_penalty",
+            "base_skill_show_average_damage_instead_of_dps"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "ShadowExtractionPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Shadow Extraction",
+      "weaponTypes": [
+        "Dagger"
+      ],
+      "levels": {
+        "1": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 0.6,
+          "levelRequirement": 0,
+          "Mana": 12
+        },
+        "2": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 0.66,
+          "levelRequirement": 3,
+          "Mana": 14
+        },
+        "3": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 0.73,
+          "levelRequirement": 6,
+          "Mana": 16
+        },
+        "4": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 0.79,
+          "levelRequirement": 10,
+          "Mana": 18
+        },
+        "5": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 0.85,
+          "levelRequirement": 14,
+          "Mana": 20
+        },
+        "6": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 0.92,
+          "levelRequirement": 18,
+          "Mana": 23
+        },
+        "7": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 0.98,
+          "levelRequirement": 22,
+          "Mana": 25
+        },
+        "8": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.04,
+          "levelRequirement": 26,
+          "Mana": 28
+        },
+        "9": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.09,
+          "levelRequirement": 31,
+          "Mana": 31
+        },
+        "10": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.15,
+          "levelRequirement": 36,
+          "Mana": 35
+        },
+        "11": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.21,
+          "levelRequirement": 41,
+          "Mana": 38
+        },
+        "12": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.27,
+          "levelRequirement": 46,
+          "Mana": 42
+        },
+        "13": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.33,
+          "levelRequirement": 52,
+          "Mana": 46
+        },
+        "14": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.4,
+          "levelRequirement": 58,
+          "Mana": 50
+        },
+        "15": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.47,
+          "levelRequirement": 64,
+          "Mana": 55
+        },
+        "16": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.54,
+          "levelRequirement": 66,
+          "Mana": 59
+        },
+        "17": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.62,
+          "levelRequirement": 72,
+          "Mana": 65
+        },
+        "18": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.7,
+          "levelRequirement": 78,
+          "Mana": 70
+        },
+        "19": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.78,
+          "levelRequirement": 84,
+          "Mana": 76
+        },
+        "20": {
+          "attackSpeedMultiplier": -45,
+          "baseMultiplier": 1.87,
+          "levelRequirement": 90,
+          "Mana": 82
+        }
+      },
+      "sets": [
+        {
+          "label": "Shadow Extraction",
+          "constants": {
+            "display_hits_X_additional_times_while_dual_wielding": 1,
+            "base_skill_shade_duplicant_art_variation": 1
+          },
+          "flags": [
+            "skill_shade_base_maximum_life",
+            "base_consume_engulfed_in_darkness_on_hit",
+            "is_area_damage"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "ShadowExtractionBackstabPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Backstab",
+      "weaponTypes": [],
+      "levels": {
+        "1": {
+          "baseMultiplier": 0.9,
+          "levelRequirement": 0
+        },
+        "2": {
+          "baseMultiplier": 0.99,
+          "levelRequirement": 0
+        },
+        "3": {
+          "baseMultiplier": 1.09,
+          "levelRequirement": 0
+        },
+        "4": {
+          "baseMultiplier": 1.19,
+          "levelRequirement": 0
+        },
+        "5": {
+          "baseMultiplier": 1.28,
+          "levelRequirement": 0
+        },
+        "6": {
+          "baseMultiplier": 1.38,
+          "levelRequirement": 0
+        },
+        "7": {
+          "baseMultiplier": 1.47,
+          "levelRequirement": 0
+        },
+        "8": {
+          "baseMultiplier": 1.56,
+          "levelRequirement": 0
+        },
+        "9": {
+          "baseMultiplier": 1.64,
+          "levelRequirement": 0
+        },
+        "10": {
+          "baseMultiplier": 1.72,
+          "levelRequirement": 0
+        },
+        "11": {
+          "baseMultiplier": 1.81,
+          "levelRequirement": 0
+        },
+        "12": {
+          "baseMultiplier": 1.9,
+          "levelRequirement": 0
+        },
+        "13": {
+          "baseMultiplier": 1.99,
+          "levelRequirement": 0
+        },
+        "14": {
+          "baseMultiplier": 2.09,
+          "levelRequirement": 0
+        },
+        "15": {
+          "baseMultiplier": 2.2,
+          "levelRequirement": 0
+        },
+        "16": {
+          "baseMultiplier": 2.31,
+          "levelRequirement": 0
+        },
+        "17": {
+          "baseMultiplier": 2.42,
+          "levelRequirement": 0
+        },
+        "18": {
+          "baseMultiplier": 2.55,
+          "levelRequirement": 0
+        },
+        "19": {
+          "baseMultiplier": 2.67,
+          "levelRequirement": 0
+        },
+        "20": {
+          "baseMultiplier": 2.81,
+          "levelRequirement": 0
+        }
+      },
+      "sets": [
+        {
+          "label": "Backstab",
+          "constants": {
+            "active_skill_damage_+%_final_while_dual_wielding": -35,
+            "base_melee_dash_range": 60,
+            "melee_dash_placement_added_range": -4
+          },
+          "flags": [
+            "base_skill_show_average_damage_instead_of_dps",
+            "display_skill_hits_with_both_weapons_when_dual_wielding"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "WhispersOfTheDamnedPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Whispers of the Damned",
+      "weaponTypes": [],
+      "levels": {
+        "1": {
+          "cooldown": 6,
+          "levelRequirement": 0,
+          "storedUses": 1,
+          "Mana": 19
+        },
+        "2": {
+          "cooldown": 6,
+          "levelRequirement": 3,
+          "storedUses": 1,
+          "Mana": 22
+        },
+        "3": {
+          "cooldown": 6,
+          "levelRequirement": 6,
+          "storedUses": 1,
+          "Mana": 24
+        },
+        "4": {
+          "cooldown": 6,
+          "levelRequirement": 10,
+          "storedUses": 1,
+          "Mana": 27
+        },
+        "5": {
+          "cooldown": 6,
+          "levelRequirement": 14,
+          "storedUses": 1,
+          "Mana": 30
+        },
+        "6": {
+          "cooldown": 6,
+          "levelRequirement": 18,
+          "storedUses": 1,
+          "Mana": 33
+        },
+        "7": {
+          "cooldown": 6,
+          "levelRequirement": 22,
+          "storedUses": 1,
+          "Mana": 36
+        },
+        "8": {
+          "cooldown": 6,
+          "levelRequirement": 26,
+          "storedUses": 1,
+          "Mana": 39
+        },
+        "9": {
+          "cooldown": 6,
+          "levelRequirement": 31,
+          "storedUses": 1,
+          "Mana": 42
+        },
+        "10": {
+          "cooldown": 6,
+          "levelRequirement": 36,
+          "storedUses": 1,
+          "Mana": 46
+        },
+        "11": {
+          "cooldown": 6,
+          "levelRequirement": 41,
+          "storedUses": 1,
+          "Mana": 49
+        },
+        "12": {
+          "cooldown": 6,
+          "levelRequirement": 46,
+          "storedUses": 1,
+          "Mana": 52
+        },
+        "13": {
+          "cooldown": 6,
+          "levelRequirement": 52,
+          "storedUses": 1,
+          "Mana": 56
+        },
+        "14": {
+          "cooldown": 6,
+          "levelRequirement": 58,
+          "storedUses": 1,
+          "Mana": 60
+        },
+        "15": {
+          "cooldown": 6,
+          "levelRequirement": 64,
+          "storedUses": 1,
+          "Mana": 64
+        },
+        "16": {
+          "cooldown": 6,
+          "levelRequirement": 66,
+          "storedUses": 1,
+          "Mana": 68
+        },
+        "17": {
+          "cooldown": 6,
+          "levelRequirement": 72,
+          "storedUses": 1,
+          "Mana": 72
+        },
+        "18": {
+          "cooldown": 6,
+          "levelRequirement": 78,
+          "storedUses": 1,
+          "Mana": 76
+        },
+        "19": {
+          "cooldown": 6,
+          "levelRequirement": 84,
+          "storedUses": 1,
+          "Mana": 80
+        },
+        "20": {
+          "cooldown": 6,
+          "levelRequirement": 90,
+          "storedUses": 1,
+          "Mana": 85
+        }
+      },
+      "sets": [
+        {
+          "label": "Whispers of the Damned",
+          "constants": {
+            "dark_whispers_cry_share_%_damage": 25,
+            "dark_whispers_cry_damage_shared_per_affected_target_+%_final": -10,
+            "dark_whispers_cry_damage_shared_per_affected_target_+%_final_min": -50,
+            "warcry_empowers_per_X_monster_power": 10,
+            "warcry_empowers_per_X_monster_power_mp_cap": 50,
+            "active_skill_base_area_of_effect_radius": 60,
+            "movement_speed_+%_final_while_performing_action": -70,
+            "movement_speed_acceleration_+%_per_second_while_performing_action": 160,
+            "movement_speed_while_performing_action_locked_duration_%": 50
+          },
+          "flags": [
+            "dark_whispers_cry_gain_all_damage_%_as_chaos",
+            "base_skill_effect_duration",
+            "cannot_cancel_skill_before_contact_point",
+            "can_perform_skill_while_moving",
+            "warcry_minimum_benefit_if_monster_power_present",
+            "base_skill_effect_duration"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "EngulfedInDarknessPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Grasp of Darkness",
+      "weaponTypes": [
+        "Dagger",
+        "One Hand Sword",
+        "Two Hand Sword"
+      ],
+      "levels": {
+        "1": {
+          "baseMultiplier": 0.25,
+          "levelRequirement": 0
+        },
+        "2": {
+          "baseMultiplier": 0.28,
+          "levelRequirement": 0
+        },
+        "3": {
+          "baseMultiplier": 0.3,
+          "levelRequirement": 0
+        },
+        "4": {
+          "baseMultiplier": 0.33,
+          "levelRequirement": 0
+        },
+        "5": {
+          "baseMultiplier": 0.36,
+          "levelRequirement": 0
+        },
+        "6": {
+          "baseMultiplier": 0.39,
+          "levelRequirement": 0
+        },
+        "7": {
+          "baseMultiplier": 0.42,
+          "levelRequirement": 0
+        },
+        "8": {
+          "baseMultiplier": 0.45,
+          "levelRequirement": 0
+        },
+        "9": {
+          "baseMultiplier": 0.48,
+          "levelRequirement": 0
+        },
+        "10": {
+          "baseMultiplier": 0.51,
+          "levelRequirement": 0
+        },
+        "11": {
+          "baseMultiplier": 0.55,
+          "levelRequirement": 0
+        },
+        "12": {
+          "baseMultiplier": 0.58,
+          "levelRequirement": 0
+        },
+        "13": {
+          "baseMultiplier": 0.62,
+          "levelRequirement": 0
+        },
+        "14": {
+          "baseMultiplier": 0.67,
+          "levelRequirement": 0
+        },
+        "15": {
+          "baseMultiplier": 0.71,
+          "levelRequirement": 0
+        },
+        "16": {
+          "baseMultiplier": 0.76,
+          "levelRequirement": 0
+        },
+        "17": {
+          "baseMultiplier": 0.82,
+          "levelRequirement": 0
+        },
+        "18": {
+          "baseMultiplier": 0.88,
+          "levelRequirement": 0
+        },
+        "19": {
+          "baseMultiplier": 0.95,
+          "levelRequirement": 0
+        },
+        "20": {
+          "baseMultiplier": 1.02,
+          "levelRequirement": 0
+        }
+      },
+      "sets": [
+        {
+          "label": "Grasp of Darkness",
+          "constants": {
+            "base_skill_effect_duration": 6000,
+            "base_remnant_duration_ms": 12000,
+            "active_skill_base_area_of_effect_radius": 18
+          },
+          "flags": [
+            "is_area_damage",
+            "secondary_skill_triggered_by_primary_skill_of_gem",
+            "triggerable_in_any_set"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "EtherealKnivesPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Ethereal Knives",
+      "weaponTypes": [
+        "Dagger"
+      ],
+      "levels": {
+        "1": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.3,
+          "levelRequirement": 0,
+          "Mana": 5
+        },
+        "2": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.33,
+          "levelRequirement": 3,
+          "Mana": 6
+        },
+        "3": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.36,
+          "levelRequirement": 6,
+          "Mana": 7
+        },
+        "4": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.39,
+          "levelRequirement": 10,
+          "Mana": 7
+        },
+        "5": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.42,
+          "levelRequirement": 14,
+          "Mana": 8
+        },
+        "6": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.45,
+          "levelRequirement": 18,
+          "Mana": 10
+        },
+        "7": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.48,
+          "levelRequirement": 22,
+          "Mana": 11
+        },
+        "8": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.51,
+          "levelRequirement": 26,
+          "Mana": 12
+        },
+        "9": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.53,
+          "levelRequirement": 31,
+          "Mana": 13
+        },
+        "10": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.55,
+          "levelRequirement": 36,
+          "Mana": 15
+        },
+        "11": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.57,
+          "levelRequirement": 41,
+          "Mana": 16
+        },
+        "12": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.6,
+          "levelRequirement": 46,
+          "Mana": 18
+        },
+        "13": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.62,
+          "levelRequirement": 52,
+          "Mana": 20
+        },
+        "14": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.64,
+          "levelRequirement": 58,
+          "Mana": 21
+        },
+        "15": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.67,
+          "levelRequirement": 64,
+          "Mana": 23
+        },
+        "16": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.69,
+          "levelRequirement": 66,
+          "Mana": 26
+        },
+        "17": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.72,
+          "levelRequirement": 72,
+          "Mana": 28
+        },
+        "18": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.74,
+          "levelRequirement": 78,
+          "Mana": 30
+        },
+        "19": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.77,
+          "levelRequirement": 84,
+          "Mana": 33
+        },
+        "20": {
+          "attackSpeedMultiplier": -25,
+          "baseMultiplier": 0.79,
+          "levelRequirement": 90,
+          "Mana": 35
+        }
+      },
+      "sets": [
+        {
+          "label": "Standard",
+          "constants": {
+            "active_skill_projectile_speed_+%_variation_final": 110,
+            "movement_speed_+%_final_while_performing_action": -70,
+            "movement_speed_acceleration_+%_per_second_while_performing_action": 160,
+            "movement_speed_while_performing_action_locked_duration_%": 50,
+            "inflict_impale_X_times_on_hit": 1,
+            "active_skill_impale_magnitude_+%_final": 100,
+            "impale_art_variation": 4,
+            "projectile_ballistic_angle_override": -8,
+            "projectile_ballistic_gravity_override": 650,
+            "total_projectile_spread_angle_override": 60,
+            "active_skill_projectile_count_+%_final_while_dual_wielding": 35
+          },
+          "flags": [
+            "base_number_of_projectiles",
+            "base_is_projectile",
+            "projectiles_can_shotgun",
+            "can_perform_skill_while_moving",
+            "projectile_uses_contact_position",
+            "projectile_uses_contact_direction",
+            "check_for_targets_between_initiator_and_projectile_source",
+            "precise_cursor_targeting_uses_contact_point_height_offset",
+            "dual_wielding_distribute_hand_used_for_each_projectiles"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Stealth",
+          "constants": {
+            "active_skill_projectile_speed_+%_variation_final": 110,
+            "movement_speed_+%_final_while_performing_action": -70,
+            "movement_speed_acceleration_+%_per_second_while_performing_action": 160,
+            "movement_speed_while_performing_action_locked_duration_%": 50,
+            "inflict_impale_X_times_on_hit": 1,
+            "active_skill_projectile_count_+%_final_while_dual_wielding": 35,
+            "active_skill_projectile_speed_+%_final": 35,
+            "impale_art_variation": 5,
+            "total_projectile_spread_angle_override": 20,
+            "projectile_target_location_forward_variance": 10
+          },
+          "flags": [
+            "base_number_of_projectiles",
+            "base_is_projectile",
+            "projectiles_can_shotgun",
+            "can_perform_skill_while_moving",
+            "projectile_uses_contact_position",
+            "projectile_uses_contact_direction",
+            "check_for_targets_between_initiator_and_projectile_source",
+            "precise_cursor_targeting_uses_contact_point_height_offset",
+            "impales_are_spectral",
+            "display_statset_no_hit_damage",
+            "projectiles_fire_at_ground_unless_target_is_above"
+          ],
+          "levels": {
+            "1": {
+              "baseMultiplier": 1.05,
+              "actorLevel": 1
+            },
+            "2": {
+              "baseMultiplier": 1.16,
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "baseMultiplier": 1.27,
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "baseMultiplier": 1.38,
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "baseMultiplier": 1.49,
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "baseMultiplier": 1.6,
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "baseMultiplier": 1.71,
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "baseMultiplier": 1.81,
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "baseMultiplier": 1.89,
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "baseMultiplier": 1.98,
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "baseMultiplier": 2.07,
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "baseMultiplier": 2.17,
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "baseMultiplier": 2.26,
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "baseMultiplier": 2.36,
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "baseMultiplier": 2.47,
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "baseMultiplier": 2.58,
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "baseMultiplier": 2.69,
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "baseMultiplier": 2.8,
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "baseMultiplier": 2.92,
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "baseMultiplier": 3.05,
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "ShroudPlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Shroud",
+      "weaponTypes": [
+        "Dagger"
+      ],
+      "levels": {
+        "1": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.3,
+          "cooldown": 9,
+          "levelRequirement": 0,
+          "storedUses": 1,
+          "Mana": 12
+        },
+        "2": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.33,
+          "cooldown": 9,
+          "levelRequirement": 3,
+          "storedUses": 1,
+          "Mana": 13
+        },
+        "3": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.36,
+          "cooldown": 9,
+          "levelRequirement": 6,
+          "storedUses": 1,
+          "Mana": 15
+        },
+        "4": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.4,
+          "cooldown": 9,
+          "levelRequirement": 10,
+          "storedUses": 1,
+          "Mana": 18
+        },
+        "5": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.43,
+          "cooldown": 9,
+          "levelRequirement": 14,
+          "storedUses": 1,
+          "Mana": 20
+        },
+        "6": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.46,
+          "cooldown": 9,
+          "levelRequirement": 18,
+          "storedUses": 1,
+          "Mana": 22
+        },
+        "7": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.49,
+          "cooldown": 9,
+          "levelRequirement": 22,
+          "storedUses": 1,
+          "Mana": 25
+        },
+        "8": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.52,
+          "cooldown": 9,
+          "levelRequirement": 26,
+          "storedUses": 1,
+          "Mana": 28
+        },
+        "9": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.55,
+          "cooldown": 9,
+          "levelRequirement": 31,
+          "storedUses": 1,
+          "Mana": 31
+        },
+        "10": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.57,
+          "cooldown": 9,
+          "levelRequirement": 36,
+          "storedUses": 1,
+          "Mana": 34
+        },
+        "11": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.6,
+          "cooldown": 9,
+          "levelRequirement": 41,
+          "storedUses": 1,
+          "Mana": 38
+        },
+        "12": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.63,
+          "cooldown": 9,
+          "levelRequirement": 46,
+          "storedUses": 1,
+          "Mana": 41
+        },
+        "13": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.66,
+          "cooldown": 9,
+          "levelRequirement": 52,
+          "storedUses": 1,
+          "Mana": 45
+        },
+        "14": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.7,
+          "cooldown": 9,
+          "levelRequirement": 58,
+          "storedUses": 1,
+          "Mana": 49
+        },
+        "15": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.73,
+          "cooldown": 9,
+          "levelRequirement": 64,
+          "storedUses": 1,
+          "Mana": 54
+        },
+        "16": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.77,
+          "cooldown": 9,
+          "levelRequirement": 66,
+          "storedUses": 1,
+          "Mana": 58
+        },
+        "17": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.81,
+          "cooldown": 9,
+          "levelRequirement": 72,
+          "storedUses": 1,
+          "Mana": 63
+        },
+        "18": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.85,
+          "cooldown": 9,
+          "levelRequirement": 78,
+          "storedUses": 1,
+          "Mana": 69
+        },
+        "19": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.89,
+          "cooldown": 9,
+          "levelRequirement": 84,
+          "storedUses": 1,
+          "Mana": 74
+        },
+        "20": {
+          "attackSpeedMultiplier": -20,
+          "baseMultiplier": 0.94,
+          "cooldown": 9,
+          "levelRequirement": 90,
+          "storedUses": 1,
+          "Mana": 81
+        }
+      },
+      "sets": [
+        {
+          "label": "Shroud",
+          "constants": {
+            "active_skill_base_area_of_effect_radius": 25,
+            "active_skill_base_secondary_area_of_effect_radius": 80,
+            "shadow_smoke_bomb_travel_distance": 45,
+            "movement_speed_+%_final_while_performing_action": -50,
+            "movement_speed_acceleration_+%_per_second_while_performing_action": 160,
+            "movement_speed_while_performing_action_locked_duration_%": 50,
+            "active_skill_hit_damage_stun_multiplier_+%_final": 300
+          },
+          "flags": [
+            "skill_shade_base_maximum_life",
+            "skill_cannot_reset_cooldown_charges_when_above_X_level",
+            "base_skill_show_average_damage_instead_of_dps",
+            "global_always_hit",
+            "can_perform_skill_while_moving",
+            "skill_reset_a_cooldown_charge_only_from_empty_on_kill_with_any_skill",
+            "is_area_damage"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "EclipsePlayer": {
+      "file": "src/Data/Skills/act_int.lua",
+      "name": "Eclipse",
+      "weaponTypes": [
+        "Dagger",
+        "One Hand Sword",
+        "Two Hand Sword"
+      ],
+      "levels": {
+        "1": {
+          "levelRequirement": 0,
+          "Mana": 17
+        },
+        "2": {
+          "levelRequirement": 3,
+          "Mana": 19
+        },
+        "3": {
+          "levelRequirement": 6,
+          "Mana": 22
+        },
+        "4": {
+          "levelRequirement": 10,
+          "Mana": 25
+        },
+        "5": {
+          "levelRequirement": 14,
+          "Mana": 29
+        },
+        "6": {
+          "levelRequirement": 18,
+          "Mana": 32
+        },
+        "7": {
+          "levelRequirement": 22,
+          "Mana": 36
+        },
+        "8": {
+          "levelRequirement": 26,
+          "Mana": 40
+        },
+        "9": {
+          "levelRequirement": 31,
+          "Mana": 44
+        },
+        "10": {
+          "levelRequirement": 36,
+          "Mana": 49
+        },
+        "11": {
+          "levelRequirement": 41,
+          "Mana": 54
+        },
+        "12": {
+          "levelRequirement": 46,
+          "Mana": 59
+        },
+        "13": {
+          "levelRequirement": 52,
+          "Mana": 65
+        },
+        "14": {
+          "levelRequirement": 58,
+          "Mana": 71
+        },
+        "15": {
+          "levelRequirement": 64,
+          "Mana": 77
+        },
+        "16": {
+          "levelRequirement": 66,
+          "Mana": 84
+        },
+        "17": {
+          "levelRequirement": 72,
+          "Mana": 91
+        },
+        "18": {
+          "levelRequirement": 78,
+          "Mana": 99
+        },
+        "19": {
+          "levelRequirement": 84,
+          "Mana": 107
+        },
+        "20": {
+          "levelRequirement": 90,
+          "Mana": 116
+        }
+      },
+      "sets": [
+        {
+          "label": "Eclipse",
+          "constants": {
+            "movement_speed_+%_final_while_performing_action": -70,
+            "movement_speed_acceleration_+%_per_second_while_performing_action": 160,
+            "movement_speed_while_performing_action_locked_duration_%": 50,
+            "active_skill_requires_X_glory": 100,
+            "active_skill_generates_%_of_darkness_gained_as_glory": 100,
+            "eclipse_duration_until_darkness_drain_starts_ms": 3000,
+            "eclipse_darkness_drain_+%": 100,
+            "eclipse_darkness_drain_update_delay_ms": 1000,
+            "darkness_gained_+%_final_from_eclipse_to_grant": -80
+          },
+          "flags": [
+            "eclipse_base_darkness_drain_per_minute",
+            "base_deal_no_damage",
+            "can_perform_skill_while_moving"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "ChargedSlashPlayer": {
+      "file": "src/Data/Skills/act_str.lua",
+      "name": "Charged Slash",
+      "weaponTypes": [
+        "One Hand Sword",
+        "Two Hand Sword"
+      ],
+      "levels": {
+        "1": {
+          "baseMultiplier": 0.65,
+          "levelRequirement": 0,
+          "Mana": 4
+        },
+        "2": {
+          "baseMultiplier": 0.71,
+          "levelRequirement": 3,
+          "Mana": 5
+        },
+        "3": {
+          "baseMultiplier": 0.79,
+          "levelRequirement": 6,
+          "Mana": 6
+        },
+        "4": {
+          "baseMultiplier": 0.86,
+          "levelRequirement": 10,
+          "Mana": 7
+        },
+        "5": {
+          "baseMultiplier": 0.93,
+          "levelRequirement": 14,
+          "Mana": 8
+        },
+        "6": {
+          "levelRequirement": 18,
+          "Mana": 9
+        },
+        "7": {
+          "baseMultiplier": 1.06,
+          "levelRequirement": 22,
+          "Mana": 10
+        },
+        "8": {
+          "baseMultiplier": 1.13,
+          "levelRequirement": 26,
+          "Mana": 11
+        },
+        "9": {
+          "baseMultiplier": 1.19,
+          "levelRequirement": 31,
+          "Mana": 12
+        },
+        "10": {
+          "baseMultiplier": 1.24,
+          "levelRequirement": 36,
+          "Mana": 14
+        },
+        "11": {
+          "baseMultiplier": 1.31,
+          "levelRequirement": 41,
+          "Mana": 15
+        },
+        "12": {
+          "baseMultiplier": 1.37,
+          "levelRequirement": 46,
+          "Mana": 17
+        },
+        "13": {
+          "baseMultiplier": 1.44,
+          "levelRequirement": 52,
+          "Mana": 18
+        },
+        "14": {
+          "baseMultiplier": 1.51,
+          "levelRequirement": 58,
+          "Mana": 20
+        },
+        "15": {
+          "baseMultiplier": 1.59,
+          "levelRequirement": 64,
+          "Mana": 22
+        },
+        "16": {
+          "baseMultiplier": 1.67,
+          "levelRequirement": 66,
+          "Mana": 24
+        },
+        "17": {
+          "baseMultiplier": 1.75,
+          "levelRequirement": 72,
+          "Mana": 26
+        },
+        "18": {
+          "baseMultiplier": 1.84,
+          "levelRequirement": 78,
+          "Mana": 28
+        },
+        "19": {
+          "baseMultiplier": 1.93,
+          "levelRequirement": 84,
+          "Mana": 30
+        },
+        "20": {
+          "baseMultiplier": 2.03,
+          "levelRequirement": 90,
+          "Mana": 33
+        }
+      },
+      "sets": [
+        {
+          "label": "Base",
+          "constants": {
+            "melee_range_+": 5,
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": 75,
+            "active_skill_shock_chance_+%_final": 325,
+            "melee_conditional_step_distance": 10,
+            "active_skill_damage_+%_final_while_dual_wielding": -30,
+            "supplementary_stat_container_attack_speed_+%_final": 15
+          },
+          "flags": [
+            "is_area_damage",
+            "is_source_of_chaining_lightning_damage",
+            "display_skill_hits_with_both_weapons_when_dual_wielding",
+            "base_skill_show_average_damage_instead_of_dps",
+            "precise_cursor_targeting_uses_contact_point_height_offset"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Readied Spin",
+          "constants": {
+            "melee_range_+": 5,
+            "active_skill_shock_chance_+%_final": 325,
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": 75,
+            "lightning_assault_consume_charged_from_buried_blade_if_have_been_charged_for_duration_ms": 1000,
+            "active_skill_damage_+%_final_while_dual_wielding": -20,
+            "display_hits_X_additional_times_while_dual_wielding": 2,
+            "supplementary_stat_container_attack_speed_+%_final": -40
+          },
+          "flags": [
+            "is_area_damage",
+            "is_source_of_chaining_lightning_damage",
+            "precise_cursor_targeting_uses_contact_point_height_offset",
+            "never_shock"
+          ],
+          "levels": {
+            "1": {
+              "baseMultiplier": 0.65,
+              "actorLevel": 1
+            },
+            "2": {
+              "baseMultiplier": 0.71,
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "baseMultiplier": 0.79,
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "baseMultiplier": 0.86,
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "baseMultiplier": 0.93,
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "baseMultiplier": 1.06,
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "baseMultiplier": 1.13,
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "baseMultiplier": 1.19,
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "baseMultiplier": 1.24,
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "baseMultiplier": 1.31,
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "baseMultiplier": 1.37,
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "baseMultiplier": 1.44,
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "baseMultiplier": 1.51,
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "baseMultiplier": 1.59,
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "baseMultiplier": 1.67,
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "baseMultiplier": 1.75,
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "baseMultiplier": 1.84,
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "baseMultiplier": 1.93,
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "baseMultiplier": 2.03,
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Projectiles",
+          "constants": {
+            "active_skill_shock_chance_+%_final": 325,
+            "number_of_chains": 3,
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": 100,
+            "base_number_of_projectiles": 5
+          },
+          "flags": [
+            "is_source_of_chaining_lightning_damage",
+            "precise_cursor_targeting_uses_contact_point_height_offset",
+            "attack_is_not_melee_override",
+            "base_is_projectile",
+            "check_for_targets_between_initiator_and_projectile_source",
+            "projectile_uses_contact_direction",
+            "projectile_uses_contact_position",
+            "never_shock"
+          ],
+          "levels": {
+            "1": {
+              "baseMultiplier": 0.6,
+              "actorLevel": 1
+            },
+            "2": {
+              "baseMultiplier": 0.66,
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "baseMultiplier": 0.73,
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "baseMultiplier": 0.79,
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "baseMultiplier": 0.85,
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "baseMultiplier": 0.92,
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "baseMultiplier": 0.98,
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "baseMultiplier": 1.04,
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "baseMultiplier": 1.09,
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "baseMultiplier": 1.15,
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "baseMultiplier": 1.21,
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "baseMultiplier": 1.27,
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "baseMultiplier": 1.33,
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "baseMultiplier": 1.4,
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "baseMultiplier": 1.47,
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "baseMultiplier": 1.54,
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "baseMultiplier": 1.62,
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "baseMultiplier": 1.7,
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "baseMultiplier": 1.78,
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "baseMultiplier": 1.87,
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "EarthrendPlayer": {
+      "file": "src/Data/Skills/act_str.lua",
+      "name": "Earthrend",
+      "weaponTypes": [
+        "One Hand Sword",
+        "Two Hand Sword"
+      ],
+      "levels": {
+        "1": {
+          "baseMultiplier": 0.3,
+          "levelRequirement": 0,
+          "Mana": 5
+        },
+        "2": {
+          "baseMultiplier": 0.33,
+          "levelRequirement": 3,
+          "Mana": 5
+        },
+        "3": {
+          "baseMultiplier": 0.36,
+          "levelRequirement": 6,
+          "Mana": 6
+        },
+        "4": {
+          "baseMultiplier": 0.4,
+          "levelRequirement": 10,
+          "Mana": 7
+        },
+        "5": {
+          "baseMultiplier": 0.43,
+          "levelRequirement": 14,
+          "Mana": 8
+        },
+        "6": {
+          "baseMultiplier": 0.46,
+          "levelRequirement": 18,
+          "Mana": 9
+        },
+        "7": {
+          "baseMultiplier": 0.49,
+          "levelRequirement": 22,
+          "Mana": 10
+        },
+        "8": {
+          "baseMultiplier": 0.52,
+          "levelRequirement": 26,
+          "Mana": 12
+        },
+        "9": {
+          "baseMultiplier": 0.55,
+          "levelRequirement": 31,
+          "Mana": 13
+        },
+        "10": {
+          "baseMultiplier": 0.57,
+          "levelRequirement": 36,
+          "Mana": 14
+        },
+        "11": {
+          "baseMultiplier": 0.6,
+          "levelRequirement": 41,
+          "Mana": 16
+        },
+        "12": {
+          "baseMultiplier": 0.63,
+          "levelRequirement": 46,
+          "Mana": 17
+        },
+        "13": {
+          "baseMultiplier": 0.66,
+          "levelRequirement": 52,
+          "Mana": 19
+        },
+        "14": {
+          "baseMultiplier": 0.7,
+          "levelRequirement": 58,
+          "Mana": 21
+        },
+        "15": {
+          "baseMultiplier": 0.73,
+          "levelRequirement": 64,
+          "Mana": 23
+        },
+        "16": {
+          "baseMultiplier": 0.77,
+          "levelRequirement": 66,
+          "Mana": 25
+        },
+        "17": {
+          "baseMultiplier": 0.81,
+          "levelRequirement": 72,
+          "Mana": 27
+        },
+        "18": {
+          "baseMultiplier": 0.85,
+          "levelRequirement": 78,
+          "Mana": 29
+        },
+        "19": {
+          "baseMultiplier": 0.89,
+          "levelRequirement": 84,
+          "Mana": 32
+        },
+        "20": {
+          "baseMultiplier": 0.94,
+          "levelRequirement": 90,
+          "Mana": 34
+        }
+      },
+      "sets": [
+        {
+          "label": "Fissures",
+          "constants": {
+            "plunging_blade_minimum_target_distance": 30,
+            "movement_speed_+%_final_while_performing_action": -70,
+            "movement_speed_acceleration_+%_per_second_while_performing_action": 160,
+            "skill_specific_stat_description_mode": 1,
+            "supplementary_stat_container_attack_speed_+%_final": 10
+          },
+          "flags": [
+            "is_area_damage",
+            "can_perform_skill_while_moving",
+            "branched_blade_pillar_fissures_do_not_create_blades"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Earthrend",
+          "constants": {
+            "active_skill_base_area_of_effect_radius": 60
+          },
+          "flags": [
+            "branched_blade_pillar_fissures_do_not_create_blades"
+          ],
+          "levels": {
+            "1": {
+              "baseMultiplier": 0.3,
+              "actorLevel": 1
+            },
+            "2": {
+              "baseMultiplier": 0.33,
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "baseMultiplier": 0.36,
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "baseMultiplier": 0.4,
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "baseMultiplier": 0.43,
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "baseMultiplier": 0.46,
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "baseMultiplier": 0.49,
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "baseMultiplier": 0.52,
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "baseMultiplier": 0.55,
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "baseMultiplier": 0.57,
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "baseMultiplier": 0.6,
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "baseMultiplier": 0.63,
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "baseMultiplier": 0.66,
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "baseMultiplier": 0.7,
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "baseMultiplier": 0.73,
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "baseMultiplier": 0.77,
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "baseMultiplier": 0.81,
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "baseMultiplier": 0.85,
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "baseMultiplier": 0.89,
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "baseMultiplier": 0.94,
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "RendingDashPlayer": {
+      "file": "src/Data/Skills/act_str.lua",
+      "name": "Rending Dash",
+      "weaponTypes": [
+        "One Hand Sword",
+        "Two Hand Sword"
+      ],
+      "levels": {
+        "1": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.6,
+          "cooldown": 5,
+          "levelRequirement": 0,
+          "storedUses": 1,
+          "Mana": 13
+        },
+        "2": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.66,
+          "cooldown": 5,
+          "levelRequirement": 3,
+          "storedUses": 1,
+          "Mana": 15
+        },
+        "3": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.73,
+          "cooldown": 5,
+          "levelRequirement": 6,
+          "storedUses": 1,
+          "Mana": 18
+        },
+        "4": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.79,
+          "cooldown": 4.9,
+          "levelRequirement": 10,
+          "storedUses": 1,
+          "Mana": 20
+        },
+        "5": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.86,
+          "cooldown": 4.9,
+          "levelRequirement": 14,
+          "storedUses": 1,
+          "Mana": 23
+        },
+        "6": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.93,
+          "cooldown": 4.8,
+          "levelRequirement": 18,
+          "storedUses": 1,
+          "Mana": 26
+        },
+        "7": {
+          "attackSpeedMultiplier": -10,
+          "cooldown": 4.8,
+          "levelRequirement": 22,
+          "storedUses": 1,
+          "Mana": 29
+        },
+        "8": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.06,
+          "cooldown": 4.7,
+          "levelRequirement": 26,
+          "storedUses": 1,
+          "Mana": 32
+        },
+        "9": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.12,
+          "cooldown": 4.7,
+          "levelRequirement": 31,
+          "storedUses": 1,
+          "Mana": 35
+        },
+        "10": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.19,
+          "cooldown": 4.6,
+          "levelRequirement": 36,
+          "storedUses": 1,
+          "Mana": 39
+        },
+        "11": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.25,
+          "cooldown": 4.6,
+          "levelRequirement": 41,
+          "storedUses": 1,
+          "Mana": 43
+        },
+        "12": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.33,
+          "cooldown": 4.5,
+          "levelRequirement": 46,
+          "storedUses": 1,
+          "Mana": 47
+        },
+        "13": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.41,
+          "cooldown": 4.5,
+          "levelRequirement": 52,
+          "storedUses": 1,
+          "Mana": 51
+        },
+        "14": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.5,
+          "cooldown": 4.4,
+          "levelRequirement": 58,
+          "storedUses": 1,
+          "Mana": 56
+        },
+        "15": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.59,
+          "cooldown": 4.4,
+          "levelRequirement": 64,
+          "storedUses": 1,
+          "Mana": 61
+        },
+        "16": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.69,
+          "cooldown": 4.3,
+          "levelRequirement": 66,
+          "storedUses": 1,
+          "Mana": 67
+        },
+        "17": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.8,
+          "cooldown": 4.3,
+          "levelRequirement": 72,
+          "storedUses": 1,
+          "Mana": 72
+        },
+        "18": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 1.91,
+          "cooldown": 4.2,
+          "levelRequirement": 78,
+          "storedUses": 1,
+          "Mana": 79
+        },
+        "19": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.04,
+          "cooldown": 4.2,
+          "levelRequirement": 84,
+          "storedUses": 1,
+          "Mana": 85
+        },
+        "20": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 2.17,
+          "cooldown": 4.1,
+          "levelRequirement": 90,
+          "storedUses": 1,
+          "Mana": 92
+        }
+      },
+      "sets": [
+        {
+          "label": "Base",
+          "constants": {
+            "active_skill_base_area_of_effect_radius": 12,
+            "base_melee_dash_range": 90,
+            "sword_dash_consume_%_of_blood_loss": 100,
+            "sword_dash_blood_loss_percent_of_max_life_consumed_to_apply_1_sec_life_loss": 10,
+            "skill_grant_X_frenzy_charges_against_normal_and_magic_monsters": 1,
+            "skill_grant_X_frenzy_charges_against_rare_monsters": 2,
+            "skill_grant_X_frenzy_charges_against_unique_monsters": 3,
+            "active_skill_generic_grace_period_time_ms": 100,
+            "slice_delay_ms": 550
+          },
+          "flags": [
+            "active_skill_consume_wind_blade_with_magnitude_+%_final_on_hit",
+            "sword_dash_%_consumed_blood_loss_to_deal_as_life_loss",
+            "is_area_damage",
+            "killing_blows_will_slice_enemies",
+            "skill_track_enemy_blood_loss",
+            "active_skill_maintains_readied_stance_state",
+            "base_skill_show_average_damage_instead_of_dps",
+            "precise_cursor_targeting_uses_contact_point_height_offset",
+            "cannot_cause_bleeding",
+            "cannot_apply_wind_blade",
+            "kill_enemy_on_hit_if_under_10%_life",
+            "active_skill_show_cull_range"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "BladePlungePlayer": {
+      "file": "src/Data/Skills/act_str.lua",
+      "name": "Blade Plunge",
+      "weaponTypes": [
+        "Two Hand Sword"
+      ],
+      "levels": {
+        "1": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.3,
+          "levelRequirement": 0,
+          "ManaPerMinute": 475
+        },
+        "2": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.33,
+          "levelRequirement": 3,
+          "ManaPerMinute": 549
+        },
+        "3": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.36,
+          "levelRequirement": 6,
+          "ManaPerMinute": 629
+        },
+        "4": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.4,
+          "levelRequirement": 10,
+          "ManaPerMinute": 714
+        },
+        "5": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.43,
+          "levelRequirement": 14,
+          "ManaPerMinute": 806
+        },
+        "6": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.46,
+          "levelRequirement": 18,
+          "ManaPerMinute": 904
+        },
+        "7": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.49,
+          "levelRequirement": 22,
+          "ManaPerMinute": 1009
+        },
+        "8": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.52,
+          "levelRequirement": 26,
+          "ManaPerMinute": 1121
+        },
+        "9": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.55,
+          "levelRequirement": 31,
+          "ManaPerMinute": 1241
+        },
+        "10": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.57,
+          "levelRequirement": 36,
+          "ManaPerMinute": 1368
+        },
+        "11": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.6,
+          "levelRequirement": 41,
+          "ManaPerMinute": 1505
+        },
+        "12": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.63,
+          "levelRequirement": 46,
+          "ManaPerMinute": 1650
+        },
+        "13": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.66,
+          "levelRequirement": 52,
+          "ManaPerMinute": 1805
+        },
+        "14": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.7,
+          "levelRequirement": 58,
+          "ManaPerMinute": 1970
+        },
+        "15": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.73,
+          "levelRequirement": 64,
+          "ManaPerMinute": 2146
+        },
+        "16": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.77,
+          "levelRequirement": 66,
+          "ManaPerMinute": 2333
+        },
+        "17": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.81,
+          "levelRequirement": 72,
+          "ManaPerMinute": 2532
+        },
+        "18": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.85,
+          "levelRequirement": 78,
+          "ManaPerMinute": 2743
+        },
+        "19": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.89,
+          "levelRequirement": 84,
+          "ManaPerMinute": 2968
+        },
+        "20": {
+          "attackSpeedMultiplier": -10,
+          "baseMultiplier": 0.94,
+          "levelRequirement": 90,
+          "ManaPerMinute": 3207
+        }
+      },
+      "sets": [
+        {
+          "label": "Blade Plunge",
+          "constants": {
+            "active_skill_base_area_of_effect_radius": 80,
+            "active_skill_base_secondary_area_of_effect_radius": 11,
+            "melee_conditional_step_distance": 20,
+            "plunging_blade_minimum_target_distance": 30,
+            "base_number_of_fissures": 3,
+            "channel_end_duration_as_%_of_use_time": 80,
+            "attack_maximum_action_distance_+": 50,
+            "skill_specific_stat_description_mode": 1,
+            "base_maximum_channel_time_ms": 4000,
+            "active_skill_damage_+%_final_while_dual_wielding": -30
+          },
+          "flags": [
+            "fissures_nova",
+            "attack_speed_modifiers_apply_to_over_time_cost",
+            "is_area_damage",
+            "channelled_skill_is_treated_as_a_non_channelled_for_cancelling_timing",
+            "branched_blade_pillar_fissures_do_not_create_blades",
+            "base_skill_show_average_damage_instead_of_dps",
+            "triggered_buried_blades_use_both_hands_while_dual_wielding",
+            "display_skill_hits_with_both_weapons_when_dual_wielding"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Explosion",
+          "constants": {
+            "melee_conditional_step_distance": 20,
+            "plunging_blade_minimum_target_distance": 30,
+            "channel_end_duration_as_%_of_use_time": 80,
+            "attack_maximum_action_distance_+": 50,
+            "skill_specific_stat_description_mode": 1,
+            "active_skill_damage_+%_final_while_dual_wielding": -30,
+            "active_skill_base_area_of_effect_radius": 14,
+            "plunging_blade_explosion_base_radius_+_at_max_charge": 4,
+            "plunging_blade_damage_+%_final_at_max_charge": 150,
+            "plunging_blade_physical_damage_%_to_convert_to_lightning_when_blade_is_charged": 60
+          },
+          "flags": [
+            "fissures_nova",
+            "is_area_damage",
+            "channelled_skill_is_treated_as_a_non_channelled_for_cancelling_timing",
+            "branched_blade_pillar_fissures_do_not_create_blades",
+            "base_skill_show_average_damage_instead_of_dps",
+            "triggered_buried_blades_use_both_hands_while_dual_wielding",
+            "display_skill_hits_with_both_weapons_when_dual_wielding",
+            "plunging_blade_explosion_inflict_bleeding_on_hit_when_coated_in_blood"
+          ],
+          "levels": {
+            "1": {
+              "baseMultiplier": 0.33,
+              "actorLevel": 1
+            },
+            "2": {
+              "baseMultiplier": 0.36,
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "baseMultiplier": 0.4,
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "baseMultiplier": 0.44,
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "baseMultiplier": 0.47,
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "baseMultiplier": 0.51,
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "baseMultiplier": 0.55,
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "baseMultiplier": 0.58,
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "baseMultiplier": 0.62,
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "baseMultiplier": 0.65,
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "baseMultiplier": 0.69,
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "baseMultiplier": 0.73,
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "baseMultiplier": 0.78,
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "baseMultiplier": 0.82,
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "baseMultiplier": 0.87,
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "baseMultiplier": 0.93,
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "baseMultiplier": 0.99,
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "baseMultiplier": 1.05,
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "baseMultiplier": 1.12,
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "baseMultiplier": 1.2,
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Lightning Bolts",
+          "constants": {
+            "melee_conditional_step_distance": 20,
+            "plunging_blade_minimum_target_distance": 30,
+            "channel_end_duration_as_%_of_use_time": 80,
+            "attack_maximum_action_distance_+": 50,
+            "skill_specific_stat_description_mode": 1,
+            "active_skill_damage_+%_final_while_dual_wielding": -30,
+            "blade_pillar_number_of_beams_to_create": 5,
+            "active_skill_base_area_of_effect_radius": 35,
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": 100
+          },
+          "flags": [
+            "fissures_nova",
+            "is_area_damage",
+            "channelled_skill_is_treated_as_a_non_channelled_for_cancelling_timing",
+            "branched_blade_pillar_fissures_do_not_create_blades",
+            "base_skill_show_average_damage_instead_of_dps",
+            "triggered_buried_blades_use_both_hands_while_dual_wielding",
+            "display_skill_hits_with_both_weapons_when_dual_wielding"
+          ],
+          "levels": {
+            "1": {
+              "baseMultiplier": 0.22,
+              "actorLevel": 1
+            },
+            "2": {
+              "baseMultiplier": 0.24,
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "baseMultiplier": 0.27,
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "baseMultiplier": 0.29,
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "baseMultiplier": 0.32,
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "baseMultiplier": 0.34,
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "baseMultiplier": 0.37,
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "baseMultiplier": 0.39,
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "baseMultiplier": 0.41,
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "baseMultiplier": 0.43,
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "baseMultiplier": 0.46,
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "baseMultiplier": 0.49,
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "baseMultiplier": 0.52,
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "baseMultiplier": 0.55,
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "baseMultiplier": 0.58,
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "baseMultiplier": 0.62,
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "baseMultiplier": 0.66,
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "baseMultiplier": 0.7,
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "baseMultiplier": 0.75,
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "baseMultiplier": 0.8,
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Blood Ground",
+          "constants": {
+            "melee_conditional_step_distance": 20,
+            "plunging_blade_minimum_target_distance": 30,
+            "channel_end_duration_as_%_of_use_time": 80,
+            "attack_maximum_action_distance_+": 50,
+            "skill_specific_stat_description_mode": 1,
+            "base_maximum_channel_time_ms": 4000,
+            "active_skill_damage_+%_final_while_dual_wielding": -30,
+            "active_skill_base_area_of_effect_radius": 20,
+            "base_skill_effect_duration": 4000,
+            "ground_blood_art_variation": 1020
+          },
+          "flags": [
+            "base_physical_damage_to_deal_per_minute",
+            "fissures_nova",
+            "is_area_damage",
+            "channelled_skill_is_treated_as_a_non_channelled_for_cancelling_timing",
+            "branched_blade_pillar_fissures_do_not_create_blades",
+            "base_skill_show_average_damage_instead_of_dps",
+            "triggered_buried_blades_use_both_hands_while_dual_wielding",
+            "display_skill_hits_with_both_weapons_when_dual_wielding"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Sand Disks",
+          "constants": {
+            "melee_conditional_step_distance": 20,
+            "plunging_blade_minimum_target_distance": 30,
+            "channel_end_duration_as_%_of_use_time": 80,
+            "attack_maximum_action_distance_+": 50,
+            "skill_specific_stat_description_mode": 1,
+            "active_skill_damage_+%_final_while_dual_wielding": -30,
+            "active_skill_base_area_of_effect_radius": 18,
+            "base_skill_effect_duration": 150,
+            "sand_disk_final_area_of_effect_+%_final": 100,
+            "sand_disk_hit_frequency_ms": 150,
+            "sand_disk_base_number_of_disks_to_create": 1
+          },
+          "flags": [
+            "fissures_nova",
+            "is_area_damage",
+            "channelled_skill_is_treated_as_a_non_channelled_for_cancelling_timing",
+            "branched_blade_pillar_fissures_do_not_create_blades",
+            "base_skill_show_average_damage_instead_of_dps",
+            "triggered_buried_blades_use_both_hands_while_dual_wielding",
+            "display_skill_hits_with_both_weapons_when_dual_wielding",
+            "sand_disks_unaffected_by_modifiers_to_number_of_disks",
+            "sand_disks_do_not_move",
+            "display_statset_hide_usage_stats",
+            "is_sand_disk_stat_set",
+            "sand_disks_use_both_hands_while_dual_wielding"
+          ],
+          "levels": {
+            "1": {
+              "baseMultiplier": 0.12,
+              "actorLevel": 1
+            },
+            "2": {
+              "baseMultiplier": 0.13,
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "baseMultiplier": 0.15,
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "baseMultiplier": 0.16,
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "baseMultiplier": 0.17,
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "baseMultiplier": 0.19,
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "baseMultiplier": 0.2,
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "baseMultiplier": 0.21,
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "baseMultiplier": 0.22,
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "baseMultiplier": 0.24,
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "baseMultiplier": 0.25,
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "baseMultiplier": 0.27,
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "baseMultiplier": 0.28,
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "baseMultiplier": 0.3,
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "baseMultiplier": 0.32,
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "baseMultiplier": 0.34,
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "baseMultiplier": 0.36,
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "baseMultiplier": 0.38,
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "baseMultiplier": 0.41,
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "baseMultiplier": 0.43,
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    },
+    "TriggeredBladePillarPlayer": {
+      "file": "src/Data/Skills/act_str.lua",
+      "name": "Buried Blade",
+      "weaponTypes": [
+        "One Hand Sword",
+        "Two Hand Sword"
+      ],
+      "levels": {
+        "1": {
+          "baseMultiplier": 0.25,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "2": {
+          "baseMultiplier": 0.27,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "3": {
+          "baseMultiplier": 0.3,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "4": {
+          "baseMultiplier": 0.33,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "5": {
+          "baseMultiplier": 0.36,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "6": {
+          "baseMultiplier": 0.38,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "7": {
+          "baseMultiplier": 0.41,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "8": {
+          "baseMultiplier": 0.43,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "9": {
+          "baseMultiplier": 0.46,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "10": {
+          "baseMultiplier": 0.48,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "11": {
+          "baseMultiplier": 0.5,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "12": {
+          "baseMultiplier": 0.53,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "13": {
+          "baseMultiplier": 0.55,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "14": {
+          "baseMultiplier": 0.58,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "15": {
+          "baseMultiplier": 0.61,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "16": {
+          "baseMultiplier": 0.64,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "17": {
+          "baseMultiplier": 0.67,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "18": {
+          "baseMultiplier": 0.71,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "19": {
+          "baseMultiplier": 0.74,
+          "levelRequirement": 0,
+          "Mana": 0
+        },
+        "20": {
+          "baseMultiplier": 0.78,
+          "levelRequirement": 0,
+          "Mana": 0
+        }
+      },
+      "sets": [
+        {
+          "label": "Eruption",
+          "constants": {
+            "base_skill_effect_duration": 8000,
+            "base_secondary_skill_effect_duration": 4000,
+            "active_skill_base_area_of_effect_radius": 10,
+            "base_maximum_number_of_blade_pillars_allowed": 10
+          },
+          "flags": [
+            "is_area_damage",
+            "triggerable_in_any_set",
+            "secondary_skill_triggered_by_primary_skill_of_gem",
+            "display_statset_hide_usage_stats",
+            "is_buried_blade_stat_set"
+          ],
+          "levels": {
+            "1": {
+              "actorLevel": 1
+            },
+            "2": {
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "actorLevel": 97.699996948242
+            }
+          }
+        },
+        {
+          "label": "Charged Blades",
+          "constants": {
+            "base_skill_effect_duration": 8000,
+            "base_secondary_skill_effect_duration": 4000,
+            "base_maximum_number_of_blade_pillars_allowed": 10,
+            "blade_pillar_number_of_beams_to_create": 3,
+            "active_skill_base_area_of_effect_radius": 35,
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": 100,
+            "blade_pillar_beam_frequency_ms": 800
+          },
+          "flags": [
+            "triggerable_in_any_set",
+            "secondary_skill_triggered_by_primary_skill_of_gem",
+            "display_statset_hide_usage_stats",
+            "is_source_of_chaining_lightning_damage",
+            "attack_is_not_melee_override"
+          ],
+          "levels": {
+            "1": {
+              "baseMultiplier": 0.12,
+              "actorLevel": 1
+            },
+            "2": {
+              "baseMultiplier": 0.13,
+              "actorLevel": 3.4519999027252
+            },
+            "3": {
+              "baseMultiplier": 0.15,
+              "actorLevel": 6.7670001983643
+            },
+            "4": {
+              "baseMultiplier": 0.16,
+              "actorLevel": 10.307999610901
+            },
+            "5": {
+              "baseMultiplier": 0.17,
+              "actorLevel": 14.074999809265
+            },
+            "6": {
+              "baseMultiplier": 0.19,
+              "actorLevel": 18.068000793457
+            },
+            "7": {
+              "baseMultiplier": 0.2,
+              "actorLevel": 22.287000656128
+            },
+            "8": {
+              "baseMultiplier": 0.21,
+              "actorLevel": 26.732000350952
+            },
+            "9": {
+              "baseMultiplier": 0.22,
+              "actorLevel": 31.40299987793
+            },
+            "10": {
+              "baseMultiplier": 0.24,
+              "actorLevel": 36.299999237061
+            },
+            "11": {
+              "baseMultiplier": 0.25,
+              "actorLevel": 41.423000335693
+            },
+            "12": {
+              "baseMultiplier": 0.27,
+              "actorLevel": 46.771999359131
+            },
+            "13": {
+              "baseMultiplier": 0.28,
+              "actorLevel": 52.34700012207
+            },
+            "14": {
+              "baseMultiplier": 0.3,
+              "actorLevel": 58.147998809814
+            },
+            "15": {
+              "baseMultiplier": 0.32,
+              "actorLevel": 64.175003051758
+            },
+            "16": {
+              "baseMultiplier": 0.34,
+              "actorLevel": 70.428001403809
+            },
+            "17": {
+              "baseMultiplier": 0.36,
+              "actorLevel": 76.906997680664
+            },
+            "18": {
+              "baseMultiplier": 0.38,
+              "actorLevel": 83.611999511719
+            },
+            "19": {
+              "baseMultiplier": 0.41,
+              "actorLevel": 90.542999267578
+            },
+            "20": {
+              "baseMultiplier": 0.43,
+              "actorLevel": 97.699996948242
+            }
+          }
+        }
+      ]
+    }
+  },
+  "weaponBases": {
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/EtherealBlade1": {
+      "name": "Ethereal Blade",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 5,
+        "PhysicalMax": 10,
+        "CritChanceBase": 6,
+        "AttackRateBase": 1.5,
+        "Range": 14
+      },
+      "req": {},
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1": {
+      "name": "Glass Shank",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 4,
+        "PhysicalMax": 7,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.85,
+        "Range": 14
+      },
+      "req": {},
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2": {
+      "name": "Crone Knife",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 4,
+        "PhysicalMax": 9,
+        "ColdMin": 1,
+        "ColdMax": 3,
+        "CritChanceBase": 17,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 5,
+        "dex": 9,
+        "int": 8
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3": {
+      "name": "Simple Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 6,
+        "PhysicalMax": 14,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.9,
+        "Range": 14
+      },
+      "req": {
+        "level": 10,
+        "dex": 15,
+        "int": 11
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4": {
+      "name": "Skinning Knife",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 8,
+        "PhysicalMax": 21,
+        "CritChanceBase": 14,
+        "AttackRateBase": 1.7,
+        "Range": 14
+      },
+      "req": {
+        "level": 16,
+        "dex": 21,
+        "int": 16
+      },
+      "implicit": "Gain (8-12) Life per enemy killed"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5": {
+      "name": "Moon Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 9,
+        "PhysicalMax": 20,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 20,
+        "dex": 25,
+        "int": 19
+      },
+      "implicit": "Ambushing Strikes are Lunaris Boosted"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6": {
+      "name": "Engraved Knife",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 8,
+        "PhysicalMax": 33,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.6,
+        "Range": 14
+      },
+      "req": {
+        "level": 27,
+        "dex": 33,
+        "int": 24
+      },
+      "implicit": "Damage of Ambushing Hits with this weapon is Lucky"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7": {
+      "name": "Obsidian Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 10,
+        "PhysicalMax": 29,
+        "CritChanceBase": 16,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 33,
+        "dex": 39,
+        "int": 29
+      },
+      "implicit": "Ambushing Hits with this weapon inflict Bleeding"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8": {
+      "name": "Bloodletting Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 13,
+        "PhysicalMax": 34,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.7,
+        "Range": 14
+      },
+      "req": {
+        "level": 39,
+        "dex": 46,
+        "int": 33
+      },
+      "implicit": "Ambushing Hits with this Weapon inflict Corrupted Blood on\\nHit equal to (21-37)% of Damage dealt"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9": {
+      "name": "Mail Breaker",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 17,
+        "PhysicalMax": 35,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 45,
+        "dex": 52,
+        "int": 37
+      },
+      "implicit": "Ambushing Hits with this weapon Break (400-500) Armour"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10": {
+      "name": "Phantom Kris",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 14,
+        "PhysicalMax": 43,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.75,
+        "Range": 14
+      },
+      "req": {
+        "level": 49,
+        "dex": 57,
+        "int": 40
+      },
+      "implicit": "+(5-7) to Maximum Darkness"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11": {
+      "name": "Parrying Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 14,
+        "PhysicalMax": 49,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 54,
+        "dex": 62,
+        "int": 44
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12": {
+      "name": "Charged Dirk",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 9,
+        "PhysicalMax": 49,
+        "LightningMin": 3,
+        "LightningMax": 21,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.7,
+        "Range": 14
+      },
+      "req": {
+        "level": 58,
+        "dex": 66,
+        "int": 47
+      },
+      "implicit": "Impales inflicted with this Weapon are Electrified"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13": {
+      "name": "Cinquedea",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 15,
+        "PhysicalMax": 45,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.75,
+        "Range": 14
+      },
+      "req": {
+        "level": 61,
+        "dex": 69,
+        "int": 49
+      },
+      "implicit": "Extracts an additional Impale on Hit"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2Endgame": {
+      "name": "Hexed Blade",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 20,
+        "PhysicalMax": 42,
+        "ColdMin": 6,
+        "ColdMax": 14,
+        "CritChanceBase": 17.5,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 67,
+        "dex": 78,
+        "int": 57
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame": {
+      "name": "Honed Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 22,
+        "PhysicalMax": 51,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.9,
+        "Range": 14
+      },
+      "req": {
+        "level": 72,
+        "dex": 88,
+        "int": 67
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame": {
+      "name": "Crescent Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 22,
+        "PhysicalMax": 50,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 79,
+        "dex": 102,
+        "int": 82
+      },
+      "implicit": "Ambushing Strikes are Lunaris Boosted"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame": {
+      "name": "Ornate Knife",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 17,
+        "PhysicalMax": 68,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.6,
+        "Range": 14
+      },
+      "req": {
+        "level": 77,
+        "dex": 98,
+        "int": 78
+      },
+      "implicit": "Damage of Ambushing Hits with this weapon is Lucky"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame": {
+      "name": "Midnight Dirk",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 16,
+        "PhysicalMax": 49,
+        "CritChanceBase": 17,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 74,
+        "dex": 92,
+        "int": 72
+      },
+      "implicit": "Ambushing Hits with this weapon inflict Bleeding"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame": {
+      "name": "Ritual Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 20,
+        "PhysicalMax": 53,
+        "CritChanceBase": 16,
+        "AttackRateBase": 1.7,
+        "Range": 14
+      },
+      "req": {
+        "level": 78,
+        "dex": 100,
+        "int": 80
+      },
+      "implicit": "Ambushing Hits with this Weapon inflict Corrupted Blood on\\nHit equal to (21-37)% of Damage dealt"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame": {
+      "name": "Plate Piercer",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 24,
+        "PhysicalMax": 50,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.8,
+        "Range": 14
+      },
+      "req": {
+        "level": 75,
+        "dex": 94,
+        "int": 74
+      },
+      "implicit": "Ambushing Hits with this weapon Break (1500-2000) Armour"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame": {
+      "name": "Spectral Kris",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 18,
+        "PhysicalMax": 55,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.75,
+        "Range": 14
+      },
+      "req": {
+        "level": 76,
+        "dex": 96,
+        "int": 76
+      },
+      "implicit": "+(5-7) to Maximum Darkness"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12Endgame": {
+      "name": "Storm Dagger",
+      "type": "Dagger",
+      "weapon": {
+        "PhysicalMin": 10,
+        "PhysicalMax": 60,
+        "LightningMin": 4,
+        "LightningMax": 25,
+        "CritChanceBase": 15,
+        "AttackRateBase": 1.7,
+        "Range": 14
+      },
+      "req": {
+        "level": 77,
+        "dex": 98,
+        "int": 78
+      },
+      "implicit": "Impales inflicted with this Weapon are Electrified"
+    },
+    "Metadata/items/Weapons/OneHandWeapons/OneHandSwords/OneHandSwordDemigods1": {
+      "name": "Golden Blade",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 3,
+        "PhysicalMax": 28,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.1,
+        "Range": 13
+      },
+      "req": {},
+      "implicit": "+(16-24) to all Attributes"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1": {
+      "name": "Shortsword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 6,
+        "PhysicalMax": 9,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.55,
+        "Range": 13
+      },
+      "req": {},
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2": {
+      "name": "Broadsword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 9,
+        "PhysicalMax": 12,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.5,
+        "Range": 13
+      },
+      "req": {
+        "level": 5,
+        "str": 8,
+        "dex": 9
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3": {
+      "name": "Sanctuary Sword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 10,
+        "PhysicalMax": 17,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 10,
+        "str": 11,
+        "dex": 15
+      },
+      "implicit": "Grants Skill: Parry\\nParried Debuff lasts for an additional +1 second"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4": {
+      "name": "Scimitar",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 14,
+        "PhysicalMax": 23,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.55,
+        "Range": 13
+      },
+      "req": {
+        "level": 16,
+        "str": 16,
+        "dex": 21
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5": {
+      "name": "Charred Shortsword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 15,
+        "PhysicalMax": 28,
+        "FireMin": 6,
+        "FireMax": 12,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 22,
+        "str": 20,
+        "dex": 28
+      },
+      "implicit": "Grants Skill: Parry\\nIgnites you inflict deal Damage (15-25)% faster"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6": {
+      "name": "Sickle Sword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 17,
+        "PhysicalMax": 36,
+        "CritChanceBase": 7,
+        "AttackRateBase": 1.4,
+        "Range": 13
+      },
+      "req": {
+        "level": 27,
+        "str": 24,
+        "dex": 33
+      },
+      "implicit": "Grants Skill: Parry\\n25% increased Melee Strike Range with this weapon"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7": {
+      "name": "Slaughter Blade",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 29,
+        "PhysicalMax": 43,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.35,
+        "Range": 13
+      },
+      "req": {
+        "level": 33,
+        "str": 29,
+        "dex": 39
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8": {
+      "name": "Treasured Blade",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 29,
+        "PhysicalMax": 39,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 37,
+        "str": 32,
+        "dex": 44
+      },
+      "implicit": "Grants Skill: Parry\\n(15-20)% increased Rarity of Items found"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9": {
+      "name": "Cutlass",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 33,
+        "PhysicalMax": 49,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.5,
+        "Range": 13
+      },
+      "req": {
+        "level": 45,
+        "str": 37,
+        "dex": 52
+      },
+      "implicit": "Grants Skill: Parry\\nReady Stance has 25% less Movement Speed Penalty"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword10": {
+      "name": "Runic Shortsword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 25,
+        "PhysicalMax": 51,
+        "CritChanceBase": 6,
+        "AttackRateBase": 1.5,
+        "Range": 13
+      },
+      "req": {
+        "level": 48,
+        "str": 40,
+        "dex": 55
+      },
+      "implicit": "Grants Skill: Parry\\n+1 to maximum Sockets"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11": {
+      "name": "Kopis",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 30,
+        "PhysicalMax": 56,
+        "CritChanceBase": 8,
+        "AttackRateBase": 1.4,
+        "Range": 13
+      },
+      "req": {
+        "level": 51,
+        "str": 42,
+        "dex": 59
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12": {
+      "name": "Commander Sword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 40,
+        "PhysicalMax": 54,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 54,
+        "str": 44,
+        "dex": 62
+      },
+      "implicit": "Grants Skill: Parry\\nRallies for (10-12)% of Weapon Damage"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13": {
+      "name": "Falchion",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 40,
+        "PhysicalMax": 67,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.4,
+        "Range": 13
+      },
+      "req": {
+        "level": 57,
+        "str": 46,
+        "dex": 65
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14": {
+      "name": "Gothic Sword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 35,
+        "PhysicalMax": 53,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 61,
+        "str": 49,
+        "dex": 69
+      },
+      "implicit": "Grants Skill: Parry\\nYour Strikes are Vampirically Boosted once every 6 seconds"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword15": {
+      "name": "Dark Blade",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 33,
+        "PhysicalMax": 69,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 63,
+        "str": 51,
+        "dex": 72
+      },
+      "implicit": "Grants Skill: Parry\\nGrants (2-3) Rage on Hit\\nGains 1 to 2 Added Chaos damage per Rage"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3Endgame": {
+      "name": "Mortuary Sword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 40,
+        "PhysicalMax": 67,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 67,
+        "str": 57,
+        "dex": 78
+      },
+      "implicit": "Grants Skill: Parry\\nParried Debuff lasts for an additional +1 second"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame": {
+      "name": "Sabre",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 42,
+        "PhysicalMax": 70,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.55,
+        "Range": 13
+      },
+      "req": {
+        "level": 71,
+        "str": 67,
+        "dex": 88
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5Endgame": {
+      "name": "Molten Shortsword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 43,
+        "PhysicalMax": 79,
+        "FireMin": 18,
+        "FireMax": 34,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 79,
+        "str": 82,
+        "dex": 102
+      },
+      "implicit": "Grants Skill: Parry\\nIgnites you inflict deal Damage (15-25)% faster"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9Endgame": {
+      "name": "Messer",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 52,
+        "PhysicalMax": 78,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.5,
+        "Range": 13
+      },
+      "req": {
+        "level": 77,
+        "str": 78,
+        "dex": 98
+      },
+      "implicit": "Grants Skill: Parry\\nReady Stance has 25% less Movement Speed Penalty"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame": {
+      "name": "Machete",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 58,
+        "PhysicalMax": 87,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.35,
+        "Range": 13
+      },
+      "req": {
+        "level": 75,
+        "str": 74,
+        "dex": 94
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword10Endgame": {
+      "name": "Kalguuran Shortsword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 35,
+        "PhysicalMax": 74,
+        "CritChanceBase": 6,
+        "AttackRateBase": 1.5,
+        "Range": 13
+      },
+      "req": {
+        "level": 73,
+        "str": 76,
+        "dex": 92
+      },
+      "implicit": "Grants Skill: Parry\\n+1 to maximum Sockets"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame": {
+      "name": "Imperial Sword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 55,
+        "PhysicalMax": 74,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 78,
+        "str": 80,
+        "dex": 100
+      },
+      "implicit": "Grants Skill: Parry\\nRallies for (10-12)% of Weapon Damage"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame": {
+      "name": "Vampiric Sword",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 43,
+        "PhysicalMax": 64,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.45,
+        "Range": 13
+      },
+      "req": {
+        "level": 76,
+        "str": 84,
+        "dex": 96
+      },
+      "implicit": "Grants Skill: Parry\\nYour Strikes are Vampirically Boosted once every 6 seconds"
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordDemigod": {
+      "name": "Golden Blade",
+      "type": "One Hand Sword",
+      "weapon": {
+        "PhysicalMin": 6,
+        "PhysicalMax": 9,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.55,
+        "Range": 13
+      },
+      "req": {},
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1": {
+      "name": "Corroded Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 9,
+        "PhysicalMax": 14,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.3,
+        "Range": 16
+      },
+      "req": {},
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2": {
+      "name": "Bastard Sword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 12,
+        "PhysicalMax": 22,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 5,
+        "str": 9,
+        "dex": 8
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3": {
+      "name": "Vampiric Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 15,
+        "PhysicalMax": 25,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 9,
+        "str": 14,
+        "dex": 11
+      },
+      "implicit": "Leeches (8-12)% of Physical Damage as Life"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4": {
+      "name": "Rippled Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 18,
+        "PhysicalMax": 38,
+        "CritChanceBase": 8,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 16,
+        "str": 21,
+        "dex": 16
+      },
+      "implicit": "Hits have (10-15)% chance to refresh Bleeding Duration"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5": {
+      "name": "Ritual Sword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 26,
+        "PhysicalMax": 49,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.2,
+        "Range": 16
+      },
+      "req": {
+        "level": 23,
+        "str": 29,
+        "dex": 21
+      },
+      "implicit": "Breaks (10-15) Armour on Hit"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6": {
+      "name": "Arced Blade",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 30,
+        "PhysicalMax": 55,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.3,
+        "Range": 16
+      },
+      "req": {
+        "level": 27,
+        "str": 33,
+        "dex": 24
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7": {
+      "name": "Flourished Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 45,
+        "PhysicalMax": 60,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.2,
+        "Range": 16
+      },
+      "req": {
+        "level": 33,
+        "str": 39,
+        "dex": 29
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8": {
+      "name": "Saw Blade",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 49,
+        "PhysicalMax": 73,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.15,
+        "Range": 16
+      },
+      "req": {
+        "level": 37,
+        "str": 44,
+        "dex": 32
+      },
+      "implicit": "Skills used while Readied have (20-25)% increased Area of Effect"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9": {
+      "name": "Arming Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 46,
+        "PhysicalMax": 96,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.2,
+        "Range": 16
+      },
+      "req": {
+        "level": 45,
+        "str": 52,
+        "dex": 37
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10": {
+      "name": "Chieftain Sword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 39,
+        "PhysicalMax": 72,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 47,
+        "str": 54,
+        "dex": 39
+      },
+      "implicit": "Buried Blades are Ancestrally Boosted"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11": {
+      "name": "Claymore",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 67,
+        "PhysicalMax": 91,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.2,
+        "Range": 16
+      },
+      "req": {
+        "level": 51,
+        "str": 59,
+        "dex": 42
+      },
+      "implicit": "Culling Strike against Unique Enemies"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12": {
+      "name": "Twilight Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 48,
+        "PhysicalMax": 101,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 54,
+        "str": 62,
+        "dex": 44
+      },
+      "implicit": "Bejewelled"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13": {
+      "name": "Montante",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 67,
+        "PhysicalMax": 100,
+        "CritChanceBase": 6.5,
+        "AttackRateBase": 1.15,
+        "Range": 16
+      },
+      "req": {
+        "level": 56,
+        "str": 64,
+        "dex": 46
+      },
+      "implicit": "(15-20)% increased Area of Effect for Attacks"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14": {
+      "name": "Regalia Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 63,
+        "PhysicalMax": 104,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 58,
+        "str": 68,
+        "dex": 48
+      },
+      "implicit": "Purifies on Killing Blow"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15": {
+      "name": "Dread Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 54,
+        "PhysicalMax": 112,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.2,
+        "Range": 16
+      },
+      "req": {
+        "level": 61,
+        "str": 75,
+        "dex": 53
+      },
+      "implicit": "Intimidate enemies in your Presence on kill"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16": {
+      "name": "Greatsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 81,
+        "PhysicalMax": 190,
+        "CritChanceBase": 7.5,
+        "AttackRateBase": 1,
+        "Range": 16
+      },
+      "req": {
+        "level": 73,
+        "str": 114,
+        "dex": 41
+      },
+      "implicit": "25% increased Melee Strike Range with this weapon"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword17": {
+      "name": "Montante",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 67,
+        "PhysicalMax": 100,
+        "CritChanceBase": 6.5,
+        "AttackRateBase": 1.15,
+        "Range": 16
+      },
+      "req": {
+        "level": 56,
+        "str": 64,
+        "dex": 46
+      },
+      "implicit": "Bejewelled"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame": {
+      "name": "Khanda",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 72,
+        "PhysicalMax": 133,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.2,
+        "Range": 16
+      },
+      "req": {
+        "level": 77,
+        "str": 100,
+        "dex": 71
+      },
+      "implicit": "Breaks (100-150) Armour on Hit"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame": {
+      "name": "Flamberge",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 57,
+        "PhysicalMax": 118,
+        "CritChanceBase": 8,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 71,
+        "str": 87,
+        "dex": 62
+      },
+      "implicit": "Hits have (10-15)% chance to refresh Bleeding Duration"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3Endgame": {
+      "name": "Hungering Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 64,
+        "PhysicalMax": 107,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 67,
+        "str": 78,
+        "dex": 56
+      },
+      "implicit": "Leeches (10-15)% of Physical Damage as Life"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame": {
+      "name": "Lithe Blade",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 64,
+        "PhysicalMax": 118,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.3,
+        "Range": 16
+      },
+      "req": {
+        "level": 72,
+        "str": 89,
+        "dex": 63
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame": {
+      "name": "Balanced Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 92,
+        "PhysicalMax": 124,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.2,
+        "Range": 16
+      },
+      "req": {
+        "level": 79,
+        "str": 104,
+        "dex": 74
+      },
+      "implicit": "Grants Skill: Parry"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame": {
+      "name": "Ancestral Sword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 59,
+        "PhysicalMax": 110,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 76,
+        "str": 98,
+        "dex": 70
+      },
+      "implicit": "Buried Blades are Ancestrally Boosted"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12Endgame": {
+      "name": "Ornate Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 64,
+        "PhysicalMax": 133,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 74,
+        "str": 93,
+        "dex": 66
+      },
+      "implicit": "Bejewelled"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame": {
+      "name": "Holy Longsword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 79,
+        "PhysicalMax": 131,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.25,
+        "Range": 16
+      },
+      "req": {
+        "level": 75,
+        "str": 95,
+        "dex": 67
+      },
+      "implicit": "Purifies on Killing Blow"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame": {
+      "name": "Tyrant Blade",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 66,
+        "PhysicalMax": 138,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.2,
+        "Range": 16
+      },
+      "req": {
+        "level": 78,
+        "str": 102,
+        "dex": 73
+      },
+      "implicit": "Intimidate enemies in your Presence on kill"
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium2": {
+      "name": "Runeforged Bastard Sword",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 52,
+        "PhysicalMax": 96,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.35,
+        "Range": 16
+      },
+      "req": {
+        "level": 46,
+        "str": 53,
+        "dex": 38
+      },
+      "implicit": null
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium6": {
+      "name": "Runeforged Arced Blade",
+      "type": "Two Hand Sword",
+      "weapon": {
+        "PhysicalMin": 46,
+        "PhysicalMax": 86,
+        "CritChanceBase": 5,
+        "AttackRateBase": 1.4,
+        "Range": 16
+      },
+      "req": {
+        "level": 48,
+        "str": 55,
+        "dex": 40
+      },
+      "implicit": null
+    }
+  },
+  "sources": {
+    "src/Data/Skills/act_int.lua": "97871079a2cc07297b3f413548933a16020907de",
+    "src/Data/Skills/act_str.lua": "525cd4e34df27b1b7cb7a586a570886acb15b7de",
+    "src/Data/Bases/dagger.lua": "3d2855a5891ca50ee77826f0058aca42c7d3fd6f",
+    "src/Data/Bases/sword.lua": "8edac2b7e05624fb5f30994fcba207d4f86d05c8"
+  }
+}
