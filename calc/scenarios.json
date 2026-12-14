@@ -1,0 +1,149 @@
+{
+  "profiles": [
+    {
+      "name": "Campaign",
+      "level": 36,
+      "gem": 10,
+      "points": 40,
+      "trials": 1,
+      "dagger": "Obsidian Dagger",
+      "sword": "Flourished Longsword",
+      "dagAffix": {
+        "phys": 70,
+        "flat": 6,
+        "as": 10,
+        "crit": 10
+      },
+      "swordAffix": {
+        "phys": 80,
+        "flat": 10,
+        "as": 10,
+        "crit": 10
+      },
+      "accuracy": 0.9,
+      "life": 1000,
+      "es": 450,
+      "mana": 300,
+      "extraAttack": 20,
+      "extraSpeed": 5,
+      "extraCritBonus": 0
+    },
+    {
+      "name": "Early maps",
+      "level": 64,
+      "gem": 15,
+      "points": 75,
+      "trials": 3,
+      "dagger": "Parrying Dagger",
+      "sword": "Regalia Longsword",
+      "dagAffix": {
+        "phys": 110,
+        "flat": 14,
+        "as": 15,
+        "crit": 15
+      },
+      "swordAffix": {
+        "phys": 130,
+        "flat": 20,
+        "as": 15,
+        "crit": 15
+      },
+      "accuracy": 0.95,
+      "life": 1600,
+      "es": 1600,
+      "mana": 500,
+      "extraAttack": 60,
+      "extraSpeed": 15,
+      "extraCritBonus": 30
+    },
+    {
+      "name": "Late maps",
+      "level": 90,
+      "gem": 20,
+      "points": 110,
+      "trials": 4,
+      "dagger": "Honed Dagger",
+      "sword": "Lithe Blade",
+      "dagAffix": {
+        "phys": 170,
+        "flat": 25,
+        "as": 20,
+        "crit": 25
+      },
+      "swordAffix": {
+        "phys": 190,
+        "flat": 35,
+        "as": 20,
+        "crit": 25
+      },
+      "accuracy": 0.98,
+      "life": 2300,
+      "es": 4000,
+      "mana": 750,
+      "extraAttack": 120,
+      "extraSpeed": 25,
+      "extraCritBonus": 60
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "low",
+      "shadeDash": 0,
+      "backstab": 0,
+      "shadeFactor": 0.5,
+      "extractionHits": 2,
+      "assaultHands": 3,
+      "boltHits": 0,
+      "eruption": 0,
+      "overhead": 1.5,
+      "conduitUptime": 0.5,
+      "shock": 0,
+      "crashing": 0.25,
+      "blind": 0,
+      "close": 0.05
+    },
+    {
+      "name": "mid",
+      "shadeDash": 1,
+      "backstab": 1,
+      "shadeFactor": 0.75,
+      "extractionHits": 3,
+      "assaultHands": 4,
+      "boltHits": 2,
+      "eruption": 1,
+      "overhead": 0.9,
+      "conduitUptime": 0.9,
+      "shock": 0.15,
+      "crashing": 0.75,
+      "blind": 0,
+      "close": 0.1
+    },
+    {
+      "name": "high",
+      "shadeDash": 3,
+      "backstab": 1,
+      "shadeFactor": 1,
+      "extractionHits": 3,
+      "assaultHands": 5,
+      "boltHits": 5,
+      "eruption": 1,
+      "overhead": 0.45,
+      "conduitUptime": 1,
+      "shock": 0.25,
+      "crashing": 0.95,
+      "blind": 0,
+      "close": 0.2
+    }
+  ],
+  "notes": [
+    "All gear affixes are hypothetical local displayed-stat inputs, not verified market prices or legal roll tiers.",
+    "Profiles are independent test budgets, not proof that the point count is available at an exact level.",
+    "No quality, implicit damage effects, rage, poisons, Wither, Despair, on-kill explosions, impale, Eclipse or max shock credited; source contains more mechanics than this model.",
+    "Two identical dagger weapons; one actual hand hit for normal strikes; explicit assumed hit counts and shade factor; vary rather than double blindly.",
+    "Fixed physical mitigation 25%; chaos resistance 25%; lightning resistance 40% before penetration. Shock, target hit chance and crit assumed. Not PoB or measured boss DPS.",
+    "Chronomancer skill speed midpoint only, not a simulator of buff timing. Lich Conduit uptime scenario; mana drain continuous, not solved; sustained DPS conditional on resource recovery.",
+    "Sword uses un-readied baseline with conditional blade pulses, not guaranteed self-shotgun; no Blade Plunge in core loop. Verify ready stance and Blade Conduit in game.",
+    "Mana consumption from support costs where specified; excludes curse/Shroud/Whispers upkeep and leech, except constant Conduit drain. Compare additional overhead separately.",
+    "Critical damage increased bonus applies to default +100% bonus. Actual crit mechanics and gear roll ranges require validation. Stats parser intentionally handles a strict subset and leaves unsupported/conditional nodes out."
+  ]
+}
