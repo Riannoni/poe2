@@ -1,0 +1,176 @@
+{
+  "Blade of Night": {
+    "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+    "tier": 3,
+    "type": "Attack",
+    "weapon": "Dagger"
+  },
+  "Shadow Assault": {
+    "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+    "tier": 5,
+    "type": "Attack",
+    "weapon": "Dagger"
+  },
+  "Shadow Extraction": {
+    "id": "Metadata/Items/Gems/SkillGemShadowExtraction",
+    "tier": 7,
+    "type": "Attack",
+    "weapon": "Dagger"
+  },
+  "Whispers of the Damned": {
+    "id": "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+    "tier": 5,
+    "type": "Warcry",
+    "weapon": null
+  },
+  "Ethereal Knives": {
+    "id": "Metadata/Items/Gems/SkillGemEtherealKnives",
+    "tier": 1,
+    "type": "Attack",
+    "weapon": "Dagger"
+  },
+  "Shroud": {
+    "id": "Metadata/Items/Gems/SkillGemShroud",
+    "tier": 1,
+    "type": "Attack",
+    "weapon": "Dagger"
+  },
+  "Eclipse": {
+    "id": "Metadata/Items/Gems/SkillGemEclipse",
+    "tier": 13,
+    "type": "Spell",
+    "weapon": "Any Martial Weapon, Unarmed"
+  },
+  "Viper Strike": {
+    "id": "Metadata/Items/Gems/SkillGemViperStrike",
+    "tier": 1,
+    "type": "Attack",
+    "weapon": "Dagger"
+  },
+  "Charged Slash": {
+    "id": "Metadata/Items/Gems/SkillGemChargedSlash",
+    "tier": 1,
+    "type": "Attack",
+    "weapon": "One Hand Sword, Two Hand Sword"
+  },
+  "Earthrend": {
+    "id": "Metadata/Items/Gems/SkillGemEarthrend",
+    "tier": 3,
+    "type": "Attack",
+    "weapon": "One Hand Sword, Two Hand Sword"
+  },
+  "Rending Dash": {
+    "id": "Metadata/Items/Gems/SkillGemRendingDash",
+    "tier": 5,
+    "type": "Attack",
+    "weapon": "One Hand Sword, Two Hand Sword"
+  },
+  "Blade Plunge": {
+    "id": "Metadata/Items/Gems/SkillGemBladePlunge",
+    "tier": 5,
+    "type": "Attack",
+    "weapon": "Two Hand Sword"
+  },
+  "Sand Scour": {
+    "id": "Metadata/Items/Gems/SkillGemSandScour",
+    "tier": 1,
+    "type": "Attack",
+    "weapon": "One Hand Sword, Two Hand Sword"
+  },
+  "Blade Conduit": {
+    "id": "Metadata/Items/Gems/SkillGemBladeConduit",
+    "tier": 9,
+    "type": "Attack",
+    "weapon": "One Hand Sword, Two Hand Sword"
+  },
+  "Worldcutter": {
+    "id": "Metadata/Items/Gems/SkillGemWorldcutter",
+    "tier": 11,
+    "type": "Attack",
+    "weapon": "Two Hand Sword"
+  },
+  "Despair": {
+    "id": "Metadata/Items/Gems/SkillGemDespair",
+    "tier": 9,
+    "type": "Spell",
+    "weapon": null
+  },
+  "Rapid Attacks I": {
+    "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+    "tier": 1,
+    "type": "Support",
+    "weapon": null
+  },
+  "Close Combat I": {
+    "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+    "tier": 3,
+    "type": "Support",
+    "weapon": null
+  },
+  "Efficiency I": {
+    "id": "Metadata/Items/Gems/SupportGemInspiration",
+    "tier": 1,
+    "type": "Support",
+    "weapon": null
+  },
+  "Life Leech I": {
+    "id": "Metadata/Items/Gems/SupportGemLifeThief",
+    "tier": 2,
+    "type": "Support",
+    "weapon": null
+  },
+  "Mana Leech": {
+    "id": "Metadata/Items/Gems/SupportGemSoulThief",
+    "tier": 2,
+    "type": "Support",
+    "weapon": null
+  },
+  "Conceal": {
+    "id": "Metadata/Items/Gem/SupportGemConceal",
+    "tier": 1,
+    "type": "Support",
+    "weapon": null
+  },
+  "Withering Touch": {
+    "id": "Metadata/Items/Gems/SupportGemWitheringTouch",
+    "tier": 1,
+    "type": "Support",
+    "weapon": null
+  },
+  "Elemental Armament I": {
+    "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+    "tier": 1,
+    "type": "Support",
+    "weapon": null
+  },
+  "Magnified Area I": {
+    "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+    "tier": 1,
+    "type": "Support",
+    "weapon": null
+  },
+  "Rage I": {
+    "id": "Metadata/Items/Gems/SupportGemRage",
+    "tier": 1,
+    "type": "Support",
+    "weapon": null
+  },
+  "Ghost Dance": {
+    "id": "Metadata/Items/Gems/SkillGemGhostDance",
+    "tier": 4,
+    "type": "Buff",
+    "weapon": null
+  },
+  "Wind Dancer": {
+    "id": "Metadata/Items/Gem/SkillGemWindDancer",
+    "tier": 4,
+    "type": "Buff",
+    "weapon": "Any Martial Weapon"
+  },
+  "Blasphemy": {
+    "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+    "tier": 8,
+    "type": "Buff",
+    "weapon": null
+  }
+}
