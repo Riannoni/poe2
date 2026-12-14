@@ -4,14 +4,13 @@
     "MM-01B",
     "MM-03B",
     "MM-03A",
-    "MM-06B"
+    "MM-06B",
+    "MM-07A",
+    "MM-07B"
   ],
   "archived": [
     "MM-06"
   ],
-  "research": [
-    "MM-07A",
-    "MM-07B"
-  ],
-  "notes": "Five selected by user; new Witch sword candidates remain research until explicitly chosen."
+  "research": [],
+  "notes": "All seven explicitly adopted by user as the base comparison pool in revision 0.7; MM-06 remains archived. Rankings do not automatically remove builds."
 }

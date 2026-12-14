@@ -1,0 +1,12 @@
+id,name,origin,level,metric,baseline,map_primary,uber_primary,ehp,phys_max,net_mana_continuous,cold_res,chaos_res,conditioned_primary,condition,source
+MM-07B,Stormlich / dual swords,lab,90,primary hit,34799.365580343,35114.28941232,10455.672009358,12418.008372145,4362.0,84.378,75,75,,,v0.6 summary.csv
+MM-06B,Stormweaver / dual swords,lab,90,primary hit,29034.319811305,29212.664529196,8717.1290686896,13764.831876655,4825.0,41.389,75,75,,,v0.6 summary.csv
+MM-07A,Stormlich / 2H sword,lab,90,primary hit,23101.009561592,23307.047838197,6941.2487360411,12193.793925295,4285.0,271.138,75,75,,,v0.6 summary.csv
+MM-03B,Chronomancer / dual swords,lab,90,primary hit,22442.532856396,22494.629509883,6734.1285120331,16829.269309557,5877.0,50.1906,75,75,,,v0.6 summary.csv
+MM-03A,Chronomancer / 2H sword,lab,90,primary hit,18647.651305249,18770.336505362,5600.4360736925,16305.131641595,5697.0,72.0934,75,75,,,v0.6 summary.csv
+MM-01B,Shadowblade Lich / daggers,lab,90,primary hit,15194.528783053,15759.952176423,4590.4788894361,13432.624756785,4347.0,92.3592,75,75,,,v0.6 summary.csv
+MM-02A,Phantom Chronomancer / daggers,lab,90,primary hit,9741.4957990622,10260.062602153,2951.9874865345,17387.490782132,5599.0,28.51616,75,75,,,v0.6 summary.csv
+META-LICH-84,ED/Contagion Lich,public character export,84,Essence Drain DoT,21792.07992,21792.07992,6537.623976,14954.60272473,8799,47.61250000000001,73,0,51494.68485096,wither + curse,https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/azardotil-7891/weeeewewewewewe
+META-INF-83,ED Infernalist,public character export,83,Essence Drain DoT,22121.958144,22121.958144,6636.5874432,9947.5386210885,5583,-68.375,73,43,72016.777808352,demon10 + curse,https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Schleepin-4618/SkeetEdc
+META-STORM-REAL,Spark/Firestorm Stormweaver,public character export,90,Spark direct hit,19521.6505,30564.646357143,5856.49515,12632.025001324,5420,-10.52857142856999,73,0,32800.861137143,shock15 + curse,https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/AKRIDx-3019/SecretSparker
+META-CHRONO-REAL,Ice Nova/Snap Chronomancer,public character export,87,Ice Nova direct hit,6847.2395598408,11380.983165365,2054.1718679522,8523.2686670076,4681,-103.41999999999999,64,18,10657.336836931,shock15 + curse,https://poe.ninja/poe2/profile/NikeInvictus-5495/conquerorsofwraeclast/character/SNW_rhinne

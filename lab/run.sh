@@ -42,5 +42,11 @@ case "${LAB_TASK:-headless}" in
  audit-v06) run audit-v06;;
  sweep-v06) run sweep-v06;;
  special-v06) run special-v06;;
+ progression-v07) run progression-v07;;
+ meta-v08) run meta-v08;;
+ melee-transfer-v09) run melee-transfer-v09;;
+ melee-adapt-v09) run melee-adapt-v09;;
+ melee-donors-v09) run melee-donors-v09;;
+ melee-payoff-v09) run melee-payoff-v09;;
  *) echo "Unknown LAB_TASK"; exit 1;;
 esac
