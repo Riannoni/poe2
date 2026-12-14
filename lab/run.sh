@@ -12,6 +12,7 @@ test "$(git -C "$POB" rev-parse HEAD)" = "$EXPECTED" || { echo "Wrong PoB checko
 args=()
 if [ -n "$PROFILE" ]; then args+=(-e "LAB_PROFILE=$PROFILE"); fi
 if [ -n "${LAB_VARIANTS:-}" ]; then args+=(-e "LAB_VARIANTS=$LAB_VARIANTS"); fi
+if [ -n "${LAB_GEAR_TIER:-}" ]; then args+=(-e "LAB_GEAR_TIER=$LAB_GEAR_TIER"); fi
 run() {
  docker run --rm --network none --security-opt no-new-privileges --memory 3g --cpus 2 -e HOME=/tmp -e 'LUA_PATH=../runtime/lua/?.lua;../runtime/lua/?/init.lua;;' "${args[@]}" -v "$POB:/workdir:ro" -v "$LAB:/lab:ro" -v "$OUT:/out" -w /workdir/src "$IMG" luajit "/lab/lab/$1.lua"
 }
@@ -22,5 +23,7 @@ case "${LAB_TASK:-headless}" in
  passives) run passive-sweep;;
  resources) run resource-sweep;;
  tuned) run save-tuned;;
+ audit) run audit-v03;;
+ gear-v03) run gear-sweep-v03;;
  *) echo "Unknown LAB_TASK"; exit 1;;
 esac
