@@ -1,0 +1,28 @@
+profile,build,scenario,weapon,weapon_pdps_each,direct_dps,cycle_damage,cycle_seconds,sustained_dps,mana_per_second,soulless_base_regen
+Campaign,MM-01,low,Obsidian Dagger,85.83,151.24,297.32,3.911,76.02,21.76,
+Campaign,MM-02,low,Obsidian Dagger,85.83,192.01,297.32,3.355,88.61,25.36,
+Campaign,MM-03,low,Flourished Longsword,148.50,389.38,686.58,3.559,192.91,21.63,
+Campaign,MM-01,mid,Obsidian Dagger,85.83,177.60,733.42,3.311,221.51,25.70,
+Campaign,MM-02,mid,Obsidian Dagger,85.83,225.47,733.42,2.755,266.19,30.89,
+Campaign,MM-03,mid,Flourished Longsword,148.50,496.89,1014.30,2.959,342.77,26.02,
+Campaign,MM-01,high,Obsidian Dagger,85.83,202.11,1393.39,2.861,487.03,29.75,
+Campaign,MM-02,high,Obsidian Dagger,85.83,256.58,1393.39,2.305,604.44,36.92,
+Campaign,MM-03,high,Flourished Longsword,148.50,561.45,1256.64,2.509,500.83,30.69,
+Early maps,MM-01,low,Parrying Dagger,197.79,1016.98,1519.64,3.293,461.54,59.89,96
+Early maps,MM-02,low,Parrying Dagger,197.79,1073.83,1321.42,2.954,447.31,38.88,
+Early maps,MM-03,low,Regalia Longsword,342.20,4127.24,5228.63,3.108,1682.13,39.15,
+Early maps,MM-01,mid,Parrying Dagger,197.79,1275.22,3950.44,2.693,1467.18,67.66,96
+Early maps,MM-02,mid,Parrying Dagger,197.79,1219.28,3110.59,2.354,1321.32,48.79,
+Early maps,MM-03,mid,Regalia Longsword,342.20,5042.95,7263.07,2.508,2895.57,48.52,
+Early maps,MM-01,high,Parrying Dagger,197.79,1468.07,7541.54,2.243,3362.95,76.22,96
+Early maps,MM-02,high,Parrying Dagger,197.79,1371.27,5801.18,1.904,3046.60,60.33,
+Early maps,MM-03,high,Regalia Longsword,342.20,5610.43,9093.76,2.058,4418.00,59.13,
+Late maps,MM-01,low,Honed Dagger,378.59,5346.62,6787.25,3.025,2244.03,81.47,138
+Late maps,MM-02,low,Honed Dagger,378.59,5546.58,5859.00,2.752,2129.20,48.33,
+Late maps,MM-03,low,Lithe Blade,570.02,21368.61,22367.41,2.814,7947.94,56.30,
+Late maps,MM-01,mid,Honed Dagger,378.59,6544.04,17007.32,2.425,7014.52,92.35,138
+Late maps,MM-02,mid,Honed Dagger,378.59,6129.68,13266.20,2.152,6165.34,61.80,
+Late maps,MM-03,mid,Lithe Blade,570.02,25500.45,30471.27,2.214,13761.51,71.55,
+Late maps,MM-01,high,Honed Dagger,378.59,7461.04,31937.25,1.975,16174.15,104.85,138
+Late maps,MM-02,high,Honed Dagger,378.59,6826.11,24346.03,1.702,14306.55,78.14,
+Late maps,MM-03,high,Lithe Blade,570.02,28120.73,37917.26,1.764,21492.13,89.80,
