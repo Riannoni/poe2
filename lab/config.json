@@ -288,9 +288,10 @@
         31223,
         62388,
         26282,
-        30071
+        30071,
+        27667
       ],
-      "experimental": "7? Sanguimancy and life cost; eighth small curse node; not optimized"
+      "experimental": "Mandatory free Sanguimancy + eight paid points. Life costs; not optimized."
     },
     {
       "id": "MM-06",
@@ -311,7 +312,7 @@
   ],
   "notes": [
     "Synthetic affixes on real PoB base items, not verified legal tiers or market prices. Four profiles are controlled test points, not proof of exact quest-point availability.",
-    "MM-01C is an offensive Lich proxy, not a fully calculated Eclipse build. MM-05 early ascendancy allocation requires special handling: Sanguimancy path and mandatory cost.",
+    "MM-01C is an offensive Lich proxy, not a fully calculated Eclipse build. MM-05 early ascendancy allocation requires special handling: free Sanguimancy plus paid nodes.",
     "Do not assume same market budget between weapon configurations. Compare same gear only across variants with same weapon type."
   ]
 }
