@@ -1,0 +1,614 @@
+{
+  "name": "Phantom Chronomancer — Хрономант с кинжалами [черновик 1.0]",
+  "author": "Melee Mage Lab",
+  "link": "https://github.com/Riannoni/poe2",
+  "description": "Экспериментальная сборка, 110 обычных + 8 очков Восхождения. Обычные таланты помечены порядковым номером, не уровнем персонажа. Проверка импорта в клиенте ещё не выполнена. Не все перечисленные умения нужно ставить на панель одновременно.",
+  "ascendancy": "Sorceress2",
+  "passives": [
+    {
+      "id": "energy_shield15",
+      "additional_text": "Очко 1/110 • Energy Shield"
+    },
+    {
+      "id": "intelligence21",
+      "additional_text": "Очко 2/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence20",
+      "additional_text": "Очко 3/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence19",
+      "additional_text": "Очко 4/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes39",
+      "additional_text": "Очко 5/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence81",
+      "additional_text": "Очко 6/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes40",
+      "additional_text": "Очко 7/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence5",
+      "additional_text": "Очко 8/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "additional_text": "Очко 9/110 • Flow Like Water"
+    },
+    {
+      "id": "attack_damage3",
+      "additional_text": "Очко 10/110 • Attack Damage"
+    },
+    {
+      "id": "attack_damage1",
+      "additional_text": "Очко 11/110 • Attack Damage"
+    },
+    {
+      "id": "criticals11",
+      "additional_text": "Очко 12/110 • Critical Damage"
+    },
+    {
+      "id": "criticals3",
+      "additional_text": "Очко 13/110 • Crashing Wave"
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "additional_text": "Очко 14/110 • Evasion and Energy Shield"
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "additional_text": "Очко 15/110 • Mindful Awareness"
+    },
+    {
+      "id": "criticals12",
+      "additional_text": "Очко 16/110 • Critical Damage"
+    },
+    {
+      "id": "intelligence10",
+      "additional_text": "Очко 17/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dexterity6",
+      "additional_text": "Очко 18/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes28",
+      "additional_text": "Очко 19/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "accuracy12",
+      "additional_text": "Очко 20/110 • Accuracy"
+    },
+    {
+      "id": "accuracy1",
+      "additional_text": "Очко 21/110 • Accuracy"
+    },
+    {
+      "id": "accuracy16",
+      "additional_text": "Очко 22/110 • Finesse"
+    },
+    {
+      "id": "attributes38",
+      "additional_text": "Очко 23/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence79",
+      "additional_text": "Очко 24/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes69",
+      "additional_text": "Очко 25/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes68",
+      "additional_text": "Очко 26/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence62",
+      "additional_text": "Очко 27/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes56",
+      "additional_text": "Очко 28/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "shadow_stealth39",
+      "additional_text": "Очко 29/110 • Shade Damage"
+    },
+    {
+      "id": "shadow_impale23_",
+      "additional_text": "Очко 30/110 • Shade Damage"
+    },
+    {
+      "id": "shadow_stealth45",
+      "additional_text": "Очко 31/110 • Whispers from the Dark"
+    },
+    {
+      "id": "intelligence7",
+      "additional_text": "Очко 32/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes41",
+      "additional_text": "Очко 33/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dexterity44",
+      "additional_text": "Очко 34/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dexterity43",
+      "additional_text": "Очко 35/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes75",
+      "additional_text": "Очко 36/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "shadow_impale18",
+      "additional_text": "Очко 37/110 • Shade Life"
+    },
+    {
+      "id": "shadow_impale19",
+      "additional_text": "Очко 38/110 • Shade Life"
+    },
+    {
+      "id": "shadow_stealth20",
+      "additional_text": "Очко 39/110 • Shade Duration"
+    },
+    {
+      "id": "shadow_stealth5",
+      "additional_text": "Очко 40/110 • Deceptive Coin"
+    },
+    {
+      "id": "intelligence25",
+      "additional_text": "Очко 41/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dexterity9",
+      "additional_text": "Очко 42/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dexterity7",
+      "additional_text": "Очко 43/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "shadow_stealth21",
+      "additional_text": "Очко 44/110 • Shade Life"
+    },
+    {
+      "id": "shadow_stealth19",
+      "additional_text": "Очко 45/110 • Shade Duration"
+    },
+    {
+      "id": "shadow_stealth11",
+      "additional_text": "Очко 46/110 • Shade Duration"
+    },
+    {
+      "id": "shadow_stealth4",
+      "additional_text": "Очко 47/110 • Dissimulation"
+    },
+    {
+      "id": "dexterity5",
+      "additional_text": "Очко 48/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dexterity10",
+      "additional_text": "Очко 49/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dexterity11",
+      "additional_text": "Очко 50/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dexterity39",
+      "additional_text": "Очко 51/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attack_speed57",
+      "additional_text": "Очко 52/110 • Attack Speed"
+    },
+    {
+      "id": "attack_speed59",
+      "additional_text": "Очко 53/110 • Evasion Rating on Hit Recently"
+    },
+    {
+      "id": "attack_speed60_",
+      "additional_text": "Очко 54/110 • Agile Succession"
+    },
+    {
+      "id": "intelligence64",
+      "additional_text": "Очко 55/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attack_speed26",
+      "additional_text": "Очко 56/110 • Attack Speed"
+    },
+    {
+      "id": "attack_speed10",
+      "additional_text": "Очко 57/110 • Attack Speed"
+    },
+    {
+      "id": "attack_speed36",
+      "additional_text": "Очко 58/110 • Deep Trance"
+    },
+    {
+      "id": "witch_sorceress_notable2",
+      "additional_text": "Очко 59/110 • Pure Energy"
+    },
+    {
+      "id": "energy_shield10_",
+      "additional_text": "Очко 60/110 • Stun and Ailment Threshold from Energy Shield"
+    },
+    {
+      "id": "energy_shield37",
+      "additional_text": "Очко 61/110 • Dampening Shield"
+    },
+    {
+      "id": "life_on_kill5",
+      "additional_text": "Очко 62/110 • Life on Kill"
+    },
+    {
+      "id": "mana_leech8",
+      "additional_text": "Очко 63/110 • Mana Leech"
+    },
+    {
+      "id": "mana_leech20",
+      "additional_text": "Очко 64/110 • Immortal Thirst"
+    },
+    {
+      "id": "blind18",
+      "additional_text": "Очко 65/110 • Damage vs Blinded"
+    },
+    {
+      "id": "blind16",
+      "additional_text": "Очко 66/110 • Critical vs Blinded"
+    },
+    {
+      "id": "blind14",
+      "additional_text": "Очко 67/110 • Critical vs Blinded"
+    },
+    {
+      "id": "blind12",
+      "additional_text": "Очко 68/110 • Distracted Target"
+    },
+    {
+      "id": "shadow_stealth24",
+      "additional_text": "Очко 69/110 • Ambush Damage"
+    },
+    {
+      "id": "shadow_stealth10",
+      "additional_text": "Очко 70/110 • Maximum Darkness"
+    },
+    {
+      "id": "shadow_stealth23_",
+      "additional_text": "Очко 71/110 • Ambush Damage and Maximum Darkness"
+    },
+    {
+      "id": "shadow_stealth6",
+      "additional_text": "Очко 72/110 • A Debt to Darkness"
+    },
+    {
+      "id": "dexterity46",
+      "additional_text": "Очко 73/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "dagger4",
+      "additional_text": "Очко 74/110 • Dagger Damage"
+    },
+    {
+      "id": "dagger11",
+      "additional_text": "Очко 75/110 • Dagger Damage"
+    },
+    {
+      "id": "dagger10_",
+      "additional_text": "Очко 76/110 • Dagger Damage"
+    },
+    {
+      "id": "dagger9",
+      "additional_text": "Очко 77/110 • Dagger Damage"
+    },
+    {
+      "id": "dagger13",
+      "additional_text": "Очко 78/110 • Perandus Heirloom"
+    },
+    {
+      "id": "dagger15",
+      "additional_text": "Очко 79/110 • Dagger Critical Damage"
+    },
+    {
+      "id": "dagger14",
+      "additional_text": "Очко 80/110 • Dagger Critical Damage"
+    },
+    {
+      "id": "dagger17",
+      "additional_text": "Очко 81/110 • Blighted Blade"
+    },
+    {
+      "id": "intelligence66",
+      "additional_text": "Очко 82/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "criticals10",
+      "additional_text": "Очко 83/110 • Critical Damage"
+    },
+    {
+      "id": "criticals45",
+      "additional_text": "Очко 84/110 • Ambush Damage"
+    },
+    {
+      "id": "criticals29",
+      "additional_text": "Очко 85/110 • Oath of the Brotherhood"
+    },
+    {
+      "id": "criticals13",
+      "additional_text": "Очко 86/110 • Ambush Damage"
+    },
+    {
+      "id": "criticals19",
+      "additional_text": "Очко 87/110 • Movement Speed while Stealthed"
+    },
+    {
+      "id": "criticals50",
+      "additional_text": "Очко 88/110 • Silent Steps"
+    },
+    {
+      "id": "intelligence63__",
+      "additional_text": "Очко 89/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "physical10",
+      "additional_text": "Очко 90/110 • Physical Damage"
+    },
+    {
+      "id": "physical11",
+      "additional_text": "Очко 91/110 • Physical as Extra Chaos Damage"
+    },
+    {
+      "id": "physical13",
+      "additional_text": "Очко 92/110 • Physical Damage"
+    },
+    {
+      "id": "physical33",
+      "additional_text": "Очко 93/110 • Madness in the Bones"
+    },
+    {
+      "id": "energy_shield11",
+      "additional_text": "Очко 94/110 • Stun and Ailment Threshold from Energy Shield"
+    },
+    {
+      "id": "intelligence17",
+      "additional_text": "Очко 95/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence16",
+      "additional_text": "Очко 96/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence15",
+      "additional_text": "Очко 97/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence14",
+      "additional_text": "Очко 98/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence13",
+      "additional_text": "Очко 99/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "intelligence26",
+      "additional_text": "Очко 100/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "attributes2",
+      "additional_text": "Очко 101/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "chaos13",
+      "additional_text": "Очко 102/110 • Chaos Damage"
+    },
+    {
+      "id": "chaos14",
+      "additional_text": "Очко 103/110 • Chaos Damage"
+    },
+    {
+      "id": "chaos15",
+      "additional_text": "Очко 104/110 • Chaos Damage"
+    },
+    {
+      "id": "chaos17",
+      "additional_text": "Очко 105/110 • Chaos Damage"
+    },
+    {
+      "id": "chaos34__",
+      "additional_text": "Очко 106/110 • Spiral into Insanity"
+    },
+    {
+      "id": "intelligence84",
+      "additional_text": "Очко 107/110 • Attribute — выбирайте атрибут под требования камней и оружия."
+    },
+    {
+      "id": "mana_regeneration46",
+      "additional_text": "Очко 108/110 • Mana Cost Efficiency"
+    },
+    {
+      "id": "mana_regeneration45",
+      "additional_text": "Очко 109/110 • Mana Cost Efficiency"
+    },
+    {
+      "id": "mana_regeneration50_",
+      "additional_text": "Очко 110/110 • Efficient Casting"
+    },
+    {
+      "id": "AscendancySorceress2Small8",
+      "additional_text": "Восхождение 1 • Skill Speed and Area of Effect"
+    },
+    {
+      "id": "AscendancySorceress2Notable8",
+      "additional_text": "Восхождение 1 • Quicksand Hourglass"
+    },
+    {
+      "id": "AscendancySorceress2Small1",
+      "additional_text": "Восхождение 2 • Buff Expiry Rate"
+    },
+    {
+      "id": "AscendancySorceress2Notable4",
+      "additional_text": "Восхождение 2 • Phased Form"
+    },
+    {
+      "id": "AscendancySorceress2Small2",
+      "additional_text": "Восхождение 3 • Buff Expiry Rate"
+    },
+    {
+      "id": "AscendancySorceress2Notable1_",
+      "additional_text": "Восхождение 3 • Footprints in the Sand"
+    },
+    {
+      "id": "AscendancySorceress2Small7",
+      "additional_text": "Восхождение 4 • Slow Effect"
+    },
+    {
+      "id": "AscendancySorceress2Notable7",
+      "additional_text": "Восхождение 4 • Apex of the Moment"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemEtherealKnives",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Бесплотные ножи: старт и дистанция; позднее опционально.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "additional_text": "Magnified Area I — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemViperStrike",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Удар гадюки: временный стартовый навык, до Клинка ночи.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Покров: мобильность, скрытность, тень. Не основной DPS.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemConceal",
+          "additional_text": "Conceal — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+      "level_interval": [
+        6,
+        100
+      ],
+      "additional_text": "Клинок ночи: основная атака и наложение тьмы.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "additional_text": "Rapid Attacks I — проверить совместимость и требования ранга в клиенте."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+          "additional_text": "Close Combat I — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "Шёпот проклятых: боевой клич, не проклятие. Усиливает следующие атаки.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "Нападение из тени: серия ударов и атаки теней.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemLifeThief",
+          "additional_text": "Life Leech I — проверить совместимость и требования ранга в клиенте."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSoulThief",
+          "additional_text": "Mana Leech — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShadowExtraction",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Извлечение тени: после Клинка ночи по цели с тьмой.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "additional_text": "Efficiency I — проверить совместимость и требования ранга в клиенте."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemWitheringTouch",
+          "additional_text": "Withering Touch — проверить совместимость и требования ранга в клиенте."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEclipse",
+      "level_interval": [
+        52,
+        100
+      ],
+      "additional_text": "Затмение: опционально, только когда стабильно набирается тьма.",
+      "support_skills": []
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "additional_text": "Два кинжала с сопоставимым физическим DPS, высокой скоростью, критом; проверять оба."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "additional_text": "Энергетический щит и уклонение; сопротивления и жизнь до перехода на полноценный ES."
+    },
+    {
+      "inventory_id": "Boots1",
+      "additional_text": "Скорость передвижения, сопротивления, энергетический щит и уклонение."
+    },
+    {
+      "inventory_id": "Helm1",
+      "additional_text": "Энергетический щит, сопротивления, атрибуты."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "additional_text": "Скорость атаки, плоский урон атак, точность, защита."
+    }
+  ]
+}
