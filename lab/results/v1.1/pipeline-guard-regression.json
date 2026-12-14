@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "name": "v09 archive decisions and all old CSV fields unchanged",
+      "status": "pass",
+      "scenarios": 474,
+      "selected_builds": 7,
+      "codes": 44
+    },
+    {
+      "name": "individual failed or missing recorded gates reject",
+      "status": "pass"
+    },
+    {
+      "name": "rejected higher-DPS candidate cannot win summary",
+      "status": "pass",
+      "replacement": "weapon-top-crit"
+    },
+    {
+      "name": "packer refuses nonempty native errors",
+      "status": "pass"
+    },
+    {
+      "name": "v06 positive-regeneration archive unchanged",
+      "status": "pass",
+      "rows": 119,
+      "rotation_scenarios": 88
+    },
+    {
+      "name": "negative regeneration drains mana, clamps at zero, and reduces paid attacks",
+      "status": "pass",
+      "negative_casts": 8,
+      "zero_regen_casts": 10
+    },
+    {
+      "name": "three real Lua bodies write caught errors then exit1; successful controls do not exit",
+      "status": "pass",
+      "cases": 6,
+      "runtime": "liblua5.4 stubbed native load; no server jobs"
+    },
+    {
+      "name": "unexpected nested keystone failure reaches the same nonzero exit gate",
+      "status": "pass"
+    }
+  ]
+}

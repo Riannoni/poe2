@@ -58,6 +58,11 @@ local function select(name,j,s)
  return snap()
 end
 local function valid(m)
+ -- Preliminary snapshot gate only. Native mainOutput has no aggregate ReqLevel;
+ -- its historical zero fallback below does NOT validate gem/item level requirements.
+ -- Do not inspect mutable build state here: callers also pass earlier snapshots.
+ -- Every final XML must pass reimport-audit-v11 + validate-reimport-audit-v11.py,
+ -- which inspect actual gem/item requirements in the freshly loaded build.
  return m.Str and m.Str>=(m.ReqStr or 0) and m.Dex>=(m.ReqDex or 0) and m.Int>=(m.ReqInt or 0) and (m.SpiritUnreserved or -1)>=0 and (m.ReqLevel or 0)<=build.characterLevel
 end
 local function count()

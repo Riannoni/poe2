@@ -74,3 +74,4 @@ end end
 local suffix=(os.getenv("LAB_VARIANTS") or ""):gsub(",","_")
 write("/out/payoff-v09-"..(suffix=="" and "all" or suffix)..".json",json.encode({results=report,errors=errors},{indent=true}).."\n")
 print("PAYOFF09_DONE",#report,#errors)
+if #errors>0 then os.exit(1) end

@@ -81,6 +81,7 @@ for _,id in ipairs(ids) do if include(id) then
   -- Wither branch is costly; focus on the two dagger builds and chaos sword Lich.
   if dagger(id) or id=="MM-07B" then
    local yes,t=pcall(keystone,id);trees[#trees+1]=yes and t or {id=id,error=tostring(t)}
+   if not yes then errors[#errors+1]={id=id,phase="keystone",error=tostring(t)} end
   end
   print("ADAPT09",id)
  end,debug.traceback)
@@ -89,3 +90,4 @@ end end
 local suffix=(os.getenv("LAB_VARIANTS") or ""):gsub(",","_")
 write("/out/adapt-v09-"..(suffix=="" and "all" or suffix)..".json",json.encode({results=report,trees=trees,errors=errors},{indent=true}).."\n")
 print("ADAPT09_DONE",#report,#errors)
+if #errors>0 then os.exit(1) end

@@ -1,0 +1,93 @@
+{
+  "status": "pass",
+  "scope": "Native PoB primary-hit calculations; no in-game DPS, encounter TTK, GUI import, market price, or full rotation validation.",
+  "scenarioCounts": {
+    "augment": 110,
+    "passive-finish": 46,
+    "curse": 43
+  },
+  "audits": {
+    "baseline": {
+      "status": "pass",
+      "count": 5,
+      "ids": [
+        "MM-07B",
+        "MM-01B",
+        "MM-03B",
+        "MM-02A",
+        "MM-06B"
+      ],
+      "report": "reimport-audit-v11.json",
+      "reportSha256": "545d35944dfbf331e671e2f0ad3730cd8134baaa5738f3041cb6b9567a096503",
+      "binding": "manifest SHA256, exact audited path, and saved/reimported metrics"
+    },
+    "core": {
+      "status": "pass",
+      "count": 5,
+      "ids": [
+        "MM-07B",
+        "MM-01B",
+        "MM-03B",
+        "MM-02A",
+        "MM-06B"
+      ],
+      "report": "core-reimport-audit-v11.json",
+      "reportSha256": "d8d87d0fb8315fce199446a1e3f3d89d02cf02eed40e049c953e9534d9b4f875",
+      "binding": "manifest SHA256, exact audited path, and saved/reimported metrics"
+    },
+    "maximum": {
+      "status": "pass",
+      "count": 5,
+      "ids": [
+        "MM-07B",
+        "MM-01B",
+        "MM-03B",
+        "MM-02A",
+        "MM-06B"
+      ],
+      "report": "maximum-reimport-audit-v11.json",
+      "reportSha256": "f2dba1d1ab8ada5d63d288b2b12b7c0c5aec0829369e1d038574b977f4d45fe5",
+      "binding": "manifest SHA256, exact audited path, and saved/reimported metrics"
+    },
+    "keepRecovery": {
+      "status": "pass",
+      "count": 5,
+      "ids": [
+        "MM-07B",
+        "MM-01B",
+        "MM-03B",
+        "MM-02A",
+        "MM-06B"
+      ],
+      "report": "keepRecovery-reimport-audit-v11.json",
+      "reportSha256": "4e394af6f0080c71c04e7d56d525cb5778c3cabf792cb5e22f4d220fb8d5067e",
+      "binding": "manifest SHA256, exact audited path, and saved/reimported metrics"
+    },
+    "manual": {
+      "status": "pass",
+      "count": 5,
+      "ids": [
+        "MM-07B",
+        "MM-01B",
+        "MM-03B",
+        "MM-02A",
+        "MM-06B"
+      ],
+      "report": "manual-reimport-audit-v11.json",
+      "reportSha256": "0721d6f868f8e98aaf8f3cc77b9fb765119e28c337c1b8c2c120e0f922639333",
+      "binding": "manifest SHA256, exact audited path, and saved/reimported metrics"
+    }
+  },
+  "exportedProfiles": 20,
+  "metadataCorrections": [
+    {
+      "id": "MM-02A",
+      "stage": "curse",
+      "delivery": "aura",
+      "retainedAnoint": "The Soul Meridian",
+      "coreAnointId": 52971,
+      "correction": "Published tradeoff/removed metadata retains the existing anoint and lists only actual skill/support losses. The raw native report remains unchanged.",
+      "scope": "Descriptive metadata only; numeric results, XML and native audits unchanged."
+    }
+  ]
+}

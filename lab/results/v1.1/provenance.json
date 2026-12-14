@@ -1,0 +1,46 @@
+{
+  "revision": "1.1",
+  "baselineRepoCommit": "23ea7db8166507ad59917367d5a615055835ab54",
+  "baseline": "Published v1.0 boss profiles, full recovery/utility setup",
+  "pobCommit": "3d6df1a6600976d50131baa5698e606f31e51db5",
+  "image": "ghcr.io/pathofbuildingcommunity/pathofbuilding-tests@sha256:171dc3da232b8c874882e4ae3b3aa4a6e130a6c9450a31904b312435a6bf5daf",
+  "scope": "Native model; no in-game, market-price or GUI assertion",
+  "inputs": [
+    {
+      "id": "MM-07B",
+      "path": "/out/input/V10-MM-07B-boss.xml",
+      "sha256": "ace5aa4ec8fcfe61e85ec67a45656c6a16ccc90cae27eb8d6375b710aa01e712"
+    },
+    {
+      "id": "MM-01B",
+      "path": "/out/input/V10-MM-01B-boss.xml",
+      "sha256": "4840b12d5f72f45634d6537d212b72a3dbafaa7b45a1e5b4711d3d705d4d99cd"
+    },
+    {
+      "id": "MM-03B",
+      "path": "/out/input/V10-MM-03B-boss.xml",
+      "sha256": "e111f4303437eddf9ec7f8e6c43f9f936bc88efdbb152734fddbe6874c85b4a9"
+    },
+    {
+      "id": "MM-02A",
+      "path": "/out/input/V10-MM-02A-boss.xml",
+      "sha256": "5fabce293342347fb606adb27d022288737fa580167f72ddf2927832231f9ca7"
+    },
+    {
+      "id": "MM-06B",
+      "path": "/out/input/V10-MM-06B-boss.xml",
+      "sha256": "382de4df1b767468e821f3983e5e7c1a724aca3c40551f763eb58baf09dcca59"
+    }
+  ],
+  "metadataCorrections": [
+    {
+      "id": "MM-02A",
+      "stage": "curse",
+      "delivery": "aura",
+      "retainedAnoint": "The Soul Meridian",
+      "coreAnointId": 52971,
+      "correction": "Published tradeoff/removed metadata retains the existing anoint and lists only actual skill/support losses. The raw native report remains unchanged.",
+      "scope": "Descriptive metadata only; numeric results, XML and native audits unchanged."
+    }
+  ]
+}

@@ -64,7 +64,8 @@ def sim(i,s,grim=False,use_eclipse=True,optimized=False,high_alert=True):
   end=min(T,time+t)
   while time<end-1e-8:
    h=min(dt,end-time);active=time<expires
-   mana=min(cap,mana+max(0,regen)*h)
+   # Native net regeneration may be negative when persistent drain exceeds regen.
+   mana=max(0,min(cap,mana+regen*h));minmana=min(minmana,mana)
    if isdag:
     if active:
      eclipse_seconds+=h
