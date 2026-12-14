@@ -49,7 +49,7 @@ local function nodes(p,v)
  end
  local used=s:CountAllocNodes();assert(used==p.points,"expected "..p.points.." actual "..used)
  local path=v.nodes or {}; if not v.nodes then for _,n in ipairs(t.ascendancy) do path[#path+1]=tonumber(n.hash) end end
- for i=1,p.trials*2 do local n=assert(s.nodes[path[i]],tostring(path[i]));s:AllocNode(n);assert(s.allocNodes[n.id],"asc "..n.name) end
+ for i=1,p.trials*2+(v.asc=="Blood Mage" and 1 or 0) do local n=assert(s.nodes[path[i]],tostring(path[i]));s:AllocNode(n);assert(s.allocNodes[n.id],"asc "..n.name) end
  local ordinary,asc=s:CountAllocNodes();assert(ordinary==p.points and asc==p.trials*2,"point mismatch "..ordinary.."/"..asc)
  return attrs,ordinary,asc
 end
@@ -79,7 +79,7 @@ local function selectGroup(g,index,stat)
  local r=snapshot()
  r.active=a and a.activeEffect and a.activeEffect.grantedEffect and a.activeEffect.grantedEffect.name or "unknown"
  r.statLabel=a and a.activeEffect and a.activeEffect.statSet and a.activeEffect.statSet.label
- r.gem=name or gem.nameSpec
+ r.gem=gem.nameSpec; r.requestedStatSet=stat or 1; r.requestedEffect=index or 1
  return r
 end
 local function config(p,v)
