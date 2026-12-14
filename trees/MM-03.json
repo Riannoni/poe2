@@ -1,0 +1,1512 @@
+{
+  "class": "Sorceress",
+  "ascendancyId": "Sorceress2",
+  "root": {
+    "hash": "54447",
+    "x": 0.005,
+    "y": -1490.58
+  },
+  "treeBlob": "6f16e7be770d4de3afacd0962a3177099e817019",
+  "stage_counts": [
+    15,
+    30,
+    50,
+    75,
+    90,
+    110
+  ],
+  "order": [
+    {
+      "point": 1,
+      "hash": "44871",
+      "id": "energy_shield15",
+      "name": "Energy Shield",
+      "stats": [
+        "+10 to maximum [EnergyShield|Energy Shield]"
+      ],
+      "parent": "54447",
+      "x": 136,
+      "y": -1695
+    },
+    {
+      "point": 2,
+      "hash": "56216",
+      "id": "intelligence21",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "44871",
+      "x": 472,
+      "y": -2158
+    },
+    {
+      "point": 3,
+      "hash": "9485",
+      "id": "intelligence20",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "56216",
+      "x": 757,
+      "y": -2538
+    },
+    {
+      "point": 4,
+      "hash": "60685",
+      "id": "intelligence19",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "9485",
+      "x": 1090,
+      "y": -3001
+    },
+    {
+      "point": 5,
+      "hash": "42736",
+      "id": "attributes39",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "60685",
+      "x": 1485,
+      "y": -2827
+    },
+    {
+      "point": 6,
+      "hash": "4203",
+      "id": "intelligence81",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "42736",
+      "x": 1715,
+      "y": -2970
+    },
+    {
+      "point": 7,
+      "hash": "30555",
+      "id": "attributes40",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "4203",
+      "x": 1696,
+      "y": -2698
+    },
+    {
+      "point": 8,
+      "hash": "53960",
+      "id": "intelligence5",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "30555",
+      "x": 2047,
+      "y": -2330
+    },
+    {
+      "point": 9,
+      "hash": "49220",
+      "id": "shadow_monk_notable1",
+      "name": "Flow Like Water",
+      "stats": [
+        "8% increased [SkillSpeed|Skill Speed]",
+        "+5 to [Dexterity|Dexterity] and [Intelligence|Intelligence]"
+      ],
+      "parent": "53960",
+      "x": 2244,
+      "y": -1447
+    },
+    {
+      "point": 10,
+      "hash": "33866",
+      "id": "attack_damage3",
+      "name": "Attack Damage",
+      "stats": [
+        "8% increased [Attack] Damage"
+      ],
+      "parent": "49220",
+      "x": 1963,
+      "y": -1285
+    },
+    {
+      "point": 11,
+      "hash": "7576",
+      "id": "attack_damage1",
+      "name": "Attack Damage",
+      "stats": [
+        "8% increased [Attack] Damage"
+      ],
+      "parent": "33866",
+      "x": 1821,
+      "y": -1203
+    },
+    {
+      "point": 12,
+      "hash": "4157",
+      "id": "criticals11",
+      "name": "Critical Damage",
+      "stats": [
+        "15% increased [CriticalDamageBonus|Critical Damage Bonus]"
+      ],
+      "parent": "49220",
+      "x": 2445,
+      "y": -2104
+    },
+    {
+      "point": 13,
+      "hash": "34168",
+      "id": "criticals3",
+      "name": "Crashing Wave",
+      "stats": [
+        "35% increased Damage if you've dealt a [Critical|Critical Hit] in the past 8 seconds"
+      ],
+      "parent": "4157",
+      "x": 2570,
+      "y": -2320
+    },
+    {
+      "point": 14,
+      "hash": "21336",
+      "id": "evasion_and_energy_shield26",
+      "name": "Evasion and Energy Shield",
+      "stats": [
+        "12% increased [Evasion|Evasion Rating]",
+        "12% increased maximum [EnergyShield|Energy Shield]"
+      ],
+      "parent": "49220",
+      "x": 2777,
+      "y": -1737
+    },
+    {
+      "point": 15,
+      "hash": "62984",
+      "id": "evasion_and_energy_shield35_",
+      "name": "Mindful Awareness",
+      "stats": [
+        "24% increased [Evasion|Evasion Rating]",
+        "24% increased maximum [EnergyShield|Energy Shield]"
+      ],
+      "parent": "21336",
+      "x": 3078,
+      "y": -1777
+    },
+    {
+      "point": 16,
+      "hash": "1826",
+      "id": "intelligence18",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "60685",
+      "x": 1308,
+      "y": -3295
+    },
+    {
+      "point": 17,
+      "hash": "39037",
+      "id": "intelligence17",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "1826",
+      "x": 487,
+      "y": -4704
+    },
+    {
+      "point": 18,
+      "hash": "57710",
+      "id": "intelligence16",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "39037",
+      "x": 0,
+      "y": -5539
+    },
+    {
+      "point": 19,
+      "hash": "56935",
+      "id": "intelligence15",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "57710",
+      "x": -478,
+      "y": -4704
+    },
+    {
+      "point": 20,
+      "hash": "34058",
+      "id": "intelligence35_",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "56935",
+      "x": -1433,
+      "y": -4704
+    },
+    {
+      "point": 21,
+      "hash": "59376",
+      "id": "intelligence83",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "34058",
+      "x": -2079,
+      "y": -4704
+    },
+    {
+      "point": 22,
+      "hash": "46358",
+      "id": "intelligence37",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "59376",
+      "x": -2736,
+      "y": -4704
+    },
+    {
+      "point": 23,
+      "hash": "30979",
+      "id": "intelligence38",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "46358",
+      "x": -3110,
+      "y": -5382
+    },
+    {
+      "point": 24,
+      "hash": "44733",
+      "id": "intelligence2",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "30979",
+      "x": -3498,
+      "y": -6057
+    },
+    {
+      "point": 25,
+      "hash": "1433",
+      "id": "intelligence49",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "44733",
+      "x": -4254,
+      "y": -7332
+    },
+    {
+      "point": 26,
+      "hash": "15782",
+      "id": "attributes53",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "1433",
+      "x": -4695,
+      "y": -6892
+    },
+    {
+      "point": 27,
+      "hash": "46628",
+      "id": "intelligence76",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "15782",
+      "x": -5173,
+      "y": -6414
+    },
+    {
+      "point": 28,
+      "hash": "44872",
+      "id": "attributes79",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "46628",
+      "x": -5846,
+      "y": -5741
+    },
+    {
+      "point": 29,
+      "hash": "11248",
+      "id": "intelligence75_",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "44872",
+      "x": -6473,
+      "y": -5120
+    },
+    {
+      "point": 30,
+      "hash": "22270",
+      "id": "accuracy50",
+      "name": "Accuracy",
+      "stats": [
+        "8% increased [Accuracy] Rating"
+      ],
+      "parent": "11248",
+      "x": -6444,
+      "y": -5465
+    },
+    {
+      "point": 31,
+      "hash": "1144",
+      "id": "accuracy51",
+      "name": "Accuracy",
+      "stats": [
+        "8% increased [Accuracy] Rating"
+      ],
+      "parent": "22270",
+      "x": -6243,
+      "y": -5581
+    },
+    {
+      "point": 32,
+      "hash": "42070",
+      "id": "accuracy54_",
+      "name": "Saqawal's Guidance",
+      "stats": [
+        "20% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]",
+        "15% increased [Accuracy] Rating",
+        "+10 to [Dexterity]"
+      ],
+      "parent": "1144",
+      "x": -6402,
+      "y": -5624
+    },
+    {
+      "point": 33,
+      "hash": "8616",
+      "id": "intelligence6",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "57710",
+      "x": 0,
+      "y": -5955
+    },
+    {
+      "point": 34,
+      "hash": "46819",
+      "id": "attributes21",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "8616",
+      "x": -1,
+      "y": -7032
+    },
+    {
+      "point": 35,
+      "hash": "14543",
+      "id": "attributes57",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "46819",
+      "x": 0,
+      "y": -7995
+    },
+    {
+      "point": 36,
+      "hash": "3025",
+      "id": "intelligence43",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "14543",
+      "x": 497,
+      "y": -7995
+    },
+    {
+      "point": 37,
+      "hash": "38732",
+      "id": "intelligence44",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "3025",
+      "x": 1063,
+      "y": -7995
+    },
+    {
+      "point": 38,
+      "hash": "17672",
+      "id": "attributes77_",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "38732",
+      "x": 1798,
+      "y": -7995
+    },
+    {
+      "point": 39,
+      "hash": "35896",
+      "id": "intelligence36_",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "17672",
+      "x": 2635,
+      "y": -7995
+    },
+    {
+      "point": 40,
+      "hash": "53266",
+      "id": "lightning7",
+      "name": "Lightning Skill Speed",
+      "stats": [
+        "3% increased [Attack] and Cast Speed with [Lightning|Lightning] Skills"
+      ],
+      "parent": "35896",
+      "x": 2454,
+      "y": -8312
+    },
+    {
+      "point": 41,
+      "hash": "13576",
+      "id": "lightning9",
+      "name": "Lightning Skill Speed",
+      "stats": [
+        "3% increased [Attack] and Cast Speed with [Lightning|Lightning] Skills"
+      ],
+      "parent": "53266",
+      "x": 2802,
+      "y": -8676
+    },
+    {
+      "point": 42,
+      "hash": "17024",
+      "id": "lightning16",
+      "name": "Lightning Skill Speed",
+      "stats": [
+        "3% increased [Attack] and Cast Speed with [Lightning|Lightning] Skills"
+      ],
+      "parent": "13576",
+      "x": 2607,
+      "y": -8879
+    },
+    {
+      "point": 43,
+      "hash": "37372",
+      "id": "lightning10",
+      "name": "Lightning Skill Speed",
+      "stats": [
+        "3% increased [Attack] and Cast Speed with [Lightning|Lightning] Skills"
+      ],
+      "parent": "17024",
+      "x": 2810,
+      "y": -9096
+    },
+    {
+      "point": 44,
+      "hash": "13738",
+      "id": "lightning39",
+      "name": "Lightning Quick",
+      "stats": [
+        "14% increased [Lightning] Damage",
+        "6% increased [Attack] and Cast Speed with [Lightning|Lightning] Skills"
+      ],
+      "parent": "37372",
+      "x": 2642,
+      "y": -9309
+    },
+    {
+      "point": 45,
+      "hash": "43893",
+      "id": "elemental12",
+      "name": "Elemental Damage",
+      "stats": [
+        "10% increased [ElementalDamage|Elemental Damage]"
+      ],
+      "parent": "1433",
+      "x": -5746,
+      "y": -7381
+    },
+    {
+      "point": 46,
+      "hash": "26739",
+      "id": "elemental13",
+      "name": "Elemental Damage",
+      "stats": [
+        "10% increased [ElementalDamage|Elemental Damage]"
+      ],
+      "parent": "43893",
+      "x": -5623,
+      "y": -7503
+    },
+    {
+      "point": 47,
+      "hash": "7777",
+      "id": "elemental37_",
+      "name": "Breaking Point",
+      "stats": [
+        "10% increased Duration of Elemental [Ailments] on Enemies",
+        "30% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict"
+      ],
+      "parent": "26739",
+      "x": -5425,
+      "y": -7670
+    },
+    {
+      "point": 48,
+      "hash": "22873",
+      "id": "elemental4",
+      "name": "Elemental Penetration",
+      "stats": [
+        "Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"
+      ],
+      "parent": "7777",
+      "x": -5623,
+      "y": -7837
+    },
+    {
+      "point": 49,
+      "hash": "64318",
+      "id": "elemental1",
+      "name": "Elemental Penetration",
+      "stats": [
+        "Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"
+      ],
+      "parent": "22873",
+      "x": -5746,
+      "y": -7959
+    },
+    {
+      "point": 50,
+      "hash": "61063",
+      "id": "elemental2",
+      "name": "Elemental Penetration",
+      "stats": [
+        "Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"
+      ],
+      "parent": "64318",
+      "x": -5913,
+      "y": -8004
+    },
+    {
+      "point": 51,
+      "hash": "38535",
+      "id": "elemental33",
+      "name": "Stormcharged",
+      "stats": [
+        "Damage [Penetration|Penetrates] 8% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]",
+        "5% increased [Attack] and Cast Speed with Elemental Skills"
+      ],
+      "parent": "61063",
+      "x": -6157,
+      "y": -8093
+    },
+    {
+      "point": 52,
+      "hash": "15975",
+      "id": "evasion_and_energy_shield27",
+      "name": "Evasion and Energy Shield",
+      "stats": [
+        "12% increased [Evasion|Evasion Rating]",
+        "12% increased maximum [EnergyShield|Energy Shield]"
+      ],
+      "parent": "62984",
+      "x": 2893,
+      "y": -1536
+    },
+    {
+      "point": 53,
+      "hash": "48198",
+      "id": "shadow_monk_notable2",
+      "name": "Step Like Mist",
+      "stats": [
+        "4% increased Movement Speed",
+        "15% increased Mana Regeneration Rate",
+        "+5 to [Dexterity|Dexterity] and [Intelligence|Intelligence]"
+      ],
+      "parent": "15975",
+      "x": 2381,
+      "y": -1222
+    },
+    {
+      "point": 54,
+      "hash": "13411",
+      "id": "dexterity3",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "48198",
+      "x": 3041,
+      "y": -609
+    },
+    {
+      "point": 55,
+      "hash": "34136",
+      "id": "dexterity8",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "13411",
+      "x": 3290,
+      "y": -322
+    },
+    {
+      "point": 56,
+      "hash": "29479",
+      "id": "dexterity87",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "34136",
+      "x": 3861,
+      "y": 0
+    },
+    {
+      "point": 57,
+      "hash": "50469",
+      "id": "attributes66",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "29479",
+      "x": 4376,
+      "y": 0
+    },
+    {
+      "point": 58,
+      "hash": "32701",
+      "id": "dexterity39",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "50469",
+      "x": 4879,
+      "y": 0
+    },
+    {
+      "point": 59,
+      "hash": "26598",
+      "id": "dexterity40",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "32701",
+      "x": 5647,
+      "y": 1
+    },
+    {
+      "point": 60,
+      "hash": "54176",
+      "id": "shock8",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "26598",
+      "x": 5648,
+      "y": -404
+    },
+    {
+      "point": 61,
+      "hash": "55463",
+      "id": "shock7",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "54176",
+      "x": 5905,
+      "y": -761
+    },
+    {
+      "point": 62,
+      "hash": "27875",
+      "id": "shock12",
+      "name": "General Electric",
+      "stats": [
+        "40% increased chance to [Shock]",
+        "5% increased [Attack] and Cast Speed with [Lightning|Lightning] Skills"
+      ],
+      "parent": "55463",
+      "x": 6315,
+      "y": -983
+    },
+    {
+      "point": 63,
+      "hash": "5314",
+      "id": "intelligence57",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "14543",
+      "x": 0,
+      "y": -9183
+    },
+    {
+      "point": 64,
+      "hash": "29009",
+      "id": "intelligence56",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "5314",
+      "x": 0,
+      "y": -9772
+    },
+    {
+      "point": 65,
+      "hash": "59362",
+      "id": "intelligence45",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "29009",
+      "x": 0,
+      "y": -10396
+    },
+    {
+      "point": 66,
+      "hash": "62677",
+      "id": "intelligence58",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "59362",
+      "x": 1235,
+      "y": -10396
+    },
+    {
+      "point": 67,
+      "hash": "11736",
+      "id": "lightning17",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "62677",
+      "x": 1250,
+      "y": -11027
+    },
+    {
+      "point": 68,
+      "hash": "18651",
+      "id": "lightning19",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "11736",
+      "x": 1130,
+      "y": -11238
+    },
+    {
+      "point": 69,
+      "hash": "63863",
+      "id": "lightning20__",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "18651",
+      "x": 1367,
+      "y": -11645
+    },
+    {
+      "point": 70,
+      "hash": "27785",
+      "id": "lightning_penetration12",
+      "name": "Lightning Penetration",
+      "stats": [
+        "Damage [Penetration|Penetrates] 6% [Resistances|Lightning Resistance]"
+      ],
+      "parent": "63863",
+      "x": 1492,
+      "y": -11429
+    },
+    {
+      "point": 71,
+      "hash": "36293",
+      "id": "lightning_penetration15_",
+      "name": "Lightning Penetration",
+      "stats": [
+        "Damage [Penetration|Penetrates] 6% [Resistances|Lightning Resistance]"
+      ],
+      "parent": "27785",
+      "x": 1381,
+      "y": -11240
+    },
+    {
+      "point": 72,
+      "hash": "55708",
+      "id": "lightning_penetration27",
+      "name": "Electric Amplification",
+      "stats": [
+        "[Gain] 6% of [ElementalDamage|Elemental Damage] as Extra [Lightning] Damage",
+        "Damage [Penetration|Penetrates] 18% [Resistances|Lightning Resistance]"
+      ],
+      "parent": "36293",
+      "x": 1506,
+      "y": -11023
+    },
+    {
+      "point": 73,
+      "hash": "55668",
+      "id": "intelligence63__",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "35896",
+      "x": 3267,
+      "y": -8000
+    },
+    {
+      "point": 74,
+      "hash": "25557",
+      "id": "intelligence62",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "55668",
+      "x": 4273,
+      "y": -7412
+    },
+    {
+      "point": 75,
+      "hash": "24165",
+      "id": "attributes56",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "25557",
+      "x": 5409,
+      "y": -6761
+    },
+    {
+      "point": 76,
+      "hash": "4328",
+      "id": "intelligence64",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "24165",
+      "x": 5749,
+      "y": -6288
+    },
+    {
+      "point": 77,
+      "hash": "44628",
+      "id": "attack_speed26",
+      "name": "Attack Speed",
+      "stats": [
+        "3% increased [Attack] Speed"
+      ],
+      "parent": "4328",
+      "x": 5998,
+      "y": -6168
+    },
+    {
+      "point": 78,
+      "hash": "20820",
+      "id": "attack_speed10",
+      "name": "Attack Speed",
+      "stats": [
+        "3% increased [Attack] Speed"
+      ],
+      "parent": "44628",
+      "x": 6140,
+      "y": -5922
+    },
+    {
+      "point": 79,
+      "hash": "40166",
+      "id": "attack_speed36",
+      "name": "Deep Trance",
+      "stats": [
+        "8% increased [Attack] Speed",
+        "15% increased Cost [Efficiency]"
+      ],
+      "parent": "20820",
+      "x": 6282,
+      "y": -6168
+    },
+    {
+      "point": 80,
+      "hash": "517",
+      "id": "energy_shield11",
+      "name": "Stun and Ailment Threshold from Energy Shield",
+      "stats": [
+        "Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+        "Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"
+      ],
+      "parent": "39037",
+      "x": 419,
+      "y": -4284
+    },
+    {
+      "point": 81,
+      "hash": "9642",
+      "id": "energy_shield37",
+      "name": "Dampening Shield",
+      "stats": [
+        "28% increased maximum [EnergyShield|Energy Shield]",
+        "Add 12% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+        "Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"
+      ],
+      "parent": "517",
+      "x": 304,
+      "y": -3929
+    },
+    {
+      "point": 82,
+      "hash": "32123",
+      "id": "shock9",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "27875",
+      "x": 6410,
+      "y": -1431
+    },
+    {
+      "point": 83,
+      "hash": "54678",
+      "id": "shock10",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "32123",
+      "x": 6712,
+      "y": -1645
+    },
+    {
+      "point": 84,
+      "hash": "41877",
+      "id": "dexterity43",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "54678",
+      "x": 7274,
+      "y": -2313
+    },
+    {
+      "point": 85,
+      "hash": "24958",
+      "id": "dexterity44",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "41877",
+      "x": 6592,
+      "y": -2837
+    },
+    {
+      "point": 86,
+      "hash": "52464",
+      "id": "life_on_kill5",
+      "name": "Life on Kill",
+      "stats": [
+        "Recover 1% of maximum Life on Kill"
+      ],
+      "parent": "24958",
+      "x": 6899,
+      "y": -3144
+    },
+    {
+      "point": 87,
+      "hash": "8045",
+      "id": "mana_leech8",
+      "name": "Mana Leech",
+      "stats": [
+        "10% increased amount of Mana [ManaLeech|Leeched]"
+      ],
+      "parent": "52464",
+      "x": 7389,
+      "y": -3238
+    },
+    {
+      "point": 88,
+      "hash": "51871",
+      "id": "mana_leech20",
+      "name": "Immortal Thirst",
+      "stats": [
+        "15% increased maximum [EnergyShield|Energy Shield]",
+        "25% increased amount of Mana [ManaLeech|Leeched]"
+      ],
+      "parent": "8045",
+      "x": 7066,
+      "y": -3324
+    },
+    {
+      "point": 89,
+      "hash": "21568",
+      "id": "attributes52",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "11248",
+      "x": -6881,
+      "y": -4712
+    },
+    {
+      "point": 90,
+      "hash": "30494",
+      "id": "attributes49",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "21568",
+      "x": -7344,
+      "y": -4246
+    },
+    {
+      "point": 91,
+      "hash": "11741",
+      "id": "intelligence74",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "30494",
+      "x": -7860,
+      "y": -4541
+    },
+    {
+      "point": 92,
+      "hash": "39131",
+      "id": "strength44",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "11741",
+      "x": -8681,
+      "y": -5014
+    },
+    {
+      "point": 93,
+      "hash": "47931",
+      "id": "intelligence8",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "39131",
+      "x": -9524,
+      "y": -5501
+    },
+    {
+      "point": 94,
+      "hash": "32474",
+      "id": "attributes4",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "47931",
+      "x": -9791,
+      "y": -4500
+    },
+    {
+      "point": 95,
+      "hash": "29611",
+      "id": "strength46",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "32474",
+      "x": -10134,
+      "y": -3152
+    },
+    {
+      "point": 96,
+      "hash": "41768",
+      "id": "strength47",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "29611",
+      "x": -10398,
+      "y": -2166
+    },
+    {
+      "point": 97,
+      "hash": "28982",
+      "id": "strength48",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "41768",
+      "x": -10668,
+      "y": -1117
+    },
+    {
+      "point": 98,
+      "hash": "37113",
+      "id": "lightning50",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "28982",
+      "x": -10559,
+      "y": -803
+    },
+    {
+      "point": 99,
+      "hash": "47080",
+      "id": "lightning60",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "37113",
+      "x": -10673,
+      "y": -593
+    },
+    {
+      "point": 100,
+      "hash": "18593",
+      "id": "lightning61",
+      "name": "Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage"
+      ],
+      "parent": "47080",
+      "x": -10577,
+      "y": -391
+    },
+    {
+      "point": 101,
+      "hash": "47387",
+      "id": "lightning68",
+      "name": "Stormkeeper",
+      "stats": [
+        "20% increased [Lightning] Damage",
+        "30% reduced [BuffEffect|effect] of [Shock|Shock] on you",
+        "15% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict"
+      ],
+      "parent": "18593",
+      "x": -10695,
+      "y": -177
+    },
+    {
+      "point": 102,
+      "hash": "36778",
+      "id": "lightning42",
+      "name": "Shock Chance",
+      "stats": [
+        "15% increased chance to [Shock]"
+      ],
+      "parent": "49220",
+      "x": 2266,
+      "y": -2225
+    },
+    {
+      "point": 103,
+      "hash": "36479",
+      "id": "lightning41",
+      "name": "Essence of the Storm",
+      "stats": [
+        "[Gain] 5% of Damage as Extra [Lightning] Damage",
+        "30% increased chance to [Shock]"
+      ],
+      "parent": "36778",
+      "x": 2481,
+      "y": -2481
+    },
+    {
+      "point": 104,
+      "hash": "20874",
+      "id": "attributes84",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "28982",
+      "x": -10939,
+      "y": 6
+    },
+    {
+      "point": 105,
+      "hash": "1200",
+      "id": "attributes70",
+      "name": "Attribute",
+      "stats": [
+        "+5 to any [Attributes|Attribute]"
+      ],
+      "parent": "20874",
+      "x": -10683,
+      "y": 933
+    },
+    {
+      "point": 106,
+      "hash": "18353",
+      "id": "oracle_rust_king1",
+      "name": "Physical and Lightning Damage",
+      "stats": [
+        "12% increased [Lightning] Damage",
+        "12% increased [Physical] Damage"
+      ],
+      "parent": "1200",
+      "x": -11172,
+      "y": -50
+    },
+    {
+      "point": 107,
+      "hash": "3544",
+      "id": "oracle_rust_king5_",
+      "name": "Lightning Damage",
+      "stats": [
+        "15% increased [Lightning] Damage"
+      ],
+      "parent": "18353",
+      "x": -11711,
+      "y": 237
+    },
+    {
+      "point": 108,
+      "hash": "19953",
+      "id": "oracle_rust_king6",
+      "name": "Lightning Damage",
+      "stats": [
+        "15% increased [Lightning] Damage"
+      ],
+      "parent": "3544",
+      "x": -11961,
+      "y": -13
+    },
+    {
+      "point": 109,
+      "hash": "50142",
+      "id": "oracle_rust_king7",
+      "name": "Lightning Damage",
+      "stats": [
+        "15% increased [Lightning] Damage"
+      ],
+      "parent": "19953",
+      "x": -12441,
+      "y": 322
+    },
+    {
+      "point": 110,
+      "hash": "58197",
+      "id": "oracle_rust_king8",
+      "name": "Unquenchable Iron",
+      "stats": [
+        "[Gain] 18% of [Physical] Damage as Extra [Lightning] Damage"
+      ],
+      "parent": "50142",
+      "x": -12800,
+      "y": 237
+    }
+  ],
+  "milestones": [
+    {
+      "point": 9,
+      "name": "Flow Like Water"
+    },
+    {
+      "point": 10,
+      "name": "Attack Damage"
+    },
+    {
+      "point": 11,
+      "name": "Attack Damage"
+    },
+    {
+      "point": 13,
+      "name": "Crashing Wave"
+    },
+    {
+      "point": 15,
+      "name": "Mindful Awareness"
+    },
+    {
+      "point": 32,
+      "name": "Saqawal's Guidance"
+    },
+    {
+      "point": 44,
+      "name": "Lightning Quick"
+    },
+    {
+      "point": 51,
+      "name": "Stormcharged"
+    },
+    {
+      "point": 62,
+      "name": "General Electric"
+    },
+    {
+      "point": 72,
+      "name": "Electric Amplification"
+    },
+    {
+      "point": 79,
+      "name": "Deep Trance"
+    },
+    {
+      "point": 81,
+      "name": "Dampening Shield"
+    },
+    {
+      "point": 88,
+      "name": "Immortal Thirst"
+    },
+    {
+      "point": 101,
+      "name": "Stormkeeper"
+    },
+    {
+      "point": 103,
+      "name": "Essence of the Storm"
+    },
+    {
+      "point": 110,
+      "name": "Unquenchable Iron"
+    }
+  ],
+  "ascendancy": [
+    {
+      "point": 1,
+      "trial": 1,
+      "hash": "43128",
+      "id": "AscendancySorceress2Small8",
+      "name": "Skill Speed and Area of Effect",
+      "stats": [
+        "4% increased [SkillSpeed|Skill Speed]",
+        "6% increased Area of Effect"
+      ]
+    },
+    {
+      "point": 2,
+      "trial": 1,
+      "hash": "10731",
+      "id": "AscendancySorceress2Notable8",
+      "name": "Quicksand Hourglass",
+      "stats": [
+        "Grants [Chronobuff|Sands of Time]"
+      ]
+    },
+    {
+      "point": 3,
+      "trial": 2,
+      "hash": "18678",
+      "id": "AscendancySorceress2Small1",
+      "name": "Buff Expiry Rate",
+      "stats": [
+        "[Buff|Buffs] on you expire 10% slower"
+      ]
+    },
+    {
+      "point": 4,
+      "trial": 2,
+      "hash": "28153",
+      "id": "AscendancySorceress2Notable4",
+      "name": "Phased Form",
+      "stats": [
+        "Take 30% less Damage",
+        "4 seconds after being Damaged by an Enemy [Hit], take Damage equal to 30% of that [Hit]'s Damage"
+      ]
+    },
+    {
+      "point": 5,
+      "trial": 3,
+      "hash": "63002",
+      "id": "AscendancySorceress2Small2",
+      "name": "Buff Expiry Rate",
+      "stats": [
+        "[Buff|Buffs] on you expire 10% slower"
+      ]
+    },
+    {
+      "point": 6,
+      "trial": 3,
+      "hash": "26638",
+      "id": "AscendancySorceress2Notable1_",
+      "name": "Footprints in the Sand",
+      "stats": [
+        "Grants Skill: <underline>{Temporal Rift}"
+      ]
+    },
+    {
+      "point": 7,
+      "trial": 4,
+      "hash": "27990",
+      "id": "AscendancySorceress2Small7",
+      "name": "Slow Effect",
+      "stats": [
+        "[Debuff|Debuffs] you inflict have 6% increased [SlowMagnitudeModifier|Slow Magnitude]"
+      ]
+    },
+    {
+      "point": 8,
+      "trial": 4,
+      "hash": "49049",
+      "id": "AscendancySorceress2Notable7",
+      "name": "Apex of the Moment",
+      "stats": [
+        "Enemies in your [Presence|Presence] are [Slow|Slowed] by 20%"
+      ]
+    }
+  ]
+}
