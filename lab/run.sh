@@ -32,5 +32,11 @@ case "${LAB_TASK:-headless}" in
  phantom-passives-v04) run phantom-passives-v04;;
  spirit-v04) run spirit-v04;;
  audit-v04) run audit-v04;;
+ witch-baseline-v05) run witch-baseline-v05;;
+ witch-skills-v05) run witch-skills-v05;;
+ witch-opt-v05) run witch-opt-v05;;
+ witch-tree-v05) run witch-tree-v05;;
+ witch-bases-v05) run witch-bases-v05;;
+ witch-final-v05) run witch-final-v05;;
  *) echo "Unknown LAB_TASK"; exit 1;;
 esac

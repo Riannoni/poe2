@@ -1,0 +1,5 @@
+id,kind,base,valid,dps,net_mana_no_leech,physical_max_hit
+MM-03B,dual,Messer,True,29600.843124697,-12.0078,5877
+MM-06B,dual,Messer,True,29034.319811305,41.389,4825
+MM-03A,sword,Greatsword,True,19678.590475303,98.3856,5697
+MM-06,sword,Greatsword,True,20004.559769826,111.358,4667

@@ -25,6 +25,13 @@
 - https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tree/v0.26.0
 - https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-hotfix-tracker
 
+## Ревизия 0.5 — Witch с мечами, основной пул
+
+- **[Отчёт 0.5](lab/results/v0.5/README.md)** и **[сравнительный планировщик 0.5](planner-v0.5.html)** (Raw, открыть локально).
+- Выбранный пользователем пул: MM-02A Phantom Chronomancer, MM-01B Shadowblade Lich, MM-03B Chronomancer dual, MM-03A Chronomancer 2H, MM-06B Stormweaver dual. MM-06 архивный контроль. [Статус](lab/active-pool.json).
+- Новые кандидаты: MM-07A Stormlich с Greatsword (23101 DPS), MM-07B Stormlich с 2 Messer (34799 DPS); [итоговая таблица](lab/results/v0.5/final-summary.csv), [PoB XML](pob/v0.5/), [игровые endgame-черновики](builds/v0.5/), [native ZIP](lab/results/v0.5/native-fixtures.zip). 16 matched ascendancy cases, 60 skill screen, 496 optimization cases, 15 bases, 547 leaf evaluations.
+- Все цифры PoB P3, не игровой DPS или равный рыночный бюджет. Новые кандидаты не заменяют утверждённый пул автоматически. Начинать новый чат с отчёта 0.5 и active-pool.json.
+
 ## Ревизия 0.4 — два меча и оптимизация Phantom Chronomancer
 
 - **[Отчёт 0.4 и воспроизведение](lab/results/v0.4/README.md)**, **[сравнительный планировщик 0.4](planner-v0.4.html)** (Raw, открыть локально).
@@ -54,4 +61,4 @@
 - [Игровые коэффициенты и базы оружия](data/pob-v0.26.0-extract.json), [точные ID и ранги камней](data/gem-ids.json), [сценарии](calc/scenarios.json), [калькулятор](calc/damage.mjs), [27 результатов CSV](calc/results.csv). Воспроизведение: `node calc/damage.mjs`.
 
 ## Статус
-Ревизии 0.4 и 0.3 описаны выше; историческая 0.2: 36/36 fixture успешно рассчитаны в PoB, 21/21 штатных тестов атак. Нативный прямой DPS и EHP — модель PoB с гипотетическими вещами; не игровой замер. Полная ротация, цены, легальность аффиксов, фактический импорт .build, эндгейм и все эффекты новых механик ещё не проверены. Ревизия 0.1 (calc/) историческая, её DPS не равен DPS PoB. Репозиторий публичный: не добавлять личные данные, сетевые адреса или токены.
+Ревизии 0.5, 0.4 и 0.3 описаны выше; историческая 0.2: 36/36 fixture успешно рассчитаны в PoB, 21/21 штатных тестов атак. Нативный прямой DPS и EHP — модель PoB с гипотетическими вещами; не игровой замер. Полная ротация, цены, легальность аффиксов, фактический импорт .build, эндгейм и все эффекты новых механик ещё не проверены. Ревизия 0.1 (calc/) историческая, её DPS не равен DPS PoB. Репозиторий публичный: не добавлять личные данные, сетевые адреса или токены.

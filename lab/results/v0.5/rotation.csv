@@ -1,0 +1,7 @@
+kind,scenario,seconds,primary_attacks,primary_dps_only,paid_mana_s,regen_s,nominal_net_no_leech_s,min_mana_pct,end_mana_pct,resource_stalls,utility_schedule
+dual,primary_only_20pct_move,60,180,27379.517,282.0,442.8,160.8,93.65,100.0,0,[]
+dual,utility_20pct_move,60,132,20078.312,244.9,442.8,197.9,90.34,100.0,0,"[[""Despair"",0.6034482758620533,93],[""Sand Scour"",0.6058726220016512,108],[""Earthrend"",0.37596811790360174,37],[""Rending Dash"",0.6,143]]"
+dual,utility_40pct_move,60,84,12777.108,169.7,442.8,273.1,90.34,100.0,0,"[[""Despair"",0.6034482758620533,93],[""Sand Scour"",0.6058726220016512,108],[""Earthrend"",0.37596811790360174,37],[""Rending Dash"",0.6,143]]"
+sword,primary_only_20pct_move,60,120,18175.46,122.0,426.2,304.2,96.14,100.0,0,[]
+sword,utility_20pct_move,60,66,9996.503,101.535,426.2,324.665,94.11,100.0,0,"[[""Despair"",0.6034482758620533,93],[""Sand Scour"",0.8126550868486605,70],[""Earthrend"",0.5639521768554027,24],[""Rending Dash"",0.6,93],[""Blade Plunge"",1.0,64.347826086957]]"
+sword,utility_40pct_move,60,36,5452.638,71.035,426.2,355.165,94.11,100.0,0,"[[""Despair"",0.6034482758620533,93],[""Sand Scour"",0.8126550868486605,70],[""Earthrend"",0.5639521768554027,24],[""Rending Dash"",0.6,93],[""Blade Plunge"",1.0,64.347826086957]]"

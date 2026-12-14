@@ -1,0 +1,497 @@
+kind,tag,gear,stage,eligible,dps,net_mana_no_leech,net_life,physical_max_hit,supports
+dual,lich-conduit,matched,supports,True,24625.166973165,374.197,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,supports,True,25948.097732655,259.807,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,supports,True,25515.602676608,275.059,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,lich-conduit,matched,supports,True,24731.272725968,233.116,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,lich-conduit,matched,supports,True,24821.117327886,233.116,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,lich-conduit,matched,supports,True,23767.878594936,285.9028,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,lich-conduit,matched,supports,True,24731.272725968,362.758,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,lich-conduit,matched,supports,True,22424.466942226,297.937,0,4418,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,lich-conduit,matched,supports,True,21825.187327302,259.807,0,4418,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,lich-conduit,matched,supports,True,23036.847743138,241.8952,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,lich-conduit,matched,supports,True,21862.343361542,387.4588,1.149040224457,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,lich-conduit,matched,supports,True,23467.326140468,381.823,1.1165576177235,4418,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,lich-conduit,matched,supports,True,21956.544566469,377.3032,1.0711799987378,4418,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,lich-conduit,matched,supports,True,24212.792088608,381.823,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,lich-conduit,matched,supports,True,21862.343361542,367.1476,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,lich-conduit,matched,supports,True,23036.847743138,367.1476,0,4418,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,lich-conduit,matched,attributes,True,25948.097732655,263.457,0,4429,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25948.097732655,264.007,0,4440,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25948.097732655,267.757,0,4451,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25948.097732655,268.307,0,4462,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25868.04778224,271.957,0,4473,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25868.04778224,275.607,0,4484,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25868.04778224,279.257,0,4496,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25868.04778224,279.807,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25948.097732655,256.157,0,4407,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25948.097732655,255.557,0,4396,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25948.097732655,251.907,0,4385,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,25948.097732655,248.257,0,4373,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,26023.934527785,244.507,0,4362,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,26023.934527785,243.957,0,4351,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,26023.934527785,240.307,0,4340,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,True,26023.934527785,239.757,0,4329,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,262.907,0,4429,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,262.907,0,4440,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,266.107,0,4451,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,266.107,0,4462,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,269.207,0,4473,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,272.307,0,4484,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,275.407,0,4496,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,275.407,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,259.257,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,258.657,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,258.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,25948.097732655,257.557,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,26023.934527785,257.007,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,26023.934527785,256.457,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,26023.934527785,255.907,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,matched,attributes,False,26023.934527785,255.357,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,supports,True,32473.892703055,313.189,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,supports,True,34218.54353128,133.978,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,supports,True,33452.931464357,156.856,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,lich-conduit,level-weapons,supports,True,32588.160153566,88.222,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,lich-conduit,level-weapons,supports,True,32747.331982985,88.222,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,lich-conduit,level-weapons,supports,True,31185.790175447,174.1912,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,lich-conduit,level-weapons,supports,True,32588.160153566,290.311,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,lich-conduit,level-weapons,supports,True,29426.823952165,194.986,0,4418,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,lich-conduit,level-weapons,supports,True,28850.567321208,133.978,0,4418,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,lich-conduit,level-weapons,supports,True,30379.389866795,109.8724,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,lich-conduit,level-weapons,supports,True,28830.480351005,333.2956,1.5462142856096,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,lich-conduit,level-weapons,supports,True,30926.390599841,324.628,1.5098709633441,4418,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,lich-conduit,level-weapons,supports,True,28931.927550971,312.9844,1.447917563053,4418,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,lich-conduit,level-weapons,supports,True,31748.448932477,324.628,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,lich-conduit,level-weapons,supports,True,28830.480351005,299.4436,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,lich-conduit,level-weapons,supports,True,30379.389866795,299.4436,0,4418,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,lich-conduit,level-weapons,attributes,True,34218.54353128,137.628,0,4429,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34218.54353128,138.178,0,4440,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34218.54353128,141.928,0,4451,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34218.54353128,142.478,0,4462,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34114.941938155,146.128,0,4473,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34114.941938155,149.778,0,4484,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34114.941938155,153.428,0,4496,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34114.941938155,153.978,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34218.54353128,130.328,0,4407,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34218.54353128,129.728,0,4396,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34218.54353128,126.078,0,4385,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34218.54353128,122.428,0,4373,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34326.28918813,118.678,0,4362,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34326.28918813,118.128,0,4351,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34326.28918813,114.478,0,4340,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,True,34326.28918813,113.928,0,4329,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,137.078,0,4429,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,137.078,0,4440,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,140.278,0,4451,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,140.278,0,4462,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,143.378,0,4473,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,146.478,0,4484,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,149.578,0,4496,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,149.578,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,133.428,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,132.828,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,132.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34218.54353128,131.728,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34326.28918813,131.178,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34326.28918813,130.628,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34326.28918813,130.078,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-conduit,level-weapons,attributes,False,34326.28918813,129.528,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,supports,True,21528.49783869,446.497,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,supports,True,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,supports,True,22475.711304608,347.359,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,lich-curse,matched,supports,True,21782.064026468,305.416,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,lich-curse,matched,supports,True,21871.908628386,305.416,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,lich-curse,matched,supports,True,20934.106686696,358.2028,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,lich-curse,matched,supports,True,21782.064026468,435.058,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,lich-curse,matched,supports,True,19232.581001626,370.237,0,4418,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,lich-curse,matched,supports,True,18728.518192827,332.107,0,4418,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,lich-curse,matched,supports,True,20287.609779848,314.1952,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,lich-curse,matched,supports,True,19113.105398252,459.7588,1.149040224457,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,lich-curse,matched,supports,True,20518.117440968,454.123,1.1165576177235,4418,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,lich-curse,matched,supports,True,19338.222696669,449.6032,1.0711799987378,4418,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,lich-curse,matched,supports,True,21172.900716608,454.123,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,lich-curse,matched,supports,True,19113.105398252,439.4476,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,lich-curse,matched,supports,True,20287.609779848,439.4476,0,4418,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,lich-curse,matched,attributes,True,22851.42859818,335.207,0,4429,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,335.207,0,4440,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,338.407,0,4451,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,338.407,0,4462,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,341.507,0,4473,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,344.607,0,4484,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,347.707,0,4496,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,347.707,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,329.007,0,4407,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,329.007,0,4396,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,325.907,0,4385,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,322.807,0,4373,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,319.607,0,4362,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,319.607,0,4351,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,316.507,0,4340,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,True,22851.42859818,316.507,0,4329,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,335.207,0,4429,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,335.207,0,4440,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,338.407,0,4451,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,338.407,0,4462,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,341.507,0,4473,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,344.607,0,4484,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,347.707,0,4496,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,347.707,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,matched,attributes,False,22851.42859818,332.107,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,supports,True,28391.98993393,385.489,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,supports,True,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,supports,True,29465.887536917,229.156,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,lich-curse,level-weapons,supports,True,28701.028379516,160.522,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,lich-curse,level-weapons,supports,True,28860.200208935,160.522,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,lich-curse,level-weapons,supports,True,27468.709906727,246.4912,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,lich-curse,level-weapons,supports,True,28701.028379516,362.611,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,lich-curse,level-weapons,supports,True,25240.002770365,267.286,0,4418,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,lich-curse,level-weapons,supports,True,24768.664552083,206.278,0,4418,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,lich-curse,level-weapons,supports,True,26755.456676645,182.1724,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,lich-curse,level-weapons,supports,True,25206.547160855,405.5956,1.5462142856096,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,lich-curse,level-weapons,supports,True,27039.258825791,396.928,1.5098709633441,4418,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,lich-curse,level-weapons,supports,True,25480.913000351,385.2844,1.447917563053,4418,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,lich-curse,level-weapons,supports,True,27761.405005037,396.928,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,lich-curse,level-weapons,supports,True,25206.547160855,371.7436,0,4418,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,lich-curse,level-weapons,supports,True,26755.456676645,371.7436,0,4418,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,209.378,0,4429,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,209.378,0,4440,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,212.578,0,4451,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,212.578,0,4462,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,215.678,0,4473,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,218.778,0,4484,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,221.878,0,4496,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,221.878,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,203.178,0,4407,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,203.178,0,4396,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,200.078,0,4385,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,196.978,0,4373,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,193.778,0,4362,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,193.778,0,4351,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,190.678,0,4340,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,True,30136.640762155,190.678,0,4329,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,209.378,0,4429,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,209.378,0,4440,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,212.578,0,4451,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,212.578,0,4462,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,215.678,0,4473,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,218.778,0,4484,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,221.878,0,4496,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,221.878,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,lich-curse,level-weapons,attributes,False,30136.640762155,206.278,0,4418,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,matched,supports,False,21593.840379576,52.497,-118.203,5614,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,matched,supports,False,22916.771139066,-61.893,-232.593,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,matched,supports,False,22544.095253697,-46.641,-217.341,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,blood-defence,matched,supports,False,21844.3190172,-88.584,-259.284,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,blood-defence,matched,supports,False,21947.761804357,-88.584,-259.284,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,blood-defence,matched,supports,False,20997.795097906,-35.7972,-206.4972,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,blood-defence,matched,supports,False,21844.3190172,41.058,-129.642,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,blood-defence,matched,supports,False,19304.317948319,-23.763,-194.463,5614,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,blood-defence,matched,supports,False,18808.932442151,-61.893,-232.593,5614,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,blood-defence,matched,supports,False,20345.62120639,-79.8048,-250.5048,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,blood-defence,matched,supports,False,19171.116824794,65.7588,-103.57804711417,5614,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,blood-defence,matched,supports,False,20580.3724317,60.123,-109.24773763017,5614,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,blood-defence,matched,supports,False,19393.492981124,55.6032,-113.8246926572,5614,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,blood-defence,matched,supports,False,21241.284665697,60.123,-110.577,5614,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,blood-defence,matched,supports,False,19171.116824794,45.4476,-125.2524,5614,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,blood-defence,matched,supports,False,20345.62120639,45.4476,-125.2524,5614,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,blood-defence,level-weapons,supports,False,28520.386983485,-8.511,-179.211,5614,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,level-weapons,supports,False,30265.03781171,-187.722,-358.422,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,level-weapons,supports,False,29574.694701615,-164.844,-335.544,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,blood-defence,level-weapons,supports,False,28803.071275848,-233.478,-404.178,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,blood-defence,level-weapons,supports,False,29025.176043331,-233.478,-404.178,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,blood-defence,level-weapons,supports,False,27589.34582085,-147.5088,-318.2088,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,blood-defence,level-weapons,supports,False,28803.071275848,-31.389,-202.089,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,blood-defence,level-weapons,supports,False,25375.883882427,-126.714,-297.414,5614,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,blood-defence,level-weapons,supports,False,24944.563491158,-187.722,-358.422,5614,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,blood-defence,level-weapons,supports,False,26869.448203567,-211.8276,-382.5276,5614,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,blood-defence,level-weapons,supports,False,25320.538687777,11.5956,-157.22942819268,5614,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,blood-defence,level-weapons,supports,False,27141.301722123,2.928,-165.96298390524,5614,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,blood-defence,level-weapons,supports,False,25571.507181485,-8.7156,-177.68259542733,5614,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,blood-defence,level-weapons,supports,False,27870.212169735,2.928,-167.772,5614,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,blood-defence,level-weapons,supports,False,25320.538687777,-22.2564,-192.9564,5614,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,blood-defence,level-weapons,supports,False,26869.448203567,-22.2564,-192.9564,5614,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,blood-defence,leech-rings,supports,False,21593.840379576,43.697,-116.884223343,5539,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,leech-rings,supports,False,22916.771139066,-70.693,-231.274223343,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,leech-rings,supports,False,22544.095253697,-55.441,-215.71563913397,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,blood-defence,leech-rings,supports,False,21844.3190172,-97.384,-258.0544323079,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,blood-defence,leech-rings,supports,False,21947.761804357,-97.384,-257.68368073938,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,blood-defence,leech-rings,supports,False,20997.795097906,-44.5972,-204.85647319856,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,blood-defence,leech-rings,supports,False,21844.3190172,32.258,-128.4124323079,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,blood-defence,leech-rings,supports,False,19304.317948319,-32.563,-192.72277476913,5539,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,blood-defence,leech-rings,supports,False,18808.932442151,-70.693,-230.87826391204,5539,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,blood-defence,leech-rings,supports,False,20345.62120639,-88.6048,-249.24388358061,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,blood-defence,leech-rings,supports,False,19171.116824794,56.9588,-102.31713069478,5539,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,blood-defence,leech-rings,supports,False,20580.3724317,51.323,-108.01816993807,5539,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,blood-defence,leech-rings,supports,False,19393.492981124,46.8032,-112.64799336511,5539,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,blood-defence,leech-rings,supports,False,21241.284665697,51.323,-108.95163913397,5539,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,blood-defence,leech-rings,supports,False,19171.116824794,36.6476,-123.99148358061,5539,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,blood-defence,leech-rings,supports,False,20345.62120639,36.6476,-123.99148358061,5539,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,blood-defence,level-weapons-leech-rings,supports,False,28520.386983485,-17.311,-177.4011341189,5539,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,level-weapons-leech-rings,supports,False,30265.03781171,-196.522,-356.6121341189,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,blood-defence,level-weapons-leech-rings,supports,False,29574.694701615,-173.644,-333.41589590695,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,blood-defence,level-weapons-leech-rings,supports,False,28803.071275848,-242.278,-402.50466011234,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,blood-defence,level-weapons-leech-rings,supports,False,29025.176043331,-242.278,-401.93014849596,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,blood-defence,level-weapons-leech-rings,supports,False,27589.34582085,-156.3088,-316.03795754852,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,blood-defence,level-weapons-leech-rings,supports,False,28803.071275848,-40.189,-200.41566011234,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,blood-defence,level-weapons-leech-rings,supports,False,25375.883882427,-135.514,-295.11913823926,5539,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,blood-defence,level-weapons-leech-rings,supports,False,24944.563491158,-196.522,-356.00214230912,5539,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,blood-defence,level-weapons-leech-rings,supports,False,26869.448203567,-220.6276,-380.79325107823,5539,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,blood-defence,level-weapons-leech-rings,supports,False,25320.538687777,2.7956,-155.4950792709,5539,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,blood-defence,level-weapons-leech-rings,supports,False,27141.301722123,-5.872,-164.28964401758,5539,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,blood-defence,level-weapons-leech-rings,supports,False,25571.507181485,-17.5156,-176.07956619761,5539,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,blood-defence,level-weapons-leech-rings,supports,False,27870.212169735,-5.872,-165.64389590695,5539,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,blood-defence,level-weapons-leech-rings,supports,False,25320.538687777,-31.0564,-191.22205107823,5539,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,blood-defence,level-weapons-leech-rings,supports,False,26869.448203567,-31.0564,-191.22205107823,5539,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,infernal-defence,matched,supports,True,22018.066482807,57.397,0,4612,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,infernal-defence,matched,supports,False,23340.997242297,-56.993,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,infernal-defence,matched,supports,False,22956.014141384,-41.741,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,infernal-defence,matched,supports,False,22447.742561498,-83.684,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,infernal-defence,matched,supports,False,22337.883602907,-83.684,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,infernal-defence,matched,supports,False,21382.112531237,-30.8972,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,infernal-defence,matched,supports,True,22248.039000989,45.958,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,supports,False,19633.84666273,-18.863,0,4612,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,infernal-defence,matched,supports,False,19117.813741161,-56.993,0,4612,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,infernal-defence,matched,supports,False,20908.526108972,-74.9048,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,infernal-defence,matched,supports,True,19547.746828638,70.6588,1.149040224457,4612,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,infernal-defence,matched,supports,True,20984.092415489,65.023,1.1165576177235,4612,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,infernal-defence,matched,supports,True,19751.917552097,60.5032,1.0711799987378,4612,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,infernal-defence,matched,supports,True,21653.203553384,65.023,0,4612,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,infernal-defence,matched,supports,True,19734.021727376,50.3476,0,4612,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,infernal-defence,matched,supports,True,20722.251210234,50.3476,0,4612,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+dual,infernal-defence,matched,attributes,True,22248.039000989,44.558,0,4625,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,43.358,0,4634,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,41.958,0,4646,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,40.558,0,4659,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,39.258,0,4670,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,37.858,0,4683,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,36.558,0,4696,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,35.258,0,4705,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,47.358,0,4600,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,48.658,0,4590,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,50.058,0,4577,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,51.358,0,4563,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,52.658,0,4552,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,54.058,0,4541,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,55.458,0,4531,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,True,22248.039000989,56.858,0,4517,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,45.958,0,4625,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,45.958,0,4634,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,45.958,0,4646,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,45.958,0,4659,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,45.958,0,4670,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,45.958,0,4683,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,45.958,0,4696,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,45.958,0,4705,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,47.358,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,48.658,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,50.058,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,51.358,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,52.658,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,54.058,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,55.458,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,matched,attributes,False,22248.039000989,56.858,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,level-weapons,supports,False,29035.977436795,-3.611,0,4612,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,infernal-defence,level-weapons,supports,False,30780.62826502,-182.822,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+dual,infernal-defence,level-weapons,supports,False,30096.673591109,-159.944,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,infernal-defence,level-weapons,supports,False,29579.569889216,-228.578,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+dual,infernal-defence,level-weapons,supports,False,29475.179265725,-228.578,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+dual,infernal-defence,level-weapons,supports,False,28055.140641508,-142.6088,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+dual,infernal-defence,level-weapons,supports,False,29316.007436306,-26.489,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+dual,infernal-defence,level-weapons,supports,False,25769.625023413,-121.814,0,4612,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+dual,infernal-defence,level-weapons,supports,False,25285.014892218,-182.822,0,4612,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+dual,infernal-defence,level-weapons,supports,False,27572.221314425,-206.9276,0,4612,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,infernal-defence,level-weapons,supports,False,25778.282407301,16.4956,1.5462142856096,4612,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+dual,infernal-defence,level-weapons,supports,False,27654.237882581,7.828,1.5098709633441,4612,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+dual,infernal-defence,level-weapons,supports,False,26026.894406867,-3.8156,1.447917563053,4612,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+dual,infernal-defence,level-weapons,supports,False,28392.191059229,7.828,0,4612,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+dual,infernal-defence,level-weapons,supports,False,26023.311798635,-17.3564,0,4612,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+dual,infernal-defence,level-weapons,supports,False,27327.191923091,-17.3564,0,4612,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+sword,lich-conduit,matched,supports,True,20324.20045499,358.4845,0,4285,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,supports,True,21407.321133822,259.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,supports,True,21040.114636769,272.6715,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,lich-conduit,matched,supports,True,20391.356137461,236.366,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+sword,lich-conduit,matched,supports,True,20535.915185307,236.366,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+sword,lich-conduit,matched,supports,True,19610.08842241,282.0578,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+sword,lich-conduit,matched,supports,True,20391.356137461,348.583,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,lich-conduit,matched,supports,True,18532.267244697,292.4745,0,4285,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+sword,lich-conduit,matched,supports,True,18112.886330984,259.4695,0,4285,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+sword,lich-conduit,matched,supports,True,19005.524128564,243.9652,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,lich-conduit,matched,supports,True,18043.924306381,369.9638,2.2022330615722,4285,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+sword,lich-conduit,matched,supports,True,19359.291652244,365.0855,2.1321898745061,4285,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+sword,lich-conduit,matched,supports,True,18103.545448868,361.1732,2.0436150513164,4285,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+sword,lich-conduit,matched,supports,True,19976.316091589,365.0855,0,4285,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,lich-conduit,matched,supports,True,18043.924306381,352.3826,0,4285,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,lich-conduit,matched,supports,True,19005.524128564,352.3826,0,4285,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+sword,lich-conduit,matched,attributes,True,21407.321133822,263.1695,0,4296,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,263.7195,0,4307,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,267.3695,0,4318,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,271.0195,0,4329,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,271.5695,0,4340,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,275.2195,0,4351,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,275.7695,0,4362,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21341.677456317,279.5195,0,4373,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,255.7195,0,4274,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,252.0695,0,4262,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,251.5195,0,4251,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,247.8695,0,4240,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,247.3195,0,4229,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,243.6695,0,4218,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,False,21472.964811327,240.0195,0,4207,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,False,21472.964811327,239.4695,0,4196,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,262.5695,0,4296,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,262.5695,0,4307,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,265.6695,0,4318,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,268.7695,0,4329,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,268.7695,0,4340,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,271.8695,0,4351,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,271.8695,0,4362,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,275.0695,0,4373,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21407.321133822,258.9195,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,258.3695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,257.8195,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,257.2695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,256.7195,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,256.1695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,255.6195,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-conduit,matched,attributes,True,21472.964811327,255.0695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,supports,True,17725.804887084,437.4845,0,4285,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,supports,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,supports,True,18487.749929429,351.6715,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,lich-curse,matched,supports,True,17915.130747134,315.366,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+sword,lich-curse,matched,supports,True,18059.68979498,315.366,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+sword,lich-curse,matched,supports,True,17232.28826131,361.0578,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+sword,lich-curse,matched,supports,True,17915.130747134,427.583,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,lich-curse,matched,supports,True,15853.975854447,371.4745,0,4285,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+sword,lich-curse,matched,supports,True,15514.490763078,338.4695,0,4285,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+sword,lich-curse,matched,supports,True,16698.655868277,322.9652,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,lich-curse,matched,supports,True,15737.056046094,448.9638,2.2022330615722,4285,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+sword,lich-curse,matched,supports,True,16883.066261916,444.0855,2.1321898745061,4285,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+sword,lich-curse,matched,supports,True,15905.140468187,440.1732,2.0436150513164,4285,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+sword,lich-curse,matched,supports,True,17423.951384249,444.0855,0,4285,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,lich-curse,matched,supports,True,15737.056046094,431.3826,0,4285,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,lich-curse,matched,supports,True,16698.655868277,431.3826,0,4285,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+sword,lich-curse,matched,attributes,True,18808.925565916,341.5695,0,4296,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,341.5695,0,4307,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,344.6695,0,4318,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,347.7695,0,4329,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,347.7695,0,4340,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,350.8695,0,4351,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,350.8695,0,4362,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,354.0695,0,4373,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,335.2695,0,4274,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,332.1695,0,4262,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,332.1695,0,4251,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,329.0695,0,4240,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,329.0695,0,4229,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,325.9695,0,4218,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,False,18808.925565916,322.8695,0,4207,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,False,18808.925565916,322.8695,0,4196,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,341.5695,0,4296,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,341.5695,0,4307,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,344.6695,0,4318,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,347.7695,0,4329,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,347.7695,0,4340,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,350.8695,0,4351,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,350.8695,0,4362,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,354.0695,0,4373,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,lich-curse,matched,attributes,True,18808.925565916,338.4695,0,4285,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,blood-defence,matched,supports,False,17829.878688103,84.1845,-102.3155,5436,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,blood-defence,matched,supports,False,18912.999366936,-14.8305,-201.3305,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,blood-defence,matched,supports,False,18588.579553342,-1.6285,-188.1285,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,blood-defence,matched,supports,False,18010.496632726,-37.934,-224.434,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+sword,blood-defence,matched,supports,False,18183.852749384,-37.934,-224.434,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+sword,blood-defence,matched,supports,False,17329.85111178,7.7578,-178.7422,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+sword,blood-defence,matched,supports,False,18010.496632726,74.283,-112.217,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,blood-defence,matched,supports,False,15963.868076131,18.1745,-168.3255,5436,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+sword,blood-defence,matched,supports,False,15648.295756329,-14.8305,-201.3305,5436,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+sword,blood-defence,matched,supports,False,16791.053096499,-30.3348,-216.8348,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,blood-defence,matched,supports,False,15829.453274316,95.6638,-88.165013400378,5436,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+sword,blood-defence,matched,supports,False,16978.432147508,90.7855,-93.135073391054,5436,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+sword,blood-defence,matched,supports,False,15989.806766615,86.8732,-97.152594368169,5436,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+sword,blood-defence,matched,supports,False,17524.781008162,90.7855,-95.7145,5436,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,blood-defence,matched,supports,False,15829.453274316,78.0826,-108.4174,5436,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,blood-defence,matched,supports,False,16791.053096499,78.0826,-108.4174,5436,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+sword,blood-defence,leech-rings,supports,False,17829.878688103,76.4845,-99.740385725309,5436,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,blood-defence,leech-rings,supports,False,18912.999366936,-22.5305,-198.75538572531,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,blood-defence,leech-rings,supports,False,18588.579553342,-9.3285,-185.33414785064,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,blood-defence,leech-rings,supports,False,18010.496632726,-45.634,-222.04803038673,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+sword,blood-defence,leech-rings,supports,False,18183.852749384,-45.634,-221.21637079608,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+sword,blood-defence,leech-rings,supports,False,17329.85111178,0.057799999999986,-175.88568570587,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+sword,blood-defence,leech-rings,supports,False,18010.496632726,66.583,-109.83103038673,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,blood-defence,leech-rings,supports,False,15963.868076131,10.4745,-165.31751668764,5436,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+sword,blood-defence,leech-rings,supports,False,15648.295756329,-22.5305,-197.86824880146,5436,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+sword,blood-defence,leech-rings,supports,False,16791.053096499,-38.0348,-214.36395239535,5436,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,blood-defence,leech-rings,supports,False,15829.453274316,87.9638,-85.694165795728,5436,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+sword,blood-defence,leech-rings,supports,False,16978.432147508,83.0855,-90.74910377778,5436,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+sword,blood-defence,leech-rings,supports,False,15989.806766615,79.1732,-94.863954158726,5436,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+sword,blood-defence,leech-rings,supports,False,17524.781008162,83.0855,-92.920147850638,5436,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,blood-defence,leech-rings,supports,False,15829.453274316,70.3826,-105.94655239535,5436,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,blood-defence,leech-rings,supports,False,16791.053096499,70.3826,-105.94655239535,5436,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+sword,infernal-defence,matched,supports,True,18125.319602121,89.4845,0,4471,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,infernal-defence,matched,supports,False,19208.440280953,-9.5305,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Rapid Attacks II
+sword,infernal-defence,matched,supports,False,18881.129850818,3.6715,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,infernal-defence,matched,supports,False,18460.337957523,-32.634,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Elemental Penetration
+sword,infernal-defence,matched,supports,False,18441.334842252,-32.634,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Rapid Attacks II + Heft
+sword,infernal-defence,matched,supports,False,17597.885465027,13.0578,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Supercritical
+sword,infernal-defence,matched,supports,True,18296.775794406,79.583,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,supports,True,16184.204484108,23.4745,0,4471,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Supercritical
+sword,infernal-defence,matched,supports,False,15834.868378012,-9.5305,0,4471,Chaos Attunement + Close Combat II + Lightning Mastery + Rapid Attacks II + Heft
+sword,infernal-defence,matched,supports,False,17205.35745808,-25.0348,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,infernal-defence,matched,supports,True,16091.747158956,100.9638,2.2022330615722,4471,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Life Leech II
+sword,infernal-defence,matched,supports,True,17264.711309188,96.0855,2.1321898745061,4471,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Life Leech II
+sword,infernal-defence,matched,supports,True,16243.966802838,92.1732,2.0436150513164,4471,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Life Leech II
+sword,infernal-defence,matched,supports,True,17817.331305638,96.0855,0,4471,Close Combat II + Efficiency II + Elemental Armament II + Rapid Attacks II + Supercritical
+sword,infernal-defence,matched,supports,True,16243.757635897,83.3826,0,4471,Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery + Elemental Penetration
+sword,infernal-defence,matched,supports,True,17053.346981139,83.3826,0,4471,Chaos Attunement + Close Combat II + Efficiency II + Elemental Armament II + Lightning Mastery
+sword,infernal-defence,matched,attributes,True,18296.775794406,78.183,0,4482,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,76.883,0,4493,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,75.483,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,74.283,0,4517,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,72.883,0,4531,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,71.483,0,4541,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,70.083,0,4552,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,68.783,0,4563,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,80.983,0,4459,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,82.183,0,4447,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,83.583,0,4435,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,84.983,0,4422,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,86.383,0,4413,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,87.683,0,4398,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,False,18296.775794406,88.983,0,4389,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,False,18296.775794406,90.383,0,4377,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,79.583,0,4482,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,79.583,0,4493,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,79.583,0,4507,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,79.583,0,4517,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,79.583,0,4531,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,79.583,0,4541,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,79.583,0,4552,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,79.583,0,4563,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,80.983,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,82.183,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,83.583,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,84.983,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,86.383,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,87.683,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,88.983,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
+sword,infernal-defence,matched,attributes,True,18296.775794406,90.383,0,4471,Chaos Attunement + Close Combat II + Elemental Armament II + Efficiency II + Rapid Attacks II
