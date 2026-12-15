@@ -1,0 +1,212 @@
+[
+  {
+    "buildId": "MM-01B",
+    "level": 90,
+    "dps": 3487.8482423388,
+    "es": 2523,
+    "life": 2394,
+    "mana": 1263,
+    "physMaxHit": 5197,
+    "eleMaxHit": 18562,
+    "netMana": 328.67815031889,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "ed7e855e57ad4ce809a89c854c9ce08c200fe372ea1446b3a7d928726e6b3636",
+    "openingMana": 1033,
+    "manaCost": 43,
+    "manaPerSecond": 154.27037337963,
+    "manaRegen": 508.55,
+    "attributes": {
+      "str": [
+        139,
+        114
+      ],
+      "dex": [
+        106,
+        88
+      ],
+      "int": [
+        180,
+        147
+      ]
+    },
+    "notes": "Оружие с торгов, основная атака 19-го уровня с четырьмя поддержками. На старте боя сохраните больше 35% маны для «Проводника некромантии»."
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 90,
+    "dps": 2394.6971098544,
+    "es": 2523,
+    "life": 2139,
+    "mana": 1321,
+    "physMaxHit": 6660,
+    "eleMaxHit": 23786,
+    "netMana": 101.40877180458,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "2898b51d4ba8623b74a53fe7e7ff7b70eb2b0ac7052a22e4de5504fc2c700258",
+    "openingMana": 1121,
+    "manaCost": 26,
+    "manaPerSecond": 83.3958125,
+    "manaRegen": 209.8,
+    "attributes": {
+      "str": [
+        79,
+        58
+      ],
+      "dex": [
+        106,
+        88
+      ],
+      "int": [
+        240,
+        121
+      ]
+    },
+    "notes": "Оружие с торгов, основная атака 19-го уровня с четырьмя поддержками. Проверьте ловкость и восстановление маны. До смены амулета убедитесь, что хватает Духа."
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 90,
+    "dps": 15866.064119659,
+    "es": 2445,
+    "life": 2380,
+    "mana": 1142,
+    "physMaxHit": 6893,
+    "eleMaxHit": 24617,
+    "netMana": 58.258173349928,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "081908cebb0024886b9ae6086559742785670e73e526d9cc5cf00daf2d41b140",
+    "openingMana": 1003,
+    "manaCost": 32,
+    "manaPerSecond": 108.13756424581,
+    "manaRegen": 197.3,
+    "attributes": {
+      "str": [
+        194,
+        114
+      ],
+      "dex": [
+        171,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "notes": "Оружие с торгов, основная атака 19-го уровня с четырьмя поддержками. В расчёте «Песчаное очищение» применяется раз в секунду."
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 90,
+    "dps": 15446.326973636,
+    "es": 2445,
+    "life": 2380,
+    "mana": 1142,
+    "physMaxHit": 5420,
+    "eleMaxHit": 19357,
+    "netMana": 87.590282185336,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "77b2b61501257aac3a2b226879a56ca89a1a0def66f44c3a19406b11170e9c5b",
+    "openingMana": 900,
+    "manaCost": 32,
+    "manaPerSecond": 105.27678212291,
+    "manaRegen": 250,
+    "attributes": {
+      "str": [
+        194,
+        114
+      ],
+      "dex": [
+        171,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "notes": "Оружие с торгов, основная атака 19-го уровня с четырьмя поддержками. В расчёте «Песчаное очищение» применяется раз в секунду."
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 17082.413507953,
+    "es": 2445,
+    "life": 2461,
+    "mana": 1241,
+    "physMaxHit": 5178,
+    "eleMaxHit": 18492,
+    "netMana": 385.34028218534,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "95abb54d72933db3be48b9cc06253689cec74747719b67c267e8a29457880935",
+    "openingMana": 999,
+    "manaCost": 32,
+    "manaPerSecond": 105.27678212291,
+    "manaRegen": 547.75,
+    "attributes": {
+      "str": [
+        169,
+        114
+      ],
+      "dex": [
+        171,
+        113
+      ],
+      "int": [
+        170,
+        121
+      ]
+    },
+    "notes": "Оружие с торгов, основная атака 19-го уровня с четырьмя поддержками. В расчёте «Песчаное очищение» применяется раз в секунду."
+  }
+]
