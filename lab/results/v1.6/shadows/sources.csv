@@ -1,0 +1,13 @@
+file,id,name,Spell,Attack,Triggerable,Triggered,OngoingSkill
+act_int.lua,DuplicityPlayer,Duplicity,0,1,0,0,0
+act_int.lua,NightmarePlayer,Nightmare,0,1,0,0,0
+act_int.lua,ShadowAssaultPlayer,Shadow Assault,0,1,0,0,0
+act_int.lua,ShadowExtractionPlayer,Shadow Extraction,0,1,0,0,0
+act_int.lua,ShroudPlayer,Shroud,0,1,0,0,0
+other.lua,VoidIllusionSpawnPlayer,Void Illusion,0,0,1,1,1
+other.lua,BloodstalkerPlayer,Bloodstalker,1,0,0,0,0
+other.lua,CurtainCallPlayer,Curtain Call,1,0,1,1,0
+other.lua,IntoTheShadowsPlayer,Into the Shadows,1,0,1,1,0
+other.lua,CreateShadeScapegoatPlayer,Shade,0,0,1,1,0
+other.lua,ShadowIllusionSpawnPlayer,Shadow Illusion (spawn),0,0,1,1,1
+other.lua,ShadowstepPlayer,Shadowstep,1,0,0,0,0
