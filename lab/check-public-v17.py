@@ -18,7 +18,7 @@ def validate(folder):
     assert not any(p.is_symlink() for p in folder.rglob('*'))
     files = {f.relative_to(folder).as_posix():digest(f.read_bytes()) for f in folder.rglob('*') if f.is_file()}
     data = json.loads((folder/'data.json').read_bytes())
-    assert len(files)==542 and data['meta']['revision']=='1.7'
+    assert len(files)==545 and data['meta']['revision']=='1.7'
     assert len(data['builds'])==5 and len(data['research17'])==132
     assert sum(len(b['variants'])+len(b['campaignProfiles']) for b in data['builds'])==200
     for b in data['builds']:
@@ -38,6 +38,23 @@ def validate(folder):
     page=(folder/'index.html').read_text()
     assert 'data-jump="latest"' in page and 'quickstart.zip' in page
     assert all(f+'?v=17' in page for f in ('styles.css','app.js'))
+    assert 'href="./witch/"' in page
+    page = (folder/'witch/index.html').read_text()
+    plans, _ = json.JSONDecoder().raw_decode(page.split('const data=', 1)[1])
+    for key, file in [('swords', 'MM-07B.build'), ('daggers', 'MM-01B.build')]:
+        guide = plans[key]
+        build = json.loads((folder/'witch'/file).read_bytes())
+        assert guide['file'] == file and guide['name'] == build['name']
+        nodes = build['passives']
+        assert len(nodes) == len({x['id'] for x in nodes}) == 118
+        assert all('level_interval' not in x and x['weapon_set'] == 0 for x in nodes)
+        for group, offset, length, prefix in [('steps', 0, 110, 'Шаг '), ('asc', 110, 8, 'В')]:
+            assert len(guide[group]) == length
+            for i, step in enumerate(guide[group], 1):
+                assert step['n'] == i and 0 <= step['from'] < i
+                assert step['from'] or i == 1 or group == 'asc'
+                expected = f"{prefix}{i} · {step['name']}"
+                assert nodes[offset+i-1]['additional_text'].splitlines()[0] == expected
     print('Local files verified:',len(files),flush=True)
     return files
 
@@ -46,7 +63,7 @@ def online(url, files):
     root=urlsplit(url)
     assert root.scheme=='https' and root.hostname and root.path.endswith('/')
     assert not root.query and not root.fragment and not root.username
-    checks=list(files.items())+[('',files['index.html'])]
+    checks=list(files.items())+[('',files['index.html']), ('witch/',files['witch/index.html'])]
     checks+=[(k+'?v=17',files[k]) for k in ('app.js','styles.css','data.json')]
     def worker(part):
         connection=http.client.HTTPSConnection(root.hostname, root.port, timeout=16)

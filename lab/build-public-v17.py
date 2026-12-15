@@ -140,8 +140,11 @@ def main():
     js = one(js, "if (fromTable) $('#build-detail')", "if (fromTable || state.tab==='latest') $('#build-detail')")
     (target/'app.js').write_text(js)
     (target/'styles.css').write_text((source/'styles.css').read_text()+'\n'+(UI/'latest.css').read_text())
+    (target/'witch').mkdir()
+    for filename in ('index.html', 'MM-07B.build', 'MM-01B.build'):
+        shutil.copyfile(ROOT/'builds/witch'/filename, target/'witch'/filename)
     count = sum(p.is_file() for p in target.rglob('*'))
-    assert count==542, count
+    assert count==545, count
     print('Public planner 1.7:',count,'files, 200 planner profiles, 132 research XML')
 
 

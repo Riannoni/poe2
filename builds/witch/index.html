@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Ведьма · Порядок пассивных умений</title>
+<style>
+*{box-sizing:border-box}
+:root{--accent:#80ded6;--dim:#b3bcca;--edge:#303c4d;--ink:#f3f5fa;--panel:#17202e;--hint:#a3b2c5}
+:root.daggers{--accent:#d1b3ff}
+body{margin:0;background:#0d121b;color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{width:min(100%,740px);margin:auto;padding:28px 16px 54px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small{font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.13;letter-spacing:-.03em;margin:20px 0 10px}
+h2{font-size:19px;margin:26px 0 6px}
+p{color:var(--dim);margin:4px 0 16px}
+a{color:var(--accent);text-underline-offset:4px}
+a,button,input,summary{touch-action:manipulation}
+button,input,nav a{font:inherit;font-weight:650;border-radius:10px;border:1px solid var(--edge);background:#101724;color:inherit;text-align:center;padding:10px}
+nav{display:flex;gap:8px;margin:20px 0 16px}
+nav a{flex:1;text-decoration:none}
+[aria-current=page]{background:var(--accent);color:#0d1925;border-color:transparent}
+section{padding:18px;border:1px solid var(--edge);border-radius:16px;background:var(--panel)}
+label{display:block;color:var(--ink);font-weight:600}
+.controls{display:flex;align-items:center;gap:8px;margin-top:12px;font-variant-numeric:tabular-nums}
+button{color:var(--accent);min-width:46px;cursor:pointer;font-size:23px;line-height:1}
+button:disabled{opacity:.4;cursor:default}
+input{width:80px;min-width:0;padding:6px 4px;font-size:22px;appearance:textfield;-moz-appearance:textfield}
+input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{appearance:none}
+.controls span{color:var(--dim);margin-left:auto;font-size:15px}
+progress{display:block;height:5px;margin:14px 0 12px;width:100%;border:0;border-radius:9px;overflow:hidden;background:#35445a;accent-color:var(--accent)}
+progress::-webkit-progress-bar{background:#35445a}
+progress::-webkit-progress-value{background:var(--accent)}
+section p{font-size:14px;margin-bottom:0}
+ol{list-style:none;padding:0;margin:0}
+li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--edge)}
+li:last-child{border-bottom:0}
+li>span{display:grid;place-items:center;flex:none;border-radius:9px;background:#202c3f;color:#c3d1e1;font-weight:650;min-width:40px;height:36px;font-variant-numeric:tabular-nums}
+li b{display:block;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+li div{min-width:0}
+li em{font-size:14px;display:block;font-style:normal;color:var(--dim);margin-top:3px;overflow-wrap:anywhere}
+li.next>span{background:var(--accent);color:#101725}
+li.next b{color:var(--accent)}
+li.done>span{background:transparent;outline:1px solid #495a71;color:var(--hint)}
+details{margin-top:18px;border:1px solid var(--edge);background:var(--panel);padding:0 16px;border-radius:12px}
+summary{padding:15px 0;cursor:pointer;font-weight:650}
+details p{font-size:14px}
+#download{font-size:15px;display:inline-flex;align-items:center;min-height:44px}
+footer{margin-top:22px;color:var(--dim);font-size:14px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:385px){main{padding:14px 12px 40px}section{padding:14px}li{gap:9px}.controls{gap:6px}input{width:65px}.controls span{font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+<header><small>PoE 2 · Ведьма → Лич</small><a id="download" download>Скачать .build</a></header>
+<nav aria-label="Выбор оружия"><a id="swords" href="#swords">Мечи</a><a id="daggers" href="#daggers">Кинжалы</a></nav>
+<h1 id="hero"></h1>
+<p>Продолжай с первого пропущенного шага. При смене акта путь остаётся прежним.</p>
+<section>
+<label for="points">Сколько обычных очков уже вложено?</label>
+<div class="controls">
+<button type="button" id="minus" aria-label="Убрать одно очко">−</button>
+<input id="points" type="number" inputmode="numeric" min="0" max="110" step="1" autocomplete="off">
+<button type="button" id="plus" aria-label="Добавить одно очко">+</button>
+<span id="count"></span>
+</div>
+<progress id="progress" max="110" aria-label="Прогресс по дереву"></progress>
+<p>Учитывай и очки за задания. Очки Восхождения учитываются отдельно. Если ранее шёл другим путём, сверь уже взятые узлы с полным списком.</p>
+</section>
+<div aria-live="polite">
+<h2 id="now">Ближайшие шаги</h2>
+<ol id="next"></ol>
+</div>
+<details id="full"><summary>Все обычные очки</summary>
+<p>На развилке вернись к указанному шагу. На проходных узлах выбери подписанную характеристику. Номер узла пригодится для сверки с PoB.</p>
+<ol id="all"></ol>
+</details>
+<details><summary>Восхождение · Лич</summary>
+<p>Когда получишь очки Восхождения, бери следующую пару. Начни от старта Лича.</p>
+<ol id="asc"></ol></details>
+<footer><a href="../">Все пять сборок</a> · <a href="https://github.com/Riannoni/poe2/blob/main/docs/LICH-PATHS.md">Как перейти со старого плана</a><p>Счётчик помогает ориентироваться по плану. Очки в самой игре распределяешь вручную. Ссылка в адресной строке сохраняет выбранную ветку и число очков.</p></footer>
+</main>
+<script>
+'use strict';
+const data={"swords":{"name":"01 · Мечи · Грозовой лич","file":"MM-07B.build","steps":[{"n":1,"id":44871,"name":"Энергетический щит","from":0},{"n":2,"id":56216,"name":"Сила","from":1},{"n":3,"id":9485,"name":"Ловкость","from":2},{"n":4,"id":60685,"name":"Ловкость","from":3},{"n":5,"id":42736,"name":"Ловкость","from":4},{"n":6,"id":4203,"name":"Ловкость","from":5},{"n":7,"id":30555,"name":"Ловкость","from":6},{"n":8,"id":53960,"name":"Ловкость","from":7},{"n":9,"id":49220,"name":"Течь как вода","from":8},{"n":10,"id":33866,"name":"Урон от атак","from":9},{"n":11,"id":7576,"name":"Урон от атак","from":10},{"n":12,"id":4157,"name":"Критический урон","from":9},{"n":13,"id":21336,"name":"Уклонение и энергетический щит","from":9},{"n":14,"id":62984,"name":"Осознанность","from":13},{"n":15,"id":2254,"name":"Чистая энергия","from":4},{"n":16,"id":13769,"name":"Регенерация маны","from":15},{"n":17,"id":59636,"name":"Открытый разум","from":16},{"n":18,"id":3242,"name":"Регенерация маны","from":17},{"n":19,"id":14725,"name":"Скорость умений","from":9},{"n":20,"id":34233,"name":"Состояние потока","from":19},{"n":21,"id":36778,"name":"Шанс наложить шок","from":9},{"n":22,"id":36479,"name":"Сущность бури","from":21},{"n":23,"id":1826,"name":"Ловкость","from":4},{"n":24,"id":39037,"name":"Сила","from":23},{"n":25,"id":57710,"name":"Интеллект","from":24},{"n":26,"id":56935,"name":"Ловкость","from":25},{"n":27,"id":60230,"name":"Урон от чар и приспешников","from":26},{"n":28,"id":58362,"name":"Физический урон","from":27},{"n":29,"id":51335,"name":"Зазубренные осколки","from":28},{"n":30,"id":34058,"name":"Ловкость","from":26},{"n":31,"id":59376,"name":"Интеллект","from":30},{"n":32,"id":46358,"name":"Сила","from":31},{"n":33,"id":30979,"name":"Ловкость","from":32},{"n":34,"id":44733,"name":"Сила","from":33},{"n":35,"id":1433,"name":"Интеллект","from":34},{"n":36,"id":43893,"name":"Урон от стихий","from":35},{"n":37,"id":55101,"name":"Урон от стихий","from":36},{"n":38,"id":58016,"name":"Естественная сила","from":37},{"n":39,"id":26739,"name":"Урон от стихий","from":36},{"n":40,"id":7777,"name":"Предел разрушения","from":39},{"n":41,"id":22873,"name":"Пронизывающие стихии","from":40},{"n":42,"id":64318,"name":"Пронизывающие стихии","from":41},{"n":43,"id":61063,"name":"Пронизывающие стихии","from":42},{"n":44,"id":38535,"name":"Напитанный бурей","from":43},{"n":45,"id":8616,"name":"Интеллект","from":25},{"n":46,"id":46819,"name":"Ловкость","from":45},{"n":47,"id":14543,"name":"Сила","from":46},{"n":48,"id":3025,"name":"Интеллект","from":47},{"n":49,"id":38732,"name":"Ловкость","from":48},{"n":50,"id":17672,"name":"Сила","from":49},{"n":51,"id":35896,"name":"Интеллект","from":50},{"n":52,"id":53266,"name":"Скорость умений молнии","from":51},{"n":53,"id":13576,"name":"Скорость умений молнии","from":52},{"n":54,"id":17024,"name":"Скорость умений молнии","from":53},{"n":55,"id":37372,"name":"Скорость умений молнии","from":54},{"n":56,"id":13738,"name":"Молниеносный","from":55},{"n":57,"id":15975,"name":"Уклонение и энергетический щит","from":14},{"n":58,"id":48198,"name":"Ступать как туман","from":57},{"n":59,"id":517,"name":"Порог оглушения и наложения состояний от энергетического щита","from":24},{"n":60,"id":9642,"name":"Подавляющий щит","from":59},{"n":61,"id":5314,"name":"Ловкость","from":47},{"n":62,"id":29009,"name":"Сила","from":61},{"n":63,"id":59362,"name":"Интеллект","from":62},{"n":64,"id":62677,"name":"Сила","from":63},{"n":65,"id":11736,"name":"Урон от молнии","from":64},{"n":66,"id":18651,"name":"Урон от молнии","from":65},{"n":67,"id":63863,"name":"Урон от молнии","from":66},{"n":68,"id":27785,"name":"Пробивание сопротивления молнии","from":67},{"n":69,"id":36293,"name":"Пробивание сопротивления молнии","from":68},{"n":70,"id":55708,"name":"Электрическое усиление","from":69},{"n":71,"id":55668,"name":"Интеллект","from":51},{"n":72,"id":25557,"name":"Сила","from":71},{"n":73,"id":24165,"name":"Интеллект","from":72},{"n":74,"id":4328,"name":"Сила","from":73},{"n":75,"id":44628,"name":"Скорость атаки","from":74},{"n":76,"id":20820,"name":"Скорость атаки","from":75},{"n":77,"id":40166,"name":"Глубокий транс","from":76},{"n":78,"id":32399,"name":"Скорость атаки","from":77},{"n":79,"id":13411,"name":"Интеллект","from":58},{"n":80,"id":34136,"name":"Сила","from":79},{"n":81,"id":29479,"name":"Интеллект","from":80},{"n":82,"id":50469,"name":"Сила","from":81},{"n":83,"id":32701,"name":"Интеллект","from":82},{"n":84,"id":26598,"name":"Сила","from":83},{"n":85,"id":54176,"name":"Урон от молнии","from":84},{"n":86,"id":55463,"name":"Урон от молнии","from":85},{"n":87,"id":27875,"name":"Общая электрификация","from":86},{"n":88,"id":32123,"name":"Урон от молнии","from":87},{"n":89,"id":15782,"name":"Интеллект","from":35},{"n":90,"id":46628,"name":"Сила","from":89},{"n":91,"id":44872,"name":"Интеллект","from":90},{"n":92,"id":11248,"name":"Сила","from":91},{"n":93,"id":22270,"name":"Меткость","from":92},{"n":94,"id":1144,"name":"Меткость","from":93},{"n":95,"id":42070,"name":"Наставления Сакаваля","from":94},{"n":96,"id":21568,"name":"Интеллект","from":92},{"n":97,"id":30494,"name":"Сила","from":96},{"n":98,"id":11741,"name":"Интеллект","from":97},{"n":99,"id":39131,"name":"Сила","from":98},{"n":100,"id":47931,"name":"Интеллект","from":99},{"n":101,"id":32474,"name":"Сила","from":100},{"n":102,"id":29611,"name":"Интеллект","from":101},{"n":103,"id":41768,"name":"Сила","from":102},{"n":104,"id":28982,"name":"Интеллект","from":103},{"n":105,"id":32549,"name":"Урон от атак и чар","from":101},{"n":106,"id":37113,"name":"Урон от молнии","from":104},{"n":107,"id":47080,"name":"Урон от молнии","from":106},{"n":108,"id":18593,"name":"Урон от молнии","from":107},{"n":109,"id":47387,"name":"Хранитель бури","from":108},{"n":110,"id":22613,"name":"Гнездо для самоцвета","from":78}],"asc":[{"n":1,"id":33141,"name":"Здоровье","from":0},{"n":2,"id":33570,"name":"Бездушная форма","from":1},{"n":3,"id":51142,"name":"Мана","from":0},{"n":4,"id":26085,"name":"Проводник некромантии","from":3},{"n":5,"id":36696,"name":"Здоровье","from":2},{"n":6,"id":28431,"name":"Вечная жизнь","from":5},{"n":7,"id":20772,"name":"Мана","from":4},{"n":8,"id":2877,"name":"Очерневшее сердце","from":7}]},"daggers":{"name":"02 · Кинжалы · Лич теневых клинков","file":"MM-01B.build","steps":[{"n":1,"id":44871,"name":"Энергетический щит","from":0},{"n":2,"id":56216,"name":"Ловкость","from":1},{"n":3,"id":9485,"name":"Ловкость","from":2},{"n":4,"id":60685,"name":"Ловкость","from":3},{"n":5,"id":42736,"name":"Ловкость","from":4},{"n":6,"id":4203,"name":"Интеллект","from":5},{"n":7,"id":30555,"name":"Ловкость","from":6},{"n":8,"id":53960,"name":"Ловкость","from":7},{"n":9,"id":49220,"name":"Течь как вода","from":8},{"n":10,"id":33866,"name":"Урон от атак","from":9},{"n":11,"id":7576,"name":"Урон от атак","from":10},{"n":12,"id":4157,"name":"Критический урон","from":9},{"n":13,"id":34168,"name":"Разбивающая волна","from":12},{"n":14,"id":21336,"name":"Уклонение и энергетический щит","from":9},{"n":15,"id":62984,"name":"Осознанность","from":14},{"n":16,"id":55088,"name":"Критический урон","from":13},{"n":17,"id":61196,"name":"Ловкость","from":16},{"n":18,"id":56045,"name":"Интеллект","from":17},{"n":19,"id":11604,"name":"Ловкость","from":18},{"n":20,"id":21713,"name":"Меткость","from":19},{"n":21,"id":13367,"name":"Меткость","from":20},{"n":22,"id":38969,"name":"Изящество","from":21},{"n":23,"id":49046,"name":"Сила","from":6},{"n":24,"id":8569,"name":"Сила","from":23},{"n":25,"id":46034,"name":"Ловкость","from":24},{"n":26,"id":41029,"name":"Интеллект","from":25},{"n":27,"id":25557,"name":"Ловкость","from":26},{"n":28,"id":24165,"name":"Сила","from":27},{"n":29,"id":55901,"name":"Урон теней","from":28},{"n":30,"id":64340,"name":"Урон теней","from":29},{"n":31,"id":21877,"name":"Шёпот из темноты","from":30},{"n":32,"id":17088,"name":"Интеллект","from":19},{"n":33,"id":16387,"name":"Ловкость","from":32},{"n":34,"id":24958,"name":"Интеллект","from":33},{"n":35,"id":41877,"name":"Сила","from":34},{"n":36,"id":33463,"name":"Ловкость","from":35},{"n":37,"id":46442,"name":"Здоровье теней","from":36},{"n":38,"id":52533,"name":"Здоровье теней","from":37},{"n":39,"id":7207,"name":"Время существования теней","from":38},{"n":40,"id":19206,"name":"Обманчивая монета","from":39},{"n":41,"id":51741,"name":"Интеллект","from":33},{"n":42,"id":57821,"name":"Интеллект","from":41},{"n":43,"id":31765,"name":"Интеллект","from":42},{"n":44,"id":31840,"name":"Здоровье теней","from":43},{"n":45,"id":34814,"name":"Время существования теней","from":44},{"n":46,"id":63084,"name":"Время существования теней","from":45},{"n":47,"id":5207,"name":"Притворство","from":46},{"n":48,"id":24647,"name":"Сила","from":18},{"n":49,"id":43691,"name":"Ловкость","from":48},{"n":50,"id":21746,"name":"Интеллект","from":49},{"n":51,"id":32701,"name":"Сила","from":50},{"n":52,"id":43877,"name":"Скорость атаки","from":51},{"n":53,"id":47895,"name":"Уклонение после недавнего попадания по врагу","from":52},{"n":54,"id":56493,"name":"Быстрая последовательность","from":53},{"n":55,"id":4328,"name":"Интеллект","from":28},{"n":56,"id":44628,"name":"Скорость атаки","from":55},{"n":57,"id":20820,"name":"Скорость атаки","from":56},{"n":58,"id":40166,"name":"Глубокий транс","from":57},{"n":59,"id":2254,"name":"Чистая энергия","from":4},{"n":60,"id":14666,"name":"Порог оглушения и наложения состояний от энергетического щита","from":59},{"n":61,"id":9642,"name":"Подавляющий щит","from":60},{"n":62,"id":52464,"name":"Здоровье при убийстве","from":34},{"n":63,"id":8045,"name":"Похищение маны","from":62},{"n":64,"id":51871,"name":"Бессмертная жажда","from":63},{"n":65,"id":11871,"name":"Урон по ослеплённым","from":32},{"n":66,"id":53471,"name":"Критические удары по ослеплённым","from":65},{"n":67,"id":11836,"name":"Критические удары по ослеплённым","from":66},{"n":68,"id":32721,"name":"Дезориентированная цель","from":67},{"n":69,"id":60184,"name":"Урон из засады","from":42},{"n":70,"id":50587,"name":"Максимум тьмы","from":69},{"n":71,"id":162,"name":"Урон из засады и максимум тьмы","from":70},{"n":72,"id":47569,"name":"Долг перед тьмой","from":71},{"n":73,"id":722,"name":"Интеллект","from":43},{"n":74,"id":3419,"name":"Урон кинжалами","from":73},{"n":75,"id":30973,"name":"Урон кинжалами","from":74},{"n":76,"id":49320,"name":"Урон кинжалами","from":75},{"n":77,"id":52215,"name":"Урон кинжалами","from":76},{"n":78,"id":56366,"name":"Наследство Перандусов","from":77},{"n":79,"id":35755,"name":"Критический урон кинжалами","from":78},{"n":80,"id":54058,"name":"Критический урон кинжалами","from":79},{"n":81,"id":4423,"name":"Заражённый клинок","from":80},{"n":82,"id":16705,"name":"Интеллект","from":33},{"n":83,"id":34621,"name":"Критический урон","from":82},{"n":84,"id":535,"name":"Урон из засады","from":83},{"n":85,"id":20677,"name":"Клятва Братства","from":84},{"n":86,"id":4346,"name":"Урон из засады","from":85},{"n":87,"id":20236,"name":"Скорость передвижения в скрытности","from":86},{"n":88,"id":13724,"name":"Бесшумные шаги","from":87},{"n":89,"id":55668,"name":"Сила","from":27},{"n":90,"id":58002,"name":"Физический урон","from":89},{"n":91,"id":55575,"name":"Дополнительный урон хаосом от физического урона","from":90},{"n":92,"id":34520,"name":"Физический урон","from":91},{"n":93,"id":23738,"name":"Сумасшествие в костях","from":92},{"n":94,"id":517,"name":"Порог оглушения и наложения состояний от энергетического щита","from":61},{"n":95,"id":39037,"name":"Интеллект","from":94},{"n":96,"id":57710,"name":"Сила","from":95},{"n":97,"id":56935,"name":"Интеллект","from":96},{"n":98,"id":39886,"name":"Сила","from":97},{"n":99,"id":47555,"name":"Интеллект","from":98},{"n":100,"id":53697,"name":"Интеллект","from":99},{"n":101,"id":3041,"name":"Интеллект","from":100},{"n":102,"id":858,"name":"Урон хаосом","from":101},{"n":103,"id":58387,"name":"Урон хаосом","from":102},{"n":104,"id":52454,"name":"Урон хаосом","from":103},{"n":105,"id":46604,"name":"Урон хаосом","from":104},{"n":106,"id":2138,"name":"Впасть в безумие","from":105},{"n":107,"id":11672,"name":"Интеллект","from":95},{"n":108,"id":65393,"name":"Эффективность расхода маны","from":107},{"n":109,"id":2732,"name":"Эффективность расхода маны","from":108},{"n":110,"id":16790,"name":"Эффективное сотворение","from":109}],"asc":[{"n":1,"id":33141,"name":"Здоровье","from":0},{"n":2,"id":33570,"name":"Бездушная форма","from":1},{"n":3,"id":51142,"name":"Мана","from":0},{"n":4,"id":26085,"name":"Проводник некромантии","from":3},{"n":5,"id":36696,"name":"Здоровье","from":2},{"n":6,"id":28431,"name":"Вечная жизнь","from":5},{"n":7,"id":20772,"name":"Мана","from":4},{"n":8,"id":2877,"name":"Очерневшее сердце","from":7}]}};
+const el=id=>document.getElementById(id);
+const input=el('points');
+let key,hero,n;
+const counts={swords:0,daggers:0};
+function node(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+function draw(target,list,all,asc=false,ids=false){
+ const frag=document.createDocumentFragment();
+ for(const x of list){
+  const li=document.createElement('li'),body=document.createElement('div');
+  if(!asc)li.className=x.n===n+1?'next':x.n<=n?'done':'';
+  const prev=x.from?all[x.from-1]:null;
+  const from=prev?'От шага '+(asc?'В':'')+x.from+' · '+prev.name:asc?'От старта Лича':'От старта ведьмы';
+  body.append(node('b',x.name),node('em',from+(ids?' · № '+x.id:'')));
+  li.append(node('span',asc?'В'+x.n:x.n),body);frag.append(li);
+ }
+ el(target).replaceChildren(frag);
+}
+function set(value,edit=false){
+ const total=hero.steps.length;
+ n=Math.max(0,Math.min(total,Math.trunc(Number(value)||0)));
+ counts[key]=n;
+ if(!edit||n!==Number(value))input.value=n;
+ el('minus').disabled=!n;el('plus').disabled=n===total;
+ el('count').textContent='из '+total;
+ el('progress').max=total;el('progress').value=n;
+ el('now').textContent=n===total?'Все обычные очки по плану вложены':'Ближайшие шаги';
+ draw('next',hero.steps.slice(n,n+4),hero.steps);
+ if(el('full').open)draw('all',hero.steps,hero.steps,false,true);
+ const hash='#'+key+'&points='+n;
+ if(location.hash!==hash)try{history.replaceState(null,'',hash)}catch(e){}
+}
+function start(){
+ const [choice,...settings]=location.hash.slice(1).split('&');
+ key=choice==='daggers'?'daggers':'swords';hero=data[key];
+ document.documentElement.classList.toggle('daggers',key==='daggers');
+ for(const k of ['swords','daggers']){
+  if(k===key)el(k).setAttribute('aria-current','page');else el(k).removeAttribute('aria-current');
+ }
+ el('hero').textContent=hero.name;document.title=hero.name+' · Пассивные умения';
+ el('download').href=hero.file;input.max=hero.steps.length;
+ draw('asc',hero.asc,hero.asc,true,true);
+ const points=new URLSearchParams(settings.join('&')).get('points');
+ set(points===null?counts[key]:points);
+}
+el('full').addEventListener('toggle',()=>{if(el('full').open)draw('all',hero.steps,hero.steps,false,true)});
+el('minus').onclick=()=>set(n-1);el('plus').onclick=()=>set(n+1);
+input.oninput=()=>{if(input.value!=='')set(input.value,true)};
+input.onchange=()=>set(input.value||n);
+input.onfocus=()=>input.select();
+input.onkeydown=e=>{if(e.key==='Enter')input.blur()};
+addEventListener('hashchange',start);
+start();
+</script>
+</body>
+</html>
+

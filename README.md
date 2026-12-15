@@ -2,6 +2,8 @@
 
 **Итоги 1.7 · планировщик 1.6 · 15 декабря 2026 года · PoE 2 1.0.0b · Path of Building 2 v0.26.0**
 
+[Ведьма с мечами или кинжалами · два плана для игры и порядок всех 110 очков](docs/LICH-PATHS.md)
+
 [Какую сборку выбрать · 1.7](docs/FINAL-v1.7.md) · [Скачать 16 избранных XML и инструкцию](https://github.com/Riannoni/poe2/raw/main/lab/results/v1.7/quickstart.zip)
 
 [Выбор героя и первые покупки](docs/START-v1.6.md) · [Пять маршрутов по актам](docs/roadmaps-v1.6/README.md) · [Офлайн-планировщик](https://github.com/Riannoni/poe2/raw/main/offline-guide-v1.6.zip) · [Подсказки в игре](docs/GAME-v1.6.md)
