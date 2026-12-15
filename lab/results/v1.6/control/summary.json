@@ -1,0 +1,404 @@
+[
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 14327.362010077,
+    "es": 1975,
+    "life": 2170,
+    "mana": 1146,
+    "physMaxHit": 4364,
+    "eleMaxHit": 15587,
+    "netMana": 225.29407092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 188,
+      "unreserved": 2
+    },
+    "sha256": "7b74910ebf0bd6b09849c6df0fccdb2022c18cebab25c2f2edf4a329d55581ed",
+    "openingMana": 954,
+    "manaCost": 33,
+    "manaPerSecond": 107.91,
+    "manaRegen": 372.4,
+    "attributes": {
+      "str": [
+        155,
+        106
+      ],
+      "dex": [
+        209,
+        113
+      ],
+      "int": [
+        182,
+        137
+      ]
+    },
+    "notes": "Маги ближнего боя 1.6 · Грозовой лич · меч и фокус. Оставьте «Слабость» в «Богохульстве» с «Возвышенным проклятием». Вне радиуса ауры защита падает. Для сочетания «Свирепости III» и «Быстрых атак II» откройте пятое гнездо основной атаки. Держите «Заряженный разрез» по цели. Проверяйте, что остаётся больше 35% маны. В XML нет готового шока или свирепости. Сравнение в lab/results/v1.6/control/README.md.",
+    "file": "MM-07B-guard-rage.xml",
+    "label": "Слабость · скорость и свирепость",
+    "mode": "guard",
+    "baseId": "focus-rage90",
+    "boss30": 16846.07,
+    "map2Damage": 28849.07
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 12946.21635117,
+    "es": 1975,
+    "life": 2170,
+    "mana": 1146,
+    "physMaxHit": 4364,
+    "eleMaxHit": 15587,
+    "netMana": 236.67907092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 188,
+      "unreserved": 2
+    },
+    "sha256": "40de3310298bfaf1c61ecebdb2a27d8da1ece51d5519153fc00181b433cb7911",
+    "openingMana": 954,
+    "manaCost": 33,
+    "manaPerSecond": 96.525,
+    "manaRegen": 372.4,
+    "attributes": {
+      "str": [
+        155,
+        106
+      ],
+      "dex": [
+        209,
+        113
+      ],
+      "int": [
+        182,
+        137
+      ]
+    },
+    "notes": "Маги ближнего боя 1.6 · Грозовой лич · меч и фокус. Вместо «Слабости» вложите «Уязвимость к стихиям» в «Богохульство» рядом с «Возвышенным проклятием». Противник должен стоять в радиусе ауры. Защита от «Слабости» потеряна. Четыре гнезда. Ставьте «Свирепость III» для затяжного боя, «Быстрые атаки II» для коротких схваток. Держите «Заряженный разрез» по цели. Проверяйте, что остаётся больше 35% маны. В XML нет готового шока или свирепости. Сравнение в lab/results/v1.6/control/README.md.",
+    "file": "MM-07B-aura-rage.xml",
+    "label": "Уязвимость к стихиям · разгон",
+    "mode": "aura",
+    "baseId": "focus-rage90",
+    "boss30": 15503.77,
+    "map2Damage": 32289.02
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 13742.906588165,
+    "es": 1975,
+    "life": 2170,
+    "mana": 1146,
+    "physMaxHit": 4364,
+    "eleMaxHit": 15587,
+    "netMana": 230.73907092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 188,
+      "unreserved": 2
+    },
+    "sha256": "5fc8e80b345f87254cf9deb28c9c3ce8cd23d9e61344d8a56d074bc005205960",
+    "openingMana": 954,
+    "manaCost": 33,
+    "manaPerSecond": 102.465,
+    "manaRegen": 372.4,
+    "attributes": {
+      "str": [
+        155,
+        106
+      ],
+      "dex": [
+        209,
+        113
+      ],
+      "int": [
+        182,
+        137
+      ]
+    },
+    "notes": "Маги ближнего боя 1.6 · Грозовой лич · меч и фокус. Вместо «Слабости» вложите «Уязвимость к стихиям» в «Богохульство» рядом с «Возвышенным проклятием». Противник должен стоять в радиусе ауры. Защита от «Слабости» потеряна. Четыре гнезда. Ставьте «Свирепость III» для затяжного боя, «Быстрые атаки II» для коротких схваток. Держите «Заряженный разрез» по цели. Проверяйте, что остаётся больше 35% маны. В XML нет готового шока или свирепости. Сравнение в lab/results/v1.6/control/README.md.",
+    "file": "MM-07B-aura-rapid.xml",
+    "label": "Уязвимость к стихиям · скорость",
+    "mode": "aura",
+    "baseId": "focus-rapid90",
+    "boss30": 13096.27,
+    "map2Damage": 36520.13
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 14473.205972077,
+    "es": 1975,
+    "life": 2170,
+    "mana": 1146,
+    "physMaxHit": 4364,
+    "eleMaxHit": 15587,
+    "netMana": 225.29407092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 188,
+      "unreserved": 2
+    },
+    "sha256": "8d0263886d26c097e9f79e49c0140f8874a63bab37820c7e0a238f56aac9bb81",
+    "openingMana": 954,
+    "manaCost": 33,
+    "manaPerSecond": 107.91,
+    "manaRegen": 372.4,
+    "attributes": {
+      "str": [
+        155,
+        106
+      ],
+      "dex": [
+        209,
+        113
+      ],
+      "int": [
+        182,
+        137
+      ]
+    },
+    "notes": "Маги ближнего боя 1.6 · Грозовой лич · меч и фокус. Вместо «Слабости» вложите «Уязвимость к стихиям» в «Богохульство» рядом с «Возвышенным проклятием». Противник должен стоять в радиусе ауры. Защита от «Слабости» потеряна. Для сочетания «Свирепости III» и «Быстрых атак II» откройте пятое гнездо основной атаки. Держите «Заряженный разрез» по цели. Проверяйте, что остаётся больше 35% маны. В XML нет готового шока или свирепости. Сравнение в lab/results/v1.6/control/README.md.",
+    "file": "MM-07B-five-rage.xml",
+    "label": "Уязвимость к стихиям · 5 поддержек",
+    "mode": "five",
+    "baseId": "focus-rage90",
+    "boss30": 17016.93,
+    "map2Damage": 39305.06
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 12815.75959617,
+    "es": 1975,
+    "life": 2170,
+    "mana": 1146,
+    "physMaxHit": 4364,
+    "eleMaxHit": 15587,
+    "netMana": 47.285320929070025,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 188,
+      "unreserved": 8
+    },
+    "sha256": "27b24ece7660c2eaf441bbae553b2a8bbb45d2ede3db5cba5dc51d345da1a1f7",
+    "openingMana": 716,
+    "manaCost": 40,
+    "manaPerSecond": 117,
+    "manaRegen": 372.4,
+    "attributes": {
+      "str": [
+        155,
+        106
+      ],
+      "dex": [
+        209,
+        98
+      ],
+      "int": [
+        182,
+        137
+      ]
+    },
+    "notes": "Грозовой лич · опыт 1.6. Меч и фокус, два автоматических заклинания. На «Заряженном разрезе» в пятом гнезде «Шок». Отключите «Вестник грома» и замените «Богохульство» на «Сотворение чар при стихийном состоянии» 18-го уровня с качеством 20%. Вложите «Грозу» и «Слабость». Защита появляется с задержкой и только после накопления энергии. Для стабильной защиты вернитесь к ауре. Удерживайте базовый удар вблизи босса. Проверяйте значок шока, зону дождя и запас маны. В расчёте нет постоянной тьмы, предварительного шока или свирепости. Числа панели PoB не показывают задержку запуска. Условия в lab/results/v1.6/control/README.md.",
+    "file": "MM-07B-save.xml",
+    "label": "Гроза + Слабость",
+    "mode": "save",
+    "baseId": "focus-rage90",
+    "burst": 231,
+    "tests": [
+      {
+        "moving": false,
+        "locked": false,
+        "N": 12000,
+        "procs": 6.629,
+        "medianAmongProcs": 6.087,
+        "percentByTime": [
+          30.23,
+          89.32,
+          100.0
+        ],
+        "curseTimePct": 74.23,
+        "stormTimePct": 79.28
+      },
+      {
+        "moving": true,
+        "locked": false,
+        "N": 12000,
+        "procs": 5.85,
+        "medianAmongProcs": 6.087,
+        "percentByTime": [
+          30.23,
+          89.32,
+          100.0
+        ],
+        "curseTimePct": 52.7,
+        "stormTimePct": 30.26
+      },
+      {
+        "moving": false,
+        "locked": true,
+        "N": 12000,
+        "procs": 0.0,
+        "medianAmongProcs": null,
+        "percentByTime": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "curseTimePct": 0.0,
+        "stormTimePct": 0.0
+      },
+      {
+        "moving": true,
+        "locked": true,
+        "N": 12000,
+        "procs": 0.0,
+        "medianAmongProcs": null,
+        "percentByTime": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "curseTimePct": 0.0,
+        "stormTimePct": 0.0
+      }
+    ]
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 12987.72531867,
+    "es": 1975,
+    "life": 2170,
+    "mana": 1146,
+    "physMaxHit": 4364,
+    "eleMaxHit": 15587,
+    "netMana": 41.43532092907003,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 188,
+      "unreserved": 8
+    },
+    "sha256": "0681d9d0bebb27be2a1544aa3eb7e3ce891ac5d9580f30aa8b1423a67b755510",
+    "openingMana": 708,
+    "manaCost": 40,
+    "manaPerSecond": 117,
+    "manaRegen": 372.4,
+    "attributes": {
+      "str": [
+        155,
+        106
+      ],
+      "dex": [
+        209,
+        98
+      ],
+      "int": [
+        182,
+        137
+      ]
+    },
+    "notes": "Грозовой лич · опыт 1.6. Меч и фокус, два автоматических заклинания. На «Заряженном разрезе» в пятом гнезде «Шок». Отключите «Вестник грома» и замените «Богохульство» на «Сотворение чар при стихийном состоянии» 18-го уровня с качеством 20%. Вложите «Грозу» и «Уязвимость к стихиям». Этот опыт обходится без защитного проклятия. Удерживайте базовый удар вблизи босса. Проверяйте значок шока, зону дождя и запас маны. В расчёте нет постоянной тьмы, предварительного шока или свирепости. Числа панели PoB не показывают задержку запуска. Условия в lab/results/v1.6/control/README.md.",
+    "file": "MM-07B-hex.xml",
+    "label": "Гроза + Уязвимость к стихиям",
+    "mode": "hex",
+    "baseId": "focus-rage90",
+    "burst": 239,
+    "tests": [
+      {
+        "moving": false,
+        "locked": false,
+        "N": 12000,
+        "procs": 6.629,
+        "medianAmongProcs": 6.087,
+        "percentByTime": [
+          30.23,
+          89.32,
+          100.0
+        ],
+        "curseTimePct": 74.23,
+        "stormTimePct": 79.28
+      },
+      {
+        "moving": true,
+        "locked": false,
+        "N": 12000,
+        "procs": 5.85,
+        "medianAmongProcs": 6.087,
+        "percentByTime": [
+          30.23,
+          89.32,
+          100.0
+        ],
+        "curseTimePct": 52.7,
+        "stormTimePct": 30.26
+      },
+      {
+        "moving": false,
+        "locked": true,
+        "N": 12000,
+        "procs": 0.0,
+        "medianAmongProcs": null,
+        "percentByTime": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "curseTimePct": 0.0,
+        "stormTimePct": 0.0
+      },
+      {
+        "moving": true,
+        "locked": true,
+        "N": 12000,
+        "procs": 0.0,
+        "medianAmongProcs": null,
+        "percentByTime": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "curseTimePct": 0.0,
+        "stormTimePct": 0.0
+      }
+    ]
+  }
+]

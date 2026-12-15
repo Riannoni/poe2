@@ -1,0 +1,2085 @@
+[
+  {
+    "key": "mix",
+    "utc": "2026-12-15T06:59:06+00:00",
+    "query": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "type": "Sapphire",
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2482852589",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_2974417149",
+                "value": {
+                  "min": 10
+                }
+              },
+              {
+                "id": "explicit.stat_789117908",
+                "value": {
+                  "min": 10
+                }
+              },
+              {
+                "id": "explicit.stat_3556824919",
+                "value": {
+                  "min": 15
+                }
+              }
+            ]
+          }
+        ],
+        "filters": {
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              },
+              "price": {
+                "option": "exalted_divine"
+              }
+            }
+          },
+          "type_filters": {
+            "filters": {
+              "rarity": {
+                "option": "rare"
+              }
+            }
+          },
+          "misc_filters": {
+            "filters": {
+              "corrupted": {
+                "option": "false"
+              }
+            }
+          }
+        }
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5WQTWrDMBCF76K1KZEr1VKu0WUIRpUUOqDYYiSFBKO7d-KmYIO96G54b775eRNL2eSS2HFiY8wwDuzIkrcFzVfwrDYsP6In7dPE-A3oWTMTBJymP88MjuQLhOzx1wBHsr_HABby2xPoW6FaJVupNPXeTCj-ufMKtJDLWpttSHdC8I6LDeiwB3VKc97pg_oH8y7lh2qF5tvXnet58SA9jsb5fiEsSjuGYGLyq0gzljnNiGDXjr8bQl3v4AYD9dRX5jvT0SDkx2oCSS_uCsnuXoVYIi1aoRcT0szW-gPpTFrkCgIAAA",
+    "total": 6,
+    "sample": [
+      {
+        "ask": 1,
+        "currency": "divine",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "10% increased [Spell] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2974417149",
+            "mods": [
+              {
+                "name": "Mystic",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "16% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "18% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Energy",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 1,
+        "currency": "divine",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "10% increased [Spell] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2974417149",
+            "mods": [
+              {
+                "name": "Mystic",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "15% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "18% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Energy",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "12% increased [Spell] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2974417149",
+            "mods": [
+              {
+                "name": "Mystic",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "16% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "16% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "10% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Energy",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "10% increased [Spell] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2974417149",
+            "mods": [
+              {
+                "name": "Mystic",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "15% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "16% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Energy",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "12% increased [Spell] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2974417149",
+            "mods": [
+              {
+                "name": "Mystic",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "18% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "15% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Energy",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 5,
+        "currency": "divine",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "10% increased [Spell] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2974417149",
+            "mods": [
+              {
+                "name": "Mystic",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "18% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "15% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "10% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Energy",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      }
+    ]
+  },
+  {
+    "key": "off",
+    "utc": "2026-12-15T06:58:43+00:00",
+    "query": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "type": "Emerald",
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2231156303",
+                "value": {
+                  "min": 10
+                }
+              },
+              {
+                "id": "explicit.stat_3141070085",
+                "value": {
+                  "min": 10
+                }
+              },
+              {
+                "id": "explicit.stat_681332047",
+                "value": {
+                  "min": 3
+                }
+              },
+              {
+                "id": "explicit.stat_3556824919",
+                "value": {
+                  "min": 15
+                }
+              }
+            ]
+          }
+        ],
+        "filters": {
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              },
+              "price": {
+                "option": "exalted_divine"
+              }
+            }
+          },
+          "type_filters": {
+            "filters": {
+              "rarity": {
+                "option": "rare"
+              }
+            }
+          },
+          "misc_filters": {
+            "filters": {
+              "corrupted": {
+                "option": "false"
+              }
+            }
+          }
+        }
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5WQ3YqDMBCF3yXXsiTGWNv7fYpSZNZMYSBqyE9pkbz7RrcLSutF78KZ883JnIn5ACF6dprYaAONAzsxj1108GOQpYKFh8WsfffowGhWLED2n6f_EQyzfCUT0P0NSGcZ79ZQR-FrBtqylEKoWnKZvTcwEefInnKe4CkVbyEpKsEPnDfqA6huhJQlrw4vjNzNUapuyuoojq85KqVLuqzuy3c70NiuhNWzG40B63FTaHBx6dI66rYTvENGdavpRkP2pGfjO9sdOAqPzYYsPbmefLf7K-eizUEb9ArGL2xKv26Mkk8IAgAA",
+    "total": 0,
+    "sample": []
+  },
+  {
+    "key": "quick",
+    "utc": "2026-12-15T06:59:31+00:00",
+    "query": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "type": "Emerald",
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2843214518",
+                "value": {
+                  "min": 10
+                }
+              },
+              {
+                "id": "explicit.stat_681332047",
+                "value": {
+                  "min": 3
+                }
+              }
+            ]
+          }
+        ],
+        "filters": {
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              },
+              "price": {
+                "option": "exalted_divine"
+              }
+            }
+          }
+        }
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA22PzQqDMBCE3yVnKcbYVrz3KYpImmxhIWrIj1gk796NpaC0e1pm5mN2V-aDDNGzdmWTDTiNrGUeVHTyYYClgoWXBdJuAzhpNCs2gPL39WvJMctPNAHcx0BNMizWoMJwykBfNbWoeH3mDWVnaSLkygGpj5cpFX-hS8OFqMr6-sOIlLrU7VrpGic19Dtht6rJGGk9HN4MLm4fWofq6MAiCdW9xhlHyuR5A-OfaTAqAQAA",
+    "total": 500,
+    "sample": [
+      {
+        "ask": 100,
+        "currency": "exalted",
+        "base": "Emerald",
+        "mods": [
+          {
+            "description": "3% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "16% increased chance to [Shock]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_293638271",
+            "mods": [
+              {
+                "name": "of Shocking",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "[Fragment] Skills deal 12% increased Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3127297696",
+            "mods": [
+              {
+                "name": "Clustered",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "10",
+                    "max": "15"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 100,
+        "currency": "exalted",
+        "base": "Emerald",
+        "mods": [
+          {
+            "description": "3% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "10% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "7% increased [Accuracy] Rating",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_624954515",
+            "mods": [
+              {
+                "name": "Accurate",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "6",
+                    "max": "9"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased Life Recovery from [Flask|Flasks]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_821241191",
+            "mods": [
+              {
+                "name": "of Recovery",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 100,
+        "currency": "exalted",
+        "base": "Emerald",
+        "mods": [
+          {
+            "description": "3% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "10% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "8% increased Duration of [Ignite], [Shock] and [Chill] on Enemies",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_1062710370",
+            "mods": [
+              {
+                "name": "of Suffering",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "6",
+                    "max": "9"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "9% increased [BuffMagnitude|Magnitude] of [Poison] you inflict",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2487305362",
+            "mods": [
+              {
+                "name": "Venomous",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 100,
+        "currency": "exalted",
+        "base": "Combat Emerald of Alacrity",
+        "mods": [
+          {
+            "description": "3% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 115,
+        "currency": "exalted",
+        "base": "Combat Emerald of Alacrity",
+        "mods": [
+          {
+            "description": "3% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 120,
+        "currency": "exalted",
+        "base": "Combat Emerald of Alacrity",
+        "mods": [
+          {
+            "description": "3% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "11% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 150,
+        "currency": "exalted",
+        "base": "Emerald",
+        "mods": [
+          {
+            "description": "13% increased [Evasion|Evasion Rating]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2106365538",
+            "mods": [
+              {
+                "name": "Evasive",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "3% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "15% increased [Crossbow|Crossbow] [Reload] speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3192728503",
+            "mods": [
+              {
+                "name": "of Reloading",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "10",
+                    "max": "15"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 1,
+        "currency": "divine",
+        "base": "Emerald",
+        "mods": [
+          {
+            "description": "4% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "16% increased chance to [Shock]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_293638271",
+            "mods": [
+              {
+                "name": "of Shocking",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "11% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 1,
+        "currency": "divine",
+        "base": "Emerald",
+        "mods": [
+          {
+            "description": "4% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "10% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "11% increased Mana Recovery from [Flask|Flasks]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2222186378",
+            "mods": [
+              {
+                "name": "of Quenching",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "10% increased [Impale] [BuffMagnitude|Magnitude]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_859094198",
+            "mods": [
+              {
+                "name": "Shanking",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 1,
+        "currency": "divine",
+        "base": "Combat Emerald of Alacrity",
+        "mods": [
+          {
+            "description": "3% increased [Attack] Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_681332047",
+            "mods": [
+              {
+                "name": "of Alacrity",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "11% increased [Attack] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2843214518",
+            "mods": [
+              {
+                "name": "Combat",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      }
+    ]
+  },
+  {
+    "key": "safe",
+    "utc": "2026-12-15T06:59:55+00:00",
+    "query": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "type": "Sapphire",
+        "stats": [
+          {
+            "type": "and",
+            "filters": [
+              {
+                "id": "explicit.stat_2482852589",
+                "value": {
+                  "min": 15
+                }
+              },
+              {
+                "id": "explicit.stat_3556824919",
+                "value": {
+                  "min": 15
+                }
+              }
+            ]
+          }
+        ],
+        "filters": {
+          "trade_filters": {
+            "filters": {
+              "collapse": {
+                "option": "true"
+              },
+              "price": {
+                "option": "exalted_divine"
+              }
+            }
+          }
+        }
+      },
+      "sort": {
+        "price": "asc"
+      }
+    },
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA22P0QqDMAxF_yXPMrCzo_obexxDujZjgU5LbcUh_fdFx0DBPIV7c7i5MwxRxzRAM0PvI_UdNDCgSUE_HEIuIH48snbV3r8oIBQrwcBt_nu6syw_yUUMP4Msyzh5R4biaQFaUSmhpJCq5ttRu4RL5ps4sJQ5F4fQWcqLElVdHkP3fN_k8j9BW2w3wmY1vXPaD7hrGkNaS_pAZu_gpBm1raWROr5Z5gtUQpRALQEAAA",
+    "total": 650,
+    "sample": [
+      {
+        "ask": 15,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "16% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "15% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3417757416",
+            "mods": [
+              {
+                "name": "of Scavenging",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "6",
+                    "max": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "42% increased [EnergyShield|Energy Shield] from Equipped [Focus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3174700878",
+            "mods": [
+              {
+                "name": "Focusing",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "32",
+                    "max": "48"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 16,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "15% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased Damage while [Shapeshift|Shapeshifted]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2440073079",
+            "mods": [
+              {
+                "name": "Bestial",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "5",
+                    "max": "15"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "[Hazard|Hazards] have 5% [Surpassing|Surpassing Chance] to [Rearm]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3459470913",
+            "mods": [
+              {
+                "name": "of Rearming",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "4",
+                    "max": "6"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "17% increased maximum [EnergyShield|Energy Shield]",
+            "flags": {
+              "crafted": true
+            },
+            "domain": "crafted",
+            "hash": "stat.crafted.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 20,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "9% increased [Trap] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2941585404",
+            "mods": [
+              {
+                "name": "Trapping",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "9",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "15% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "17% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Add 9% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3248607513",
+            "mods": [
+              {
+                "name": "of Inuring",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 20,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "11% increased [Trap] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2941585404",
+            "mods": [
+              {
+                "name": "Trapping",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "9",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "15% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "[Minion|Minions] have 3% increased [Attack] and Cast Speed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3091578504",
+            "mods": [
+              {
+                "name": "of Orchestration",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "2",
+                    "max": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "18% increased maximum [EnergyShield|Energy Shield]",
+            "flags": {
+              "crafted": true
+            },
+            "domain": "crafted",
+            "hash": "stat.crafted.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 20,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "15% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "16% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "10% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Energy",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "12% increased Area of Effect of [Curse|Curses]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_153777645",
+            "mods": [
+              {
+                "name": "Expanding",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 20,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "16% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "17% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "9% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_1829102168",
+            "mods": [
+              {
+                "name": "of Suffusion",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "6",
+                    "max": "9"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "[Trigger|Triggered] [Spell|Spells] deal 16% increased [Spell] Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3067892458",
+            "mods": [
+              {
+                "name": "Triggered",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "16"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 20,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "15% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "17% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "22% increased [FreezeThreshold|Freeze Threshold]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3780644166",
+            "mods": [
+              {
+                "name": "of Snowbreathing",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "20",
+                    "max": "30"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "[Minion|Minions] deal 11% increased Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_1589917703",
+            "mods": [
+              {
+                "name": "Authoritative",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 24,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "17% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "16% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "9% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Energy",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "8",
+                    "max": "12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "[Fragment] Skills deal 15% increased Damage",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3127297696",
+            "mods": [
+              {
+                "name": "Clustered",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "10",
+                    "max": "15"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 24,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "15% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "14% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] you inflict with [Critical|Critical Hits]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_440490623",
+            "mods": [
+              {
+                "name": "Rancorous",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "[Offering] Skills have 18% increased Duration",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2957407601",
+            "mods": [
+              {
+                "name": "of Offering",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "16",
+                    "max": "24"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "17% increased maximum [EnergyShield|Energy Shield]",
+            "flags": {
+              "crafted": true
+            },
+            "domain": "crafted",
+            "hash": "stat.crafted.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      },
+      {
+        "ask": 25,
+        "currency": "exalted",
+        "base": "Sapphire",
+        "mods": [
+          {
+            "description": "16% increased maximum [EnergyShield|Energy Shield]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2482852589",
+            "mods": [
+              {
+                "name": "Shimmering",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "17% increased [CriticalDamageBonus|Critical Damage Bonus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3556824919",
+            "mods": [
+              {
+                "name": "of Potency",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "[Minion|Minions] have +6% to all Elemental [Resistances]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_1423639565",
+            "mods": [
+              {
+                "name": "of Acclimatisation",
+                "tier": "S1",
+                "magnitudes": [
+                  {
+                    "min": "6",
+                    "max": "9"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "36% increased [EnergyShield|Energy Shield] from Equipped [Focus]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3174700878",
+            "mods": [
+              {
+                "name": "Focusing",
+                "tier": "P1",
+                "magnitudes": [
+                  {
+                    "min": "32",
+                    "max": "48"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "req": []
+      }
+    ]
+  }
+]

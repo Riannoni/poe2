@@ -1,0 +1,118 @@
+{
+  "save": [
+    {
+      "moving": false,
+      "locked": false,
+      "N": 12000,
+      "procs": 6.629,
+      "medianAmongProcs": 6.087,
+      "percentByTime": [
+        30.23,
+        89.32,
+        100.0
+      ],
+      "curseTimePct": 74.23,
+      "stormTimePct": 79.28
+    },
+    {
+      "moving": true,
+      "locked": false,
+      "N": 12000,
+      "procs": 5.85,
+      "medianAmongProcs": 6.087,
+      "percentByTime": [
+        30.23,
+        89.32,
+        100.0
+      ],
+      "curseTimePct": 52.7,
+      "stormTimePct": 30.26
+    },
+    {
+      "moving": false,
+      "locked": true,
+      "N": 12000,
+      "procs": 0.0,
+      "medianAmongProcs": null,
+      "percentByTime": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "curseTimePct": 0.0,
+      "stormTimePct": 0.0
+    },
+    {
+      "moving": true,
+      "locked": true,
+      "N": 12000,
+      "procs": 0.0,
+      "medianAmongProcs": null,
+      "percentByTime": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "curseTimePct": 0.0,
+      "stormTimePct": 0.0
+    }
+  ],
+  "hex": [
+    {
+      "moving": false,
+      "locked": false,
+      "N": 12000,
+      "procs": 6.629,
+      "medianAmongProcs": 6.087,
+      "percentByTime": [
+        30.23,
+        89.32,
+        100.0
+      ],
+      "curseTimePct": 74.23,
+      "stormTimePct": 79.28
+    },
+    {
+      "moving": true,
+      "locked": false,
+      "N": 12000,
+      "procs": 5.85,
+      "medianAmongProcs": 6.087,
+      "percentByTime": [
+        30.23,
+        89.32,
+        100.0
+      ],
+      "curseTimePct": 52.7,
+      "stormTimePct": 30.26
+    },
+    {
+      "moving": false,
+      "locked": true,
+      "N": 12000,
+      "procs": 0.0,
+      "medianAmongProcs": null,
+      "percentByTime": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "curseTimePct": 0.0,
+      "stormTimePct": 0.0
+    },
+    {
+      "moving": true,
+      "locked": true,
+      "N": 12000,
+      "procs": 0.0,
+      "medianAmongProcs": null,
+      "percentByTime": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "curseTimePct": 0.0,
+      "stormTimePct": 0.0
+    }
+  ]
+}
