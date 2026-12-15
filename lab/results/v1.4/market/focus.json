@@ -1,0 +1,824 @@
+{
+  "chest61": {
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31QS47CMAy9S9aoAor49CojVHlSQy2lSXAcBEK9-5jCotWoXSXy-9nvZZKA5GSqlwlRKHhTmYQ2M_w6NP1qwBX-eRl5RlQUfGNW5kJOkD8ANTrGR3RkSYq3oC5Px812tz4c9sq9g8v4TuhI7febvl99RTFhbkLxeWoJAq6-EGPNmEiNvMV_-rJc1ju6tuLJXxdNjssmtoWQlgy2esW5P4-K0IIYGqxHg9HXBudAIyZFC-eh48hkpwg-QKVN3dCdvHJ026H_OXcQvAZ-TjyAu5C5sC0meacwMMmUoqOvOd4yxQ69zCRgGnW3HiSMtxmyu7uBDQ9TnT7kjpKdrYY5R712stoFXBp26_s_NoyhnaUCAAA",
+    "utc": "2026-12-15T04:46:34+00:00",
+    "total": 0,
+    "offers": []
+  },
+  "chest60": {
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ0WrDMAxF_8XPpWRradf8yihBs9VN4CSuLIeU4H-fkpYSP-TN6J57deXJRAFJ0dST6YNQ35naRLSJ4cejybtFV_l7MvIIqCp0zuzMjbwgPwVyOsYxeLIk-9nQHC5fH5_H6nw-KTuATzhvaEnjT1XO13xdRWg0g8NmNVg9be89hIhFReG0tAtMtlRwBLW6xtFAnTJZqbn5VjoI_vb8KDKA2z7x3v5hlHkLA5OUiI5e4XhPFFrsZGMDxvfph6paLIz3DdgPfqFhNPXlCbcU7ebXMKeg1xbVbuDj0i3nfx5xWPffAQAA",
+    "utc": "2026-12-15T04:46:41+00:00",
+    "total": 112,
+    "offers": [
+      {
+        "ask": 3,
+        "currency": "divine",
+        "base": "Arcane Raiment",
+        "mods": [
+          "+29 to maximum Energy Shield",
+          "65% increased Energy Shield",
+          "+21 to maximum Life",
+          "+61 to Spirit",
+          "+37% to Cold Resistance"
+        ]
+      },
+      {
+        "ask": 3,
+        "currency": "divine",
+        "base": "Flowing Raiment",
+        "mods": [
+          "81% increased Energy Shield",
+          "+37 to maximum Life",
+          "+61 to Spirit",
+          "+9% to Fire Resistance",
+          "+92 to Stun Threshold",
+          "60% reduced Poison Duration on you"
+        ]
+      },
+      {
+        "ask": 4,
+        "currency": "divine",
+        "base": "Arcane Raiment",
+        "mods": [
+          "108% increased Energy Shield",
+          "+106 to maximum Life",
+          "+61 to Spirit",
+          "+18 to Intelligence",
+          "+39% to Cold Resistance",
+          "53% reduced Poison Duration on you"
+        ]
+      },
+      {
+        "ask": 4,
+        "currency": "divine",
+        "base": "Enlightened Robe",
+        "mods": [
+          "122% increased Energy Shield",
+          "+41 to maximum Life",
+          "+60 to Spirit",
+          "+28 to Intelligence",
+          "49% reduced Poison Duration on you"
+        ]
+      },
+      {
+        "ask": 4,
+        "currency": "divine",
+        "base": "Scholar's Raiment",
+        "mods": [
+          "137% increased Energy Shield",
+          "+29 to maximum Life",
+          "+61 to Spirit",
+          "+37% to Fire Resistance",
+          "+138 to Stun Threshold",
+          "+35% to Cold Resistance"
+        ]
+      },
+      {
+        "ask": 4,
+        "currency": "divine",
+        "base": "Scholar's Raiment",
+        "mods": [
+          "+60 to Spirit",
+          "+32 to Intelligence",
+          "+15% to Cold Resistance",
+          "+34% to Lightning Resistance",
+          "+27 to maximum Energy Shield",
+          "70% increased Energy Shield"
+        ]
+      },
+      {
+        "ask": 5,
+        "currency": "divine",
+        "base": "Sacramental Robe",
+        "mods": [
+          "+71 to maximum Life",
+          "+61 to Spirit",
+          "+31% to Fire Resistance",
+          "+32% to Cold Resistance",
+          "+39% to Lightning Resistance",
+          "78% increased Energy Shield"
+        ]
+      },
+      {
+        "ask": 5,
+        "currency": "divine",
+        "base": "Vile Robe",
+        "mods": [
+          "+91 to maximum Energy Shield",
+          "+229 to maximum Life",
+          "+60 to Spirit",
+          "50% reduced Poison Duration on you"
+        ]
+      },
+      {
+        "ask": 5,
+        "currency": "divine",
+        "base": "Arcane Raiment",
+        "mods": [
+          "96% increased Energy Shield",
+          "+79 to maximum Life",
+          "+61 to Spirit",
+          "+22% to Fire Resistance",
+          "+33% to Lightning Resistance",
+          "33.8 Life Regeneration per second"
+        ]
+      },
+      {
+        "ask": 5,
+        "currency": "divine",
+        "base": "Feathered Raiment",
+        "mods": [
+          "108% increased Energy Shield",
+          "+60 to Spirit",
+          "+28% to Fire Resistance",
+          "+111 to Stun Threshold",
+          "58% reduced Poison Duration on you",
+          "+10 to maximum Energy Shield",
+          "18% increased Energy Shield"
+        ]
+      }
+    ]
+  },
+  "chestalt": {
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Q0W7CMAz8lzxXVRmMAr8yocpLzbCUNsFJqiKUf5-boolqKk-JfOc73z2UDxCiV6eHsi6Q7dVJedSR4dugSkXGBf56qHB3KCj0rSrUhUxAngFqZYyjM6QplNNCsz0eNh-7qq73wh3ARJwcOhL5_Sal4rnkPMbWlvPTBBvANGiww376MXoStV7jP5HPw3sRfQXr3wls6pTO6fwSRAIytNi8DF6-2hoDYrEoKnDMHTkmvURwBFltm5YG6oUj1-b-1tQh4I_l-0IDuLORS31FHyYXBqawpMjoKY63SG7qbcUB_V_0bVXlFcbbCtkMJrNhVKfjTO7I69VqmKOTtIvTLmB8vi2lX58K8yRlAgAA",
+    "utc": "2026-12-15T04:46:58+00:00",
+    "total": 1,
+    "offers": [
+      {
+        "ask": 40,
+        "currency": "divine",
+        "base": "Vile Robe",
+        "mods": [
+          "+21% to Chaos Resistance",
+          "+92 to maximum Energy Shield",
+          "+61 to Spirit",
+          "+37% to Cold Resistance",
+          "93% increased Energy Shield",
+          "+35% to Lightning Resistance"
+        ]
+      }
+    ]
+  },
+  "thread12": {
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPywrCMBBFf0VmXUSrbvwAVy4FFyJlTEYdSJOQR1FK_t1pRWgX7ob7ONzpISZMOcK-B-cTOwt7iKRywJshKBVYbEm00zMQatKLIz-eCSpIbz_oZ9eRXRycEkY1woR16X82Wi3ynU2i8DVYi0wvb1hxWg6Fpt6u69Vus603ku3QZBrmtCxb1nUp13KdIAQdZEgzESancsagjzT7J4U8vuIDq7lDL5SqbjR3bCVTJNVyVH_pIWQvhRnkjiaO3VI-nN12eU8BAAA",
+    "utc": "2026-12-15T04:46:50+00:00",
+    "total": 181,
+    "offers": [
+      {
+        "ask": 15,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "50% increased Energy Shield",
+          "38% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 15,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "51% increased Energy Shield",
+          "34% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 20,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "57% increased Energy Shield",
+          "39% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 20,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "55% increased Energy Shield",
+          "36% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 20,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "53% increased Energy Shield",
+          "34% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 21,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "50% increased Energy Shield",
+          "39% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 22,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "59% increased Energy Shield",
+          "38% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 23,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "55% increased Energy Shield",
+          "40% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 23,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "51% increased Energy Shield",
+          "36% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 24,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "59% increased Energy Shield",
+          "36% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "12% increased Spell Damage per 10 Spirit"
+        ]
+      }
+    ]
+  },
+  "thread": {
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WNMQ6DMAxFr4I8cwIO0KljpY7ITUyxFJLIcVArlLvjMsHQzfp-__0NiqLWAsMGKSunCAMUclXwFQhaDxEXsuwxC6En3935PSv0oN_8y59ppdjdkjNHDxMHJTlsKoaPp-B0uhQC5kKXVZV6DGZhd_3QB63qR88rR2OaUQsX99cuUrMVLpIJQzm6re2cSE6v9QAAAA",
+    "utc": "2026-12-15T04:26:12+00:00",
+    "total": 812,
+    "offers": [
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "54% increased Energy Shield",
+          "31% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "8% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "50% increased Energy Shield",
+          "31% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "8% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "55% increased Energy Shield",
+          "34% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "8% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "55% increased Energy Shield",
+          "33% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "9% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "52% increased Energy Shield",
+          "33% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "10% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "69% increased Energy Shield",
+          "34% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "9% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "58% increased Energy Shield",
+          "36% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "8% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "51% increased Energy Shield",
+          "31% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "8% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "61% increased Energy Shield",
+          "33% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "9% increased Spell Damage per 10 Spirit"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "exalted",
+        "base": "Woven Focus",
+        "mods": [
+          "57% increased Energy Shield",
+          "34% increased Mana Regeneration Rate",
+          "20% increased Light Radius",
+          "9% increased Spell Damage per 10 Spirit"
+        ]
+      }
+    ]
+  },
+  "chest42": {
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA4VQ227CMAz9lzwjRFs0Br8yocpLDVhKk-A4CFT132cK0lpN7Z4S-dzs05kkIDmZQ2dCFAreHExCmxm-HZp-NeAKf3VGHhEVBd-YlTmRE-QXQI2O8R4dWZL1U1BX-8-i3G52uw_l3sBlfCa0pPbbsu9Xb1FMmJuwfj21BAFXn4ixZkykRt7iH31VLOsdnS_iyZ-XTMp_TOwFQloyKPSKY38cFaEFMTRYjwajrw3OgUZMihbOQ8eRyU4RvINKm7qhG3nl6LZD_3PuIHgO_Jh4ALch89peMMkzhYFJphQdvc3xmim26GUmAdNvd9VmkDBeZ8ju5gY23M1h_yK3lOxsNcw56rWT1U7g0rBb3_8AuYAzH6UCAAA",
+    "utc": "2026-12-15T04:48:09+00:00",
+    "total": 43,
+    "offers": [
+      {
+        "ask": 1,
+        "currency": "divine",
+        "base": "Arcane Raiment",
+        "mods": [
+          "25% increased Energy Shield",
+          "+24 to maximum Life",
+          "+44 to Spirit",
+          "+35% to Fire Resistance",
+          "+21% to Lightning Resistance",
+          "+22% to Chaos Resistance",
+          "+21 to maximum Energy Shield",
+          "38% increased Energy Shield"
+        ],
+        "es": 380,
+        "quality": 20,
+        "implicitAndRunes": [
+          "36% increased Armour, Evasion and Energy Shield",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "+1 to maximum number of Elemental Infusions"
+        ]
+      },
+      {
+        "ask": 1,
+        "currency": "divine",
+        "base": "Sleek Jacket",
+        "mods": [
+          "101% increased Evasion and Energy Shield",
+          "+46 to Spirit",
+          "+27% to Lightning Resistance",
+          "+22% to Chaos Resistance",
+          "+70 to Evasion Rating",
+          "+25 to maximum Energy Shield",
+          "+34% to Fire Resistance"
+        ],
+        "es": 203,
+        "quality": 0,
+        "implicitAndRunes": []
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Rambler Jacket",
+        "mods": [
+          "+77 to Evasion Rating",
+          "+23 to maximum Energy Shield",
+          "107% increased Evasion and Energy Shield",
+          "+44 to Spirit",
+          "+35% to Fire Resistance",
+          "+39% to Lightning Resistance",
+          "46% reduced Duration of Bleeding on You"
+        ],
+        "es": 205,
+        "quality": 0,
+        "implicitAndRunes": [
+          "+12% to Chaos Resistance"
+        ]
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Vile Robe",
+        "mods": [
+          "+32% to Lightning Resistance",
+          "30 to 47 Physical Thorns damage",
+          "+26 to maximum Energy Shield",
+          "42% increased Energy Shield",
+          "+38% to Fire Resistance",
+          "+52 to Spirit",
+          "+17% to Chaos Resistance"
+        ],
+        "es": 351,
+        "quality": 0,
+        "implicitAndRunes": [
+          "36% increased Armour, Evasion and Energy Shield",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana"
+        ]
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Sacramental Robe",
+        "mods": [
+          "42% increased Energy Shield",
+          "+83 to maximum Life",
+          "+44 to Spirit",
+          "+36% to Fire Resistance",
+          "+20% to Chaos Resistance",
+          "+39% to Lightning Resistance"
+        ],
+        "es": 217,
+        "quality": 0,
+        "implicitAndRunes": [
+          "22% increased Energy Shield Recharge Rate"
+        ]
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Assassin Garb",
+        "mods": [
+          "+151 to Evasion Rating",
+          "+48 to maximum Energy Shield",
+          "35% increased Evasion and Energy Shield",
+          "+40 to maximum Life",
+          "+42 to Spirit",
+          "+33% to Fire Resistance",
+          "+36% to Lightning Resistance",
+          "+12% to Chaos Resistance"
+        ],
+        "es": 231,
+        "quality": 0,
+        "implicitAndRunes": [
+          "36% increased Armour, Evasion and Energy Shield",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana"
+        ]
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Vile Robe",
+        "mods": [
+          "+78 to maximum Energy Shield",
+          "32% increased Energy Shield",
+          "+26 to maximum Life",
+          "+35% to Fire Resistance",
+          "+21% to Chaos Resistance",
+          "53% reduced Duration of Bleeding on You",
+          "+46 to Spirit"
+        ],
+        "es": 329,
+        "quality": 0,
+        "implicitAndRunes": [
+          "+36% to Lightning Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana"
+        ]
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Arcane Raiment",
+        "mods": [
+          "+123 to maximum Life",
+          "+51 to Spirit",
+          "+24% to Lightning Resistance",
+          "+22% to Chaos Resistance",
+          "51% reduced Poison Duration on you",
+          "+76 to maximum Energy Shield"
+        ],
+        "es": 240,
+        "quality": 12,
+        "implicitAndRunes": [
+          "+36% to Fire Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "+1 to maximum number of Elemental Infusions"
+        ]
+      },
+      {
+        "ask": 3,
+        "currency": "divine",
+        "base": "Flowing Raiment",
+        "mods": [
+          "+16 to maximum Life",
+          "+55 to Spirit",
+          "+39% to Fire Resistance",
+          "+30% to Lightning Resistance",
+          "+15% to Chaos Resistance",
+          "79% increased Energy Shield"
+        ],
+        "es": 274,
+        "quality": 0,
+        "implicitAndRunes": [
+          "50% increased Mana Regeneration Rate"
+        ]
+      },
+      {
+        "ask": 3,
+        "currency": "divine",
+        "base": "Enlightened Robe",
+        "mods": [
+          "100% increased Energy Shield",
+          "+51 to Spirit",
+          "+19% to Cold Resistance",
+          "+13% to Chaos Resistance",
+          "+20 to maximum Energy Shield",
+          "30% increased Energy Shield",
+          "+31% to Fire Resistance"
+        ],
+        "es": 436,
+        "quality": 20,
+        "implicitAndRunes": [
+          "+36% to Lightning Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "27% increased effect of Arcane Surge on you"
+        ]
+      }
+    ]
+  },
+  "chest51": {
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA4WQ3W7CMAyF3yXXCPG3MXiVCVVeaoqlNAmOUxWhvPtMQRrVVLhq5XPOZ-dcTRKQnMz-akIUCt7sTUKbGX4cmjIbdJW_r0YuEVUFX5uZOZIT5LtAtY6xj44syfwWqNa7r-Vqs9huP9Xbgct429CS4j-WpcweoZgw12F-_1QSBFx1JMaKMZGCvMV_-fWbvKPmJJ588wqyegOxJwjpFWC5KuVQDk9FaEEMNVZPg6dfG5wDXTEqWjgPHUcmO1awB43WVU0defXotUP_U3QQbAJfRgzgNmSe2xMmuW1hYJKxRUcPOJ4zxRa9TGzA9NfdejFEGM8TZte5wQ292e_u5paSnayGOUd97ei0I7g03FbKL9W4SZOlAgAA",
+    "utc": "2026-12-15T04:48:19+00:00",
+    "total": 16,
+    "offers": [
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Vile Robe",
+        "mods": [
+          "+32% to Lightning Resistance",
+          "30 to 47 Physical Thorns damage",
+          "+26 to maximum Energy Shield",
+          "42% increased Energy Shield",
+          "+38% to Fire Resistance",
+          "+52 to Spirit",
+          "+17% to Chaos Resistance"
+        ],
+        "es": 351,
+        "quality": 0,
+        "implicitAndRunes": [
+          "36% increased Armour, Evasion and Energy Shield",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana"
+        ]
+      },
+      {
+        "ask": 2,
+        "currency": "divine",
+        "base": "Arcane Raiment",
+        "mods": [
+          "+123 to maximum Life",
+          "+51 to Spirit",
+          "+24% to Lightning Resistance",
+          "+22% to Chaos Resistance",
+          "51% reduced Poison Duration on you",
+          "+76 to maximum Energy Shield"
+        ],
+        "es": 240,
+        "quality": 12,
+        "implicitAndRunes": [
+          "+36% to Fire Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "+1 to maximum number of Elemental Infusions"
+        ]
+      },
+      {
+        "ask": 3,
+        "currency": "divine",
+        "base": "Enlightened Robe",
+        "mods": [
+          "100% increased Energy Shield",
+          "+51 to Spirit",
+          "+19% to Cold Resistance",
+          "+13% to Chaos Resistance",
+          "+20 to maximum Energy Shield",
+          "30% increased Energy Shield",
+          "+31% to Fire Resistance"
+        ],
+        "es": 436,
+        "quality": 20,
+        "implicitAndRunes": [
+          "+36% to Lightning Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "27% increased effect of Arcane Surge on you"
+        ]
+      },
+      {
+        "ask": 3,
+        "currency": "divine",
+        "base": "Flowing Raiment",
+        "mods": [
+          "+16 to maximum Life",
+          "+55 to Spirit",
+          "+39% to Fire Resistance",
+          "+30% to Lightning Resistance",
+          "+15% to Chaos Resistance",
+          "79% increased Energy Shield"
+        ],
+        "es": 274,
+        "quality": 0,
+        "implicitAndRunes": [
+          "50% increased Mana Regeneration Rate"
+        ]
+      },
+      {
+        "ask": 8,
+        "currency": "divine",
+        "base": "Havoc Raiment",
+        "mods": [
+          "+24 to maximum Energy Shield",
+          "36% increased Energy Shield",
+          "+146 to maximum Life",
+          "+53 to Spirit",
+          "+38% to Lightning Resistance",
+          "+13% to Cold and Chaos Resistances",
+          "+34% to Fire Resistance"
+        ],
+        "es": 253,
+        "quality": 20,
+        "implicitAndRunes": [
+          "+36% to Cold Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "Offering Skills have 25% increased Buff effect"
+        ]
+      },
+      {
+        "ask": 9,
+        "currency": "divine",
+        "base": "Rambler Jacket",
+        "mods": [
+          "+79 to Evasion Rating",
+          "+28 to maximum Energy Shield",
+          "75% increased Evasion and Energy Shield",
+          "+39% to Lightning Resistance",
+          "Gain Deflection Rating equal to 16% of Evasion Rating",
+          "+54 to Spirit",
+          "+34% to Fire Resistance"
+        ],
+        "es": 241,
+        "quality": 20,
+        "implicitAndRunes": [
+          "18% increased Armour, Evasion and Energy Shield",
+          "+18% to Cold Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "+13% to Chaos Resistance"
+        ]
+      },
+      {
+        "ask": 10,
+        "currency": "divine",
+        "base": "Enlightened Robe",
+        "mods": [
+          "25% reduced Attribute Requirements",
+          "+43% to Fire Resistance",
+          "+94 to maximum Energy Shield",
+          "+52 to Spirit",
+          "+15% to Lightning and Chaos Resistances",
+          "72% increased Energy Shield"
+        ],
+        "es": 399,
+        "quality": 0,
+        "implicitAndRunes": [
+          "+18% to Cold Resistance",
+          "+18% to Lightning Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "33% increased effect of Arcane Surge on you"
+        ]
+      },
+      {
+        "ask": 10,
+        "currency": "divine",
+        "base": "Austere Garb",
+        "mods": [
+          "+70 to Evasion Rating",
+          "+22 to maximum Energy Shield",
+          "108% increased Evasion and Energy Shield",
+          "+51 to Spirit",
+          "+40% to Lightning Resistance",
+          "+21% to Chaos Resistance",
+          "+35% to Fire Resistance"
+        ],
+        "es": 287,
+        "quality": 20,
+        "implicitAndRunes": [
+          "36% increased Armour, Evasion and Energy Shield",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana",
+          "15% reduced Elemental Ailment Duration on you"
+        ]
+      },
+      {
+        "ask": 12,
+        "currency": "divine",
+        "base": "Vile Robe",
+        "mods": [
+          "92% increased Energy Shield",
+          "+27 to maximum Life",
+          "+28% to Lightning Resistance",
+          "+14% to Chaos Resistance",
+          "+54 to Spirit",
+          "+35% to Cold Resistance"
+        ],
+        "es": 394,
+        "quality": 20,
+        "implicitAndRunes": [
+          "+36% to Fire Resistance",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana"
+        ]
+      },
+      {
+        "ask": 14,
+        "currency": "divine",
+        "base": "Sleek Jacket",
+        "mods": [
+          "+136 to Evasion Rating",
+          "+39 to maximum Energy Shield",
+          "106% increased Evasion and Energy Shield",
+          "+42% to Fire Resistance",
+          "+15% to Chaos Resistance",
+          "+53 to Spirit",
+          "+34% to Lightning Resistance"
+        ],
+        "es": 334,
+        "quality": 20,
+        "implicitAndRunes": [
+          "36% increased Armour, Evasion and Energy Shield",
+          "Bonded: +40 to maximum Life",
+          "Bonded: +40 to maximum Mana"
+        ]
+      }
+    ]
+  }
+}
