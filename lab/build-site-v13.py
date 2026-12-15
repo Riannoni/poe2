@@ -214,7 +214,8 @@ def pack(dest,items):
    z.writestr(entry,content,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
 dl=web/'downloads'
 pack(dl/'verified-profiles.zip',[(p.name,p.read_bytes()) for p in sorted(dl.glob('*.xml'))]+[('pob-codes.json',json.dumps({b['id']+'-'+v['id']:v['code'] for b in data['builds'] for v in b['variants']}).encode())])
-if not (dl/'campaign-profiles.zip').exists():pack(dl/'campaign-profiles.zip',[(str(p.relative_to(dl)),p.read_bytes()) for p in sorted((dl/'campaign').rglob('*.xml'))])
+# Keep the original ZIP layout, additional import codes and timestamps.
+(dl/'campaign-profiles.zip').write_bytes(Path('lab/results/v1.2/campaign/campaign-profiles.zip').read_bytes())
 html=(web/'index.html').read_text().replace('<link rel="stylesheet" href="./styles.css?v=13" />','<style>'+(web/'styles.css').read_text()+'</style>').replace('<script src="./app.js?v=13" defer></script>','')
 html=html.replace('</body>','<script>window.OFFLINE='+(web/'data.json').read_text().replace('</','<\\/')+';</script><script>'+(web/'app.js').read_text()+'</script></body>')
 Path('planner-v1.3.html').write_text(html)

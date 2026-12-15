@@ -1,8 +1,7 @@
 """Run from the root after build-site-v13.py. No external dependencies."""
-import base64, json, re, zlib, zipfile, subprocess
+import base64, json, re, zlib, zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
-from urllib.parse import unquote
 web = Path('web')
 doc = json.loads((web/'data.json').read_text())
 assert len(doc['builds']) == 5 and doc['meta']['revision'] == '1.3'
@@ -34,7 +33,13 @@ assert len(paths) == 70 and sum(len(b['experiments']) for b in doc['builds']) ==
 for archive, count in [('campaign-profiles.zip',40),('verified-profiles.zip',30)]:
     with zipfile.ZipFile(web/'downloads'/archive) as z:
         assert z.testzip() is None
-        assert sum(n.endswith('.xml') for n in z.namelist()) == count
+        folder = web/'downloads'
+        if count == 40:
+            folder /= 'campaign'
+        xmls = [n for n in z.namelist() if n.endswith('.xml')]
+        assert len(set(xmls)) == len(xmls) == count
+        for name in xmls:
+            assert z.read(name) == (folder/name).read_bytes(), name
 with zipfile.ZipFile('offline-guide-v1.3.zip') as z:
     html = z.read('planner-v1.3.html')
     assert html == Path('planner-v1.3.html').read_bytes() and z.testzip() is None
