@@ -52,3 +52,13 @@ for element, ru, rolls in (
 ):
     for lo, hi in rolls:
         words[f"Adds {lo} to {hi} {element} Damage"] = f"Добавляет от {lo} до {hi} урона от {ru}"
+
+words.update({
+    "Arcane Raiment": "Колдовские одежды",
+    "Vile Robe": "Нечестивое облачение",
+    "Rune: Greater Desert Rune": "Руна — Большая руна пустыни",
+    "+1 to maximum number of Elemental Infusions": "+1 к максимальному количеству стихийных насыщений",
+    "51% reduced Poison Duration on you": "Сокращение длительности отравления на вас на 51%",
+    "30 to 47 Physical Thorns damage": "От 30 до 47 физического урона от шипов",
+})
+words["Rune: Greater Iron Rune"]="Руна — Большая железная руна"

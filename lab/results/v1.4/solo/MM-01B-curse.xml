@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PathOfBuilding2>
 	<Build ascendClassName="Lich" characterLevelAutoMode="false" className="Witch" level="90" mainSocketGroup="2" targetVersion="0_1" viewMode="TREE">
-		<PlayerStat stat="AverageDamage" value="633.13885511134"/>
-		<PlayerStat stat="AverageBurstDamage" value="633.13885511134"/>
+		<PlayerStat stat="AverageDamage" value="636.88831761134"/>
+		<PlayerStat stat="AverageBurstDamage" value="636.88831761134"/>
 		<PlayerStat stat="Speed" value="3.62098"/>
 		<PlayerStat stat="PreEffectiveCritChance" value="15"/>
 		<PlayerStat stat="CritChance" value="15"/>
 		<PlayerStat stat="CritMultiplier" value="2.85"/>
 		<PlayerStat stat="HitChance" value="100"/>
-		<PlayerStat stat="TotalDPS" value="2292.583131581"/>
+		<PlayerStat stat="TotalDPS" value="2306.1598603043"/>
 		<PlayerStat stat="TotalDot" value="0"/>
-		<PlayerStat stat="WithBleedDPS" value="2292.583131581"/>
-		<PlayerStat stat="WithIgniteDPS" value="2292.583131581"/>
-		<PlayerStat stat="WithPoisonDPS" value="2292.583131581"/>
+		<PlayerStat stat="WithBleedDPS" value="2306.1598603043"/>
+		<PlayerStat stat="WithIgniteDPS" value="2306.1598603043"/>
+		<PlayerStat stat="WithPoisonDPS" value="2306.1598603043"/>
 		<PlayerStat stat="TotalDotDPS" value="0"/>
 		<PlayerStat stat="CullingDPS" value="0"/>
 		<PlayerStat stat="ReservationDPS" value="0"/>
-		<PlayerStat stat="CombinedDPS" value="2292.583131581"/>
+		<PlayerStat stat="CombinedDPS" value="2306.1598603043"/>
 		<PlayerStat stat="ManaCost" value="27"/>
 		<PlayerStat stat="ManaPercentCost" value="0"/>
 		<PlayerStat stat="ManaPerSecondCost" value="97.76646"/>
@@ -39,7 +39,7 @@
 		<PlayerStat stat="Dex" value="106"/>
 		<PlayerStat stat="ReqDex" value="88"/>
 		<PlayerStat stat="Int" value="180"/>
-		<PlayerStat stat="ReqInt" value="126"/>
+		<PlayerStat stat="ReqInt" value="137"/>
 		<PlayerStat stat="Devotion" value="0"/>
 		<PlayerStat stat="Tribute" value="0"/>
 		<PlayerStat stat="TotalEHP" value="10003.947545128"/>
@@ -513,12 +513,7 @@ Grants Skill: Level 14 Malice
 		<TradeSearchWeights/>
 	</Items>
 	<Notes>
-		Маги ближнего боя 1.4 · MM-01B · 90-й уровень
-Обычные редкие вещи. Модель средних свойств, без проверки торговых объявлений.
-Нужно 110 очков дерева и 8 очков Восхождения. Бонусы Великой экспедиции не учитываются.
-Кампания. Во втором акте выберите гнездо оберега, в третьем — восстановление маны, в четвёртом — общую защиту, три характеристики и восстановление от флакона жизни.
-Урон относится только к основной атаке против босса 82-го уровня. Убийства, флаконы и непрерывный шок не предполагаются.
-Атакуйте из тени после подготовки. В итог не добавлен урон копий и «Затмения».
+		Вторая рука · MM-01B · 90. Проклятие и «Богохульство» 18-го уровня. Условие действия — находиться в радиусе ауры. Изменения экипировки и сопоставление ротаций приведены в гайде. В расчёте нет заранее набранных зарядов критической уязвимости. Порог физического удара без прибавки за «Слабость».
 	</Notes>
 	<Party ShowAdvanceTools="false" append="false" destination="All"/>
 	<Skills activeSkillSet="1" defaultGemLevel="normalMaximum" defaultGemQuality="0" showLegacyGems="false" showSupportGemTypes="ALL" sortGemsByDPS="true" sortGemsByDPSField="CombinedDPS">
@@ -535,9 +530,9 @@ Grants Skill: Level 14 Malice
 			</Skill>
 			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="true" set3="true">
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SkillGemShadowAssault" level="17" nameSpec="Shadow Assault" quality="0" skillId="ShadowAssaultPlayer" statSetIndex="1" statSetIndexCalcs="nil" variantId="ShadowAssault">
-					<StatSetIndex grantedEffect="ShadowAssaultPlayer" index="1"/>
-					<StatSetIndex grantedEffect="index" index="1"/>
 					<StatSetIndex grantedEffect="ShadowAssaultShadeStabPlayer" index="1"/>
+					<StatSetIndex grantedEffect="index" index="1"/>
+					<StatSetIndex grantedEffect="ShadowAssaultPlayer" index="1"/>
 				</Gem>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemBrutalityTwo" level="1" nameSpec="Brutality II" quality="0" skillId="SupportBrutalityPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="BrutalitySupportTwo"/>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemChaosInfusion" level="1" nameSpec="Chaos Attunement" quality="0" skillId="SupportAddedChaosDamagePlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="AddedChaosDamageSupport"/>
@@ -555,8 +550,8 @@ Grants Skill: Level 14 Malice
 			</Skill>
 			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="true" set3="true">
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SkillGemTimeOfNeed" level="17" nameSpec="Time of Need" quality="0" skillId="TimeOfNeedPlayer" statSetIndex="1" statSetIndexCalcs="nil" variantId="TimeOfNeed">
-					<StatSetIndex grantedEffect="TimeOfNeedPlayer" index="1"/>
 					<StatSetIndex grantedEffect="index" index="1"/>
+					<StatSetIndex grantedEffect="TimeOfNeedPlayer" index="1"/>
 				</Gem>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemClarityTwo" level="1" nameSpec="Clarity II" quality="0" skillId="SupportClarityPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="ClaritySupportTwo"/>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemIngenuityTwo" level="1" nameSpec="Cooldown Recovery II" quality="0" skillId="SupportCooldownRecoveryPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="CooldownRecoverySupportTwo"/>
@@ -579,8 +574,8 @@ Grants Skill: Level 14 Malice
 			</Skill>
 			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="true" set3="true">
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemEclipse" level="17" nameSpec="Eclipse" quality="0" skillId="EclipsePlayer" statSetIndex="1" statSetIndexCalcs="nil" variantId="Eclipse">
-					<StatSetIndex grantedEffect="index" index="1"/>
 					<StatSetIndex grantedEffect="EclipsePlayer" index="1"/>
+					<StatSetIndex grantedEffect="index" index="1"/>
 				</Gem>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemInspirationTwo" level="1" nameSpec="Efficiency II" quality="0" skillId="SupportEfficiencyPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="EfficiencySupportTwo"/>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemArcaneTempoTwo" level="1" nameSpec="Rapid Casting II" quality="0" skillId="SupportRapidCastingPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="RapidCastingSupportTwo"/>
@@ -588,23 +583,23 @@ Grants Skill: Level 14 Malice
 			</Skill>
 			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="true" set3="true">
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemEtherealKnives" level="17" nameSpec="Ethereal Knives" quality="0" skillId="EtherealKnivesPlayer" statSetIndex="1" statSetIndexCalcs="nil" variantId="EtherealKnives">
-					<StatSetIndex grantedEffect="EtherealKnivesPlayer" index="1"/>
 					<StatSetIndex grantedEffect="index" index="1"/>
+					<StatSetIndex grantedEffect="EtherealKnivesPlayer" index="1"/>
 				</Gem>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemBrutalityTwo" level="1" nameSpec="Brutality II" quality="0" skillId="SupportBrutalityPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="BrutalitySupportTwo"/>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemInspirationTwo" level="1" nameSpec="Efficiency II" quality="0" skillId="SupportEfficiencyPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="EfficiencySupportTwo"/>
 				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SupportGemImpale" level="1" nameSpec="Impale" quality="0" skillId="SupportImpalePlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="ImpaleSupport"/>
 			</Skill>
-			<Skill enabled="true" includeInFullDPS="nil" label="" mainActiveSkill="1" mainActiveSkillCalcs="nil" set1="true" set2="false" set3="false" slot="Weapon 1" source="Default Attack">
-				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SkillGemPlayerDefaultDagger" level="20" nameSpec="Dagger Stab" quality="0" skillId="MeleeDaggerPlayer" variantId="PlayerDefaultDagger"/>
+			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="false" set3="false" slot="Weapon 1" source="Default Attack">
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SkillGemPlayerDefaultDagger" level="20" nameSpec="Dagger Stab" quality="0" skillId="MeleeDaggerPlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="PlayerDefaultDagger"/>
 			</Skill>
-			<Skill enabled="true" includeInFullDPS="nil" label="" mainActiveSkill="1" mainActiveSkillCalcs="nil" set1="true" set2="false" set3="false" slot="Weapon 2" source="Item:1:Omen Sceptre">
-				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SkillGemMalice" level="14" nameSpec="Malice" quality="0" skillId="MalicePlayer" variantId="Malice"/>
+			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="false" set3="false" slot="Weapon 2" source="Item:1:Omen Sceptre">
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SkillGemMalice" level="14" nameSpec="Malice" quality="0" skillId="MalicePlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="Malice"/>
 			</Skill>
-			<Skill enabled="true" includeInFullDPS="nil" label="" mainActiveSkill="2" mainActiveSkillCalcs="nil" set1="true" set2="true" set3="true">
-				<Gem corruptLevel="nil" corrupted="nil" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemBlasphemy" level="16" nameSpec="Blasphemy" quality="0" skillId="BlasphemyPlayer" variantId="Blasphemy"/>
-				<Gem corruptLevel="nil" corrupted="nil" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemDespair" level="16" nameSpec="Despair" quality="0" skillId="DespairPlayer" variantId="Despair"/>
-				<Gem corruptLevel="nil" corrupted="nil" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemHeightenedCurse" level="1" nameSpec="Heightened Curse" quality="0" skillId="SupportCurseEffectPlayer" variantId="CurseEffectSupport"/>
+			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="2" mainActiveSkillCalcs="1" set1="true" set2="true" set3="true">
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemBlasphemy" level="18" nameSpec="Blasphemy" quality="0" skillId="BlasphemyPlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="Blasphemy"/>
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemDespair" level="18" nameSpec="Despair" quality="0" skillId="DespairPlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="Despair"/>
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemHeightenedCurse" level="1" nameSpec="Heightened Curse" quality="0" skillId="SupportCurseEffectPlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="CurseEffectSupport"/>
 			</Skill>
 		</SkillSet>
 	</Skills>
