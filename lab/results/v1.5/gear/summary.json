@@ -1,0 +1,222 @@
+[
+  {
+    "buildId": "MM-01B",
+    "level": 90,
+    "dps": 1396.644283341,
+    "es": 2051,
+    "life": 2394,
+    "mana": 1141,
+    "physMaxHit": 4673,
+    "eleMaxHit": 16689,
+    "netMana": 341.63373884252,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "e08e50d4ff623f7a9808c49573151ae61ebef09acc88619041b81fc0c0fa3708",
+    "openingMana": 961,
+    "manaCost": 29,
+    "manaPerSecond": 96.744388585608,
+    "manaRegen": 458.45,
+    "attributes": {
+      "str": [
+        139,
+        106
+      ],
+      "dex": [
+        106,
+        75
+      ],
+      "int": [
+        180,
+        137
+      ]
+    },
+    "file": "MM-01B-90.xml",
+    "label": "Руны до 10 возвышений",
+    "notes": "Малая руна железа во второй кинжал, две большие руны вдохновения в броню. С гнёздами около 9,90 возвышения сверх цены пары. Сохраните больше 35% маны для «Проводника некромантии»."
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 90,
+    "dps": 985.72577708079,
+    "es": 2051,
+    "life": 2139,
+    "mana": 1205,
+    "physMaxHit": 5986,
+    "eleMaxHit": 21378,
+    "netMana": 53.827034188034,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "2e95b11ba2c2e02377bfd3bee9d142dd033e3d916c6a414d481e4c99d7e42ede",
+    "openingMana": 1038,
+    "manaCost": 29,
+    "manaPerSecond": 99.307153846154,
+    "manaRegen": 172.6,
+    "attributes": {
+      "str": [
+        79,
+        58
+      ],
+      "dex": [
+        106,
+        75
+      ],
+      "int": [
+        240,
+        121
+      ]
+    },
+    "file": "MM-02A-90.xml",
+    "label": "Руны до 10 возвышений",
+    "notes": "Малая руна железа во второй кинжал, две большие руны вдохновения в броню. С гнёздами около 9,90 возвышения сверх цены пары. «Быстрые атаки II» вместо «Эффективности II» оплачиваются отдельно. Следите за расходом маны."
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 90,
+    "dps": 8497.1858292563,
+    "es": 1988,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 6240,
+    "eleMaxHit": 22286,
+    "netMana": 81.129070929071,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "4a47f6f7c2a0fed1ec85f4b5465a96df72ea02a69823a02ee0e6a6635a197e57",
+    "openingMana": 914,
+    "manaCost": 20,
+    "manaPerSecond": 56.7,
+    "manaRegen": 161.4,
+    "attributes": {
+      "str": [
+        194,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "file": "MM-03B-90.xml",
+    "label": "Руны до 10 возвышений",
+    "notes": "По большой руне шторма в каждый меч, две большие руны вдохновения в броню. С гнёздами около 10 возвышений сверх цены пары. «Песчаное очищение» учтено раз в секунду."
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 90,
+    "dps": 8272.39255335,
+    "es": 1988,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 4963,
+    "eleMaxHit": 17725,
+    "netMana": 111.20407092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "26aa5b47970ab9bf1caedb5f274852f5f7711bb71018c7747a8e9ec23dbc1a8b",
+    "openingMana": 848,
+    "manaCost": 20,
+    "manaPerSecond": 55.2,
+    "manaRegen": 205.6,
+    "attributes": {
+      "str": [
+        194,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "file": "MM-06B-90.xml",
+    "label": "Руны до 10 возвышений",
+    "notes": "По большой руне шторма в каждый меч, две большие руны вдохновения в броню. С гнёздами около 10 возвышений сверх цены пары. «Песчаное очищение» учтено раз в секунду."
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 9085.5414315,
+    "es": 1988,
+    "life": 2461,
+    "mana": 1119,
+    "physMaxHit": 4670,
+    "eleMaxHit": 16678,
+    "netMana": 401.65407092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "10555270e159a4edb3563c5e03699aafb3f3d9c5d115843927fba70c25bc2a50",
+    "openingMana": 940,
+    "manaCost": 20,
+    "manaPerSecond": 55.2,
+    "manaRegen": 496.05,
+    "attributes": {
+      "str": [
+        169,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        170,
+        121
+      ]
+    },
+    "file": "MM-07B-90.xml",
+    "label": "Руны до 10 возвышений",
+    "notes": "По большой руне шторма в каждый меч, две большие руны вдохновения в броню. С гнёздами около 10 возвышений сверх цены пары. «Песчаное очищение» учтено раз в секунду."
+  }
+]

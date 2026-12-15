@@ -1,0 +1,222 @@
+[
+  {
+    "buildId": "MM-01B",
+    "level": 90,
+    "dps": 1733.183594359,
+    "es": 2523,
+    "life": 2394,
+    "mana": 1141,
+    "physMaxHit": 5197,
+    "eleMaxHit": 18562,
+    "netMana": 354.63373884252,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "df612200ceac31371c35d43652eee1bb25fd936d14973b0c206c0d13450535ae",
+    "openingMana": 961,
+    "manaCost": 29,
+    "manaPerSecond": 96.744388585608,
+    "manaRegen": 471.45,
+    "attributes": {
+      "str": [
+        139,
+        106
+      ],
+      "dex": [
+        106,
+        75
+      ],
+      "int": [
+        180,
+        137
+      ]
+    },
+    "file": "MM-01B-90.xml",
+    "label": "Доводка до 20% и 7 рун",
+    "notes": "Обе руки и четыре вещи с 20% качества. Четыре руны железа и три руны вдохновения. Сначала оцените замену оружия. Сохраните больше 35% маны для «Проводника некромантии»."
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 90,
+    "dps": 1268.161373108,
+    "es": 2523,
+    "life": 2139,
+    "mana": 1205,
+    "physMaxHit": 6660,
+    "eleMaxHit": 23786,
+    "netMana": 58.127034188034,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "b045a456200be3ea009025ca4e861ecc4e3d58dc67b67d7748fa1233edbcecdf",
+    "openingMana": 1038,
+    "manaCost": 29,
+    "manaPerSecond": 99.307153846154,
+    "manaRegen": 176.9,
+    "attributes": {
+      "str": [
+        79,
+        58
+      ],
+      "dex": [
+        106,
+        75
+      ],
+      "int": [
+        240,
+        121
+      ]
+    },
+    "file": "MM-02A-90.xml",
+    "label": "Доводка до 20% и 7 рун",
+    "notes": "Обе руки и четыре вещи с 20% качества. Четыре руны железа и три руны вдохновения. Сначала оцените замену оружия. «Быстрые атаки II» вместо «Эффективности II» оплачиваются отдельно. Следите за расходом маны."
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 90,
+    "dps": 9382.8791471625,
+    "es": 2445,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 6893,
+    "eleMaxHit": 24617,
+    "netMana": 84.829070929071,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "a4764d004511033509f98955ab1829e702ce2a1081c3d82942778b84a3c3b485",
+    "openingMana": 914,
+    "manaCost": 20,
+    "manaPerSecond": 56.7,
+    "manaRegen": 165.1,
+    "attributes": {
+      "str": [
+        194,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "file": "MM-03B-90.xml",
+    "label": "Доводка до 20% и 7 рун",
+    "notes": "Обе руки и четыре вещи с 20% качества. Четыре руны железа и три руны вдохновения. Сначала оцените замену оружия. «Песчаное очищение» учтено раз в секунду."
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 90,
+    "dps": 9134.6548311,
+    "es": 2445,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 5420,
+    "eleMaxHit": 19357,
+    "netMana": 115.60407092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "8bc4dea00672bdfd5832949f154155f04a42dee5aee426d044de2e465775f445",
+    "openingMana": 848,
+    "manaCost": 20,
+    "manaPerSecond": 55.2,
+    "manaRegen": 210,
+    "attributes": {
+      "str": [
+        194,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "file": "MM-06B-90.xml",
+    "label": "Доводка до 20% и 7 рун",
+    "notes": "Обе руки и четыре вещи с 20% качества. Четыре руны железа и три руны вдохновения. Сначала оцените замену оружия. «Песчаное очищение» учтено раз в секунду."
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 10050.270495879,
+    "es": 2445,
+    "life": 2461,
+    "mana": 1119,
+    "physMaxHit": 5178,
+    "eleMaxHit": 18492,
+    "netMana": 415.05407092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "dae16c97577146e9fb1b5d38af1d30e3ce436f797535b4dc40fa4c74e5abcfd1",
+    "openingMana": 940,
+    "manaCost": 20,
+    "manaPerSecond": 55.2,
+    "manaRegen": 509.45,
+    "attributes": {
+      "str": [
+        169,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        170,
+        121
+      ]
+    },
+    "file": "MM-07B-90.xml",
+    "label": "Доводка до 20% и 7 рун",
+    "notes": "Обе руки и четыре вещи с 20% качества. Четыре руны железа и три руны вдохновения. Сначала оцените замену оружия. «Песчаное очищение» учтено раз в секунду."
+  }
+]

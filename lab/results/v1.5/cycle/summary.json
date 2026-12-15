@@ -1,0 +1,92 @@
+[
+  {
+    "buildId": "MM-01B",
+    "level": 90,
+    "file": "MM-01B-focus18.xml",
+    "label": "Фокус и повторный удар",
+    "dps": 4142.4586048344,
+    "es": 1963,
+    "life": 2077,
+    "mana": 1168,
+    "physMaxHit": 4258,
+    "eleMaxHit": 15208,
+    "netMana": 184.90032742813,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 196,
+      "unreserved": 1
+    },
+    "sha256": "04635b884687651f5970a23ad04e4bdf44158c760f0019119b3ba88a0e45e192",
+    "openingMana": 982,
+    "manaCost": 35,
+    "manaPerSecond": 127.9278,
+    "manaRegen": 332.9,
+    "attributes": {
+      "str": [
+        125,
+        106
+      ],
+      "dex": [
+        118,
+        75
+      ],
+      "int": [
+        192,
+        137
+      ]
+    },
+    "notes": "«Крещендо II» вместо «Быстрых атак II». Если вторая волна не попадает, верните «Быстрые атаки II». На цели действует «Отчаяние». В цифру основной атаки не входят рывки теней.",
+    "buttons": 6
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 90,
+    "file": "MM-02A-focus18.xml",
+    "label": "Фокус и быстрые атаки",
+    "dps": 2787.5849334036,
+    "es": 1963,
+    "life": 1839,
+    "mana": 1231,
+    "physMaxHit": 5431,
+    "eleMaxHit": 19398,
+    "netMana": 29.316338034188,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 196,
+      "unreserved": 1
+    },
+    "sha256": "34b8b6ec2bf1e1ddc1f230678fad887ab76e250c3d443bfd86ddab2260dd28b8",
+    "openingMana": 1064,
+    "manaCost": 29,
+    "manaPerSecond": 105.31785,
+    "manaRegen": 154.1,
+    "attributes": {
+      "str": [
+        65,
+        58
+      ],
+      "dex": [
+        118,
+        75
+      ],
+      "int": [
+        252,
+        137
+      ]
+    },
+    "notes": "«Быстрые атаки II» вместо «Эффективности II». Верните «Эффективность II», если не хватает маны. На цели действует «Отчаяние». В цифру основной атаки не входят рывки теней.",
+    "buttons": 6
+  }
+]

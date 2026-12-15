@@ -1,0 +1,385 @@
+setup,swap,route,dps,strikes,dashes,other,spent,minMana,delayed,waits,events
+MM-01B-focus,econ2,hands,2497.4,74922,0,0,1350.0,1153,0,0.0,strike=90
+MM-01B-focus,econ2,pair,5018.8,74922,75643,0,1350.0,1153,6,0.0,shade=36 strike=90
+MM-01B-focus,econ2,three,9851.5,74922,220624,0,1350.0,1153,18,0.0,shade=105 strike=90
+MM-01B-focus,econ2,fresh,7400.2,74922,147083,0,1350.0,1153,18,0.0,shade=70 strike=90
+MM-01B-focus,econ2,locked,6139.5,74922,109262,0,1350.0,1153,18,0.0,shade=52 strike=90
+MM-01B-focus,econ2,shroud,4527.8,66597,67238,1999,1372.0,1125,6,0.0,shade=32 shroud=4 strike=80
+MM-01B-focus,econ2,full,3629.5,50780,52530,5575,1222.0,1125,4,0.0,heal=1 knivesA=6 night=3 shade=25 shroud=3 strike=61
+MM-01B-focus,econ2,eclipse1,5188.0,71592,84047,0,1330.0,1128,6,0.0,eclipse=1 shade=40 strike=86
+MM-01B-focus,econ3,hands,2571.6,77147,0,0,1350.0,1153,0,0.0,strike=90
+MM-01B-focus,econ3,pair,5118.7,77147,76415,0,1350.0,1153,6,0.0,shade=36 strike=90
+MM-01B-focus,econ3,three,10000.8,77147,222876,0,1350.0,1153,18,0.0,shade=105 strike=90
+MM-01B-focus,econ3,fresh,7524.4,77147,148584,0,1350.0,1153,18,0.0,shade=70 strike=90
+MM-01B-focus,econ3,locked,6250.8,77147,110377,0,1350.0,1153,18,0.0,shade=52 strike=90
+MM-01B-focus,econ3,shroud,4616.6,68575,67924,1999,1372.0,1125,6,0.0,shade=32 shroud=4 strike=80
+MM-01B-focus,econ3,full,3697.6,52289,53066,5575,1222.0,1125,4,0.0,heal=1 knivesA=6 night=3 shade=25 shroud=3 strike=61
+MM-01B-focus,econ3,eclipse1,5287.5,73719,84905,0,1330.0,1128,6,0.0,eclipse=1 shade=40 strike=86
+MM-01B-focus,economy,hands,2886.2,86587,0,0,1260.0,1153,0,0.0,strike=84
+MM-01B-focus,economy,pair,4925.7,86587,61182,0,1260.0,1153,0,0.0,shade=24 strike=84
+MM-01B-focus,economy,three,8749.6,86587,175899,0,1260.0,1153,0,0.0,shade=69 strike=84
+MM-01B-focus,economy,fresh,8749.6,86587,175899,0,1260.0,1153,0,0.0,shade=69 strike=84
+MM-01B-focus,economy,locked,8749.6,86587,175899,0,1260.0,1153,0,0.0,shade=69 strike=84
+MM-01B-focus,economy,shroud,4648.7,76279,61182,1999,1282.0,1125,0,0.0,shade=24 shroud=4 strike=74
+MM-01B-focus,economy,full,3623.3,59786,43338,5575,1177.0,1125,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=58
+MM-01B-focus,economy,eclipse1,5332.4,83495,76478,0,1255.0,1128,1,0.0,eclipse=1 shade=30 strike=81
+MM-01B-focus,heft,hands,3109.0,93270,0,0,2436.0,1139,0,0.0,strike=84
+MM-01B-focus,heft,pair,5330.0,93270,66631,0,2436.0,1139,0,0.0,shade=24 strike=84
+MM-01B-focus,heft,three,9494.5,93270,191564,0,2436.0,1139,0,0.0,shade=69 strike=84
+MM-01B-focus,heft,fresh,9494.5,93270,191564,0,2436.0,1139,0,0.0,shade=69 strike=84
+MM-01B-focus,heft,locked,9494.5,93270,191564,0,2436.0,1139,0,0.0,shade=69 strike=84
+MM-01B-focus,heft,shroud,5026.5,82167,66631,1999,2318.0,1125,0,0.0,shade=24 shroud=4 strike=74
+MM-01B-focus,heft,full,3905.7,64401,47197,5575,1989.0,1125,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=58
+MM-01B-focus,heft,eclipse1,5774.3,89939,83289,0,2389.0,1128,1,0.0,eclipse=1 shade=30 strike=81
+MM-01B-focus,lightning,hands,2981.9,89458,0,0,2100.0,1143,0,0.0,strike=84
+MM-01B-focus,lightning,pair,5083.4,89458,63045,0,2100.0,1143,0,0.0,shade=24 strike=84
+MM-01B-focus,lightning,three,9023.7,89458,181254,0,2100.0,1143,0,0.0,shade=69 strike=84
+MM-01B-focus,lightning,fresh,9023.7,89458,181254,0,2100.0,1143,0,0.0,shade=69 strike=84
+MM-01B-focus,lightning,locked,9023.7,89458,181254,0,2100.0,1143,0,0.0,shade=69 strike=84
+MM-01B-focus,lightning,shroud,4795.0,78808,63045,1999,2022.0,1125,0,0.0,shade=24 shroud=4 strike=74
+MM-01B-focus,lightning,full,3733.3,61768,44657,5575,1757.0,1125,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=58
+MM-01B-focus,lightning,eclipse1,5502.3,86263,78806,0,2065.0,1128,1,0.0,eclipse=1 shade=30 strike=81
+MM-01B-focus,r1,hands,3092.4,92772,0,0,2610.0,1139,0,0.0,strike=90
+MM-01B-focus,r1,pair,6151.5,92772,91774,0,2610.0,1139,6,0.0,shade=36 strike=90
+MM-01B-focus,r1,three,12014.8,92772,267673,0,2610.0,1139,18,0.0,shade=105 strike=90
+MM-01B-focus,r1,fresh,9040.7,92772,178449,0,2610.0,1139,18,0.0,shade=70 strike=90
+MM-01B-focus,r1,locked,7511.1,92772,132562,0,2610.0,1139,18,0.0,shade=52 strike=90
+MM-01B-focus,r1,shroud,5534.6,82464,81577,1999,2492.0,1125,6,0.0,shade=32 shroud=4 strike=80
+MM-01B-focus,r1,full,4406.2,62879,63732,5575,2076.0,1125,4,0.0,heal=1 knivesA=6 night=3 shade=25 shroud=3 strike=61
+MM-01B-focus,r1,eclipse1,6354.0,88649,101971,0,2534.0,1128,6,0.0,eclipse=1 shade=40 strike=86
+MM-01B-focus,r2,hands,2805.0,84151,0,0,2610.0,1139,0,0.0,strike=90
+MM-01B-focus,r2,pair,5706.3,84151,87037,0,2610.0,1139,6,0.0,shade=36 strike=90
+MM-01B-focus,r2,three,11267.0,84151,253858,0,2610.0,1139,18,0.0,shade=105 strike=90
+MM-01B-focus,r2,fresh,8446.3,84151,169239,0,2610.0,1139,18,0.0,shade=70 strike=90
+MM-01B-focus,r2,locked,6995.7,84151,125720,0,2610.0,1139,18,0.0,shade=52 strike=90
+MM-01B-focus,r2,shroud,5138.9,74801,77366,1999,2492.0,1125,6,0.0,shade=32 shroud=4 strike=80
+MM-01B-focus,r2,full,4101.8,57036,60442,5575,2076.0,1125,4,0.0,heal=1 knivesA=6 night=3 shade=25 shroud=3 strike=61
+MM-01B-focus,r2,eclipse1,5904.0,80411,96708,0,2534.0,1128,6,0.0,eclipse=1 shade=40 strike=86
+MM-01B-focus,r3,hands,2808.5,84255,0,0,2610.0,1139,0,0.0,strike=90
+MM-01B-focus,r3,pair,5663.8,84255,85658,0,2610.0,1139,6,0.0,shade=36 strike=90
+MM-01B-focus,r3,three,11136.4,84255,249836,0,2610.0,1139,18,0.0,shade=105 strike=90
+MM-01B-focus,r3,fresh,8360.4,84255,166557,0,2610.0,1139,18,0.0,shade=70 strike=90
+MM-01B-focus,r3,locked,6932.8,84255,123728,0,2610.0,1139,18,0.0,shade=52 strike=90
+MM-01B-focus,r3,shroud,5101.1,74893,76141,1999,2492.0,1125,6,0.0,shade=32 shroud=4 strike=80
+MM-01B-focus,r3,full,4072.2,57106,59485,5575,2076.0,1125,4,0.0,heal=1 knivesA=6 night=3 shade=25 shroud=3 strike=61
+MM-01B-focus,r3,eclipse1,5856.2,80510,95176,0,2534.0,1128,6,0.0,eclipse=1 shade=40 strike=86
+MM-01B-focus,r4,hands,2946.7,88401,0,0,2730.0,1133,0,0.0,strike=78
+MM-01B-focus,r4,pair,6385.6,88401,103168,0,2730.0,1133,0,0.0,shade=36 strike=78
+MM-01B-focus,r4,three,12976.9,88401,300907,0,2730.0,1133,0,0.0,shade=105 strike=78
+MM-01B-focus,r4,fresh,9633.5,88401,200605,0,2730.0,1133,0,0.0,shade=70 strike=78
+MM-01B-focus,r4,locked,7914.0,88401,149021,0,2730.0,1133,0,0.0,shade=52 strike=78
+MM-01B-focus,r4,shroud,5767.9,79334,91705,1999,2622.0,1125,0,0.0,shade=32 shroud=4 strike=70
+MM-01B-focus,r4,full,4347.4,58934,65913,5575,2127.0,1125,2,0.0,heal=1 knivesA=6 night=3 shade=23 shroud=3 strike=52
+MM-01B-focus,r4,eclipse1,6463.3,85001,108900,0,2665.0,1128,1,0.0,eclipse=1 shade=38 strike=75
+MM-01B-focus,stock,hands,3173.4,95201,0,0,2436.0,1139,0,0.0,strike=84
+MM-01B-focus,stock,pair,5466.0,95201,68779,0,2436.0,1139,0,0.0,shade=24 strike=84
+MM-01B-focus,stock,three,9764.7,95201,197739,0,2436.0,1139,0,0.0,shade=69 strike=84
+MM-01B-focus,stock,fresh,9764.7,95201,197739,0,2436.0,1139,0,0.0,shade=69 strike=84
+MM-01B-focus,stock,locked,9764.7,95201,197739,0,2436.0,1139,0,0.0,shade=69 strike=84
+MM-01B-focus,stock,shroud,5154.8,83867,68779,1999,2318.0,1125,0,0.0,shade=24 shroud=4 strike=74
+MM-01B-focus,stock,full,4000.9,65734,48718,5575,1989.0,1125,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=58
+MM-01B-focus,stock,eclipse1,5925.8,91801,85973,0,2389.0,1128,1,0.0,eclipse=1 shade=30 strike=81
+MM-01B-focus,sturdy,hands,2886.2,86587,0,0,2100.0,1143,0,0.0,strike=84
+MM-01B-focus,sturdy,pair,4925.7,86587,61182,0,2100.0,1143,0,0.0,shade=24 strike=84
+MM-01B-focus,sturdy,three,8749.6,86587,175899,0,2100.0,1143,0,0.0,shade=69 strike=84
+MM-01B-focus,sturdy,fresh,8749.6,86587,175899,0,2100.0,1143,0,0.0,shade=69 strike=84
+MM-01B-focus,sturdy,locked,8749.6,86587,175899,0,2100.0,1143,0,0.0,shade=69 strike=84
+MM-01B-focus,sturdy,shroud,4648.7,76279,61182,1999,2022.0,1125,0,0.0,shade=24 shroud=4 strike=74
+MM-01B-focus,sturdy,full,3623.3,59786,43338,5575,1757.0,1125,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=58
+MM-01B-focus,sturdy,eclipse1,5332.4,83495,76478,0,2065.0,1128,1,0.0,eclipse=1 shade=30 strike=81
+MM-01B-pair,econ2,hands,1450.9,43527,0,0,1260.0,1126,0,0.0,strike=84
+MM-01B-pair,econ2,pair,3239.9,43527,53670,0,1260.0,1126,0,0.0,shade=36 strike=84
+MM-01B-pair,econ2,three,6668.8,43527,156537,0,1260.0,1126,0,0.0,shade=105 strike=84
+MM-01B-pair,econ2,fresh,4929.5,43527,104358,0,1260.0,1126,0,0.0,shade=70 strike=84
+MM-01B-pair,econ2,locked,4035.0,43527,77523,0,1260.0,1126,0,0.0,shade=52 strike=84
+MM-01B-pair,econ2,shroud,2945.3,39900,47707,752,1312.0,1098,2,0.0,shade=32 shroud=4 strike=76
+MM-01B-pair,econ2,full,2227.3,30530,34289,1999,1177.0,1098,3,0.0,heal=1 knivesA=6 night=3 shade=23 shroud=3 strike=58
+MM-01B-pair,econ2,eclipse1,3368.8,42923,58142,0,1255.0,1101,1,0.0,eclipse=1 shade=39 strike=81
+MM-01B-pair,econ3,hands,1540.5,46215,0,0,1260.0,1126,0,0.0,strike=84
+MM-01B-pair,econ3,pair,3381.0,46215,55217,0,1260.0,1126,0,0.0,shade=36 strike=84
+MM-01B-pair,econ3,three,6908.8,46215,161049,0,1260.0,1126,0,0.0,shade=105 strike=84
+MM-01B-pair,econ3,fresh,5119.3,46215,107366,0,1260.0,1126,0,0.0,shade=70 strike=84
+MM-01B-pair,econ3,locked,4199.1,46215,79757,0,1260.0,1126,0,0.0,shade=52 strike=84
+MM-01B-pair,econ3,shroud,3073.2,42363,49081,752,1312.0,1098,2,0.0,shade=32 shroud=4 strike=76
+MM-01B-pair,econ3,full,2323.0,32414,35277,1999,1177.0,1098,3,0.0,heal=1 knivesA=6 night=3 shade=23 shroud=3 strike=58
+MM-01B-pair,econ3,eclipse1,3513.0,45573,59818,0,1255.0,1101,1,0.0,eclipse=1 shade=39 strike=81
+MM-01B-pair,economy,hands,1678.5,50355,0,0,1170.0,1126,0,0.0,strike=78
+MM-01B-pair,economy,pair,3157.8,50355,44380,0,1170.0,1126,0,0.0,shade=24 strike=78
+MM-01B-pair,economy,three,5931.6,50355,127593,0,1170.0,1126,0,0.0,shade=69 strike=78
+MM-01B-pair,economy,fresh,5931.6,50355,127593,0,1170.0,1126,0,0.0,shade=69 strike=78
+MM-01B-pair,economy,locked,5931.6,50355,127593,0,1170.0,1126,0,0.0,shade=69 strike=78
+MM-01B-pair,economy,shroud,2881.6,45014,40682,752,1222.0,1098,0,0.0,shade=22 shroud=4 strike=70
+MM-01B-pair,economy,full,2271.7,34715,31436,1999,1102.0,1098,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=53
+MM-01B-pair,economy,eclipse1,3466.0,50355,53626,0,1180.0,1101,1,0.0,eclipse=1 shade=29 strike=76
+MM-01B-pair,heft,hands,1761.3,52839,0,0,2262.0,1112,0,0.0,strike=78
+MM-01B-pair,heft,pair,3359.8,52839,47955,0,2262.0,1112,0,0.0,shade=24 strike=78
+MM-01B-pair,heft,three,6356.9,52839,137870,0,2262.0,1112,0,0.0,shade=69 strike=78
+MM-01B-pair,heft,fresh,6356.9,52839,137870,0,2262.0,1112,0,0.0,shade=69 strike=78
+MM-01B-pair,heft,locked,6356.9,52839,137870,0,2262.0,1112,0,0.0,shade=69 strike=78
+MM-01B-pair,heft,shroud,3064.8,47235,43958,752,2202.0,1098,0,0.0,shade=22 shroud=4 strike=70
+MM-01B-pair,heft,full,2413.1,36427,33968,1999,1844.0,1098,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=53
+MM-01B-pair,heft,eclipse1,3692.8,52839,57945,0,2244.0,1101,1,0.0,eclipse=1 shade=29 strike=76
+MM-01B-pair,lightning,hands,1757.9,52737,0,0,1950.0,1116,0,0.0,strike=78
+MM-01B-pair,lightning,pair,3302.1,52737,46327,0,1950.0,1116,0,0.0,shade=24 strike=78
+MM-01B-pair,lightning,three,6197.6,52737,133190,0,1950.0,1116,0,0.0,shade=69 strike=78
+MM-01B-pair,lightning,fresh,6197.6,52737,133190,0,1950.0,1116,0,0.0,shade=69 strike=78
+MM-01B-pair,lightning,locked,6197.6,52737,133190,0,1950.0,1116,0,0.0,shade=69 strike=78
+MM-01B-pair,lightning,shroud,3012.1,47144,42466,752,1922.0,1098,0,0.0,shade=22 shroud=4 strike=70
+MM-01B-pair,lightning,full,2372.4,36357,32815,1999,1632.0,1098,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=53
+MM-01B-pair,lightning,eclipse1,3623.8,52737,55978,0,1940.0,1101,1,0.0,eclipse=1 shade=29 strike=76
+MM-01B-pair,r1,hands,1831.1,54933,0,0,2436.0,1112,0,0.0,strike=84
+MM-01B-pair,r1,pair,4050.1,54933,66570,0,2436.0,1112,0,0.0,shade=36 strike=84
+MM-01B-pair,r1,three,8303.2,54933,194163,0,2436.0,1112,0,0.0,shade=105 strike=84
+MM-01B-pair,r1,fresh,6145.8,54933,129442,0,2436.0,1112,0,0.0,shade=70 strike=84
+MM-01B-pair,r1,locked,5036.3,54933,96157,0,2436.0,1112,0,0.0,shade=52 strike=84
+MM-01B-pair,r1,shroud,3676.0,50355,59173,752,2376.0,1098,2,0.0,shade=32 shroud=4 strike=76
+MM-01B-pair,r1,full,2768.7,38529,42531,1999,1989.0,1098,3,0.0,heal=1 knivesA=6 night=3 shade=23 shroud=3 strike=58
+MM-01B-pair,r1,eclipse1,4209.6,54170,72118,0,2389.0,1101,1,0.0,eclipse=1 shade=39 strike=81
+MM-01B-pair,r2,hands,1547.0,46409,0,0,2436.0,1112,0,0.0,strike=84
+MM-01B-pair,r2,pair,3587.8,46409,61224,0,2436.0,1112,0,0.0,shade=36 strike=84
+MM-01B-pair,r2,three,7499.3,46409,178571,0,2436.0,1112,0,0.0,shade=105 strike=84
+MM-01B-pair,r2,fresh,5515.2,46409,119048,0,2436.0,1112,0,0.0,shade=70 strike=84
+MM-01B-pair,r2,locked,4494.8,46409,88435,0,2436.0,1112,0,0.0,shade=52 strike=84
+MM-01B-pair,r2,shroud,3257.2,42541,54422,752,2376.0,1098,2,0.0,shade=32 shroud=4 strike=76
+MM-01B-pair,r2,full,2455.5,32550,39116,1999,1989.0,1098,3,0.0,heal=1 knivesA=6 night=3 shade=23 shroud=3 strike=58
+MM-01B-pair,r2,eclipse1,3736.4,45764,66327,0,2389.0,1101,1,0.0,eclipse=1 shade=39 strike=81
+MM-01B-pair,r3,hands,1615.5,48464,0,0,2436.0,1112,0,0.0,strike=84
+MM-01B-pair,r3,pair,3652.2,48464,61102,0,2436.0,1112,0,0.0,shade=36 strike=84
+MM-01B-pair,r3,three,7556.0,48464,178215,0,2436.0,1112,0,0.0,shade=105 strike=84
+MM-01B-pair,r3,fresh,5575.8,48464,118810,0,2436.0,1112,0,0.0,shade=70 strike=84
+MM-01B-pair,r3,locked,4557.4,48464,88259,0,2436.0,1112,0,0.0,shade=52 strike=84
+MM-01B-pair,r3,shroud,3316.3,44425,54313,752,2376.0,1098,2,0.0,shade=32 shroud=4 strike=76
+MM-01B-pair,r3,full,2501.0,33992,39038,1999,1989.0,1098,3,0.0,heal=1 knivesA=6 night=3 shade=23 shroud=3 strike=58
+MM-01B-pair,r3,eclipse1,3799.5,47791,66194,0,2389.0,1101,1,0.0,eclipse=1 shade=39 strike=81
+MM-01B-pair,r4,hands,1686.2,50587,0,0,2520.0,1106,0,0.0,strike=72
+MM-01B-pair,r4,pair,3745.3,50587,61771,0,2520.0,1106,6,0.0,shade=30 strike=72
+MM-01B-pair,r4,three,7657.4,50587,179135,0,2520.0,1106,18,0.0,shade=87 strike=72
+MM-01B-pair,r4,fresh,6078.8,50587,131777,0,2520.0,1106,6,0.0,shade=64 strike=72
+MM-01B-pair,r4,locked,5255.2,50587,107069,0,2520.0,1106,0,0.0,shade=52 strike=72
+MM-01B-pair,r4,shroud,3609.7,45769,61771,752,2412.0,1098,2,0.0,shade=30 shroud=4 strike=64
+MM-01B-pair,r4,full,2590.3,34528,41180,1999,2022.0,1098,5,0.0,heal=1 knivesA=6 night=3 shade=20 shroud=3 strike=49
+MM-01B-pair,r4,eclipse1,3911.0,49383,67948,0,2455.0,1101,6,0.0,eclipse=1 shade=33 strike=69
+MM-01B-pair,stock,hands,1766.5,52996,0,0,2262.0,1112,0,0.0,strike=78
+MM-01B-pair,stock,pair,3413.8,52996,49416,0,2262.0,1112,0,0.0,shade=24 strike=78
+MM-01B-pair,stock,three,6502.3,52996,142072,0,2262.0,1112,0,0.0,shade=69 strike=78
+MM-01B-pair,stock,fresh,6502.3,52996,142072,0,2262.0,1112,0,0.0,shade=69 strike=78
+MM-01B-pair,stock,locked,6502.3,52996,142072,0,2262.0,1112,0,0.0,shade=69 strike=78
+MM-01B-pair,stock,shroud,3114.2,47375,45298,752,2202.0,1098,0,0.0,shade=22 shroud=4 strike=70
+MM-01B-pair,stock,full,2451.3,36535,35003,1999,1844.0,1098,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=53
+MM-01B-pair,stock,eclipse1,3756.9,52996,59712,0,2244.0,1101,1,0.0,eclipse=1 shade=29 strike=76
+MM-01B-pair,sturdy,hands,1678.5,50355,0,0,1950.0,1116,0,0.0,strike=78
+MM-01B-pair,sturdy,pair,3157.8,50355,44380,0,1950.0,1116,0,0.0,shade=24 strike=78
+MM-01B-pair,sturdy,three,5931.6,50355,127593,0,1950.0,1116,0,0.0,shade=69 strike=78
+MM-01B-pair,sturdy,fresh,5931.6,50355,127593,0,1950.0,1116,0,0.0,shade=69 strike=78
+MM-01B-pair,sturdy,locked,5931.6,50355,127593,0,1950.0,1116,0,0.0,shade=69 strike=78
+MM-01B-pair,sturdy,shroud,2881.6,45014,40682,752,1922.0,1098,0,0.0,shade=22 shroud=4 strike=70
+MM-01B-pair,sturdy,full,2271.7,34715,31436,1999,1632.0,1098,1,0.0,heal=1 knivesA=6 night=3 shade=17 shroud=3 strike=53
+MM-01B-pair,sturdy,eclipse1,3466.0,50355,53626,0,1940.0,1101,1,0.0,eclipse=1 shade=29 strike=76
+MM-02A-focus,econ2,hands,1328.8,39864,0,0,1350.0,1216,0,0.0,strike=90
+MM-02A-focus,econ2,pair,2813.3,39864,44537,0,1350.0,1216,6,0.0,shade=36 strike=90
+MM-02A-focus,econ2,three,5658.8,39864,129899,0,1350.0,1216,18,0.0,shade=105 strike=90
+MM-02A-focus,econ2,fresh,4215.4,39864,86599,0,1350.0,1216,18,0.0,shade=70 strike=90
+MM-02A-focus,econ2,locked,3473.2,39864,64331,0,1350.0,1216,18,0.0,shade=52 strike=90
+MM-02A-focus,econ2,shroud,2645.6,36320,42062,987,1402.0,1188,6,0.0,shade=34 shroud=4 strike=82
+MM-02A-focus,econ2,full,2093.8,28348,30928,3538,1254.0,1188,5,0.0,knivesA=6 night=3 rift=2 shade=25 shroud=3 strike=64
+MM-02A-focus,econ2,eclipse1,2934.0,38535,49485,0,1345.0,1191,6,0.0,eclipse=1 shade=40 strike=87
+MM-02A-focus,econ3,hands,1606.0,48180,0,0,1350.0,1216,0,0.0,strike=90
+MM-02A-focus,econ3,pair,3300.8,48180,50843,0,1350.0,1216,6,0.0,shade=36 strike=90
+MM-02A-focus,econ3,three,6549.0,48180,148291,0,1350.0,1216,18,0.0,shade=105 strike=90
+MM-02A-focus,econ3,fresh,4901.4,48180,98861,0,1350.0,1216,18,0.0,shade=70 strike=90
+MM-02A-focus,econ3,locked,4054.0,48180,73439,0,1350.0,1216,18,0.0,shade=52 strike=90
+MM-02A-focus,econ3,shroud,3096.7,43898,48018,987,1402.0,1188,6,0.0,shade=34 shroud=4 strike=82
+MM-02A-focus,econ3,full,2436.9,34262,35307,3538,1254.0,1188,5,0.0,knivesA=6 night=3 rift=2 shade=25 shroud=3 strike=64
+MM-02A-focus,econ3,eclipse1,3435.5,46574,56492,0,1345.0,1191,6,0.0,eclipse=1 shade=40 strike=87
+MM-02A-focus,economy,hands,1830.5,54915,0,0,1260.0,1216,0,0.0,strike=84
+MM-02A-focus,economy,pair,3201.6,54915,41133,0,1260.0,1216,0,0.0,shade=24 strike=84
+MM-02A-focus,economy,three,5772.4,54915,118256,0,1260.0,1216,0,0.0,shade=69 strike=84
+MM-02A-focus,economy,fresh,5772.4,54915,118256,0,1260.0,1216,0,0.0,shade=69 strike=84
+MM-02A-focus,economy,locked,5772.4,54915,118256,0,1260.0,1216,0,0.0,shade=69 strike=84
+MM-02A-focus,economy,shroud,3060.1,49685,41133,987,1312.0,1188,0,0.0,shade=24 shroud=4 strike=76
+MM-02A-focus,economy,full,2410.2,37918,30850,3538,1164.0,1188,0,0.0,knivesA=6 night=3 rift=2 shade=18 shroud=3 strike=58
+MM-02A-focus,economy,eclipse1,3500.8,53608,51416,0,1270.0,1191,1,0.0,eclipse=1 shade=30 strike=82
+MM-02A-focus,fast,hands,2149.2,64477,0,0,2436.0,1202,0,0.0,strike=84
+MM-02A-focus,fast,pair,3797.3,64477,49442,0,2436.0,1202,0,0.0,shade=24 strike=84
+MM-02A-focus,fast,three,6887.4,64477,142144,0,2436.0,1202,0,0.0,shade=69 strike=84
+MM-02A-focus,fast,fresh,6887.4,64477,142144,0,2436.0,1202,0,0.0,shade=69 strike=84
+MM-02A-focus,fast,locked,6887.4,64477,142144,0,2436.0,1202,0,0.0,shade=69 strike=84
+MM-02A-focus,fast,shroud,3625.5,58336,49442,987,2376.0,1188,0,0.0,shade=24 shroud=4 strike=76
+MM-02A-focus,fast,full,2838.0,44520,37081,3538,1976.0,1188,0,0.0,knivesA=6 night=3 rift=2 shade=18 shroud=3 strike=58
+MM-02A-focus,fast,eclipse1,4158.1,62942,61802,0,2418.0,1191,1,0.0,eclipse=1 shade=30 strike=82
+MM-02A-focus,fastRepeat,hands,1961.3,58838,0,0,2610.0,1202,0,0.0,strike=90
+MM-02A-focus,fastRepeat,pair,4017.9,58838,61699,0,2610.0,1202,6,0.0,shade=36 strike=90
+MM-02A-focus,fastRepeat,three,7959.8,58838,179955,0,2610.0,1202,18,0.0,shade=105 strike=90
+MM-02A-focus,fastRepeat,fresh,5960.3,58838,119970,0,2610.0,1202,18,0.0,shade=70 strike=90
+MM-02A-focus,fastRepeat,locked,4931.9,58838,89121,0,2610.0,1202,18,0.0,shade=52 strike=90
+MM-02A-focus,fastRepeat,shroud,3762.2,53608,58271,987,2550.0,1188,6,0.0,shade=34 shroud=4 strike=82
+MM-02A-focus,fastRepeat,full,2940.8,41840,42847,3538,2150.0,1188,5,0.0,knivesA=6 night=3 rift=2 shade=25 shroud=3 strike=64
+MM-02A-focus,fastRepeat,eclipse1,4181.0,56876,68554,0,2563.0,1191,6,0.0,eclipse=1 shade=40 strike=87
+MM-02A-focus,heft,hands,1780.1,53402,0,0,1296.0,1213,0,0.0,strike=72
+MM-02A-focus,heft,pair,2956.4,53402,35291,0,1296.0,1213,6,0.0,shade=18 strike=72
+MM-02A-focus,heft,three,5113.1,53402,99990,0,1296.0,1213,18,0.0,shade=51 strike=72
+MM-02A-focus,heft,fresh,5113.1,53402,99990,0,1296.0,1213,18,0.0,shade=51 strike=72
+MM-02A-focus,heft,locked,5113.1,53402,99990,0,1296.0,1213,18,0.0,shade=51 strike=72
+MM-02A-focus,heft,shroud,2791.5,47469,35291,987,1324.0,1188,4,0.0,shade=18 shroud=4 strike=64
+MM-02A-focus,heft,full,2228.4,37826,25488,3538,1212.0,1188,5,0.0,knivesA=6 night=3 rift=2 shade=13 shroud=3 strike=51
+MM-02A-focus,heft,eclipse1,3299.1,51919,47054,0,1300.0,1191,6,0.0,eclipse=1 shade=24 strike=70
+MM-02A-focus,lightning,hands,1657.9,49737,0,0,1080.0,1216,0,0.0,strike=72
+MM-02A-focus,lightning,pair,2736.4,49737,32356,0,1080.0,1216,6,0.0,shade=18 strike=72
+MM-02A-focus,lightning,three,4713.7,49737,91674,0,1080.0,1216,18,0.0,shade=51 strike=72
+MM-02A-focus,lightning,fresh,4713.7,49737,91674,0,1080.0,1216,18,0.0,shade=51 strike=72
+MM-02A-focus,lightning,locked,4713.7,49737,91674,0,1080.0,1216,18,0.0,shade=51 strike=72
+MM-02A-focus,lightning,shroud,2585.1,44211,32356,987,1132.0,1188,4,0.0,shade=18 shroud=4 strike=64
+MM-02A-focus,lightning,full,2071.2,35231,23368,3538,1059.0,1188,5,0.0,knivesA=6 night=3 rift=2 shade=13 shroud=3 strike=51
+MM-02A-focus,lightning,eclipse1,3049.9,48356,43141,0,1090.0,1191,6,0.0,eclipse=1 shade=24 strike=70
+MM-02A-focus,r1,hands,1699.8,50993,0,0,1404.0,1213,0,0.0,strike=78
+MM-02A-focus,r1,pair,3756.4,50993,61699,0,1404.0,1213,0,0.0,shade=36 strike=78
+MM-02A-focus,r1,three,7698.3,50993,179955,0,1404.0,1213,0,0.0,shade=105 strike=78
+MM-02A-focus,r1,fresh,5698.8,50993,119970,0,1404.0,1213,0,0.0,shade=70 strike=78
+MM-02A-focus,r1,locked,4670.4,50993,89121,0,1404.0,1213,0,0.0,shade=52 strike=78
+MM-02A-focus,r1,shroud,3386.4,45763,54844,987,1432.0,1188,0,0.0,shade=32 shroud=4 strike=70
+MM-02A-focus,r1,full,2687.6,35956,41133,3538,1284.0,1188,3,0.0,knivesA=6 night=3 rift=2 shade=24 shroud=3 strike=55
+MM-02A-focus,r1,eclipse1,3862.4,49031,66841,0,1390.0,1191,1,0.0,eclipse=1 shade=39 strike=75
+MM-02A-focus,r2,hands,1447.6,43427,0,0,1404.0,1213,0,0.0,strike=78
+MM-02A-focus,r2,pair,3347.6,43427,57000,0,1404.0,1213,0,0.0,shade=36 strike=78
+MM-02A-focus,r2,three,6989.2,43427,166250,0,1404.0,1213,0,0.0,shade=105 strike=78
+MM-02A-focus,r2,fresh,5142.0,43427,110833,0,1404.0,1213,0,0.0,shade=70 strike=78
+MM-02A-focus,r2,locked,4192.0,43427,82333,0,1404.0,1213,0,0.0,shade=52 strike=78
+MM-02A-focus,r2,shroud,3020.9,38973,50667,987,1432.0,1188,0,0.0,shade=32 shroud=4 strike=70
+MM-02A-focus,r2,full,2405.3,30622,38000,3538,1284.0,1188,3,0.0,knivesA=6 night=3 rift=2 shade=24 shroud=3 strike=55
+MM-02A-focus,r2,eclipse1,3450.2,41757,61750,0,1390.0,1191,1,0.0,eclipse=1 shade=39 strike=75
+MM-02A-focus,r3,hands,1623.1,48693,0,0,1404.0,1213,0,0.0,strike=78
+MM-02A-focus,r3,pair,3655.6,48693,60974,0,1404.0,1213,0,0.0,shade=36 strike=78
+MM-02A-focus,r3,three,7551.1,48693,177841,0,1404.0,1213,0,0.0,shade=105 strike=78
+MM-02A-focus,r3,fresh,5575.1,48693,118561,0,1404.0,1213,0,0.0,shade=70 strike=78
+MM-02A-focus,r3,locked,4558.9,48693,88074,0,1404.0,1213,0,0.0,shade=52 strike=78
+MM-02A-focus,r3,shroud,3296.1,43699,54199,987,1432.0,1188,0,0.0,shade=32 shroud=4 strike=70
+MM-02A-focus,r3,full,2617.4,34335,40649,3538,1284.0,1188,3,0.0,knivesA=6 night=3 rift=2 shade=24 shroud=3 strike=55
+MM-02A-focus,r3,eclipse1,3762.5,46820,66055,0,1390.0,1191,1,0.0,eclipse=1 shade=39 strike=75
+MM-02A-focus,r4,hands,1995.7,59871,0,0,2730.0,1196,0,0.0,strike=78
+MM-02A-focus,r4,pair,4467.8,59871,74162,0,2730.0,1196,0,0.0,shade=36 strike=78
+MM-02A-focus,r4,three,9205.9,59871,216307,0,2730.0,1196,0,0.0,shade=105 strike=78
+MM-02A-focus,r4,fresh,6802.5,59871,144204,0,2730.0,1196,0,0.0,shade=70 strike=78
+MM-02A-focus,r4,locked,5566.5,59871,107123,0,2730.0,1196,0,0.0,shade=52 strike=78
+MM-02A-focus,r4,shroud,4021.3,53731,65922,987,2622.0,1188,0,0.0,shade=32 shroud=4 strike=70
+MM-02A-focus,r4,full,3173.2,42217,49442,3538,2219.0,1188,3,0.0,knivesA=6 night=3 rift=2 shade=24 shroud=3 strike=55
+MM-02A-focus,r4,eclipse1,4597.0,57569,80342,0,2665.0,1191,1,0.0,eclipse=1 shade=39 strike=75
+MM-02A-focus,stock,hands,1842.2,55266,0,0,1296.0,1213,0,0.0,strike=72
+MM-02A-focus,stock,pair,3078.2,55266,37081,0,1296.0,1213,6,0.0,shade=18 strike=72
+MM-02A-focus,stock,three,5344.3,55266,105063,0,1296.0,1213,18,0.0,shade=51 strike=72
+MM-02A-focus,stock,fresh,5344.3,55266,105063,0,1296.0,1213,18,0.0,shade=51 strike=72
+MM-02A-focus,stock,locked,5344.3,55266,105063,0,1296.0,1213,18,0.0,shade=51 strike=72
+MM-02A-focus,stock,shroud,2906.4,49125,37081,987,1324.0,1188,4,0.0,shade=18 shroud=4 strike=64
+MM-02A-focus,stock,full,2315.5,39147,26781,3538,1212.0,1188,5,0.0,knivesA=6 night=3 rift=2 shade=13 shroud=3 strike=51
+MM-02A-focus,stock,eclipse1,3439.1,53731,49442,0,1300.0,1191,6,0.0,eclipse=1 shade=24 strike=70
+MM-02A-focus,sturdy,hands,1569.0,47070,0,0,1080.0,1216,0,0.0,strike=72
+MM-02A-focus,sturdy,pair,2597.3,47070,30850,0,1080.0,1216,6,0.0,shade=18 strike=72
+MM-02A-focus,sturdy,three,4482.6,47070,87407,0,1080.0,1216,18,0.0,shade=51 strike=72
+MM-02A-focus,sturdy,fresh,4482.6,47070,87407,0,1080.0,1216,18,0.0,shade=51 strike=72
+MM-02A-focus,sturdy,locked,4482.6,47070,87407,0,1080.0,1216,18,0.0,shade=51 strike=72
+MM-02A-focus,sturdy,shroud,2455.9,41840,30850,987,1132.0,1188,4,0.0,shade=18 shroud=4 strike=64
+MM-02A-focus,sturdy,full,1972.0,33341,22280,3538,1059.0,1188,5,0.0,knivesA=6 night=3 rift=2 shade=13 shroud=3 strike=51
+MM-02A-focus,sturdy,eclipse1,2896.5,45763,41133,0,1090.0,1191,6,0.0,eclipse=1 shade=24 strike=70
+MM-02A-pair,econ2,hands,747.7,22430,0,0,1260.0,1190,0,0.0,strike=84
+MM-02A-pair,econ2,pair,1803.5,22430,31675,0,1260.0,1190,0,0.0,shade=36 strike=84
+MM-02A-pair,econ2,three,3827.1,22430,92384,0,1260.0,1190,0,0.0,shade=105 strike=84
+MM-02A-pair,econ2,fresh,2800.6,22430,61589,0,1260.0,1190,0,0.0,shade=70 strike=84
+MM-02A-pair,econ2,locked,2272.7,22430,45752,0,1260.0,1190,0,0.0,shade=52 strike=84
+MM-02A-pair,econ2,shroud,1636.3,20560,28155,372,1312.0,1162,2,0.0,shade=32 shroud=4 strike=76
+MM-02A-pair,econ2,full,1300.4,15732,21996,1283,1164.0,1162,2,0.0,knivesA=6 night=3 rift=2 shade=25 shroud=3 strike=58
+MM-02A-pair,econ2,eclipse1,1910.4,22118,35194,0,1255.0,1165,0,0.0,eclipse=1 shade=40 strike=81
+MM-02A-pair,econ3,hands,982.4,29472,0,0,1260.0,1190,0,0.0,strike=84
+MM-02A-pair,econ3,pair,2239.4,29472,37710,0,1260.0,1190,0,0.0,shade=36 strike=84
+MM-02A-pair,econ3,three,4648.7,29472,109988,0,1260.0,1190,0,0.0,shade=105 strike=84
+MM-02A-pair,econ3,fresh,3426.6,29472,73325,0,1260.0,1190,0,0.0,shade=70 strike=84
+MM-02A-pair,econ3,locked,2798.1,29472,54470,0,1260.0,1190,0,0.0,shade=52 strike=84
+MM-02A-pair,econ3,shroud,2030.3,27016,33520,372,1312.0,1162,2,0.0,shade=32 shroud=4 strike=76
+MM-02A-pair,econ3,full,1604.7,20671,26188,1283,1164.0,1162,2,0.0,knivesA=6 night=3 rift=2 shade=25 shroud=3 strike=58
+MM-02A-pair,econ3,eclipse1,2365.4,29062,41900,0,1255.0,1165,0,0.0,eclipse=1 shade=40 strike=81
+MM-02A-pair,economy,hands,1077.4,32322,0,0,1170.0,1190,0,0.0,strike=78
+MM-02A-pair,economy,pair,2103.7,32322,30790,0,1170.0,1190,0,0.0,shade=24 strike=78
+MM-02A-pair,economy,three,4028.1,32322,88520,0,1170.0,1190,0,0.0,shade=69 strike=78
+MM-02A-pair,economy,fresh,4028.1,32322,88520,0,1170.0,1190,0,0.0,shade=69 strike=78
+MM-02A-pair,economy,locked,4028.1,32322,88520,0,1170.0,1190,0,0.0,shade=69 strike=78
+MM-02A-pair,economy,shroud,1916.3,28894,28224,372,1222.0,1162,0,0.0,shade=22 shroud=4 strike=70
+MM-02A-pair,economy,full,1579.8,23017,23092,1283,1119.0,1162,0,0.0,knivesA=6 night=3 rift=2 shade=18 shroud=3 strike=55
+MM-02A-pair,economy,eclipse1,2360.3,32322,38487,0,1180.0,1165,0,0.0,eclipse=1 shade=30 strike=76
+MM-02A-pair,fast,hands,1201.2,36036,0,0,2262.0,1176,0,0.0,strike=78
+MM-02A-pair,fast,pair,2437.1,36036,37077,0,2262.0,1176,0,0.0,shade=24 strike=78
+MM-02A-pair,fast,three,4754.4,36036,106596,0,2262.0,1176,0,0.0,shade=69 strike=78
+MM-02A-pair,fast,fresh,4754.4,36036,106596,0,2262.0,1176,0,0.0,shade=69 strike=78
+MM-02A-pair,fast,locked,4754.4,36036,106596,0,2262.0,1176,0,0.0,shade=69 strike=78
+MM-02A-pair,fast,shroud,2219.1,32214,33987,372,2202.0,1162,0,0.0,shade=22 shroud=4 strike=70
+MM-02A-pair,fast,full,1825.1,25662,27808,1283,1889.0,1162,0,0.0,knivesA=6 night=3 rift=2 shade=18 shroud=3 strike=55
+MM-02A-pair,fast,eclipse1,2746.1,36036,46346,0,2244.0,1165,0,0.0,eclipse=1 shade=30 strike=76
+MM-02A-pair,fastRepeat,hands,1175.4,35261,0,0,2436.0,1176,0,0.0,strike=84
+MM-02A-pair,fastRepeat,pair,2714.8,35261,46184,0,2436.0,1176,0,0.0,shade=36 strike=84
+MM-02A-pair,fastRepeat,three,5665.5,35261,134705,0,2436.0,1176,0,0.0,shade=105 strike=84
+MM-02A-pair,fastRepeat,fresh,4168.8,35261,89803,0,2436.0,1176,0,0.0,shade=70 strike=84
+MM-02A-pair,fastRepeat,locked,3399.1,35261,66711,0,2436.0,1176,0,0.0,shade=52 strike=84
+MM-02A-pair,fastRepeat,shroud,2458.3,32322,41053,372,2376.0,1162,2,0.0,shade=32 shroud=4 strike=76
+MM-02A-pair,fastRepeat,full,1936.2,24732,32073,1283,1976.0,1162,2,0.0,knivesA=6 night=3 rift=2 shade=25 shroud=3 strike=58
+MM-02A-pair,fastRepeat,eclipse1,2869.6,34771,51316,0,2389.0,1165,0,0.0,eclipse=1 shade=40 strike=81
+MM-02A-pair,heft,hands,963.8,28913,0,0,1188.0,1187,0,0.0,strike=66
+MM-02A-pair,heft,pair,1844.3,28913,26415,0,1188.0,1187,0,0.0,shade=18 strike=66
+MM-02A-pair,heft,three,3458.5,28913,74842,0,1188.0,1187,0,0.0,shade=51 strike=66
+MM-02A-pair,heft,fresh,3458.5,28913,74842,0,1188.0,1187,0,0.0,shade=51 strike=66
+MM-02A-pair,heft,locked,3458.5,28913,74842,0,1188.0,1187,0,0.0,shade=51 strike=66
+MM-02A-pair,heft,shroud,1821.0,27843,26415,372,1288.0,1162,2,0.0,shade=18 shroud=4 strike=62
+MM-02A-pair,heft,full,1365.8,20614,19077,1283,1122.0,1162,2,0.0,knivesA=6 night=3 rift=2 shade=13 shroud=3 strike=46
+MM-02A-pair,heft,eclipse1,2088.9,28913,33752,0,1192.0,1165,1,0.0,eclipse=1 shade=23 strike=64
+MM-02A-pair,lightning,hands,959.1,28774,0,0,990.0,1190,0,0.0,strike=66
+MM-02A-pair,lightning,pair,1786.9,28774,24834,0,990.0,1190,0,0.0,shade=18 strike=66
+MM-02A-pair,lightning,three,3304.6,28774,70363,0,990.0,1190,0,0.0,shade=51 strike=66
+MM-02A-pair,lightning,fresh,3304.6,28774,70363,0,990.0,1190,0,0.0,shade=51 strike=66
+MM-02A-pair,lightning,locked,3304.6,28774,70363,0,990.0,1190,0,0.0,shade=51 strike=66
+MM-02A-pair,lightning,shroud,1763.8,27708,24834,372,1102.0,1162,2,0.0,shade=18 shroud=4 strike=62
+MM-02A-pair,lightning,full,1324.5,20515,17936,1283,984.0,1162,2,0.0,knivesA=6 night=3 rift=2 shade=13 shroud=3 strike=46
+MM-02A-pair,lightning,eclipse1,2016.9,28774,31732,0,1000.0,1165,1,0.0,eclipse=1 shade=23 strike=64
+MM-02A-pair,r1,hands,1126.4,33792,0,0,1404.0,1187,0,0.0,strike=78
+MM-02A-pair,r1,pair,2409.3,33792,38487,0,1404.0,1187,6,0.0,shade=30 strike=78
+MM-02A-pair,r1,three,4846.8,33792,111612,0,1404.0,1187,18,0.0,shade=87 strike=78
+MM-02A-pair,r1,fresh,3863.2,33792,82106,0,1404.0,1187,6,0.0,shade=64 strike=78
+MM-02A-pair,r1,locked,3350.1,33792,66711,0,1404.0,1187,0,0.0,shade=52 strike=78
+MM-02A-pair,r1,shroud,2274.8,29384,38487,372,1396.0,1162,2,0.0,shade=30 shroud=4 strike=68
+MM-02A-pair,r1,full,1638.9,23507,24375,1283,1266.0,1162,8,0.0,knivesA=6 night=3 rift=2 shade=19 shroud=3 strike=54
+MM-02A-pair,r1,eclipse1,2513.1,33057,42336,0,1390.0,1165,6,0.0,eclipse=1 shade=33 strike=75
+MM-02A-pair,r2,hands,845.9,25378,0,0,1404.0,1187,0,0.0,strike=78
+MM-02A-pair,r2,pair,1987.7,25378,34255,0,1404.0,1187,6,0.0,shade=30 strike=78
+MM-02A-pair,r2,three,4157.2,25378,99339,0,1404.0,1187,18,0.0,shade=87 strike=78
+MM-02A-pair,r2,fresh,3281.8,25378,73077,0,1404.0,1187,6,0.0,shade=64 strike=78
+MM-02A-pair,r2,locked,2825.1,25378,59375,0,1404.0,1187,0,0.0,shade=52 strike=78
+MM-02A-pair,r2,shroud,1889.8,22068,34255,372,1396.0,1162,2,0.0,shade=30 shroud=4 strike=68
+MM-02A-pair,r2,full,1354.4,17654,21695,1283,1266.0,1162,8,0.0,knivesA=6 night=3 rift=2 shade=19 shroud=3 strike=54
+MM-02A-pair,r2,eclipse1,2083.5,24826,37680,0,1390.0,1165,6,0.0,eclipse=1 shade=33 strike=75
+MM-02A-pair,r3,hands,1031.7,30951,0,0,1404.0,1187,0,0.0,strike=78
+MM-02A-pair,r3,pair,2285.8,30951,37623,0,1404.0,1187,6,0.0,shade=30 strike=78
+MM-02A-pair,r3,three,4668.6,30951,109108,0,1404.0,1187,18,0.0,shade=87 strike=78
+MM-02A-pair,r3,fresh,3707.1,30951,80263,0,1404.0,1187,6,0.0,shade=64 strike=78
+MM-02A-pair,r3,locked,3205.5,30951,65214,0,1404.0,1187,0,0.0,shade=52 strike=78
+MM-02A-pair,r3,shroud,2163.7,26914,37623,372,1396.0,1162,2,0.0,shade=30 shroud=4 strike=68
+MM-02A-pair,r3,full,1554.8,21531,23828,1283,1266.0,1162,8,0.0,knivesA=6 night=3 rift=2 shade=19 shroud=3 strike=54
+MM-02A-pair,r3,eclipse1,2388.8,30278,41386,0,1390.0,1165,6,0.0,eclipse=1 shade=33 strike=75
+MM-02A-pair,r4,hands,1255.8,37674,0,0,2730.0,1170,0,0.0,strike=78
+MM-02A-pair,r4,pair,2800.7,37674,46346,0,2730.0,1170,6,0.0,shade=30 strike=78
+MM-02A-pair,r4,three,5736.0,37674,134404,0,2730.0,1170,18,0.0,shade=87 strike=78
+MM-02A-pair,r4,fresh,4551.5,37674,98872,0,2730.0,1170,6,0.0,shade=64 strike=78
+MM-02A-pair,r4,locked,3933.6,37674,80334,0,2730.0,1170,0,0.0,shade=52 strike=78
+MM-02A-pair,r4,shroud,2649.3,32760,46346,372,2552.0,1162,2,0.0,shade=30 shroud=4 strike=68
+MM-02A-pair,r4,full,1894.8,26208,29353,1283,2184.0,1162,8,0.0,knivesA=6 night=3 rift=2 shade=19 shroud=3 strike=54
+MM-02A-pair,r4,eclipse1,2927.9,36855,50981,0,2665.0,1165,6,0.0,eclipse=1 shade=33 strike=75
+MM-02A-pair,stock,hands,982.8,29484,0,0,1188.0,1187,0,0.0,strike=66
+MM-02A-pair,stock,pair,1909.7,29484,27808,0,1188.0,1187,0,0.0,shade=18 strike=66
+MM-02A-pair,stock,three,3609.1,29484,78789,0,1188.0,1187,0,0.0,shade=51 strike=66
+MM-02A-pair,stock,fresh,3609.1,29484,78789,0,1188.0,1187,0,0.0,shade=51 strike=66
+MM-02A-pair,stock,locked,3609.1,29484,78789,0,1188.0,1187,0,0.0,shade=51 strike=66
+MM-02A-pair,stock,shroud,1885.7,28392,27808,372,1288.0,1162,2,0.0,shade=18 shroud=4 strike=62
+MM-02A-pair,stock,full,1412.9,21021,20083,1283,1122.0,1162,2,0.0,knivesA=6 night=3 rift=2 shade=13 shroud=3 strike=46
+MM-02A-pair,stock,eclipse1,2167.2,29484,35532,0,1192.0,1165,1,0.0,eclipse=1 shade=23 strike=64
+MM-02A-pair,sturdy,hands,881.5,26446,0,0,990.0,1190,0,0.0,strike=66
+MM-02A-pair,sturdy,pair,1651.3,26446,23092,0,990.0,1190,0,0.0,shade=18 strike=66
+MM-02A-pair,sturdy,three,3062.5,26446,65428,0,990.0,1190,0,0.0,shade=51 strike=66
+MM-02A-pair,sturdy,fresh,3062.5,26446,65428,0,990.0,1190,0,0.0,shade=51 strike=66
+MM-02A-pair,sturdy,locked,3062.5,26446,65428,0,990.0,1190,0,0.0,shade=51 strike=66
+MM-02A-pair,sturdy,shroud,1631.0,25466,23092,372,1102.0,1162,2,0.0,shade=18 shroud=4 strike=62
+MM-02A-pair,sturdy,full,1227.2,18855,16678,1283,984.0,1162,2,0.0,knivesA=6 night=3 rift=2 shade=13 shroud=3 strike=46
+MM-02A-pair,sturdy,eclipse1,1865.1,26446,29507,0,1000.0,1165,1,0.0,eclipse=1 shade=23 strike=64
