@@ -1,0 +1,51 @@
+[
+  {
+    "id": "MM-01B",
+    "mode": "practical90-manual",
+    "baseProfile": "practical90",
+    "path": "/out/MM-01B-practical90-manual.xml",
+    "main": "Shadow Assault"
+  },
+  {
+    "id": "MM-01B",
+    "mode": "practical90-auto",
+    "baseProfile": "practical90",
+    "path": "/out/MM-01B-practical90-auto.xml",
+    "main": "Shadow Assault"
+  },
+  {
+    "id": "MM-02A",
+    "mode": "practical90-manual",
+    "baseProfile": "practical90",
+    "path": "/out/MM-02A-practical90-manual.xml",
+    "main": "Shadow Assault"
+  },
+  {
+    "id": "MM-02A",
+    "mode": "practical90-auto",
+    "baseProfile": "practical90",
+    "path": "/out/MM-02A-practical90-auto.xml",
+    "main": "Shadow Assault"
+  },
+  {
+    "id": "MM-01B",
+    "mode": "ideal100-manual",
+    "baseProfile": "ideal100",
+    "path": "/out/MM-01B-ideal100-manual.xml",
+    "main": "Shadow Assault"
+  },
+  {
+    "id": "MM-02A",
+    "mode": "ideal100-auto",
+    "baseProfile": "ideal100",
+    "path": "/out/MM-02A-ideal100-auto.xml",
+    "main": "Shadow Assault"
+  },
+  {
+    "id": "MM-02A",
+    "mode": "ideal100-manual",
+    "baseProfile": "ideal100",
+    "path": "/out/MM-02A-ideal100-manual.xml",
+    "main": "Shadow Assault"
+  }
+]

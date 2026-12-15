@@ -1,0 +1,31 @@
+{
+  "directOnly":{
+    "Duration":12.177,
+    "EnergyPerSecond":15.75074527488,
+    "ManaCost":138,
+    "ManaPerSecondCost":29.972460672,
+    "MaxEnergy":70,
+    "SkillTriggerRate":0.217191744,
+    "source":"Cast on Critical's Trigger: Shadow Assault"
+  },
+  "engineCommit":"3d6df1a6600976d50131baa5698e606f31e51db5",
+  "restored":{
+    "Duration":12.177,
+    "EnergyPerSecond":29.00812932864,
+    "ManaCost":138,
+    "ManaPerSecondCost":42.915114144,
+    "MaxEnergy":70,
+    "SkillTriggerRate":0.310979088,
+    "source":"Cast on Critical's Trigger: Shade Dash"
+  },
+  "scope":"diagnostic-only",
+  "stock":{
+    "Duration":12.177,
+    "EnergyPerSecond":29.00812932864,
+    "ManaCost":138,
+    "ManaPerSecondCost":42.915114144,
+    "MaxEnergy":70,
+    "SkillTriggerRate":0.310979088,
+    "source":"Cast on Critical's Trigger: Shade Dash"
+  }
+}

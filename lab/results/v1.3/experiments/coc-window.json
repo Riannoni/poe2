@@ -1,0 +1,42 @@
+{
+  "rate": 4.36128,
+  "crit": 0.3486,
+  "averageEnergyPerCriticalHit": 10.36,
+  "needed": 7,
+  "delay": 0.759,
+  "duration": 12.177,
+  "expectedFirstApplication": 5.3632265768628855,
+  "uptimeToMatchAlwaysActiveAura": 0.606060606060548,
+  "windows": [
+    {
+      "seconds": 5,
+      "expectedCoverage": 0.07461436249199374,
+      "componentRatioVsAura": 0.9181321304441838
+    },
+    {
+      "seconds": 10,
+      "expectedCoverage": 0.46406399008700683,
+      "componentRatioVsAura": 0.9781258018575314
+    },
+    {
+      "seconds": 15,
+      "expectedCoverage": 0.642451821689727,
+      "componentRatioVsAura": 1.0056059692399029
+    },
+    {
+      "seconds": 20,
+      "expectedCoverage": 0.7318350850714108,
+      "componentRatioVsAura": 1.0193752214183893
+    },
+    {
+      "seconds": 30,
+      "expectedCoverage": 0.8212178837432861,
+      "componentRatioVsAura": 1.0331444020095755
+    },
+    {
+      "seconds": 60,
+      "expectedCoverage": 0.910600640482585,
+      "componentRatioVsAura": 1.0469135761411605
+    }
+  ]
+}

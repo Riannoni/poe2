@@ -1,0 +1,409 @@
+[
+  {
+    "expected": {
+      "allowedCustomMods": [],
+      "ascendClassName": "Lich",
+      "className": "Witch",
+      "config": {
+        "bannerPlanted": false,
+        "bannerValour": 0,
+        "conditionEnemyBlinded": false,
+        "conditionEnemyHeavyStunned": false,
+        "conditionEnemyOnShockedGround": false,
+        "conditionEnemyShocked": false,
+        "conditionInStealth": false,
+        "conditionKilledRecently": false,
+        "conditionKilledShockedLast3Seconds": false,
+        "conditionLowMana": false,
+        "conditionShockEffect": 0,
+        "conditionShockedEnemyRecently": false,
+        "enemyDistance": 20,
+        "enemyIsBoss": "Pinnacle",
+        "enemyLevel": 82,
+        "multiplierRage": 0,
+        "multiplierWitheredStackCount": 0,
+        "parryActive": false,
+        "questAct 2Valley of the TitansMedallion": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
+        "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate",
+        "questAct 4Abandoned PrisonGoddess of Justice": "30% increased Life Recovery from Flasks",
+        "questAct 4Eye of HinekoraTribal Medicine": "30% increased Global Armour, Evasion and Energy Shield",
+        "questAct 4Halls Of The DeadNgamahu's Test": "+5 to Strength",
+        "questAct 4Halls Of The DeadTasalio's Test": "+5 to Intelligence",
+        "questAct 4Halls Of The DeadTawhoa's Test": "+5 to Dexterity",
+        "resistancePenalty": -60,
+        "windDancerStacks": 0
+      },
+      "level": 90,
+      "mainSkill": "Shadow Assault",
+      "metrics": {
+        "TotalDPS": 30675.836943318,
+        "EnergyShield": 4069,
+        "Life": 3079,
+        "Mana": 1694,
+        "ManaUnreserved": 1694,
+        "HitChance": 100,
+        "ManaRegenRecovery": 707.1,
+        "ManaPerSecondCost": 332.24983,
+        "PhysicalMaximumHitTaken": 7600,
+        "SpiritUnreserved": 8
+      },
+      "points": {
+        "ascendancy": 8,
+        "ordinary": 110
+      }
+    },
+    "id": "MM-01B/practical90-manual",
+    "path": "/out/MM-01B-practical90-manual.xml"
+  },
+  {
+    "expected": {
+      "allowedCustomMods": [],
+      "ascendClassName": "Lich",
+      "className": "Witch",
+      "config": {
+        "bannerPlanted": false,
+        "bannerValour": 0,
+        "conditionEnemyBlinded": false,
+        "conditionEnemyHeavyStunned": false,
+        "conditionEnemyOnShockedGround": false,
+        "conditionEnemyShocked": false,
+        "conditionInStealth": false,
+        "conditionKilledRecently": false,
+        "conditionKilledShockedLast3Seconds": false,
+        "conditionLowMana": false,
+        "conditionShockEffect": 0,
+        "conditionShockedEnemyRecently": false,
+        "enemyDistance": 20,
+        "enemyIsBoss": "Pinnacle",
+        "enemyLevel": 82,
+        "multiplierRage": 0,
+        "multiplierWitheredStackCount": 0,
+        "parryActive": false,
+        "questAct 2Valley of the TitansMedallion": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
+        "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate",
+        "questAct 4Abandoned PrisonGoddess of Justice": "30% increased Life Recovery from Flasks",
+        "questAct 4Eye of HinekoraTribal Medicine": "30% increased Global Armour, Evasion and Energy Shield",
+        "questAct 4Halls Of The DeadNgamahu's Test": "+5 to Strength",
+        "questAct 4Halls Of The DeadTasalio's Test": "+5 to Intelligence",
+        "questAct 4Halls Of The DeadTawhoa's Test": "+5 to Dexterity",
+        "resistancePenalty": -60,
+        "windDancerStacks": 0
+      },
+      "level": 90,
+      "mainSkill": "Shadow Assault",
+      "metrics": {
+        "TotalDPS": 28414.726917429,
+        "EnergyShield": 4069,
+        "Life": 2816,
+        "Mana": 1694,
+        "ManaUnreserved": 1694,
+        "HitChance": 100,
+        "ManaRegenRecovery": 638.6,
+        "ManaPerSecondCost": 332.24983,
+        "PhysicalMaximumHitTaken": 7337,
+        "SpiritUnreserved": 7
+      },
+      "points": {
+        "ascendancy": 8,
+        "ordinary": 110
+      }
+    },
+    "id": "MM-01B/practical90-auto",
+    "path": "/out/MM-01B-practical90-auto.xml"
+  },
+  {
+    "expected": {
+      "allowedCustomMods": [],
+      "ascendClassName": "Chronomancer",
+      "className": "Sorceress",
+      "config": {
+        "bannerPlanted": false,
+        "bannerValour": 0,
+        "conditionEnemyBlinded": false,
+        "conditionEnemyHeavyStunned": false,
+        "conditionEnemyOnShockedGround": false,
+        "conditionEnemyShocked": false,
+        "conditionInStealth": false,
+        "conditionKilledRecently": false,
+        "conditionKilledShockedLast3Seconds": false,
+        "conditionLowMana": false,
+        "conditionShockEffect": 0,
+        "conditionShockedEnemyRecently": false,
+        "enemyDistance": 20,
+        "enemyIsBoss": "Pinnacle",
+        "enemyLevel": 82,
+        "multiplierRage": 0,
+        "multiplierWitheredStackCount": 0,
+        "parryActive": false,
+        "questAct 2Valley of the TitansMedallion": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
+        "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate",
+        "questAct 4Abandoned PrisonGoddess of Justice": "30% increased Life Recovery from Flasks",
+        "questAct 4Eye of HinekoraTribal Medicine": "30% increased Global Armour, Evasion and Energy Shield",
+        "questAct 4Halls Of The DeadNgamahu's Test": "+5 to Strength",
+        "questAct 4Halls Of The DeadTasalio's Test": "+5 to Intelligence",
+        "questAct 4Halls Of The DeadTawhoa's Test": "+5 to Dexterity",
+        "resistancePenalty": -60,
+        "windDancerStacks": 0
+      },
+      "level": 90,
+      "mainSkill": "Shadow Assault",
+      "metrics": {
+        "TotalDPS": 22708.441215337,
+        "EnergyShield": 4069,
+        "Life": 2682,
+        "Mana": 1623,
+        "ManaUnreserved": 1623,
+        "HitChance": 100,
+        "ManaRegenRecovery": 289.5,
+        "ManaPerSecondCost": 176.68915,
+        "PhysicalMaximumHitTaken": 9644,
+        "SpiritUnreserved": 21
+      },
+      "points": {
+        "ascendancy": 8,
+        "ordinary": 110
+      }
+    },
+    "id": "MM-02A/practical90-manual",
+    "path": "/out/MM-02A-practical90-manual.xml"
+  },
+  {
+    "expected": {
+      "allowedCustomMods": [],
+      "ascendClassName": "Chronomancer",
+      "className": "Sorceress",
+      "config": {
+        "bannerPlanted": false,
+        "bannerValour": 0,
+        "conditionEnemyBlinded": false,
+        "conditionEnemyHeavyStunned": false,
+        "conditionEnemyOnShockedGround": false,
+        "conditionEnemyShocked": false,
+        "conditionInStealth": false,
+        "conditionKilledRecently": false,
+        "conditionKilledShockedLast3Seconds": false,
+        "conditionLowMana": false,
+        "conditionShockEffect": 0,
+        "conditionShockedEnemyRecently": false,
+        "enemyDistance": 20,
+        "enemyIsBoss": "Pinnacle",
+        "enemyLevel": 82,
+        "multiplierRage": 0,
+        "multiplierWitheredStackCount": 0,
+        "parryActive": false,
+        "questAct 2Valley of the TitansMedallion": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
+        "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate",
+        "questAct 4Abandoned PrisonGoddess of Justice": "30% increased Life Recovery from Flasks",
+        "questAct 4Eye of HinekoraTribal Medicine": "30% increased Global Armour, Evasion and Energy Shield",
+        "questAct 4Halls Of The DeadNgamahu's Test": "+5 to Strength",
+        "questAct 4Halls Of The DeadTasalio's Test": "+5 to Intelligence",
+        "questAct 4Halls Of The DeadTawhoa's Test": "+5 to Dexterity",
+        "resistancePenalty": -60,
+        "windDancerStacks": 0
+      },
+      "level": 90,
+      "mainSkill": "Shadow Assault",
+      "metrics": {
+        "TotalDPS": 21479.566173925,
+        "EnergyShield": 4069,
+        "Life": 2433,
+        "Mana": 1623,
+        "ManaUnreserved": 1623,
+        "HitChance": 100,
+        "ManaRegenRecovery": 289.5,
+        "ManaPerSecondCost": 176.68915,
+        "PhysicalMaximumHitTaken": 9289,
+        "SpiritUnreserved": 25
+      },
+      "points": {
+        "ascendancy": 8,
+        "ordinary": 110
+      }
+    },
+    "id": "MM-02A/practical90-auto",
+    "path": "/out/MM-02A-practical90-auto.xml"
+  },
+  {
+    "expected": {
+      "allowedCustomMods": [
+        {
+          "text": "+5% to all Elemental Resistances\n+10 to Spirit\n5% increased maximum Life\n5% increased maximum Mana",
+          "title": "Verified Grand Expedition quest rewards — acquired"
+        }
+      ],
+      "ascendClassName": "Lich",
+      "className": "Witch",
+      "config": {
+        "bannerPlanted": false,
+        "bannerValour": 0,
+        "conditionEnemyBlinded": false,
+        "conditionEnemyHeavyStunned": false,
+        "conditionEnemyOnShockedGround": false,
+        "conditionEnemyShocked": false,
+        "conditionInStealth": false,
+        "conditionKilledRecently": false,
+        "conditionKilledShockedLast3Seconds": false,
+        "conditionLowMana": false,
+        "conditionShockEffect": 0,
+        "conditionShockedEnemyRecently": false,
+        "enemyDistance": 20,
+        "enemyIsBoss": "Pinnacle",
+        "enemyLevel": 82,
+        "multiplierRage": 0,
+        "multiplierWitheredStackCount": 0,
+        "parryActive": false,
+        "questAct 2Valley of the TitansMedallion": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
+        "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate",
+        "questAct 4Abandoned PrisonGoddess of Justice": "30% increased Life Recovery from Flasks",
+        "questAct 4Eye of HinekoraTribal Medicine": "30% increased Global Armour, Evasion and Energy Shield",
+        "questAct 4Halls Of The DeadNgamahu's Test": "+5 to Strength",
+        "questAct 4Halls Of The DeadTasalio's Test": "+5 to Intelligence",
+        "questAct 4Halls Of The DeadTawhoa's Test": "+5 to Dexterity",
+        "resistancePenalty": -60,
+        "windDancerStacks": 0
+      },
+      "level": 100,
+      "mainSkill": "Shadow Assault",
+      "metrics": {
+        "TotalDPS": 61387.449377992,
+        "EnergyShield": 8491,
+        "Life": 3174,
+        "Mana": 1891,
+        "ManaUnreserved": 1891,
+        "HitChance": 100,
+        "ManaRegenRecovery": 919.65,
+        "ManaPerSecondCost": 475.37952,
+        "PhysicalMaximumHitTaken": 14495,
+        "SpiritUnreserved": 35
+      },
+      "points": {
+        "ascendancy": 8,
+        "ordinary": 124
+      }
+    },
+    "id": "MM-01B/ideal100-manual",
+    "path": "/out/MM-01B-ideal100-manual.xml"
+  },
+  {
+    "expected": {
+      "allowedCustomMods": [
+        {
+          "text": "+5% to all Elemental Resistances\n+10 to Spirit\n5% increased maximum Life\n5% increased maximum Mana",
+          "title": "Verified Grand Expedition quest rewards — acquired"
+        }
+      ],
+      "ascendClassName": "Chronomancer",
+      "className": "Sorceress",
+      "config": {
+        "bannerPlanted": false,
+        "bannerValour": 0,
+        "conditionEnemyBlinded": false,
+        "conditionEnemyHeavyStunned": false,
+        "conditionEnemyOnShockedGround": false,
+        "conditionEnemyShocked": false,
+        "conditionInStealth": false,
+        "conditionKilledRecently": false,
+        "conditionKilledShockedLast3Seconds": false,
+        "conditionLowMana": false,
+        "conditionShockEffect": 0,
+        "conditionShockedEnemyRecently": false,
+        "enemyDistance": 20,
+        "enemyIsBoss": "Pinnacle",
+        "enemyLevel": 82,
+        "multiplierRage": 0,
+        "multiplierWitheredStackCount": 0,
+        "parryActive": false,
+        "questAct 2Valley of the TitansMedallion": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
+        "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate",
+        "questAct 4Abandoned PrisonGoddess of Justice": "30% increased Life Recovery from Flasks",
+        "questAct 4Eye of HinekoraTribal Medicine": "30% increased Global Armour, Evasion and Energy Shield",
+        "questAct 4Halls Of The DeadNgamahu's Test": "+5 to Strength",
+        "questAct 4Halls Of The DeadTasalio's Test": "+5 to Intelligence",
+        "questAct 4Halls Of The DeadTawhoa's Test": "+5 to Dexterity",
+        "resistancePenalty": -60,
+        "windDancerStacks": 0
+      },
+      "level": 100,
+      "mainSkill": "Shadow Assault",
+      "metrics": {
+        "TotalDPS": 40784.547307954,
+        "EnergyShield": 7730,
+        "Life": 2619,
+        "Mana": 1764,
+        "ManaUnreserved": 1764,
+        "HitChance": 100,
+        "ManaRegenRecovery": 419.1,
+        "ManaPerSecondCost": 227.45184,
+        "PhysicalMaximumHitTaken": 14784,
+        "SpiritUnreserved": 41
+      },
+      "points": {
+        "ascendancy": 8,
+        "ordinary": 124
+      }
+    },
+    "id": "MM-02A/ideal100-auto",
+    "path": "/out/MM-02A-ideal100-auto.xml"
+  },
+  {
+    "expected": {
+      "allowedCustomMods": [
+        {
+          "text": "+5% to all Elemental Resistances\n+10 to Spirit\n5% increased maximum Life\n5% increased maximum Mana",
+          "title": "Verified Grand Expedition quest rewards — acquired"
+        }
+      ],
+      "ascendClassName": "Chronomancer",
+      "className": "Sorceress",
+      "config": {
+        "bannerPlanted": false,
+        "bannerValour": 0,
+        "conditionEnemyBlinded": false,
+        "conditionEnemyHeavyStunned": false,
+        "conditionEnemyOnShockedGround": false,
+        "conditionEnemyShocked": false,
+        "conditionInStealth": false,
+        "conditionKilledRecently": false,
+        "conditionKilledShockedLast3Seconds": false,
+        "conditionLowMana": false,
+        "conditionShockEffect": 0,
+        "conditionShockedEnemyRecently": false,
+        "enemyDistance": 20,
+        "enemyIsBoss": "Pinnacle",
+        "enemyLevel": 82,
+        "multiplierRage": 0,
+        "multiplierWitheredStackCount": 0,
+        "parryActive": false,
+        "questAct 2Valley of the TitansMedallion": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
+        "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate",
+        "questAct 4Abandoned PrisonGoddess of Justice": "30% increased Life Recovery from Flasks",
+        "questAct 4Eye of HinekoraTribal Medicine": "30% increased Global Armour, Evasion and Energy Shield",
+        "questAct 4Halls Of The DeadNgamahu's Test": "+5 to Strength",
+        "questAct 4Halls Of The DeadTasalio's Test": "+5 to Intelligence",
+        "questAct 4Halls Of The DeadTawhoa's Test": "+5 to Dexterity",
+        "resistancePenalty": -60,
+        "windDancerStacks": 0
+      },
+      "level": 100,
+      "mainSkill": "Shadow Assault",
+      "metrics": {
+        "TotalDPS": 43137.164029484,
+        "EnergyShield": 7730,
+        "Life": 2673,
+        "Mana": 1764,
+        "ManaUnreserved": 1764,
+        "HitChance": 100,
+        "ManaRegenRecovery": 419.1,
+        "ManaPerSecondCost": 227.45184,
+        "PhysicalMaximumHitTaken": 14861,
+        "SpiritUnreserved": 30
+      },
+      "points": {
+        "ascendancy": 8,
+        "ordinary": 124
+      }
+    },
+    "id": "MM-02A/ideal100-manual",
+    "path": "/out/MM-02A-ideal100-manual.xml"
+  }
+]

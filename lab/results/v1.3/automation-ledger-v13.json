@@ -1,0 +1,1256 @@
+[
+  {
+    "id": "MM-01B",
+    "mode": "practical90",
+    "case": "manual-offense",
+    "damageRatio": 1.1552840398836,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1.0976347411773,
+    "acceptedPreaudit": true,
+    "rejectionReasons": [],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 315.06432229356,
+    "freeSpirit": 8,
+    "selected": true
+  },
+  {
+    "id": "MM-01B",
+    "mode": "practical90",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95009945890705,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 315.06432229356,
+    "freeSpirit": 8,
+    "selected": false
+  },
+  {
+    "id": "MM-01B",
+    "mode": "practical90",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96539473684211,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 258.42639377622,
+    "freeSpirit": 7,
+    "selected": false
+  },
+  {
+    "id": "MM-01B",
+    "mode": "practical90",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1.0701282760765,
+    "physicalMaxHitRatio": 0.96539473684211,
+    "manualSteadyComponentRatio": 1.0701282760765,
+    "acceptedPreaudit": true,
+    "rejectionReasons": [],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 258.42639377622,
+    "freeSpirit": 7,
+    "selected": true
+  },
+  {
+    "id": "MM-01B",
+    "mode": "ideal100",
+    "case": "manual-offense",
+    "damageRatio": 1.1699105068178,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1.1149654081632,
+    "acceptedPreaudit": true,
+    "rejectionReasons": [],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 371.50236651156,
+    "freeSpirit": 35,
+    "selected": true
+  },
+  {
+    "id": "MM-01B",
+    "mode": "ideal100",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95303478485369,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 371.50236651156,
+    "freeSpirit": 35,
+    "selected": false
+  },
+  {
+    "id": "MM-01B",
+    "mode": "ideal100",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96343566747154,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 293.79441162393,
+    "freeSpirit": 41,
+    "selected": false
+  },
+  {
+    "id": "MM-01B",
+    "mode": "ideal100",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1.0823808517905,
+    "physicalMaxHitRatio": 0.96343566747154,
+    "manualSteadyComponentRatio": 1.0823808517905,
+    "acceptedPreaudit": true,
+    "rejectionReasons": [],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 293.79441162393,
+    "freeSpirit": 41,
+    "selected": false
+  },
+  {
+    "id": "MM-02A",
+    "mode": "practical90",
+    "case": "manual-offense",
+    "damageRatio": 1.1094849957324,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1.0557987880994,
+    "acceptedPreaudit": true,
+    "rejectionReasons": [],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 62.606635525325,
+    "freeSpirit": 21,
+    "selected": true
+  },
+  {
+    "id": "MM-02A",
+    "mode": "practical90",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95161159651592,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 62.606635525325,
+    "freeSpirit": 21,
+    "selected": false
+  },
+  {
+    "id": "MM-02A",
+    "mode": "practical90",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96318954790543,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 74.833693822844,
+    "freeSpirit": 25,
+    "selected": false
+  },
+  {
+    "id": "MM-02A",
+    "mode": "practical90",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1.0494448367824,
+    "physicalMaxHitRatio": 0.96318954790543,
+    "manualSteadyComponentRatio": 1.0494448367824,
+    "acceptedPreaudit": true,
+    "rejectionReasons": [],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 74.833693822844,
+    "freeSpirit": 25,
+    "selected": true
+  },
+  {
+    "id": "MM-02A",
+    "mode": "ideal100",
+    "case": "manual-offense",
+    "damageRatio": 1.1184030686599,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1.0673777719411,
+    "acceptedPreaudit": true,
+    "rejectionReasons": [],
+    "changes": [
+      "Removed Jagged Edge to pay skill slot/Spirit; supplemental impale effect lost, EK Impale retained"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 135.98810871935,
+    "freeSpirit": 30,
+    "selected": true
+  },
+  {
+    "id": "MM-02A",
+    "mode": "ideal100",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95437664814359,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Jagged Edge to pay skill slot/Spirit; supplemental impale effect lost, EK Impale retained"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 135.98810871935,
+    "freeSpirit": 30,
+    "selected": false
+  },
+  {
+    "id": "MM-02A",
+    "mode": "ideal100",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.99481865284974,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Jagged Edge to pay skill slot/Spirit; supplemental impale effect lost, EK Impale retained"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 147.85018020202,
+    "freeSpirit": 41,
+    "selected": false
+  },
+  {
+    "id": "MM-02A",
+    "mode": "ideal100",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1.0574075484412,
+    "physicalMaxHitRatio": 0.99481865284974,
+    "manualSteadyComponentRatio": 1.0574075484412,
+    "acceptedPreaudit": true,
+    "rejectionReasons": [],
+    "changes": [
+      "Removed Jagged Edge to pay skill slot/Spirit; supplemental impale effect lost, EK Impale retained"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 147.85018020202,
+    "freeSpirit": 41,
+    "selected": true
+  },
+  {
+    "id": "MM-03B",
+    "mode": "practical90",
+    "case": "manual-offense",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.96198054011965,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Full-panel resource stress margin below20 mana/s",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 8.092095051876,
+    "freeSpirit": 20,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "practical90",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95437664814359,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Full-panel resource stress margin below20 mana/s",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 8.092095051876,
+    "freeSpirit": 20,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "practical90",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96192790603483,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 22.600320942216,
+    "freeSpirit": 19,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "practical90",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96192790603483,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 22.600320942216,
+    "freeSpirit": 19,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "practical90",
+    "case": "aura-enfeeble-herald-vitality",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost",
+      "Removed Vitality I; passive life regeneration lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 8
+      }
+    },
+    "netAfterUtility": 22.600320942216,
+    "freeSpirit": 10,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "ideal100",
+    "case": "manual-offense",
+    "damageRatio": 1.0077192910138,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.97007850475595,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 72.062003160064,
+    "freeSpirit": 30,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "ideal100",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95533378139931,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 72.062003160064,
+    "freeSpirit": 30,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "ideal100",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.9555630936228,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 88.395163124661,
+    "freeSpirit": 36,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "ideal100",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1.0048888843088,
+    "physicalMaxHitRatio": 0.9555630936228,
+    "manualSteadyComponentRatio": 1.0048888843088,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 88.395163124661,
+    "freeSpirit": 36,
+    "selected": false
+  },
+  {
+    "id": "MM-03B",
+    "mode": "ideal100",
+    "case": "aura-enfeeble-herald-vitality",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost",
+      "Removed Vitality I; passive life regeneration lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 88.395163124661,
+    "freeSpirit": 25,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "practical90",
+    "case": "manual-offense",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.96431693150895,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 44.348139129011,
+    "freeSpirit": 20,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "practical90",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95770020357683,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 44.348139129011,
+    "freeSpirit": 20,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "practical90",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.95708882222512,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 58.856365019351,
+    "freeSpirit": 19,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "practical90",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.95708882222512,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 58.856365019351,
+    "freeSpirit": 19,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "practical90",
+    "case": "aura-enfeeble-herald-vitality",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost",
+      "Removed Vitality I; passive life regeneration lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 8
+      }
+    },
+    "netAfterUtility": 58.856365019351,
+    "freeSpirit": 10,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "ideal100",
+    "case": "manual-offense",
+    "damageRatio": 1.0077199111368,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.97235409569177,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 130.46502939947,
+    "freeSpirit": 30,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "ideal100",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95852422558508,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 130.46502939947,
+    "freeSpirit": 30,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "ideal100",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.95051219160294,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 146.79818936406,
+    "freeSpirit": 36,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "ideal100",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1.0048892770533,
+    "physicalMaxHitRatio": 0.95051219160294,
+    "manualSteadyComponentRatio": 1.0048892770533,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 146.79818936406,
+    "freeSpirit": 36,
+    "selected": false
+  },
+  {
+    "id": "MM-06B",
+    "mode": "ideal100",
+    "case": "aura-enfeeble-herald-vitality",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost",
+      "Removed Vitality I; passive life regeneration lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 146.79818936406,
+    "freeSpirit": 25,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "practical90",
+    "case": "manual-offense",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.96105323622013,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 314.11813912901,
+    "freeSpirit": 20,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "practical90",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95303478485369,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 314.11813912901,
+    "freeSpirit": 20,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "practical90",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96342268585765,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 250.22636501935,
+    "freeSpirit": 19,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "practical90",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96342268585765,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 250.22636501935,
+    "freeSpirit": 19,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "practical90",
+    "case": "aura-enfeeble-herald-vitality",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost",
+      "Removed Vitality I; passive life regeneration lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 8
+      }
+    },
+    "netAfterUtility": 328.62636501935,
+    "freeSpirit": 10,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "practical90",
+    "case": "crit-enfeeble-body-no-herald",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96342268585765,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 8
+      }
+    },
+    "netAfterUtility": 237.50943701935,
+    "freeSpirit": 9,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "practical90",
+    "case": "ailment-enfeeble-body-no-herald",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.96342268585765,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 8
+      }
+    },
+    "netAfterUtility": 144.61365517836,
+    "freeSpirit": 9,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "ideal100",
+    "case": "manual-offense",
+    "damageRatio": 1.0070649520601,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.9685476166648,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 171.47502939947,
+    "freeSpirit": 30,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "ideal100",
+    "case": "manual-enfeeble",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 0.95404842259066,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 171.47502939947,
+    "freeSpirit": 30,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "ideal100",
+    "case": "aura-enfeeble-body-spirit",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.95686449501711,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 103.80818936406,
+    "freeSpirit": 36,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "ideal100",
+    "case": "aura-offense-body-spirit",
+    "damageRatio": 1.0044744696381,
+    "physicalMaxHitRatio": 0.95686449501711,
+    "manualSteadyComponentRatio": 1.0044744696381,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Skill slot overflow",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [],
+    "requirements": {
+      "ok": false,
+      "problems": [
+        "Skill slot overflow"
+      ],
+      "slots": {
+        "limit": 9,
+        "used": 10
+      }
+    },
+    "netAfterUtility": 103.80818936406,
+    "freeSpirit": 36,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "ideal100",
+    "case": "aura-enfeeble-herald-vitality",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 1,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost",
+      "Removed Vitality I; passive life regeneration lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 187.80818936406,
+    "freeSpirit": 25,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "ideal100",
+    "case": "crit-enfeeble-body-no-herald",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.95686449501711,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": 71.478507444065,
+    "freeSpirit": 30,
+    "selected": false
+  },
+  {
+    "id": "MM-07B",
+    "mode": "ideal100",
+    "case": "ailment-enfeeble-body-no-herald",
+    "damageRatio": 1,
+    "physicalMaxHitRatio": 0.95686449501711,
+    "manualSteadyComponentRatio": 1,
+    "acceptedPreaudit": false,
+    "rejectionReasons": [
+      "Full-panel resource stress margin below20 mana/s",
+      "No material native damage or single-hit defence gain"
+    ],
+    "changes": [
+      "Removed Herald of Thunder; on-kill mapping effect lost"
+    ],
+    "requirements": {
+      "ok": true,
+      "problems": [],
+      "slots": {
+        "limit": 9,
+        "used": 9
+      }
+    },
+    "netAfterUtility": -131.01856391685,
+    "freeSpirit": 21,
+    "selected": false
+  }
+]
