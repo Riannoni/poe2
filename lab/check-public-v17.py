@@ -43,6 +43,8 @@ def validate(folder):
     assert 'href="./witch/"' in page and 'href="./guide/"' in page
     from check_lich19 import verify
     verify(folder)
+    from check_dual110 import verify as verify_dual
+    verify_dual(folder)
     page = (folder/'witch/index.html').read_text()
     plans, _ = json.JSONDecoder().raw_decode(page.split('const data=', 1)[1])
     expected = dict(swords='MM-07B', daggers='MM-01B', chrono='MM-03B', storm='MM-06B', ghost='MM-02A')

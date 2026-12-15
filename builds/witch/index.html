@@ -81,7 +81,7 @@ footer{margin-top:22px;color:var(--dim);font-size:14px}
 </nav>
 <small id="origin"></small>
 <h1 id="hero"></h1>
-<div id="combat" hidden style="margin:0 0 16px"><a id="combatLink" href="../guide/">Кнопки и Восхождение</a></div>
+<div id="combat" hidden style="margin:0 0 16px"><a id="combatLink" href="../guide/">Парное оружие</a> <a id="padLink" style="margin-left:6px" href="../guide/#rotation">Как играть за Лича →</a></div>
 <p>Иди по порядку от первого акта до карт. При смене акта продолжай с того же шага.</p>
 <section>
 <label for="points">Сколько обычных очков уже вложено?</label>
@@ -165,9 +165,12 @@ function start(){
  el('origin').textContent=(hero.className==='ведьмы'?'Ведьма':'Волшебница')+' → '+hero.ascName;
  el('ascTitle').textContent='Восхождение · '+hero.ascName;
  el('hero').textContent=hero.name;document.title=hero.name+' · Пассивные умения';
- el('combat').hidden=!['swords','daggers'].includes(key);
- el('combatLink').href='../guide/#'+(key==='daggers'?'daggers':'rotation');
- el('combatLink').textContent=key==='daggers'?'Кинжалы · тени, мана и сравнение с Чаюлой →':'Мечи · кнопки, перезарядка Y и выбор Лича →';
+ el('combat').hidden=false;
+ const guideId=({swords:'01',daggers:'02',chrono:'03',storm:'04',ghost:'05'})[key];
+ el('combatLink').href='../guide/#dual'+guideId;
+ el('combatLink').textContent='Чары и парное оружие · вариант '+guideId+' →';
+ el('padLink').hidden=key!=='swords'&&key!=='daggers';
+ el('padLink').href='../guide/#'+(key==='daggers'?'daggers':'rotation');
  el('download').href=hero.file;input.max=hero.steps.length;
  draw('asc',hero.asc,hero.asc,true,true);
  const points=new URLSearchParams(settings.join('&')).get('points');

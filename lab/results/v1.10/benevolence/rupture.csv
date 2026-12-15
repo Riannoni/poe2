@@ -1,0 +1,3 @@
+model,base,spin,physicalMaxHit,chaosMaxHit,life,es,mana,netAfterUtility,afterBurst,conduitLimit,freeSpirit,shockMain,shockOff,explodeChance,explodeLifePct
+model,18007.11049,10601.13681,4945,14745,2428,2265,1108,329.21255,909,387.8,4,4.82957,7.59564,0,0
+rupture,16550.36682,9743.77471,4945,14745,2428,2265,1078,330.71255,879,377.3,4,4.43821,6.98182,33,131.2544

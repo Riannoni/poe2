@@ -1,0 +1,145 @@
+hero,mode,main,off,phase,skill,slotAccepted,dualWielding,attributesAndSpirit,disabled,reason,totalDPS
+MM-01B,native,D1,D2,primary,Blade of Night,1,1,1,0,,1411.8189
+MM-01B,native,D1,D2,assault,Shadow Assault,1,1,1,0,,1437.5358
+MM-01B,native,D1,D2,shade,Shade Dash,1,1,1,0,,3026.606
+MM-01B,reversed,D2,D1,primary,Blade of Night,1,1,1,0,,1411.8189
+MM-01B,reversed,D2,D1,assault,Shadow Assault,1,1,1,0,,1437.5358
+MM-01B,reversed,D2,D1,shade,Shade Dash,1,1,1,0,,3026.606
+MM-01B,solo,D1,-,primary,Blade of Night,,0,1,0,,1259.5768
+MM-01B,solo,D1,-,assault,Shadow Assault,,0,1,0,,1664.8418
+MM-01B,solo,D1,-,shade,Shade Dash,,0,1,0,,3484.8797
+MM-01B,solo,D2,-,primary,Blade of Night,,0,1,0,,933.5556
+MM-01B,solo,D2,-,assault,Shadow Assault,,0,1,0,,1234.7746
+MM-01B,solo,D2,-,shade,Shade Dash,,0,1,0,,2617.8172
+MM-01B,mixed,S1,D1,primary,Blade of Night,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,S1,D1,assault,Shadow Assault,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,S1,D1,shade,Shade Dash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,D1,S1,primary,Blade of Night,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,D1,S1,assault,Shadow Assault,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,D1,S1,shade,Shade Dash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,S1,D2,primary,Blade of Night,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,S1,D2,assault,Shadow Assault,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,S1,D2,shade,Shade Dash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,D2,S1,primary,Blade of Night,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,D2,S1,assault,Shadow Assault,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,D2,S1,shade,Shade Dash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,S2,D1,primary,Blade of Night,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,S2,D1,assault,Shadow Assault,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,S2,D1,shade,Shade Dash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,D1,S2,primary,Blade of Night,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,D1,S2,assault,Shadow Assault,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,D1,S2,shade,Shade Dash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,S2,D2,primary,Blade of Night,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,S2,D2,assault,Shadow Assault,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,S2,D2,shade,Shade Dash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-01B,mixed,D2,S2,primary,Blade of Night,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,D2,S2,assault,Shadow Assault,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-01B,mixed,D2,S2,shade,Shade Dash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,native,S1,S2,primary,Charged Slash,1,1,1,0,,9125.7079
+MM-07B,native,S1,S2,spin,Charged Slash,1,1,1,0,,5377.8348
+MM-07B,reversed,S2,S1,primary,Charged Slash,1,1,1,0,,9125.7079
+MM-07B,reversed,S2,S1,spin,Charged Slash,1,1,1,0,,5377.8348
+MM-07B,solo,S1,-,primary,Charged Slash,,0,1,0,,6623.8512
+MM-07B,solo,S1,-,spin,Charged Slash,,0,1,0,,3445.7408
+MM-07B,solo,S2,-,primary,Charged Slash,,0,1,0,,6356.549
+MM-07B,solo,S2,-,spin,Charged Slash,,0,1,0,,3306.6896
+MM-07B,mixed,S1,D1,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,mixed,S1,D1,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,mixed,D1,S1,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-07B,mixed,D1,S1,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-07B,mixed,S1,D2,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,mixed,S1,D2,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,mixed,D2,S1,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-07B,mixed,D2,S1,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-07B,mixed,S2,D1,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,mixed,S2,D1,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,mixed,D1,S2,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-07B,mixed,D1,S2,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-07B,mixed,S2,D2,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,mixed,S2,D2,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-07B,mixed,D2,S2,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-07B,mixed,D2,S2,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-06B,native,S1,S2,primary,Charged Slash,1,1,1,0,,8404.5301
+MM-06B,native,S1,S2,spin,Charged Slash,1,1,1,0,,4973.3177
+MM-06B,reversed,S2,S1,primary,Charged Slash,1,1,1,0,,8404.5301
+MM-06B,reversed,S2,S1,spin,Charged Slash,1,1,1,0,,4973.3177
+MM-06B,solo,S1,-,primary,Charged Slash,,0,1,0,,6067.8343
+MM-06B,solo,S1,-,spin,Charged Slash,,0,1,0,,3169.7642
+MM-06B,solo,S2,-,primary,Charged Slash,,0,1,0,,5882.8273
+MM-06B,solo,S2,-,spin,Charged Slash,,0,1,0,,3073.1187
+MM-06B,mixed,S1,D1,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-06B,mixed,S1,D1,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-06B,mixed,D1,S1,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-06B,mixed,D1,S1,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-06B,mixed,S1,D2,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-06B,mixed,S1,D2,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-06B,mixed,D2,S1,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-06B,mixed,D2,S1,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-06B,mixed,S2,D1,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-06B,mixed,S2,D1,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-06B,mixed,D1,S2,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-06B,mixed,D1,S2,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-06B,mixed,S2,D2,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-06B,mixed,S2,D2,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-06B,mixed,D2,S2,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-06B,mixed,D2,S2,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-03B,native,S1,S2,primary,Charged Slash,1,1,1,0,,8446.3436
+MM-03B,native,S1,S2,spin,Charged Slash,1,1,1,0,,5020.6826
+MM-03B,reversed,S2,S1,primary,Charged Slash,1,1,1,0,,8446.3436
+MM-03B,reversed,S2,S1,spin,Charged Slash,1,1,1,0,,5020.6826
+MM-03B,solo,S1,-,primary,Charged Slash,,0,1,0,,6098.0226
+MM-03B,solo,S1,-,spin,Charged Slash,,0,1,0,,3199.9524
+MM-03B,solo,S2,-,primary,Charged Slash,,0,1,0,,5912.0951
+MM-03B,solo,S2,-,spin,Charged Slash,,0,1,0,,3102.3865
+MM-03B,mixed,S1,D1,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-03B,mixed,S1,D1,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-03B,mixed,D1,S1,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-03B,mixed,D1,S1,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-03B,mixed,S1,D2,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-03B,mixed,S1,D2,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-03B,mixed,D2,S1,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-03B,mixed,D2,S1,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-03B,mixed,S2,D1,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-03B,mixed,S2,D1,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-03B,mixed,D1,S2,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-03B,mixed,D1,S2,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-03B,mixed,S2,D2,primary,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-03B,mixed,S2,D2,spin,Charged Slash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-03B,mixed,D2,S2,primary,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-03B,mixed,D2,S2,spin,Charged Slash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,native,D1,D2,primary,Blade of Night,1,1,1,0,,989.3809
+MM-02A,native,D1,D2,assault,Shadow Assault,1,1,1,0,,853.178
+MM-02A,native,D1,D2,shade,Shade Dash,1,1,1,0,,1972.1978
+MM-02A,reversed,D2,D1,primary,Blade of Night,1,1,1,0,,989.3809
+MM-02A,reversed,D2,D1,assault,Shadow Assault,1,1,1,0,,853.178
+MM-02A,reversed,D2,D1,shade,Shade Dash,1,1,1,0,,1972.1978
+MM-02A,solo,D1,-,primary,Blade of Night,,0,1,0,,872.281
+MM-02A,solo,D1,-,assault,Shadow Assault,,0,1,0,,981.5264
+MM-02A,solo,D1,-,shade,Shade Dash,,0,1,0,,2246.2421
+MM-02A,solo,D2,-,primary,Blade of Night,,0,1,0,,657.7622
+MM-02A,solo,D2,-,assault,Shadow Assault,,0,1,0,,738.6889
+MM-02A,solo,D2,-,shade,Shade Dash,,0,1,0,,1727.745
+MM-02A,mixed,S1,D1,primary,Blade of Night,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,S1,D1,assault,Shadow Assault,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,S1,D1,shade,Shade Dash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,D1,S1,primary,Blade of Night,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,D1,S1,assault,Shadow Assault,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,D1,S1,shade,Shade Dash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,S1,D2,primary,Blade of Night,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,S1,D2,assault,Shadow Assault,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,S1,D2,shade,Shade Dash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,D2,S1,primary,Blade of Night,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,D2,S1,assault,Shadow Assault,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,D2,S1,shade,Shade Dash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,S2,D1,primary,Blade of Night,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,S2,D1,assault,Shadow Assault,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,S2,D1,shade,Shade Dash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,D1,S2,primary,Blade of Night,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,D1,S2,assault,Shadow Assault,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,D1,S2,shade,Shade Dash,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,S2,D2,primary,Blade of Night,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,S2,D2,assault,Shadow Assault,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,S2,D2,shade,Shade Dash,1,1,1,1,Main Hand weapon is not usable with this skill,
+MM-02A,mixed,D2,S2,primary,Blade of Night,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,D2,S2,assault,Shadow Assault,1,1,1,1,Off Hand weapon is not usable with this skill,
+MM-02A,mixed,D2,S2,shade,Shade Dash,1,1,1,1,Off Hand weapon is not usable with this skill,

@@ -1,0 +1,31 @@
+﻿file,tag,level,dps,mana,shockChance,spin,shadeHit,withShock,rage30WithShock,life,phys,fire,cold,lightning,chaos,afterMain,curse,curseCost,duration,delay,doom,supports
+01low,baseline,90,9125.70789,20,3.65509,5377.83476,,11772.16318,15311.58358,2428,4769,75,75,75,75,445.15,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II
+01low,rapid,90,10185.76487,20,3.65509,6004.37862,,13139.63668,17090.20187,2428,4769,75,75,75,75,438.25,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II / Rapid Attacks II
+01low,rage,90,9632.69166,20,3.65509,5691.10669,,12426.17224,15311.58358,2428,4769,75,75,75,75,441.85,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II / Rage III
+01low,rapidRage,90,10692.74864,33,3.65509,6317.65054,,13793.64574,17090.20187,2428,4769,75,75,75,75,389.71,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Rapid Attacks II / Rage III
+01low,line,90,9685.42882,24,4.31579,5706.22026,,12494.20317,16249.0184,2428,4769,75,75,75,75,433.27,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II / Esh's Radiance
+01low,lineRapid,90,10810.50388,40,4.31579,6371.02262,,13945.55001,18136.53064,2428,4769,75,75,75,75,371.95,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Esh's Radiance / Rapid Attacks II
+01low,lineAura,90,9884.73627,24,4.40829,5823.5698,,12751.30979,16583.11483,2428,4769,75,75,75,75,433.27,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II / Esh's Radiance
+01low,lineRapidAura,90,11032.96321,40,4.40829,6502.04396,,14232.52254,18509.43625,2428,4769,75,75,75,75,371.95,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Esh's Radiance / Rapid Attacks II
+01low,manual,90,9333.04478,20,3.65509,5500.19288,,12039.62777,15659.33596,2428,4769,75,75,75,75,445.15,Despair,104,9.009,1.518,848.77057,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II
+01low,lineManual,90,10027.09873,24,4.47436,5907.39091,,12934.95737,16821.75514,2428,4769,75,75,75,75,433.27,Despair,104,9.009,1.518,848.77057,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II / Esh's Radiance
+01low,sin,90,4914.32218,20,1.06915,2894.41457,,6339.47561,8246.35744,2329,4670,67,59,75,75,366.0,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II
+01low,sinLine,90,4914.32218,24,2.1975,2894.41457,,6339.47561,8246.35744,2329,4670,67,59,75,75,354.12,,,,,,Lightning Attunement / Close Combat II / Elemental Armament II / Efficiency II / Esh's Radiance
+02low,baseline,90,1437.53584,38,0,,1087.26274,,,2361,4772,75,75,75,75,253.46291,,,,,,Brutality II / Chaos Attunement / Close Combat II / Rapid Attacks II
+02low,rage,90,1530.88232,38,0,,1087.26274,,,2361,4772,75,75,75,75,245.06765,,,,,,Brutality II / Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III
+02low,line,90,1870.00541,46,0,,1374.38086,,,2361,4772,75,75,75,75,226.24458,,,,,,Brutality II / Chaos Attunement / Close Combat II / Rapid Attacks II / Uul-Netol's Embrace
+02low,lineAura,90,2072.94012,46,0,,1509.0102,,,2361,4772,75,75,75,75,226.24458,,,,,,Brutality II / Chaos Attunement / Close Combat II / Rapid Attacks II / Uul-Netol's Embrace
+02low,manual,90,1681.63122,38,0,,1249.14754,,,2361,4772,75,75,75,75,253.46291,Despair,109,9.009,1.518,1266.83515,Brutality II / Chaos Attunement / Close Combat II / Rapid Attacks II
+02low,lineManual,90,2217.89349,46,0,,1605.17401,,,2361,4772,75,75,75,75,226.24458,Despair,109,9.009,1.518,1266.83515,Brutality II / Chaos Attunement / Close Combat II / Rapid Attacks II / Uul-Netol's Embrace
+02low,sin,90,1679.30589,38,0,,1248.54711,,,2262,4673,62,54,75,75,180.61291,,,,,,Brutality II / Chaos Attunement / Close Combat II / Rapid Attacks II
+17,baseline,17,63.24992,9,7.64102,37.6187,,75.8999,,392,503,37,47,36,0,4.28668,,,,,,Lightning Attunement / Elemental Armament I
+17,manual,17,63.24992,9,7.64102,37.6187,,75.8999,,392,503,37,47,36,0,4.28668,Enfeeble,57,8.019,1.518,44.84075,Lightning Attunement / Elemental Armament I
+31,baseline,31,257.23083,13,12.08639,155.77675,,308.677,,690,861,75,75,75,0,69.779,,,,,,Lightning Attunement / Elemental Armament II
+31,manual,31,257.23083,13,12.08639,155.77675,,308.677,,690,861,75,75,75,0,69.779,Despair,81,8.415,1.518,131.8804,Lightning Attunement / Elemental Armament II
+45,baseline,45,917.02969,18,8.64152,547.81551,,1155.45741,,1028,1285,75,75,75,16,92.0446,,,,,,Elemental Armament II / Rapid Attacks I / Lightning Attunement
+45,manual,45,941.71565,18,8.64152,562.59566,,1186.56172,,1028,1285,75,75,75,16,92.0446,Despair,94,8.415,1.518,235.90556,Elemental Armament II / Rapid Attacks I / Lightning Attunement
+01,baseline,90,135590.69756,53,39.49587,80006.26936,,181691.53472,236806.21413,2821,7411,75,75,75,75,586.8604,,,,,,Close Combat II / Efficiency II / Elemental Armament II / Lightning Attunement / Rapid Attacks II
+01,line,90,140973.32872,104,44.59791,83178.46471,,188904.26048,246180.26617,2821,7411,75,75,75,75,370.4572,,,,,,Close Combat II / Elemental Armament II / Lightning Attunement / Rapid Attacks II / Esh's Radiance
+01,rage,90,142339.5558,87,39.49587,84180.5095,,190735.00478,236806.21413,2821,7411,75,75,75,75,424.2172,,,,,,Close Combat II / Elemental Armament II / Lightning Attunement / Rapid Attacks II / Rage III
+01,lineAura,90,143486.33883,104,45.41423,84659.51591,,192271.69404,250557.73048,2821,7411,75,75,75,75,370.4572,,,,,,Close Combat II / Elemental Armament II / Lightning Attunement / Rapid Attacks II / Esh's Radiance
+01,lineManual,90,144899.90702,104,45.87341,85492.60722,,194165.87541,253020.05415,2821,7411,75,75,75,75,370.4572,Despair,103,9.009,1.518,1264.45512,Close Combat II / Elemental Armament II / Lightning Attunement / Rapid Attacks II / Esh's Radiance

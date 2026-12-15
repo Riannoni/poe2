@@ -1,0 +1,7 @@
+hero,curse,file,radiusMetres,chancePct,baseLifePct,hitPctOfModelLife,expectedPctPerKill,hit,expectedPerKill,chaosMultiplier,pinnacleStockPhys,pinnacleCorrectedPhys,pinnacleCorrectedChaos
+MM-07B,Despair,MM-07B-Despair.xml,2.2,33,25,45.89482,15.14529,15125.09552,4991.28152,1.27,4769,,
+MM-07B,Enfeeble,MM-07B-Enfeeble.xml,2.2,33,25,37.11957,12.24946,12233.12552,4036.93142,1,4769,5184,15646
+MM-07B,Temporal Chains,MM-07B-TemporalChains.xml,2.2,33,25,37.11957,12.24946,12233.12552,4036.93142,1,4769,,
+MM-01B,Despair,MM-01B-Despair.xml,2.2,33,25,74.70634,24.65309,24620.22,8124.6726,1.27,4772,,
+MM-01B,Enfeeble,MM-01B-Enfeeble.xml,2.2,33,25,58.82389,19.41188,19386,6397.38,1,4772,5187,15507
+MM-01B,Temporal Chains,MM-01B-TemporalChains.xml,2.2,33,25,58.82389,19.41188,19386,6397.38,1,4772,,
