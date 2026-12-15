@@ -1,0 +1,1352 @@
+[
+  {
+    "buildId": "MM-07B",
+    "level": 5,
+    "dps": 22.76224192924,
+    "es": 55.0,
+    "life": 112.0,
+    "mana": 132.0,
+    "physMaxHit": 167.0,
+    "eleMaxHit": 182.0,
+    "netMana": 1.025,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 8.0,
+      "cold": 18.0,
+      "lightning": 8.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 1.0,
+      "unreserved": 1.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 1, пока не хватает маны на следующем уровне камня. В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 6.2,
+    "manaPerSecond": 5.175,
+    "netManaMixed": 1.8188,
+    "mainGemLevel": 1,
+    "mainSupports": [
+      "Власть молний",
+      "Эффективность I"
+    ],
+    "oldDps": 33.540232401942,
+    "sha256": "08f26a35f3f0069151771820c13ba173a73e461563b90f3997a7263d55769ce5"
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 15,
+    "dps": 59.800420738924,
+    "es": 111.0,
+    "life": 358.0,
+    "mana": 260.0,
+    "physMaxHit": 469.0,
+    "eleMaxHit": 733.0,
+    "netMana": 3.32593,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 37.0,
+      "cold": 47.0,
+      "lightning": 36.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 20.4,
+    "manaPerSecond": 17.074070588235,
+    "netManaMixed": 5.1778,
+    "mainGemLevel": 5,
+    "mainSupports": [
+      "Власть молний",
+      "Стихийное оружие I"
+    ],
+    "oldDps": 110.29326000531,
+    "sha256": "f5e068944405fcc5ca058c35671df0ee27b9663923d5076e958c7a0408bf3e0c"
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 31,
+    "dps": 179.29211177914,
+    "es": 140.0,
+    "life": 649.0,
+    "mana": 338.0,
+    "physMaxHit": 789.0,
+    "eleMaxHit": 2818.0,
+    "netMana": 41.27891,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 72.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "Проверьте сопротивление огню и требования к характеристикам после смены вещей.",
+    "manaRegen": 64.7,
+    "manaPerSecond": 23.421085910653,
+    "netManaMixed": 44.0509,
+    "mainGemLevel": 8,
+    "mainSupports": [
+      "Власть молний",
+      "Стихийное оружие II"
+    ],
+    "oldDps": 331.53777517315,
+    "sha256": "aa49f2f7a691dc9b203dd0d5aa031586f9c4e6947fcd1baf83ee5a54a7fc471d"
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 45,
+    "dps": 745.83952853196,
+    "es": 229.0,
+    "life": 966.0,
+    "mana": 484.0,
+    "physMaxHit": 1195.0,
+    "eleMaxHit": 4780.0,
+    "netMana": 61.1203,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 16.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 109.2,
+    "manaPerSecond": 48.079698113208,
+    "netManaMixed": 69.0569,
+    "mainGemLevel": 11,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки I",
+      "Власть молний"
+    ],
+    "oldDps": 1497.0467465491,
+    "sha256": "a3cf6f3c69a0699be7d6baae09b1699ab6fdd53a0015fe5466055ad5ea7fcb44"
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 53,
+    "dps": 1537.5970922594,
+    "es": 328.0,
+    "life": 1160.0,
+    "mana": 577.0,
+    "physMaxHit": 1488.0,
+    "eleMaxHit": 5952.0,
+    "netMana": 82.47406,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 18.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 140.55,
+    "manaPerSecond": 58.075941747573,
+    "netManaMixed": 91.9097,
+    "mainGemLevel": 13,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 3291.3565249522,
+    "sha256": "a47fb94cd182d5e2562fec4ee4001f019cd08151dbc15866eb53b6e6af1c5701"
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 60,
+    "dps": 2685.6373555425,
+    "es": 399.0,
+    "life": 1367.0,
+    "mana": 642.0,
+    "physMaxHit": 1766.0,
+    "eleMaxHit": 7064.0,
+    "netMana": 139.72062,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 20.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 203.6,
+    "manaPerSecond": 63.879375,
+    "netManaMixed": 151.0238,
+    "mainGemLevel": 14,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 5351.0113804557,
+    "sha256": "7991b89e0e4d22740449411b4dba7ae3182a801966ed26aa076cfe47df264699"
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 65,
+    "dps": 3411.4182396454,
+    "es": 507.0,
+    "life": 1473.0,
+    "mana": 729.0,
+    "physMaxHit": 1980.0,
+    "eleMaxHit": 7920.0,
+    "netMana": 149.21794,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 26.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 221.65,
+    "manaPerSecond": 72.432055727554,
+    "netManaMixed": 162.2426,
+    "mainGemLevel": 15,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 11012.954085802,
+    "sha256": "32d99d1d57dd2e630fcdf181f9cac3d96e61f87e03cb0ec26aec00b1ffe68aa7"
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 75,
+    "dps": 6116.4592076652,
+    "es": 656.0,
+    "life": 1711.0,
+    "mana": 800.0,
+    "physMaxHit": 2440.0,
+    "eleMaxHit": 9760.0,
+    "netMana": 171.90805,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 32.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 268.0,
+    "manaPerSecond": 96.091948051948,
+    "netManaMixed": 189.681,
+    "mainGemLevel": 17,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний",
+      "Бой вплотную II"
+    ],
+    "oldDps": 19336.432454263,
+    "sha256": "fe851bf55f393c68767812c07566babbbbd2178a46f6a39023c639f0401153a5"
+  },
+  {
+    "buildId": "MM-01B",
+    "level": 5,
+    "dps": 19.69439125158,
+    "es": 55.0,
+    "life": 102.0,
+    "mana": 132.0,
+    "physMaxHit": 157.0,
+    "eleMaxHit": 171.0,
+    "netMana": 0.08,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 8.0,
+      "cold": 18.0,
+      "lightning": 8.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 1.0,
+      "unreserved": 1.0
+    },
+    "notes": "«Удар гадюки» оставьте на ур. 1, пока не хватает маны на следующем уровне камня. В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 6.2,
+    "manaPerSecond": 6.12,
+    "netManaMixed": 0.4433,
+    "mainGemLevel": 1,
+    "mainSupports": [
+      "Власть молний",
+      "Эффективность I"
+    ],
+    "oldDps": 32.15177984078,
+    "sha256": "aa7b16146b703db8ee124433013597b4932cf15b8f447dba5c7ecbdb73c37380"
+  },
+  {
+    "buildId": "MM-01B",
+    "level": 15,
+    "dps": 30.460686325775,
+    "es": 91.0,
+    "life": 334.0,
+    "mana": 240.0,
+    "physMaxHit": 425.0,
+    "eleMaxHit": 664.0,
+    "netMana": 1.02648,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 37.0,
+      "cold": 47.0,
+      "lightning": 36.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Клинок ночи» оставьте на ур. 3, пока не хватает маны на следующем уровне камня. В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 14.5,
+    "manaPerSecond": 13.473516209476,
+    "netManaMixed": 2.8115,
+    "mainGemLevel": 3,
+    "mainSupports": [
+      "Власть молний",
+      "Эффективность I"
+    ],
+    "oldDps": 77.261899848574,
+    "sha256": "d3963e58ec0ffdca755ee53286abf81a554f6e38bd032ba1c08e22acb4a404e6"
+  },
+  {
+    "buildId": "MM-01B",
+    "level": 31,
+    "dps": 89.252770180472,
+    "es": 140.0,
+    "life": 624.0,
+    "mana": 338.0,
+    "physMaxHit": 764.0,
+    "eleMaxHit": 2729.0,
+    "netMana": 33.30867,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 72.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "Проверьте сопротивление огню и требования к характеристикам после смены вещей.",
+    "manaRegen": 63.1,
+    "manaPerSecond": 29.791327327327,
+    "netManaMixed": 37.5898,
+    "mainGemLevel": 8,
+    "mainSupports": [
+      "Власть молний",
+      "Быстрые атаки I"
+    ],
+    "oldDps": 188.42148024843,
+    "sha256": "160e70e6761a59f5e4cbb1c87714d6d6581ec1a8b00167d2c0cc313831fba9d4"
+  },
+  {
+    "buildId": "MM-01B",
+    "level": 45,
+    "dps": 220.57601657699,
+    "es": 211.0,
+    "life": 941.0,
+    "mana": 484.0,
+    "physMaxHit": 1152.0,
+    "eleMaxHit": 4608.0,
+    "netMana": 35.72725,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 16.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 98.4,
+    "manaPerSecond": 62.672748387097,
+    "netManaMixed": 47.6454,
+    "mainGemLevel": 11,
+    "mainSupports": [
+      "Власть молний",
+      "Власть хаоса",
+      "Бой вплотную I"
+    ],
+    "oldDps": 557.57780433241,
+    "sha256": "09e9a91bfbaf33c34a4e546961afeed392bde9cbbd6ca45c4daa58358906c563"
+  },
+  {
+    "buildId": "MM-01B",
+    "level": 53,
+    "dps": 351.93234965607,
+    "es": 440.0,
+    "life": 1135.0,
+    "mana": 588.0,
+    "physMaxHit": 1575.0,
+    "eleMaxHit": 6300.0,
+    "netMana": 39.21227,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 18.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 127.2,
+    "manaPerSecond": 87.98773250646,
+    "netManaMixed": 52.7925,
+    "mainGemLevel": 13,
+    "mainSupports": [
+      "Власть хаоса",
+      "Бой вплотную I",
+      "Быстрые атаки II"
+    ],
+    "oldDps": 974.83389181518,
+    "sha256": "20b1e6ad040406aa2ffaf9c5b94719d1e9ba0a7b3a07034c5d9e752f635516a9"
+  },
+  {
+    "buildId": "MM-01B",
+    "level": 60,
+    "dps": 829.39018451662,
+    "es": 535.0,
+    "life": 1341.0,
+    "mana": 663.0,
+    "physMaxHit": 1876.0,
+    "eleMaxHit": 7504.0,
+    "netMana": 89.66714,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 20.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 184.75,
+    "manaPerSecond": 95.082858047493,
+    "netManaMixed": 104.6879,
+    "mainGemLevel": 14,
+    "mainSupports": [
+      "Власть хаоса",
+      "Бой вплотную II",
+      "Быстрые атаки II"
+    ],
+    "oldDps": 2001.985527432,
+    "sha256": "5294ad3a15ecc4b629a8f8566ce09d1bd4393582b8d521b7f8c050f418f0153e"
+  },
+  {
+    "buildId": "MM-01B",
+    "level": 65,
+    "dps": 925.35731177561,
+    "es": 588.0,
+    "life": 1447.0,
+    "mana": 729.0,
+    "physMaxHit": 2035.0,
+    "eleMaxHit": 8140.0,
+    "netMana": 95.83681,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 26.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 202.85,
+    "manaPerSecond": 107.01318564103,
+    "netManaMixed": 113.5901,
+    "mainGemLevel": 15,
+    "mainSupports": [
+      "Власть хаоса",
+      "Бой вплотную II",
+      "Быстрые атаки II"
+    ],
+    "oldDps": 4382.7934704482,
+    "sha256": "819e8d988290bda6444ef78c839910fe5af9942400287d5f3f5d75a3d1f8ccfa"
+  },
+  {
+    "buildId": "MM-01B",
+    "level": 75,
+    "dps": 1871.491486762,
+    "es": 710.0,
+    "life": 1684.0,
+    "mana": 811.0,
+    "physMaxHit": 2473.0,
+    "eleMaxHit": 9892.0,
+    "netMana": 79.42215,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 32.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 249.15,
+    "manaPerSecond": 169.727852194,
+    "netManaMixed": 111.4374,
+    "mainGemLevel": 17,
+    "mainSupports": [
+      "Власть хаоса",
+      "Бой вплотную II",
+      "Быстрые атаки II",
+      "Тяжесть"
+    ],
+    "oldDps": 9087.9872652731,
+    "sha256": "e9978f3c05c564a6c337420148ff565b689aade48d4b16c953e42d85917a27e4"
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 5,
+    "dps": 22.76224192924,
+    "es": 55.0,
+    "life": 112.0,
+    "mana": 132.0,
+    "physMaxHit": 167.0,
+    "eleMaxHit": 182.0,
+    "netMana": 1.025,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 8.0,
+      "cold": 18.0,
+      "lightning": 8.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 1.0,
+      "unreserved": 1.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 1, пока не хватает маны на следующем уровне камня. В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 6.2,
+    "manaPerSecond": 5.175,
+    "netManaMixed": 1.8188,
+    "mainGemLevel": 1,
+    "mainSupports": [
+      "Власть молний",
+      "Эффективность I"
+    ],
+    "oldDps": 33.540232401942,
+    "sha256": "bc47abc65de234d903564ffafd3b52f65eaf2aa4a06dd11df41f03f3c4306189"
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 15,
+    "dps": 59.800420738924,
+    "es": 111.0,
+    "life": 358.0,
+    "mana": 260.0,
+    "physMaxHit": 469.0,
+    "eleMaxHit": 733.0,
+    "netMana": 2.22593,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 37.0,
+      "cold": 47.0,
+      "lightning": 36.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 19.3,
+    "manaPerSecond": 17.074070588235,
+    "netManaMixed": 4.0778,
+    "mainGemLevel": 5,
+    "mainSupports": [
+      "Власть молний",
+      "Стихийное оружие I"
+    ],
+    "oldDps": 110.29326000531,
+    "sha256": "4fd036aab52e323233219c70550b0ba7a853d48f97e312ad15804ac21113ec20"
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 31,
+    "dps": 163.89346455638,
+    "es": 140.0,
+    "life": 630.0,
+    "mana": 338.0,
+    "physMaxHit": 770.0,
+    "eleMaxHit": 2750.0,
+    "netMana": 3.65732,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 72.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 6, пока не хватает маны на следующем уровне камня. Проверьте сопротивление огню и требования к характеристикам после смены вещей.",
+    "manaRegen": 22.4,
+    "manaPerSecond": 18.742680412371,
+    "netManaMixed": 5.2597,
+    "mainGemLevel": 6,
+    "mainSupports": [
+      "Власть молний",
+      "Стихийное оружие II"
+    ],
+    "oldDps": 344.90623384949,
+    "sha256": "dad92d85d66df875da3bcbd22911a5d8c0ee88520a05144815b30f844b05ff78"
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 45,
+    "dps": 592.16153433911,
+    "es": 229.0,
+    "life": 938.0,
+    "mana": 470.0,
+    "physMaxHit": 1667.0,
+    "eleMaxHit": 6669.0,
+    "netMana": 4.69172,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 16.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 9, пока не хватает маны на следующем уровне камня. Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 43.2,
+    "manaPerSecond": 38.50827672956,
+    "netManaMixed": 10.2355,
+    "mainGemLevel": 9,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки I",
+      "Власть молний"
+    ],
+    "oldDps": 1315.7411989716,
+    "sha256": "74ab85055e3a8af7a452a5ae728500cd182ee47e8549cd5ea71d92719f07710a"
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 53,
+    "dps": 1204.141499899,
+    "es": 328.0,
+    "life": 1126.0,
+    "mana": 561.0,
+    "physMaxHit": 2077.0,
+    "eleMaxHit": 8309.0,
+    "netMana": 3.13014,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 18.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 11, пока не хватает маны на следующем уровне камня. Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 54.3,
+    "manaPerSecond": 51.16986407767,
+    "netManaMixed": 10.8393,
+    "mainGemLevel": 11,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 2841.5927565411,
+    "sha256": "47536bab2a553efa49a9f7ada84ef9d18ba4d08b6a49b4341235b2c5dd8f52c0"
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 60,
+    "dps": 2475.7120080885,
+    "es": 399.0,
+    "life": 1329.0,
+    "mana": 624.0,
+    "physMaxHit": 2469.0,
+    "eleMaxHit": 9874.0,
+    "netMana": 5.38269,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 20.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 70.9,
+    "manaPerSecond": 65.517307692308,
+    "netManaMixed": 17.0954,
+    "mainGemLevel": 14,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 4932.8037084673,
+    "sha256": "37c902eb8c78bbbd664dfee43057889825e47fd8f4f89db266157f54c605f98e"
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 65,
+    "dps": 3172.6918913645,
+    "es": 507.0,
+    "life": 1432.0,
+    "mana": 709.0,
+    "physMaxHit": 2770.0,
+    "eleMaxHit": 11080.0,
+    "netMana": 7.91071,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 26.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 82.2,
+    "manaPerSecond": 74.289287925697,
+    "netManaMixed": 21.3997,
+    "mainGemLevel": 15,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 10254.5939039,
+    "sha256": "6a00d497be9174b3874a7a51be081b303e7e267ffaa128905ee05dc0145f82a7"
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 75,
+    "dps": 5166.8150016618,
+    "es": 656.0,
+    "life": 1618.0,
+    "mana": 778.0,
+    "physMaxHit": 3249.0,
+    "eleMaxHit": 12994.0,
+    "netMana": 9.84351,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 32.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 15, пока не хватает маны на следующем уровне камня. Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 93.0,
+    "manaPerSecond": 83.156493506494,
+    "netManaMixed": 24.3826,
+    "mainGemLevel": 15,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний",
+      "Бой вплотную II"
+    ],
+    "oldDps": 18006.350678129,
+    "sha256": "73cd1ce8f9779fe98b7226373fb18469961ffc2b27320fe1bf99b2896ea9b587"
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 5,
+    "dps": 19.69439125158,
+    "es": 55.0,
+    "life": 102.0,
+    "mana": 132.0,
+    "physMaxHit": 157.0,
+    "eleMaxHit": 171.0,
+    "netMana": 0.08,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 8.0,
+      "cold": 18.0,
+      "lightning": 8.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 1.0,
+      "unreserved": 1.0
+    },
+    "notes": "«Удар гадюки» оставьте на ур. 1, пока не хватает маны на следующем уровне камня. В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 6.2,
+    "manaPerSecond": 6.12,
+    "netManaMixed": 0.4433,
+    "mainGemLevel": 1,
+    "mainSupports": [
+      "Власть молний",
+      "Эффективность I"
+    ],
+    "oldDps": 32.15177984078,
+    "sha256": "32dc93b5c42e34bc6db0de3295459e86d479f0785cb360ad1993f96ca97799ab"
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 15,
+    "dps": 30.460686325775,
+    "es": 91.0,
+    "life": 334.0,
+    "mana": 240.0,
+    "physMaxHit": 425.0,
+    "eleMaxHit": 664.0,
+    "netMana": 1.02648,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 37.0,
+      "cold": 47.0,
+      "lightning": 36.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Клинок ночи» оставьте на ур. 3, пока не хватает маны на следующем уровне камня. В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 14.5,
+    "manaPerSecond": 13.473516209476,
+    "netManaMixed": 2.8115,
+    "mainGemLevel": 3,
+    "mainSupports": [
+      "Власть молний",
+      "Эффективность I"
+    ],
+    "oldDps": 77.261899848574,
+    "sha256": "b77b5d9fbc1e6b3c5ed25b93d8eefa04e85603a7a86b90b1b7fe34f77dfe42ad"
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 31,
+    "dps": 81.443152789681,
+    "es": 140.0,
+    "life": 606.0,
+    "mana": 338.0,
+    "physMaxHit": 746.0,
+    "eleMaxHit": 2664.0,
+    "netMana": 2.98244,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 72.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "Вместо «Быстрые атаки I» поставьте «Эффективность I». Проверьте сопротивление огню и требования к характеристикам после смены вещей.",
+    "manaRegen": 22.4,
+    "manaPerSecond": 19.417561561562,
+    "netManaMixed": 4.6702,
+    "mainGemLevel": 8,
+    "mainSupports": [
+      "Власть молний",
+      "Эффективность I"
+    ],
+    "oldDps": 194.30965150619,
+    "sha256": "65335f2ed4f8541fc21db473244d291dd7611629ad0ec13fd27f4944446cfc19"
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 45,
+    "dps": 149.92781216451,
+    "es": 211.0,
+    "life": 914.0,
+    "mana": 470.0,
+    "physMaxHit": 1607.0,
+    "eleMaxHit": 6429.0,
+    "netMana": 2.07023,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 16.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "Вместо «Бой вплотную I» поставьте «Эффективность I». Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 40.4,
+    "manaPerSecond": 38.329772043011,
+    "netManaMixed": 7.9027,
+    "mainGemLevel": 11,
+    "mainSupports": [
+      "Власть молний",
+      "Власть хаоса",
+      "Эффективность I"
+    ],
+    "oldDps": 453.5660354546,
+    "sha256": "cbc953171cc0f55c4d9ad0130f9379f884da51ed28d146c5b24ccfae808181bc"
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 53,
+    "dps": 241.53996385744,
+    "es": 440.0,
+    "life": 1102.0,
+    "mana": 571.0,
+    "physMaxHit": 2203.0,
+    "eleMaxHit": 8811.0,
+    "netMana": 10.93307,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 18.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "Вместо «Бой вплотную I» поставьте «Эффективность II». Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 51.8,
+    "manaPerSecond": 40.866927131783,
+    "netManaMixed": 12.7331,
+    "mainGemLevel": 13,
+    "mainSupports": [
+      "Власть молний",
+      "Власть хаоса",
+      "Эффективность II"
+    ],
+    "oldDps": 785.54712156439,
+    "sha256": "6e613d8527e14e0eb7c240e45faca39177a92511b5dcf58d1c7fb4cd284f578b"
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 60,
+    "dps": 576.37047111571,
+    "es": 535.0,
+    "life": 1304.0,
+    "mana": 645.0,
+    "physMaxHit": 2627.0,
+    "eleMaxHit": 10509.0,
+    "netMana": 8.03275,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 20.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "XML использует запасной «Клинок ночи» ур. 11. Если уже повысили уровень, оставьте камень ур. 14 и замените «Власть молний» на «Эффективность II». Потеря около 2% урона. Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 69.4,
+    "manaPerSecond": 61.367252770449,
+    "netManaMixed": 14.6246,
+    "mainGemLevel": 11,
+    "mainSupports": [
+      "Власть молний",
+      "Власть хаоса",
+      "Бой вплотную II"
+    ],
+    "oldDps": 1680.6056009,
+    "sha256": "55bca628c4e37fcf3cdd2daef10e2f1f30ce80d99f8ded08c85a50231b32610c"
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 65,
+    "dps": 616.28083611651,
+    "es": 588.0,
+    "life": 1407.0,
+    "mana": 709.0,
+    "physMaxHit": 2850.0,
+    "eleMaxHit": 11400.0,
+    "netMana": 6.61628,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 26.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "XML использует запасной «Клинок ночи» ур. 12. Если уже повысили уровень, оставьте камень ур. 15 и замените «Власть молний» на «Эффективность II». Потеря около 2% урона. Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 78.0,
+    "manaPerSecond": 71.383722666667,
+    "netManaMixed": 15.4622,
+    "mainGemLevel": 12,
+    "mainSupports": [
+      "Власть молний",
+      "Власть хаоса",
+      "Бой вплотную II"
+    ],
+    "oldDps": 3566.1737814483,
+    "sha256": "f483a5d71c9006cc528ea38761f3807360feef0fe1e3b7edd295d5813028bc3d"
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 75,
+    "dps": 1194.791146113,
+    "es": 710.0,
+    "life": 1593.0,
+    "mana": 789.0,
+    "physMaxHit": 3290.0,
+    "eleMaxHit": 13160.0,
+    "netMana": 9.13514,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 32.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Клинок ночи» оставьте на ур. 16, пока не хватает маны на следующем уровне камня. Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 89.6,
+    "manaPerSecond": 80.464857274827,
+    "netManaMixed": 18.8347,
+    "mainGemLevel": 16,
+    "mainSupports": [
+      "Эффективность II",
+      "Власть хаоса",
+      "Бой вплотную II",
+      "Быстрые атаки II"
+    ],
+    "oldDps": 6599.1324839457,
+    "sha256": "336a287038ea147a6b6a367ec9a5b9bfd3d8b99a8263ad7c7cbcf7192a4abaf7"
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 5,
+    "dps": 22.76224192924,
+    "es": 55.0,
+    "life": 112.0,
+    "mana": 132.0,
+    "physMaxHit": 167.0,
+    "eleMaxHit": 182.0,
+    "netMana": 1.025,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 8.0,
+      "cold": 18.0,
+      "lightning": 8.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 1.0,
+      "unreserved": 1.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 1, пока не хватает маны на следующем уровне камня. В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 6.2,
+    "manaPerSecond": 5.175,
+    "netManaMixed": 1.8188,
+    "mainGemLevel": 1,
+    "mainSupports": [
+      "Власть молний",
+      "Эффективность I"
+    ],
+    "oldDps": 33.540232401942,
+    "sha256": "bc47abc65de234d903564ffafd3b52f65eaf2aa4a06dd11df41f03f3c4306189"
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 15,
+    "dps": 59.800420738924,
+    "es": 111.0,
+    "life": 358.0,
+    "mana": 260.0,
+    "physMaxHit": 469.0,
+    "eleMaxHit": 733.0,
+    "netMana": 2.22593,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 37.0,
+      "cold": 47.0,
+      "lightning": 36.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "В начале держите под рукой флакон маны и подбирайте сопротивления под ближайшего босса.",
+    "manaRegen": 19.3,
+    "manaPerSecond": 17.074070588235,
+    "netManaMixed": 4.0778,
+    "mainGemLevel": 5,
+    "mainSupports": [
+      "Власть молний",
+      "Стихийное оружие I"
+    ],
+    "oldDps": 110.29326000531,
+    "sha256": "4fd036aab52e323233219c70550b0ba7a853d48f97e312ad15804ac21113ec20"
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 31,
+    "dps": 157.54100468986,
+    "es": 140.0,
+    "life": 630.0,
+    "mana": 338.0,
+    "physMaxHit": 770.0,
+    "eleMaxHit": 2750.0,
+    "netMana": 4.38378,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 72.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 0.0
+    },
+    "spirit": {
+      "total": 30.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 6, пока не хватает маны на следующем уровне камня. Проверьте сопротивление огню и требования к характеристикам после смены вещей.",
+    "manaRegen": 22.4,
+    "manaPerSecond": 18.016219931271,
+    "netManaMixed": 5.8045,
+    "mainGemLevel": 6,
+    "mainSupports": [
+      "Власть молний",
+      "Стихийное оружие II"
+    ],
+    "oldDps": 331.53777517315,
+    "sha256": "7bdf11903d50d21628d8d23bd92db71daba049a81a56ff909fce5ecbe25f26b8"
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 45,
+    "dps": 575.04703912699,
+    "es": 229.0,
+    "life": 938.0,
+    "mana": 470.0,
+    "physMaxHit": 1167.0,
+    "eleMaxHit": 4668.0,
+    "netMana": 5.80468,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 16.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 9, пока не хватает маны на следующем уровне камня. Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 43.2,
+    "manaPerSecond": 37.395320754717,
+    "netManaMixed": 11.0702,
+    "mainGemLevel": 9,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки I",
+      "Власть молний"
+    ],
+    "oldDps": 1277.7139966891,
+    "sha256": "edfb195d003870d987055ae5b0931540a1d4292849942d97cd511f625215168d"
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 53,
+    "dps": 1171.4202634887,
+    "es": 328.0,
+    "life": 1126.0,
+    "mana": 561.0,
+    "physMaxHit": 1454.0,
+    "eleMaxHit": 5816.0,
+    "netMana": 4.52062,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 18.0
+    },
+    "spirit": {
+      "total": 60.0,
+      "unreserved": 0.0
+    },
+    "notes": "«Заряженный разрез» оставьте на ур. 11, пока не хватает маны на следующем уровне камня. Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 54.3,
+    "manaPerSecond": 49.779378640777,
+    "netManaMixed": 11.8821,
+    "mainGemLevel": 11,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 2764.3755620698,
+    "sha256": "32e85fbb2fbd891275c196ce65d5edbe2774df88f05d2e8c022874a3c8baf21d"
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 60,
+    "dps": 2413.8192078862,
+    "es": 399.0,
+    "life": 1329.0,
+    "mana": 624.0,
+    "physMaxHit": 1728.0,
+    "eleMaxHit": 6912.0,
+    "netMana": 7.02063,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 20.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Сначала сохраните сопротивления и восстановление маны, затем повышайте скорость атаки.",
+    "manaRegen": 70.9,
+    "manaPerSecond": 63.879375,
+    "netManaMixed": 18.3238,
+    "mainGemLevel": 14,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 4809.4836157557,
+    "sha256": "1ae607d38526842ef13f62488646dacc559677fe2ea586803ab18de1671459f3"
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 65,
+    "dps": 3093.3745940804,
+    "es": 507.0,
+    "life": 1432.0,
+    "mana": 709.0,
+    "physMaxHit": 1939.0,
+    "eleMaxHit": 7756.0,
+    "netMana": 9.76794,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 26.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 82.2,
+    "manaPerSecond": 72.432055727554,
+    "netManaMixed": 22.7926,
+    "mainGemLevel": 15,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний"
+    ],
+    "oldDps": 9998.2290563025,
+    "sha256": "032ec115cdacb600faeab449bf7751a4cf6923c1e86ca1c3def8a4ffe9b4616f"
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 75,
+    "dps": 5546.4500297228,
+    "es": 656.0,
+    "life": 1618.0,
+    "mana": 778.0,
+    "physMaxHit": 2274.0,
+    "eleMaxHit": 9096.0,
+    "netMana": 20.00805,
+    "hitChance": 100.0,
+    "resists": {
+      "fire": 75.0,
+      "cold": 75.0,
+      "lightning": 75.0,
+      "chaos": 32.0
+    },
+    "spirit": {
+      "total": 100.0,
+      "unreserved": 0.0
+    },
+    "notes": "Перед картами проверьте три сопротивления по 75% и доберите сопротивление хаосу.",
+    "manaRegen": 116.1,
+    "manaPerSecond": 96.091948051948,
+    "netManaMixed": 37.781,
+    "mainGemLevel": 17,
+    "mainSupports": [
+      "Стихийное оружие II",
+      "Быстрые атаки II",
+      "Власть молний",
+      "Бой вплотную II"
+    ],
+    "oldDps": 17556.191911176,
+    "sha256": "371b8ee0fd30060dab04461c8068dbc82052e2b4f43c6fbe933018511f4c7467"
+  }
+]

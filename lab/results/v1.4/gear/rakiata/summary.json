@@ -1,0 +1,128 @@
+[
+  {
+    "buildId": "MM-03B",
+    "level": 90,
+    "dps": 6776.207828775,
+    "es": 1988,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 6240,
+    "eleMaxHit": 22286,
+    "netMana": 60.425737595738,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "ea702699ece982e1f57c2ea521a0c8b9fe95445e3ce8c96fa8300fcbb107c6a8",
+    "openingMana": 910,
+    "manaCost": 22,
+    "manaPerSecond": 62.37,
+    "manaRegen": 146.7,
+    "attributes": {
+      "str": [
+        194,
+        114
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "notes": "Эксперимент. «Поток Ракиаты» взамен «Боя вплотную II». Усиление выключено, источник для этой связки не подтверждён. В расчёте «Песчаное очищение» применяется раз в секунду."
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 90,
+    "dps": 6596.9430714,
+    "es": 1988,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 4963,
+    "eleMaxHit": 17725,
+    "netMana": 86.367025474525,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "3bdaf80eec109c51ab9dca1788a97bb664d5f5d51307e52d7a4a51c60ac18d3b",
+    "openingMana": 839,
+    "manaCost": 22,
+    "manaPerSecond": 60.72,
+    "manaRegen": 187.8,
+    "attributes": {
+      "str": [
+        194,
+        114
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "notes": "Эксперимент. «Поток Ракиаты» взамен «Боя вплотную II». Усиление выключено, источник для этой связки не подтверждён. В расчёте «Песчаное очищение» применяется раз в секунду."
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 7263.7722435,
+    "es": 1988,
+    "life": 2461,
+    "mana": 1119,
+    "physMaxHit": 4670,
+    "eleMaxHit": 16678,
+    "netMana": 341.41702547453,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "83e946465f45b6dea303d60b4d4d76577635cd0b73a2b25e921a0deed726f6fc",
+    "openingMana": 931,
+    "manaCost": 22,
+    "manaPerSecond": 60.72,
+    "manaRegen": 442.85,
+    "attributes": {
+      "str": [
+        169,
+        114
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        170,
+        121
+      ]
+    },
+    "notes": "Эксперимент. «Поток Ракиаты» взамен «Боя вплотную II». Усиление выключено, источник для этой связки не подтверждён. В расчёте «Песчаное очищение» применяется раз в секунду."
+  }
+]
