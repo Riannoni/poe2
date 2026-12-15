@@ -1,12 +1,26 @@
 # PoE 2 · Пять мили-магов
 
-**Версия 1.5 · 15 декабря 2026 года · PoE 2 1.0.0b · Path of Building 2 v0.26.0**
+**Версия 1.6 · 15 декабря 2026 года · PoE 2 1.0.0b · Path of Building 2 v0.26.0**
 
-[Выбор героя и первые покупки](docs/START-v1.5.md) · [Пять маршрутов по актам](docs/roadmaps-v1.5/README.md) · [Офлайн-планировщик](https://github.com/Riannoni/poe2/raw/main/offline-guide-v1.5.zip) · [Подсказки в игре](docs/GAME-v1.5.md)
+[Выбор героя и первые покупки](docs/START-v1.6.md) · [Пять маршрутов по актам](docs/roadmaps-v1.6/README.md) · [Офлайн-планировщик](https://github.com/Riannoni/poe2/raw/main/offline-guide-v1.6.zip) · [Подсказки в игре](docs/GAME-v1.6.md)
 
 **Мой выбор для первого прохождения — Грозовой лич.** Начните ведьмой с одним подходящим мечом. Второй подберите по ходу первого акта. Держите на удобной кнопке «Заряженный разрез». По сильной цели сначала примените «Разрез земли», когда он откроется. Если вам больше нравится играть через тени, возьмите Лича теневых клинков и начните с «Удара гадюки».
 
 **В четвёртом акте для всех пяти героев** выберите татуировки силы Нгамаху, интеллекта Тасалио и ловкости Тахоа. Это по +5 к каждой характеристике. Выбор постоянный. Если уже взяли сопротивления, проверьте [как добрать характеристики](lab/results/v1.5/sources/README.md) перед переходом на дорогие вещи.
+
+## Какой комплект выбрать на 90-м уровне
+
+| Цель | Рекомендация |
+|---|---|
+| Первый сложный босс | [Грозовой лич со «Слабостью»](lab/results/v1.6/control/MM-07B-guard-rage.xml). Ставьте «Свирепость III» и «Быстрые атаки II» вместе. В модели 16 846 против 15 348 с четырьмя поддержками |
+| Чары от меча, цель подолгу стоит на месте | [Быстрая «Гроза» и «Динамизм»](lab/results/v1.6/cross/README.md). Два шока на запуск. Сравнение на улучшенном комплекте — 20 828 против 18 396 с аурой. При выходе босса из круга остаётся 19 479 |
+| Хочу сразу несколько чар | [Ткач бурь](lab/results/v1.6/spells/README.md) вызывает три заклинания в среднем через 3,33 с. У [Грозового лича](lab/results/v1.6/cross/README.md) пара из «Грозы» и «Янтарного шквала» заряжалась за 6,9 с по медиане |
+| Кинжал, повторные рывки теряют цель | [Прокалывающий клинок III](lab/results/v1.6/impale/README.md) и «Быстрые атаки II». Тени создаёт завершающий удар. Если повторы надёжны, у Лича замените «Быстрые атаки II» на «Крещендо II» |
+| Молнии от критов кинжалом | [Хор бури](lab/results/v1.6/engine/README.md) с перестановкой пояса и снятием «Затмения». Цена перехода для Лича — 132 жизни. У Хрономанта лучше оставить обычный амулет |
+
+[Как настроить автоматические умения](docs/AUTOMATION-v1.6.md) · [Что проверено по механикам и сообществу](lab/results/v1.6/defense/README.md) · [Самоцветы, цены и дерево](lab/results/v1.6/passives/README.md)
+
+Это оценки по PoB и сценариям боя. У цифр с улучшенными вещами и камнями своя база сравнения. Ни защита, ни скорость прохождения карт не сводятся к одному показателю урона.
 
 ## Откройте свой маршрут
 
@@ -14,25 +28,27 @@
 
 | Гайд | Старт | Первые карты | Пара клинков на 90-м | Следующая цель |
 |---|---|---|---|---|
-| [Грозовой лич](docs/roadmaps-v1.5/MM-07B.md) | [5](lab/results/v1.4/campaign/MM-07B-5.xml) | [75](lab/results/v1.5/campaign/MM-07B-75.xml) | [Зачистка](lab/results/v1.5/swords/swap/MM-07B-rapid.xml) · [Босс](lab/results/v1.5/swords/swap/MM-07B-rage.xml) | [Меч и фокус](lab/results/v1.5/swords/focus/MM-07B-focus-rage.xml) |
-| [Хрономант с мечами](docs/roadmaps-v1.5/MM-03B.md) | [5](lab/results/v1.4/campaign/MM-03B-5.xml) | [75](lab/results/v1.5/campaign/MM-03B-75.xml) | [Зачистка](lab/results/v1.5/swords/swap/MM-03B-rapid.xml) · [Босс](lab/results/v1.5/swords/swap/MM-03B-rage.xml) | [Защитная аура](lab/results/v1.4/auto/MM-03B-practical90-aura.xml) |
-| [Ткач бурь с мечами](docs/roadmaps-v1.5/MM-06B.md) | [5](lab/results/v1.4/campaign/MM-06B-5.xml) | [75](lab/results/v1.5/campaign/MM-06B-75.xml) | [Зачистка](lab/results/v1.5/swords/swap/MM-06B-rapid.xml) · [Босс](lab/results/v1.5/swords/swap/MM-06B-rage.xml) | [Защитная аура](lab/results/v1.4/auto/MM-06B-practical90-aura.xml) |
-| [Лич теневых клинков](docs/roadmaps-v1.5/MM-01B.md) | [5](lab/results/v1.4/campaign/MM-01B-5.xml) | [75](lab/results/v1.5/campaign/MM-01B-75.xml) | [Два кинжала](lab/results/v1.5/gear/swap/MM-01B-90.xml) | [Фокус и аура](lab/results/v1.4/solo/MM-01B-better18.xml) · [Повтор](lab/results/v1.5/cycle/MM-01B-focus18.xml) |
-| [Призрачный хрономант](docs/roadmaps-v1.5/MM-02A.md) | [5](lab/results/v1.4/campaign/MM-02A-5.xml) | [75](lab/results/v1.5/campaign/MM-02A-75.xml) | [Два кинжала](lab/results/v1.5/gear/swap/MM-02A-90.xml) | [Фокус и ускорение](lab/results/v1.5/cycle/MM-02A-focus18.xml) |
+| [Грозовой лич](docs/roadmaps-v1.6/MM-07B.md) | [5](lab/results/v1.4/campaign/MM-07B-5.xml) | [75](lab/results/v1.5/campaign/MM-07B-75.xml) | [Зачистка](lab/results/v1.5/swords/swap/MM-07B-rapid.xml) · [Босс](lab/results/v1.5/swords/swap/MM-07B-rage.xml) | [Меч и фокус](lab/results/v1.5/swords/focus/MM-07B-focus-rage.xml) |
+| [Хрономант с мечами](docs/roadmaps-v1.6/MM-03B.md) | [5](lab/results/v1.4/campaign/MM-03B-5.xml) | [75](lab/results/v1.5/campaign/MM-03B-75.xml) | [Зачистка](lab/results/v1.5/swords/swap/MM-03B-rapid.xml) · [Босс](lab/results/v1.5/swords/swap/MM-03B-rage.xml) | [Защитная аура](lab/results/v1.4/auto/MM-03B-practical90-aura.xml) |
+| [Ткач бурь с мечами](docs/roadmaps-v1.6/MM-06B.md) | [5](lab/results/v1.4/campaign/MM-06B-5.xml) | [75](lab/results/v1.5/campaign/MM-06B-75.xml) | [Зачистка](lab/results/v1.5/swords/swap/MM-06B-rapid.xml) · [Босс](lab/results/v1.5/swords/swap/MM-06B-rage.xml) | [Защитная аура](lab/results/v1.4/auto/MM-06B-practical90-aura.xml) |
+| [Лич теневых клинков](docs/roadmaps-v1.6/MM-01B.md) | [5](lab/results/v1.4/campaign/MM-01B-5.xml) | [75](lab/results/v1.5/campaign/MM-01B-75.xml) | [Два кинжала](lab/results/v1.5/gear/swap/MM-01B-90.xml) | [Фокус и аура](lab/results/v1.4/solo/MM-01B-better18.xml) · [Повтор](lab/results/v1.5/cycle/MM-01B-focus18.xml) |
+| [Призрачный хрономант](docs/roadmaps-v1.6/MM-02A.md) | [5](lab/results/v1.4/campaign/MM-02A-5.xml) | [75](lab/results/v1.5/campaign/MM-02A-75.xml) | [Два кинжала](lab/results/v1.5/gear/swap/MM-02A-90.xml) | [Фокус и ускорение](lab/results/v1.5/cycle/MM-02A-focus18.xml) |
 
-Для игры без сети распакуйте `offline-guide-v1.5.zip` и откройте `planner-v1.5.html`. В нём 179 профилей, включая 40 этапов прокачки до первых карт и 139 комплектов на 90-м и 100-м уровнях. Из каждого можно получить XML, код PoB и файл `.build`. [Скачать все .build](https://github.com/Riannoni/poe2/raw/main/poe2-game-v1.5.zip). В 39 профилях есть метакамни, которые по [правилам формата GGG](https://www.pathofexile.com/developer/docs/game#buildplanner) нужно поставить самостоятельно.
+Для игры без сети распакуйте `offline-guide-v1.6.zip` и откройте `planner-v1.6.html`. В нём 200 профилей, включая 40 этапов прокачки до первых карт и 160 комплектов на 90-м и 100-м уровнях. Из каждого можно получить XML, код PoB и файл `.build`. [Скачать все .build](https://github.com/Riannoni/poe2/raw/main/poe2-game-v1.6.zip). В 60 профилях есть метакамни, которые по [правилам формата GGG](https://www.pathofexile.com/developer/docs/game#buildplanner) нужно поставить самостоятельно.
+
+В планировщике появилась вкладка «Эксперименты» с 21 новым профилем. Ещё 13 исследовательских XML доступны отдельно в двух архивах — [десять вариантов меча](lab/results/v1.6/cross/profiles.zip) и [три варианта кинжала](lab/results/v1.6/impale/evidence.zip). В этих архивах нет готовых подсказок для клиента.
 
 ## Куда вкладывать валюту
 
 - [Смена одной руки и руны](lab/results/v1.5/gear/README.md) дают примерно 12–29% к расчётному урону основной атаки относительно начальных профилей 90-го уровня. У Призрачного хрономанта сюда входит смена поддержки. Около 20 сфер возвышения покрывают пару клинков, руны и гнёзда по срезу 15 декабря. Камни, броня и остальное оплачиваются отдельно.
 - [На мечах](lab/results/v1.5/swords/swap/README.md) «Быстрые атаки II» хороши на коротких схватках, «Свирепость III» — в длинной фазе. При нехватке маны верните «Эффективность II».
-- [Меч с фокусом у Грозового лича](lab/results/v1.5/swords/focus/README.md) дал 15 348 урона/с в модели серии на 30 секунд против 11 688 у двух мечей с той же бронёй. Нужны «Корона глаз», «Нить света» на 12% и нагрудник на 44 духа. При 8% на фокусе расчёт падает до 12 951 при прочих равных. Вместе с автоматической «Слабостью» занято 186 из 188 духа. Порог физического удара вне ауры — 4 364, внутри — 4 904 с [поправкой к PoB](lab/patches/enfeeble-v026-opt-in.lua).
+- [Меч с фокусом у Грозового лича](lab/results/v1.5/swords/focus/README.md) дал 15 348 урона/с с четырьмя поддержками в модели серии на 30 секунд против 11 688 у двух мечей с той же бронёй. Нужны «Корона глаз», «Нить света» на 12% и нагрудник на 44 духа. При 8% на фокусе расчёт падает до 12 951 при прочих равных. Вместе с автоматической «Слабостью» занято 186 из 188 духа. Порог физического удара вне ауры — 4 364, внутри — 4 904 с [поправкой к PoB](lab/patches/enfeeble-v026-opt-in.lua).
 - [На кинжалах](lab/results/v1.5/cycle/README.md) приоритет — стабильные попадания теней. Начните с «Быстрых атак II». На Личе при надёжной второй волне попробуйте «Крещендо II». Для автоматического «Отчаяния» потребуется нагрудник на 52 духа, запас всего 1 из 196.
 
 ## Где предел
 
 В рамках этих пяти маршрутов можно уверенно выбрать старт и сравнить стоимость замен. Абсолютный максимум и равенство с лучшими игроками по скорости прохождения пока не установлены. На мечах есть конкурентные значения основной атаки в дорогих комплектах. На кинжалах другие Восхождения могут получать больше урона при полной подготовке. Серьёзное ограничение — сколько времени реально удаётся атаковать и сколько повторов попадает по движущейся цели. Замеров из игрового клиента нет.
 
-[Сравнение с сообществом](lab/results/v1.4/meta/README.md) · [Патч и источники](lab/results/v1.5/sources/README.md) · [Награды актов](lab/results/v1.5/campaign/README.md) · [Щит, фокус, скипетр и двуручное оружие](lab/results/v1.4/solo/README.md) · [Автоматизация](lab/results/v1.4/auto/README.md) · [Цены фокуса и брони](lab/results/v1.4/market/focus.md)
+[Сравнение с сообществом](lab/results/v1.4/meta/README.md) · [Патч и источники](lab/results/v1.5/sources/README.md) · [Награды актов](lab/results/v1.5/campaign/README.md) · [Щит, фокус, скипетр и двуручное оружие](lab/results/v1.4/solo/README.md) · [Автоматизация 1.6](docs/AUTOMATION-v1.6.md) · [Цены фокуса и брони](lab/results/v1.4/market/focus.md)
 
-[Сборка и проверка страницы](web/README.md) · [Контрольные суммы](lab/results/v1.5/checksums.csv) · [Архив методики 1.4](docs/HANDOFF-v1.4.md)
+[Сборка и проверка страницы](web/README.md) · [Контрольные суммы](lab/results/v1.6/checksums.csv) · [Проверка 1.6](lab/results/v1.6/audit/README.md) · [Архив методики 1.4](docs/HANDOFF-v1.4.md)

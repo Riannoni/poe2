@@ -1,0 +1,37 @@
+skill,contact,bonus,mode,attacks,triggers,hits,main,extra,sumDPS,net,cost
+Rapid Attacks II,4,1,-,73,0.0,0.0,18395.8,0.0,18395.8,223.31,33
+Impaling Blade III,4,1,-,66,6.0,6.0,17588.57,1787.96,19376.53,222.76,37
+Static Shocks,4,1,reset,66,11.013,22.159,17508.35,3414.86,20923.22,234.7,33
+Static Shocks,4,1,extend,66,11.013,25.317,17508.35,3900.84,21409.19,234.7,33
+Static Shocks,4,1,ignore,66,4.579,19.299,17268.51,2952.67,20221.18,234.7,33
+Static Shocks (without weapon base),4,1,reset,66,11.013,22.159,17508.35,1098.29,18606.65,234.7,33
+Static Shocks (without weapon base),4,1,extend,66,11.013,25.317,17508.35,1254.61,18762.96,234.7,33
+Static Shocks (without weapon base),4,1,ignore,66,4.579,19.299,17268.51,950.1,18218.61,234.7,33
+Living Lightning II,4,1,-,66,66.0,,17892.69,,,234.7,33
+Rapid Attacks II,4,0,-,73,0.0,0.0,18395.8,0.0,18395.8,223.31,33
+Impaling Blade III,4,0,-,66,6.0,6.0,16512.95,1783.46,18296.41,222.76,37
+Static Shocks,4,0,reset,66,10.478,22.047,16512.95,3104.34,19617.29,234.7,33
+Static Shocks,4,0,extend,66,10.478,24.916,16512.95,3507.7,20020.64,234.7,33
+Static Shocks,4,0,ignore,66,4.578,19.293,16512.95,2697.88,19210.83,234.7,33
+Static Shocks (without weapon base),4,0,reset,66,10.478,22.047,16512.95,1016.02,17528.97,234.7,33
+Static Shocks (without weapon base),4,0,extend,66,10.478,24.916,16512.95,1148.05,17660.99,234.7,33
+Static Shocks (without weapon base),4,0,ignore,66,4.578,19.293,16512.95,883.41,17396.35,234.7,33
+Living Lightning II,4,0,-,66,66.0,,16512.95,,,234.7,33
+Rapid Attacks II,3,1,-,54,0.0,0.0,13268.82,0.0,13268.82,223.31,33
+Impaling Blade III,3,1,-,48,6.0,6.0,12293.62,1754.94,14048.56,222.76,37
+Static Shocks,3,1,reset,48,7.682,12.879,12186.08,1983.54,14169.62,234.7,33
+Static Shocks,3,1,extend,48,7.682,14.408,12186.08,2219.44,14405.52,234.7,33
+Static Shocks,3,1,ignore,48,3.997,11.271,12059.86,1725.1,13784.96,234.7,33
+Static Shocks (without weapon base),3,1,reset,48,7.682,12.879,12186.08,637.97,12824.06,234.7,33
+Static Shocks (without weapon base),3,1,extend,48,7.682,14.408,12186.08,713.84,12899.92,234.7,33
+Static Shocks (without weapon base),3,1,ignore,48,3.997,11.271,12059.86,555.08,12614.94,234.7,33
+Living Lightning II,3,1,-,48,48.0,,12617.86,,,234.7,33
+Rapid Attacks II,3,0,-,54,0.0,0.0,13268.82,0.0,13268.82,223.31,33
+Impaling Blade III,3,0,-,48,6.0,6.0,11623.52,1749.13,13372.65,222.76,37
+Static Shocks,3,0,reset,48,7.382,12.78,11623.52,1798.31,13421.83,234.7,33
+Static Shocks,3,0,extend,48,7.382,14.158,11623.52,1992.52,13616.04,234.7,33
+Static Shocks,3,0,ignore,48,3.996,11.266,11623.52,1576.1,13199.61,234.7,33
+Static Shocks (without weapon base),3,0,reset,48,7.382,12.78,11623.52,588.59,12212.11,234.7,33
+Static Shocks (without weapon base),3,0,extend,48,7.382,14.158,11623.52,652.15,12275.67,234.7,33
+Static Shocks (without weapon base),3,0,ignore,48,3.996,11.266,11623.52,516.07,12139.59,234.7,33
+Living Lightning II,3,0,-,48,48.0,,11623.52,,,234.7,33

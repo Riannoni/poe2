@@ -1,0 +1,672 @@
+{
+  "engine": "3d6df1a6600976d50131baa5698e606f31e51db5",
+  "gems": {
+    "Metadata/Items/Gem/SkillGemConvalescence": {
+      "id": "Metadata/Items/Gem/SkillGemConvalescence",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SkillGemElementalWeakness": {
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SkillGemShadowAssault": {
+      "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SkillGemTimeOfNeed": {
+      "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SkillGemWindDancer": {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemConceal": {
+      "id": "Metadata/Items/Gem/SupportGemConceal",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemCullingStrikeTwo": {
+      "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemDomainTwo": {
+      "id": "Metadata/Items/Gem/SupportGemDomainTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemFocusedCurse": {
+      "id": "Metadata/Items/Gem/SupportGemFocusedCurse",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemHeft": {
+      "id": "Metadata/Items/Gem/SupportGemHeft",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemImpale": {
+      "id": "Metadata/Items/Gem/SupportGemImpale",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemImpetusTwo": {
+      "id": "Metadata/Items/Gem/SupportGemImpetusTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemInnervate": {
+      "id": "Metadata/Items/Gem/SupportGemInnervate",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemLivingLightningTwo": {
+      "id": "Metadata/Items/Gem/SupportGemLivingLightningTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemRetreatThree": {
+      "id": "Metadata/Items/Gem/SupportGemRetreatThree",
+      "meta": false
+    },
+    "Metadata/Items/Gem/SupportGemStripAway": {
+      "id": "Metadata/Items/Gem/SupportGemStripAway",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemArc": {
+      "id": "Metadata/Items/Gems/SkillGemArc",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemBladeConduit": {
+      "id": "Metadata/Items/Gems/SkillGemBladeConduit",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemBladeOfNight": {
+      "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemBlasphemy": {
+      "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+      "meta": true
+    },
+    "Metadata/Items/Gems/SkillGemCastOnElementalAilment": {
+      "id": "Metadata/Items/Gems/SkillGemCastOnElementalAilment",
+      "meta": true
+    },
+    "Metadata/Items/Gems/SkillGemChargedSlash": {
+      "id": "Metadata/Items/Gems/SkillGemChargedSlash",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemDespair": {
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemEarthrend": {
+      "id": "Metadata/Items/Gems/SkillGemEarthrend",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemEclipse": {
+      "id": "Metadata/Items/Gems/SkillGemEclipse",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemEnfeeble": {
+      "id": "Metadata/Items/Gems/SkillGemEnfeeble",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemEtherealKnives": {
+      "id": "Metadata/Items/Gems/SkillGemEtherealKnives",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemFrostBomb": {
+      "id": "Metadata/Items/Gems/SkillGemFrostBomb",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemGhostDance": {
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemGrimBargain": {
+      "id": "Metadata/Items/Gems/SkillGemGrimBargain",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemHeraldOfThunder": {
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemJaggedEdge": {
+      "id": "Metadata/Items/Gems/SkillGemJaggedEdge",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemLightningConduit": {
+      "id": "Metadata/Items/Gems/SkillGemLightningConduit",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemRendingDash": {
+      "id": "Metadata/Items/Gems/SkillGemRendingDash",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemSandScour": {
+      "id": "Metadata/Items/Gems/SkillGemSandScour",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemShadowExtraction": {
+      "id": "Metadata/Items/Gems/SkillGemShadowExtraction",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemShockAndAwe": {
+      "id": "Metadata/Items/Gems/SkillGemShockAndAwe",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemShroud": {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemThunderstorm": {
+      "id": "Metadata/Items/Gems/SkillGemThunderstorm",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SkillGemViperStrike": {
+      "id": "Metadata/Items/Gems/SkillGemViperStrike",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemArcaneTempoTwo": {
+      "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemBrutalityTwo": {
+      "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemChaosInfusion": {
+      "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemClarity": {
+      "id": "Metadata/Items/Gems/SupportGemClarity",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemClarityTwo": {
+      "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemCleavingStance": {
+      "id": "Metadata/Items/Gems/SupportGemCleavingStance",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemCloseCombat": {
+      "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemCloseCombatTwo": {
+      "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemConcentratedEffect": {
+      "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemConduction": {
+      "id": "Metadata/Items/Gems/SupportGemConduction",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemControlledDestruction": {
+      "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemCrescendoTwo": {
+      "id": "Metadata/Items/Gems/SupportGemCrescendoTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemDefensiveStance": {
+      "id": "Metadata/Items/Gems/SupportGemDefensiveStance",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemElectrocute": {
+      "id": "Metadata/Items/Gems/SupportGemElectrocute",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemElementalFocus": {
+      "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemGalvanisingBladesTwo": {
+      "id": "Metadata/Items/Gems/SupportGemGalvanisingBladesTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemGloriousCarnage": {
+      "id": "Metadata/Items/Gems/SupportGemGloriousCarnage",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemHeightenedCurse": {
+      "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemIngenuityTwo": {
+      "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemInspiration": {
+      "id": "Metadata/Items/Gems/SupportGemInspiration",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemInspirationTwo": {
+      "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemLastingShock": {
+      "id": "Metadata/Items/Gems/SupportGemLastingShock",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemLightningInfusion": {
+      "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemLightningMastery": {
+      "id": "Metadata/Items/Gems/SupportGemLightningMastery",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo": {
+      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemMartialTempo": {
+      "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemMartialTempoTwo": {
+      "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemMobility": {
+      "id": "Metadata/Items/Gems/SupportGemMobility",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemPersistenceTwo": {
+      "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemPinpointCritical": {
+      "id": "Metadata/Items/Gems/SupportGemPinpointCritical",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemPrimalArmament": {
+      "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemPrimalArmamentTwo": {
+      "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemRageThree": {
+      "id": "Metadata/Items/Gems/SupportGemRageThree",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemRageTwo": {
+      "id": "Metadata/Items/Gems/SupportGemRageTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemReprieve": {
+      "id": "Metadata/Items/Gems/SupportGemReprieve",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemResilientShadesTwo": {
+      "id": "Metadata/Items/Gems/SupportGemResilientShadesTwo",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemVitality": {
+      "id": "Metadata/Items/Gems/SupportGemVitality",
+      "meta": false
+    },
+    "Metadata/Items/Gems/SupportGemVolatileShades": {
+      "id": "Metadata/Items/Gems/SupportGemVolatileShades",
+      "meta": false
+    }
+  },
+  "passives": {
+    "10364": "attack_speed25",
+    "10731": "AscendancySorceress2Notable8",
+    "10944": "evasion_and_energy_shield23",
+    "11248": "intelligence75_",
+    "1144": "accuracy51",
+    "116": "energy_shield34_",
+    "11604": "attributes28",
+    "11672": "intelligence84",
+    "11736": "lightning17",
+    "11741": "intelligence74",
+    "11836": "blind14",
+    "11871": "blind18",
+    "11873": "lightning51",
+    "12471": "accuracy52",
+    "13367": "accuracy1",
+    "13411": "dexterity3",
+    "13576": "lightning9",
+    "13711": "evasion_and_energy_shield18",
+    "13724": "criticals50",
+    "13738": "lightning39",
+    "13769": "mana_regeneration21",
+    "1433": "intelligence49",
+    "14543": "attributes57",
+    "14666": "energy_shield10_",
+    "14725": "attack_speed46",
+    "15408": "energy_shield27",
+    "15782": "attributes53",
+    "15975": "evasion_and_energy_shield27",
+    "162": "shadow_stealth23_",
+    "16387": "attributes41",
+    "16705": "intelligence66",
+    "16790": "mana_regeneration50_",
+    "17024": "lightning16",
+    "17088": "intelligence7",
+    "17366": "evasion_and_energy_shield2",
+    "17672": "attributes77_",
+    "1823": "energy_shield39",
+    "1826": "intelligence18",
+    "18593": "lightning61",
+    "18651": "lightning19",
+    "18678": "AscendancySorceress2Small1",
+    "18970": "evasion_and_energy_shield3",
+    "19206": "shadow_stealth5",
+    "19942": "accuracy53",
+    "20024": "criticals14",
+    "20236": "criticals19",
+    "20677": "criticals29",
+    "20772": "AscendancyWitch3Small3",
+    "20820": "attack_speed10",
+    "21336": "evasion_and_energy_shield26",
+    "2138": "chaos34__",
+    "21568": "attributes52",
+    "21713": "accuracy12",
+    "21746": "dexterity11",
+    "21877": "shadow_stealth45",
+    "22270": "accuracy50",
+    "2254": "witch_sorceress_notable2",
+    "22613": "jewel_slot1996",
+    "22873": "elemental4",
+    "23738": "physical33",
+    "23915": "criticals23",
+    "24165": "attributes56",
+    "24647": "dexterity5",
+    "24958": "dexterity44",
+    "25557": "intelligence62",
+    "25809": "jewel_slot2004",
+    "25971": "attack_speed30",
+    "26085": "AscendancyWitch3Notable3",
+    "26598": "dexterity40",
+    "26638": "AscendancySorceress2Notable1_",
+    "26739": "elemental13",
+    "26905": "lightning22",
+    "2732": "mana_regeneration45",
+    "27491": "energy_shield38",
+    "27785": "lightning_penetration12",
+    "27875": "shock12",
+    "27910": "attack42",
+    "27990": "AscendancySorceress2Small7",
+    "28153": "AscendancySorceress2Notable4",
+    "28431": "AscendancyWitch3Notable6",
+    "2857": "AscendancySorceress1Notable5",
+    "2877": "AscendancyWitch3Notable4",
+    "28975": "lightning29",
+    "28982": "strength48",
+    "29009": "intelligence56",
+    "29361": "evasion_and_energy_shield4",
+    "29432": "energy_shield42__",
+    "29479": "dexterity87",
+    "29611": "strength46",
+    "3025": "intelligence43",
+    "30346": "energy_shield14",
+    "3041": "attributes2",
+    "30494": "attributes49",
+    "30555": "attributes40",
+    "30562": "evasion_and_energy_shield12_",
+    "30973": "dagger11",
+    "30979": "intelligence38",
+    "31765": "dexterity7",
+    "31840": "shadow_stealth21",
+    "32123": "shock9",
+    "3215": "energy_shield35",
+    "32399": "attack_speed11",
+    "3242": "mana_regeneration14",
+    "32474": "attributes4",
+    "32545": "attack_speed47",
+    "32660": "criticals4",
+    "32701": "dexterity39",
+    "32721": "blind12",
+    "33141": "AscendancyWitch3Small6_",
+    "33366": "evasion_and_energy_shield24",
+    "33463": "attributes75",
+    "33570": "AscendancyWitch3Notable5",
+    "33866": "attack_damage3",
+    "34006": "energy_shield21",
+    "34058": "intelligence35_",
+    "34136": "dexterity8",
+    "34168": "criticals3",
+    "3419": "dagger4",
+    "34233": "attack_speed37",
+    "34520": "physical13",
+    "34621": "criticals10",
+    "34814": "shadow_stealth19",
+    "35755": "dagger15",
+    "35896": "intelligence36_",
+    "36293": "lightning_penetration15_",
+    "36479": "lightning41",
+    "36696": "AscendancyWitch3Small5",
+    "36778": "lightning42",
+    "36994": "energy_shield41",
+    "37113": "lightning50",
+    "37279": "lightning52",
+    "37372": "lightning10",
+    "37691": "attack24",
+    "38535": "elemental33",
+    "38676": "attack41__",
+    "38732": "intelligence44",
+    "38969": "accuracy16",
+    "39037": "intelligence17",
+    "39131": "strength44",
+    "39204": "AscendancySorceress1Notable2",
+    "39640": "AscendancySorceress1Notable6",
+    "39886": "intelligence14",
+    "40166": "attack_speed36",
+    "4061": "energy_shield43",
+    "41029": "attributes68",
+    "41159": "lightning53",
+    "41372": "energy_shield7",
+    "4157": "criticals11",
+    "41768": "strength47",
+    "41877": "dexterity43",
+    "4203": "intelligence81",
+    "42070": "accuracy54_",
+    "42736": "attributes39",
+    "42747": "jewel_slot1997",
+    "42750": "attack22",
+    "42857": "attack_speed27",
+    "43128": "AscendancySorceress2Small8",
+    "4328": "intelligence64",
+    "4346": "criticals13",
+    "43691": "dexterity10",
+    "43877": "attack_speed57",
+    "43893": "elemental12",
+    "4423": "dagger17",
+    "44628": "attack_speed26",
+    "44733": "intelligence2",
+    "44871": "energy_shield15",
+    "44872": "attributes79",
+    "46034": "attributes69",
+    "46358": "intelligence37",
+    "46442": "shadow_impale18",
+    "46604": "chaos17",
+    "46628": "intelligence76",
+    "46819": "attributes21",
+    "47080": "lightning60",
+    "47387": "lightning68",
+    "47555": "intelligence13",
+    "47569": "shadow_stealth6",
+    "47895": "attack_speed59",
+    "47931": "intelligence8",
+    "48030": "energy_shield12",
+    "48198": "shadow_monk_notable2",
+    "49046": "attributes38",
+    "49049": "AscendancySorceress2Notable7",
+    "49220": "shadow_monk_notable1",
+    "49320": "dagger10_",
+    "49759": "AscendancySorceress1Small5",
+    "50150": "lightning46",
+    "50469": "attributes66",
+    "50587": "shadow_stealth10",
+    "50635": "attack_speed5",
+    "51142": "AscendancyWitch3Small4",
+    "51335": "fire32",
+    "517": "energy_shield11",
+    "51741": "intelligence25",
+    "51871": "mana_leech20",
+    "5207": "shadow_stealth4",
+    "52215": "dagger9",
+    "52454": "chaos15",
+    "52464": "life_on_kill5",
+    "52533": "shadow_impale19",
+    "5314": "intelligence57",
+    "53266": "lightning7",
+    "53471": "blind16",
+    "535": "criticals45",
+    "53697": "intelligence26",
+    "53960": "intelligence5",
+    "54058": "dagger14",
+    "54176": "shock8",
+    "54678": "shock10",
+    "55088": "criticals12",
+    "55101": "elemental11_",
+    "55463": "shock7",
+    "55575": "physical11",
+    "55668": "intelligence63__",
+    "55708": "lightning_penetration27",
+    "55888": "energy_shield_and_armour8",
+    "55901": "shadow_stealth39",
+    "56045": "dexterity6",
+    "56216": "intelligence21",
+    "56366": "dagger13",
+    "56493": "attack_speed60_",
+    "56935": "intelligence15",
+    "57710": "intelligence16",
+    "57821": "dexterity9",
+    "58002": "physical10",
+    "58016": "elemental39",
+    "58362": "sorcerer_start1",
+    "58387": "chaos14",
+    "59362": "intelligence45",
+    "59376": "intelligence83",
+    "59636": "mana_regeneration22_",
+    "60184": "shadow_stealth24",
+    "60230": "elemental15",
+    "60685": "intelligence19",
+    "61027": "mana18",
+    "61063": "elemental2",
+    "61196": "intelligence10",
+    "61419": "jewel_slot1972",
+    "62436": "energy_shield16",
+    "62677": "intelligence58",
+    "62984": "evasion_and_energy_shield35_",
+    "63002": "AscendancySorceress2Small2",
+    "63084": "shadow_stealth11",
+    "63863": "lightning20__",
+    "64318": "elemental1",
+    "64340": "shadow_impale23_",
+    "64789": "AscendancySorceress1Small1",
+    "65393": "mana_regeneration46",
+    "6715": "energy_shield13",
+    "7207": "shadow_stealth20",
+    "722": "dexterity46",
+    "7246": "AscendancySorceress1Small2",
+    "7424": "energy_shield29",
+    "7576": "attack_damage1",
+    "7777": "elemental37_",
+    "7998": "AscendancySorceress1Small6",
+    "8045": "mana_leech8",
+    "8569": "intelligence79",
+    "858": "chaos13",
+    "8616": "intelligence6",
+    "8631": "criticals5_",
+    "8821": "lightning21",
+    "8867": "AscendancySorceress1Notable1",
+    "8908": "evasion_and_energy_shield20",
+    "9050": "attack25",
+    "9485": "intelligence20",
+    "9642": "energy_shield37"
+  },
+  "slots": {
+    "Amulet": [
+      "Amulet1",
+      0
+    ],
+    "Belt": [
+      "Belt1",
+      0
+    ],
+    "Body Armour": [
+      "BodyArmour1",
+      0
+    ],
+    "Boots": [
+      "Boots1",
+      0
+    ],
+    "Charm 1": [
+      "Flask1",
+      2
+    ],
+    "Charm 2": [
+      "Flask1",
+      3
+    ],
+    "Charm 3": [
+      "Flask1",
+      4
+    ],
+    "Flask 1": [
+      "Flask1",
+      0
+    ],
+    "Flask 2": [
+      "Flask1",
+      1
+    ],
+    "Gloves": [
+      "Gloves1",
+      0
+    ],
+    "Helmet": [
+      "Helm1",
+      0
+    ],
+    "Ring 1": [
+      "Ring1",
+      0
+    ],
+    "Ring 2": [
+      "Ring2",
+      0
+    ],
+    "Ring 3": [
+      "Ring3",
+      0
+    ],
+    "Trinket": [
+      "Trinket1",
+      0
+    ],
+    "Weapon 1": [
+      "Weapon1",
+      0
+    ],
+    "Weapon 1 Set 3": [
+      "Weapon3",
+      0
+    ],
+    "Weapon 1 Swap": [
+      "Weapon2",
+      0
+    ],
+    "Weapon 2": [
+      "Offhand1",
+      0
+    ],
+    "Weapon 2 Set 3": [
+      "Offhand3",
+      0
+    ],
+    "Weapon 2 Swap": [
+      "Offhand2",
+      0
+    ]
+  }
+}

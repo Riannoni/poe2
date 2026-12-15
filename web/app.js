@@ -30,7 +30,7 @@
   function selectedBuild() { return state.data.builds.find((b) => b.id === state.buildId) || state.data.builds[0]; }
   function allProfiles(build) { return [...arr(build.variants), ...arr(build.campaignProfiles)]; }
   function selectedVariant(build) { return allProfiles(build).find((v) => v.id === state.variants[build.id]) || arr(build.variants)[0] || {}; }
-  function manaScope(profile) { return profile.manaScope === 'wholepanel' ? 'Вся активная панель' : profile.manaScope || (profile.kind === 'campaign' ? 'Основная атака; без вспомогательных умений и флакона' : ''); }
+  function manaScope(profile) { return profile.manaScope === 'wholepanel' ? 'Вся активная панель' : profile.manaScope || (profile.kind === 'campaign' ? 'Основная атака без вспомогательных умений и флакона' : ''); }
   function color(build) { return colors[state.data.builds.indexOf(build) % colors.length]; }
   function accent(build) { return `style="--accent:${color(build)}"`; }
   function defaultVariant(build) {
@@ -140,7 +140,7 @@
     const main=v.skills.find(s=>s.enabled&&shortSkill(s)===v.mainSkill);
     const spirit=v.spirit.total-v.spirit.unreserved;
     return `<div class="at-glance">
-      <div><span class="eyebrow">${esc(hand(b,v))} · ${fmt(v.level)} УР.</span><h3>${esc(v.kind==='campaign'?v.plan.title:v.choice)}</h3><p>${esc(v.advice)}</p></div>
+      <div><span class="eyebrow">${esc(hand(b,v))} · ${fmt(v.level)} УР.</span><h3>${esc(v.kind==='campaign'?v.plan.title:v.choice)}</h3><p>${esc(v.advice)}</p>${v.research?'<span class="model-note">Модель боя · без замеров в игре</span>':''}</div>
       <div><span class="eyebrow">${v.mainSkill==='Нападение из тени'?'СВЯЗКА ДЛЯ БОССА':'ОСНОВНАЯ СВЯЗКА'}</span>${gemLine(main)}<button class="small-action" data-jump="skills">Все камни →</button></div>
     </div><div class="vitals"><span>Жизнь <b>${fmt(v.life)}</b></span><span>Щит <b>${fmt(v.es)}</b></span><span>Дух <b>${v.level===5?"не нужен":fmt(spirit)+" из "+fmt(v.spirit.total)}</b></span><span>Мана <b>${signed(v.netMana)}/с</b></span></div>`
   }
@@ -166,7 +166,7 @@
       <div class="stats-grid">${stat('Основная атака / с', fmt(v.dps), v.mainSkill+(v.mode==='manual'?' · '+fmt(v.steadyDps)+' с учётом времени на чары':''))}${stat('Энергетический щит', fmt(v.es), `Жизнь: ${fmt(v.life)}`)}${stat('Физ. макс. удар', fmt(v.physMaxHit), 'При условиях профиля')}${stat('Стих. макс. удар', fmt(v.eleMaxHit), 'При условиях профиля')}${stat('Баланс маны / с', signed(v.netMana), `${manaScope(v) ? manaScope(v) + '. ' : ''}Запас: ${fmt(v.mana)}`, manaClass)}</div>
       <div class="secondary-stats"><span>Шанс попадания <b>${percent(v.hitChance)}</b></span><span>Дух <b>${fmt(v.spirit?.unreserved)} / ${fmt(v.spirit?.total)}</b> свободно</span>${hasResists ? `<span class="resist-list">Сопротивления ${[['fire','Огонь'],['cold','Холод'],['lightning','Молния'],['chaos','Хаос']].map(([key,title]) => `<span class="resist ${key}" title="${title}"><span class="resist-dot" aria-hidden="true"></span>${percent(resists[key])}<span class="sr-only"> ${title}</span></span>`).join('')}</span>` : ''}</div>
       ${v.notes ? `<p class="profile-note">${esc(Array.isArray(v.notes) ? v.notes.join('\n') : v.notes)}</p>` : ''}</details>
-      <div class="actions">${gameLink(v)}${link ? `<a class="button button-primary" href="${link}" download><span class="button-icon">${icons.download}</span>Скачать PoB XML</a>` : '<button type="button" class="button button-primary" data-local-xml>Скачать PoB XML</button>'}<button type="button" class="button" data-copy-code ${v.code ? '' : 'disabled'}><span class="button-icon">${icons.copy}</span>Скопировать код PoB</button><button type="button" class="button button-subtle" data-show-code ${v.code ? '' : 'disabled'}>Показать код</button></div><div id="manual-copy" hidden></div><div class="howto"><a href="https://github.com/Riannoni/poe2/blob/main/docs/GAME-v1.5.md" target="_blank" rel="noopener">Как включить подсказки в игре ↗</a>${v.game.manual.length?`<p>Вручную в игре · ${esc(v.game.manual.join(' / '))}</p>`:''}</div></div>
+      <div class="actions">${gameLink(v)}${link ? `<a class="button button-primary" href="${link}" download><span class="button-icon">${icons.download}</span>Скачать PoB XML</a>` : '<button type="button" class="button button-primary" data-local-xml>Скачать PoB XML</button>'}<button type="button" class="button" data-copy-code ${v.code ? '' : 'disabled'}><span class="button-icon">${icons.copy}</span>Скопировать код PoB</button><button type="button" class="button button-subtle" data-show-code ${v.code ? '' : 'disabled'}>Показать код</button></div><div id="manual-copy" hidden></div><div class="howto"><a href="https://github.com/Riannoni/poe2/blob/main/docs/GAME-v1.6.md" target="_blank" rel="noopener">Как включить подсказки в игре ↗</a>${v.game.manual.length?`<p>Вручную в игре · ${esc(v.game.manual.join(' / '))}</p>`:''}${v.id==='choir90'?`<p>В «Удар грома» с амулета вручную поставьте ${esc(v.skills.find(s=>shortSkill(s)==='Удар грома').supports.join(', '))}.</p>`:''}</div></div>
       <nav class="content-tabs" aria-label="Разделы гайда">${tabs.map(([id,label]) => `<button type="button" class="content-tab ${state.tab === id ? 'is-active' : ''}" data-content-tab="${id}" aria-pressed="${state.tab === id}">${label}</button>`).join('')}</nav><div id="content-panel" class="content-panel"></div>`;
     renderPanel();
   }
@@ -191,7 +191,7 @@
     const stats=`Ур. ${fmt(v.level)} · ${fmt(v.points)} очк. · ${fmt(v.buttons)} кноп.`;
     return `<div class="profile-label"><strong>Этап развития</strong><span class="profile-level">${stats}</span></div>
       <div class="step-bar" role="group" aria-label="Этап развития">${stages.map((s,i)=>`<button type="button" class="step ${marked(b,i)?'done':''} ${i===step?'is-active':''}" data-profile="${esc(targetAt(b,i).id)}" aria-pressed="${i===step}"><span>${marked(b,i)?'✓ ':''}${s}</span><small>${i<8?'ур. '+fmt(targetAt(b,i).level):'Комплекты'}</small></button>`).join('')}</div>
-      ${group.length>1?`<div class="picks"><span>${step===8?'Быстрый выбор':'Цель'}</span>${(step===8?(dagger(b)?[['entry90','Старт'],['swap90','Пара с рунами'],[b.id==='MM-01B'?'solo-better18':'focus90','Фокус и аура'],['focus90',b.id==='MM-01B'?'Повтор':'Быстрые атаки']]:[['entry90','Старт'],['swap-rapid90','Карты'],['swap-rage90','Боссы'],[b.id==='MM-07B'?'focus-rapid90':'solo-lightAura','Фокус и аура'],['focus-rage90','Фокус на босса']]):[['ideal100','Урон'],['campaign100','До экспедиции'],['recovery100','Защита']]).filter(([id],i,a)=>a.findIndex(k=>k[0]===id)===i&&group.some(g=>g.id===id)).map(([id,t])=>`<button data-profile="${id}" class="quick ${v.id===id?'active':''}">${t}</button>`).join('')}</div><details class="wardrobe"><summary>Все комплекты · ${group.length} <span>${esc(v.choice)}</span></summary>${variants}</details>`:''}
+      ${group.length>1?`<div class="picks"><span>${step===8?'Быстрый выбор':'Цель'}</span>${(step===8?(dagger(b)?[['entry90','Старт'],['swap90','Пара с рунами'],[b.id==='MM-01B'?'solo-better18':'focus90','Фокус и аура'],['focus90',b.id==='MM-01B'?'Повтор':'Быстрые атаки']]:[['entry90','Старт'],['swap-rapid90','Карты'],['swap-rage90','Боссы'],[b.id==='MM-07B'?'focus-rapid90':'solo-lightAura','Фокус и аура'],['focus-rage90','Фокус на босса']]):[['ideal100','Урон'],['campaign100','До экспедиции'],['recovery100','Защита']]).filter(([id],i,a)=>a.findIndex(k=>k[0]===id)===i&&group.some(g=>g.id===id)).map(([id,t])=>`<button data-profile="${id}" class="quick ${v.id===id?'active':''}">${t}</button>`).join('')}</div>${step===8?discovery(b,v):''}<details class="wardrobe"><summary>Все комплекты · ${group.length} <span>${esc(v.choice)}</span></summary>${variants}</details>`:''}
 
       ${v.kind!=='campaign'&&b.variants.some(p=>p.id===v.id+'-manual')?`<p class="cost">На долгий бой с боссом рекомендуем <button class="small-action" data-profile="${esc(v.id)}-manual">ручное «Отчаяние»</button>. Для игры без дополнительной кнопки выберите ауру и проверьте потери защиты.</p>`:''}`;
   }
@@ -201,8 +201,43 @@
       <div class="review-grid">${[['Почему я выбрал бы этот гайд',a.edge],['Что меняем у нас',a.fix],['Где остаётся разрыв',a.limit]].map(([k,t])=>`<article><h4>${k}</h4><p>${esc(t)}</p></article>`).join('')}</div>
       <p class="transition">${esc(b.check)}</p><div class="actions">${a.links.map(([n,l])=>`<a class="source-link" href="${url(l)}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join('')}<a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/docs/COMPARISON-v1.3.md">Все пять сравнений</a></div>`;
   }
+  function discovery(b,v) {
+    const choices={
+      'MM-07B':[['guard-rage90','Слабость + скорость'],['stormfast2090','Гроза'],['arcfast90','Цепь молний'],['cascade90','Двойной запуск']],
+      'MM-06B':[['auto-practical90-aura','Защитная аура'],['triple90','Три заклинания'],['conduit90','Два заклинания']],
+      'MM-01B':[['strong90','Стойкие тени'],['fast90','Двойной удар'],['choir90','Хор бури']],
+      'MM-02A':[['strong90','Стойкие тени'],['explode90','Взрывы теней']],
+    }[b.id];
+    if(!choices) return '';
+    return `<div class="picks research-picks"><span>Автоматика · 1.6</span>${choices.map(([id,label])=>
+      `<button class="quick ${v.id===id?'active':''}" data-profile="${id}" aria-pressed="${v.id===id}">${label}</button>`
+    ).join('')}<button class="small-action" data-jump="tests">Сравнить варианты →</button></div>`;
+  }
+  function researchIndex(b) {
+    const group=b.variants.filter(p=>p.research);
+    const guide='<a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/docs/AUTOMATION-v1.6.md" target="_blank" rel="noopener">Условия перехода и расчёты ↗</a>';
+    if(!group.length)return `<div class="cost"><strong>Хрономант · уровень 90</strong><p>Оставьте два меча. На дорогом комплекте «Цепь молний» даёт дефицит 10,3 маны/с. С защитной аурой остаётся +22,6 маны/с.</p><button class="small-action" data-route="${b.id}" data-to="auto-practical90-aura">Посмотреть вариант с аурой →</button> ${guide}</div>`;
+    return `<div class="panel-intro"><div><span class="eyebrow">УРОВЕНЬ 90 · ВЕРСИЯ 1.6</span><h3>Как выбрать автоматику</h3>
+      <p>Числа ниже получены в модели. Для сравнения смотрите, сколько длилась серия, попадали ли дополнительные удары и что теряет герой при замене.</p></div>${guide}</div>
+      ${[...new Set(group.map(p=>p.tier))].map(t=>`<section class="study"><h4>${esc(t.replace('1.6 · ',''))}</h4>
+        ${group.filter(p=>p.tier===t).map(p=>`<article><div><span class="eyebrow">${esc(p.research.kind)}</span>
+        <button class="study-choice" data-route="${b.id}" data-to="${p.id}">${esc(p.choice)} →</button></div>
+        <p>${esc(p.research.result)}</p><p>${esc(p.research.price)}</p></article>`).join('')}</section>`).join('')}`;
+  }
+  function studyPanel(b,v){
+    const r=v.research;
+    const back=b.variants.find(p=>p.id===r.baseId);
+    return `<div class="cost research"><strong>${esc(r.kind)} · модель боя</strong>
+      <p>${esc(r.price)}</p>
+      ${r.section==='hybrid'?'<p>Отрезки по 4 секунды атак и 1 секунде на отход. Серия без чар рассчитана с той же пятой поддержкой. Сравнение камней и вещей ниже начинается с исходного комплекта на четырёх поддержках.</p>':''}
+      <div class="tools">
+      <button class="small-action" data-route="${b.id}" data-to="${back.id}">Открыть исходный комплект · ${esc(back.choice)}</button>
+      ${r.section==='hybrid'?'<button class="small-action" data-route="MM-07B" data-to="guard-rage90">Вернуть ауру и быстрые атаки</button>':''}
+      <a class="source-link" target="_blank" rel="noopener" href="${url(r.url)}">Условия и результаты ↗</a></div>
+      </div>`;
+  }
   function tests(b) {
-    return `<div class="cost"><strong>Проверки версии 1.5</strong><div class="tools">${["swords","cycle","gear"].map((x,i)=>`<a class="source-link" target="_blank" rel="noopener" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.5/${x}">${["Мечи · набор свирепости","Кинжалы · вторая волна теней","Цена рун и качества"][i]} ↗</a>`).join("")}</div></div><div class="panel-intro"><div><h3>Условия срабатывания</h3><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/auto">Сравнить шок, критические удары и ауру ↗</a><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/solo">Открыть проверки второй руки ↗</a><h4>Опыты версии 1.3</h4><p>Для этих проверок нужны дополнительные условия. Указанные эффекты не прибавлены к обычным комплектам.</p></div></div>${b.experiments.map(x=>`<article class="cost"><h4>${esc(x.title)}</h4><p>${esc(x.verdict)}</p><p>${esc(x.detail)}</p><a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/lab/results/v1.3/experiments/${encodeURIComponent(x.xml)}">Экспериментальный XML</a></article>`).join('')||`<p>Для этого билда доступны обычные варианты с проклятием. Срабатывание от критов исследовано только у Лича теневых клинков.</p>`}<div class="actions"><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.3/experiments/">Результаты четырёх экспериментов</a></div>`;
+    return `${researchIndex(b)}<div class="cost"><strong>Проверки версии 1.5</strong><div class="tools">${["swords","cycle","gear"].map((x,i)=>`<a class="source-link" target="_blank" rel="noopener" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.5/${x}">${["Мечи · набор свирепости","Кинжалы · вторая волна теней","Цена рун и качества"][i]} ↗</a>`).join("")}</div></div><div class="panel-intro"><div><h3>Условия срабатывания</h3><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/auto">Сравнить шок, критические удары и ауру ↗</a><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/solo">Открыть проверки второй руки ↗</a><h4>Опыты версии 1.3</h4><p>Для этих проверок нужны дополнительные условия. Указанные эффекты не прибавлены к обычным комплектам.</p></div></div>${b.experiments.map(x=>`<article class="cost"><h4>${esc(x.title)}</h4><p>${esc(x.verdict)}</p><p>${esc(x.detail)}</p><a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/lab/results/v1.3/experiments/${encodeURIComponent(x.xml)}">Экспериментальный XML</a></article>`).join('')||`<p>Для этого билда доступны обычные варианты с проклятием. Срабатывание от критов исследовано только у Лича теневых клинков.</p>`}<div class="actions"><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.3/experiments/">Результаты четырёх экспериментов</a></div>`;
   }
   function deltaPanel(v){
     const d=v.delta;
@@ -214,6 +249,7 @@
     <button class="small-action" data-advance="${esc(d.id)}">Посмотреть исходный комплект</button></details>`;
   }
   function verdict(b,v) {
+    if(v.research)return studyPanel(b,v);
     const d=v.duel;
     if(d){
       const other=b.variants.find(p=>p.id===v.id.replace(d.mode,d.mode==='rapid'?'rage':'rapid')).duel;
@@ -259,7 +295,7 @@
   }
   function renderSkills(v) {
     const skills = [...arr(v.skills)].sort((a,b)=>Number(shortSkill(b)===v.mainSkill)-Number(shortSkill(a)===v.mainSkill));
-    return `<div class="panel-intro"><div><h3>Навыки и поддержки</h3><p>Ставьте поддержки слева направо по мере открытия гнёзд. Встроенные умения даёт экипировка или дерево.</p></div></div>${skills.length ? `<div class="skill-grid">${skills.map((skill) => `<article class="skill-card ${skill.enabled === false ? 'is-disabled' : ''}"><div class="skill-top"><h4 class="skill-title"><span class="skill-icon" aria-hidden="true"></span>${esc(skill.name)}</h4><span class="skill-status">${!skill.enabled?'Отключено':skill.granted?'Встроено':shortSkill(skill)===v.mainSkill?'Основное':v.actions.includes(shortSkill(skill))?'На панели':'Постоянное'}</span></div>${arr(skill.supports).length ? `<div class="support-list">${skill.supports.map((support,i) => `<span class="support-chip"><b>${i+1}</b> ${esc(support)}</span>`).join('')}</div>` : '<span class="no-supports">Без поддержек</span>'}</article>`).join('')}</div>` : empty('Список навыков отсутствует в этом профиле.')}`;
+    return `<div class="panel-intro"><div><h3>Навыки и поддержки</h3><p>Ставьте камни слева направо. Для метакамня указаны и чары, и их поддержки. Встроенные умения даёт экипировка или дерево.</p></div></div>${skills.length ? `<div class="skill-grid">${skills.map((skill) => `<article class="skill-card ${skill.enabled === false ? 'is-disabled' : ''}"><div class="skill-top"><h4 class="skill-title"><span class="skill-icon" aria-hidden="true"></span>${esc(skill.name)}</h4><span class="skill-status">${!skill.enabled?'Отключено':skill.granted?'Встроено':shortSkill(skill)===v.mainSkill?'Основное':v.actions.includes(shortSkill(skill))?'На панели':shortSkill(skill).startsWith('Сотворение чар')?'Метакамень':'Постоянное'}</span></div>${arr(skill.supports).length ? `<div class="support-list">${skill.supports.map((support,i) => `<span class="support-chip"><b>${i+1}</b> ${esc(support)}</span>`).join('')}</div>` : '<span class="no-supports">Без поддержек</span>'}</article>`).join('')}</div>` : empty('Список навыков отсутствует в этом профиле.')}`;
   }
 
   function renderRotation(b) {
@@ -510,7 +546,7 @@
 
   async function init() {
     try {
-      const response = window.OFFLINE ? {ok:true,json:()=>window.OFFLINE} : await fetch('./data.json?v=15', { cache: 'no-cache' });
+      const response = window.OFFLINE ? {ok:true,json:()=>window.OFFLINE} : await fetch('./data.json?v=16', { cache: 'no-cache' });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       if (!data || !Array.isArray(data.builds) || !data.builds.length) throw new Error('В файле нет профилей билдов');
