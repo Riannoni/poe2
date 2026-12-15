@@ -1,0 +1,97 @@
+slot,base,itemLevel,actual,affixId,type,minItemLevel,group,nativeRange
+Weapon 1,Kalguuran Shortsword,85,179% increased Physical Damage,LocalIncreasedPhysicalDamagePercent8,Prefix,82,LocalPhysicalDamagePercent,(170-179)% increased Physical Damage
+Weapon 1,Kalguuran Shortsword,85,Adds 39 to 66 Physical Damage,LocalAddedPhysicalDamage9,Prefix,75,LocalPhysicalDamage,Adds (26-39) to (44-66) Physical Damage
+Weapon 1,Kalguuran Shortsword,85,100% increased Elemental Damage with Attacks,WeaponElementalDamage6_,Prefix,81,IncreasedWeaponElementalDamagePercent,(87-100)% increased Elemental Damage with Attacks
+Weapon 1,Kalguuran Shortsword,85,28% increased Attack Speed,LocalIncreasedAttackSpeed8,Suffix,77,LocalIncreasedAttackSpeed,(26-28)% increased Attack Speed
+Weapon 1,Kalguuran Shortsword,85,66% increased Critical Hit Chance,LocalIncreasedCriticalStrikeChance6,Suffix,73,LocalCriticalStrikeChance,(57-66)% increased Critical Hit Chance
+Weapon 1,Kalguuran Shortsword,85,+4 to Level of all Melee Skills,GlobalMeleeSkillGemLevelWeapon5,Suffix,81,GlobalIncreaseMeleeSkillGemLevel,+4 to Level of all Melee Skills
+Gloves,Vaal Gloves,85,100% increased Energy Shield,LocalIncreasedEnergyShieldPercent7_,Prefix,65,LocalEnergyShieldPercent,(92-100)% increased Energy Shield
+Gloves,Vaal Gloves,85,+60 to maximum Energy Shield,LocalIncreasedEnergyShield7,Prefix,54,LocalEnergyShield,+(48-60) to maximum Energy Shield
+Gloves,Vaal Gloves,85,+159 to maximum Life,IncreasedLife9,Prefix,60,IncreasedLife,+(140-159) to maximum Life
+Gloves,Vaal Gloves,85,+45% to Fire Resistance,FireResist8,Suffix,82,FireResistance,+(41-45)% to Fire Resistance
+Gloves,Vaal Gloves,85,+2 to Level of all Melee Skills,GlobalMeleeSkillGemLevel2,Suffix,41,GlobalIncreaseMeleeSkillGemLevel,+2 to Level of all Melee Skills
+Gloves,Vaal Gloves,85,+27% to Chaos Resistance,ChaosResist6,Suffix,81,ChaosResistance,+(24-27)% to Chaos Resistance
+Boots,Sandsworn Sandals,85,100% increased Energy Shield,LocalIncreasedEnergyShieldPercent7_,Prefix,65,LocalEnergyShieldPercent,(92-100)% increased Energy Shield
+Boots,Sandsworn Sandals,85,+159 to maximum Life,IncreasedLife9,Prefix,60,IncreasedLife,+(140-159) to maximum Life
+Boots,Sandsworn Sandals,85,35% increased Movement Speed,MovementVelocity6,Prefix,82,MovementVelocity,35% increased Movement Speed
+Boots,Sandsworn Sandals,85,+45% to Cold Resistance,ColdResist8,Suffix,82,ColdResistance,+(41-45)% to Cold Resistance
+Boots,Sandsworn Sandals,85,+45% to Lightning Resistance,LightningResist8,Suffix,82,LightningResistance,+(41-45)% to Lightning Resistance
+Boots,Sandsworn Sandals,85,+27% to Chaos Resistance,ChaosResist6,Suffix,81,ChaosResistance,+(24-27)% to Chaos Resistance
+Body Armour,Sacramental Robe,85,110% increased Energy Shield,LocalIncreasedEnergyShieldPercent8,Prefix,75,LocalEnergyShieldPercent,(101-110)% increased Energy Shield
+Body Armour,Sacramental Robe,85,+96 to maximum Energy Shield,LocalIncreasedEnergyShield11,Prefix,79,LocalEnergyShield,+(91-96) to maximum Energy Shield
+Body Armour,Sacramental Robe,85,+45% to Fire Resistance,FireResist8,Suffix,82,FireResistance,+(41-45)% to Fire Resistance
+Body Armour,Sacramental Robe,85,+45% to Cold Resistance,ColdResist8,Suffix,82,ColdResistance,+(41-45)% to Cold Resistance
+Body Armour,Sacramental Robe,85,+45% to Lightning Resistance,LightningResist8,Suffix,82,LightningResistance,+(41-45)% to Lightning Resistance
+Body Armour,Sacramental Robe,85,+59 to Spirit,IncreasedSpirit8,Prefix,78,BaseSpirit,+(57-61) to Spirit
+Amulet,Jade Amulet,85,+159 to maximum Life,IncreasedLife9,Prefix,60,IncreasedLife,+(140-159) to maximum Life
+Amulet,Jade Amulet,85,+189 to maximum Mana,IncreasedMana13,Prefix,82,IncreasedMana,+(180-189) to maximum Mana
+Amulet,Jade Amulet,85,+50 to Spirit,IncreasedSpirit5,Prefix,54,BaseSpirit,+(47-50) to Spirit
+Amulet,Jade Amulet,85,+33 to Strength,Strength8,Suffix,74,Strength,+(31-33) to Strength
+Amulet,Jade Amulet,85,+3 to Level of all Melee Skills,GlobalMeleeSkillGemLevel3,Suffix,75,GlobalIncreaseMeleeSkillGemLevel,+3 to Level of all Melee Skills
+Amulet,Jade Amulet,85,69% increased Mana Regeneration Rate,ManaRegeneration6,Suffix,79,ManaRegeneration,(60-69)% increased Mana Regeneration Rate
+Ring 1,Ruby Ring,85,+139 to maximum Life,IncreasedLife8,Prefix,54,IncreasedLife,+(120-139) to maximum Life
+Ring 1,Ruby Ring,85,+179 to maximum Mana,IncreasedMana12,Prefix,75,IncreasedMana,+(165-179) to maximum Mana
+Ring 1,Ruby Ring,85,Adds 4 to 71 Lightning damage to Attacks,AddedLightningDamage9,Prefix,75,LightningDamage,Adds (1-4) to (60-71) Lightning damage to Attacks
+Ring 1,Ruby Ring,85,+33 to Dexterity,Dexterity8,Suffix,74,Dexterity,+(31-33) to Dexterity
+Ring 1,Ruby Ring,85,+45% to Fire Resistance,FireResist8,Suffix,82,FireResistance,+(41-45)% to Fire Resistance
+Ring 1,Ruby Ring,85,69% increased Mana Regeneration Rate,ManaRegeneration6,Suffix,79,ManaRegeneration,(60-69)% increased Mana Regeneration Rate
+Ring 2,Sapphire Ring,85,+139 to maximum Life,IncreasedLife8,Prefix,54,IncreasedLife,+(120-139) to maximum Life
+Ring 2,Sapphire Ring,85,+179 to maximum Mana,IncreasedMana12,Prefix,75,IncreasedMana,+(165-179) to maximum Mana
+Ring 2,Sapphire Ring,85,Adds 4 to 71 Lightning damage to Attacks,AddedLightningDamage9,Prefix,75,LightningDamage,Adds (1-4) to (60-71) Lightning damage to Attacks
+Ring 2,Sapphire Ring,85,+45% to Cold Resistance,ColdResist8,Suffix,82,ColdResistance,+(41-45)% to Cold Resistance
+Ring 2,Sapphire Ring,85,69% increased Mana Regeneration Rate,ManaRegeneration6,Suffix,79,ManaRegeneration,(60-69)% increased Mana Regeneration Rate
+Ring 2,Sapphire Ring,85,+27% to Chaos Resistance,ChaosResist6,Suffix,81,ChaosResistance,+(24-27)% to Chaos Resistance
+Belt,Linen Belt,85,+179 to maximum Life,IncreasedLife10,Prefix,65,IncreasedLife,+(160-179) to maximum Life
+Belt,Linen Belt,85,+124 to maximum Mana,IncreasedMana9,Prefix,60,IncreasedMana,+(105-124) to maximum Mana
+Belt,Linen Belt,85,+36 to Strength,Strength9,Suffix,81,Strength,+(34-36) to Strength
+Belt,Linen Belt,85,+27% to Chaos Resistance,ChaosResist6,Suffix,81,ChaosResistance,+(24-27)% to Chaos Resistance
+Belt,Linen Belt,85,+45% to Lightning Resistance,LightningResist8,Suffix,82,LightningResistance,+(41-45)% to Lightning Resistance
+Belt,Linen Belt,85,33% increased Charm Effect Duration,BeltIncreasedCharmDuration5,Prefix,75,BeltIncreasedCharmDuration,(28-33)% increased Charm Effect Duration
+Weapon 2,Kalguuran Shortsword,85,179% increased Physical Damage,LocalIncreasedPhysicalDamagePercent8,Prefix,82,LocalPhysicalDamagePercent,(170-179)% increased Physical Damage
+Weapon 2,Kalguuran Shortsword,85,Adds 39 to 66 Physical Damage,LocalAddedPhysicalDamage9,Prefix,75,LocalPhysicalDamage,Adds (26-39) to (44-66) Physical Damage
+Weapon 2,Kalguuran Shortsword,85,100% increased Elemental Damage with Attacks,WeaponElementalDamage6_,Prefix,81,IncreasedWeaponElementalDamagePercent,(87-100)% increased Elemental Damage with Attacks
+Weapon 2,Kalguuran Shortsword,85,28% increased Attack Speed,LocalIncreasedAttackSpeed8,Suffix,77,LocalIncreasedAttackSpeed,(26-28)% increased Attack Speed
+Weapon 2,Kalguuran Shortsword,85,66% increased Critical Hit Chance,LocalIncreasedCriticalStrikeChance6,Suffix,73,LocalCriticalStrikeChance,(57-66)% increased Critical Hit Chance
+Weapon 2,Kalguuran Shortsword,85,+4 to Level of all Melee Skills,GlobalMeleeSkillGemLevelWeapon5,Suffix,81,GlobalIncreaseMeleeSkillGemLevel,+4 to Level of all Melee Skills
+Ring 2,Sapphire Ring,85,+139 to maximum Life,IncreasedLife8,Prefix,54,IncreasedLife,+(120-139) to maximum Life
+Ring 2,Sapphire Ring,85,+179 to maximum Mana,IncreasedMana12,Prefix,75,IncreasedMana,+(165-179) to maximum Mana
+Ring 2,Sapphire Ring,85,Adds 4 to 71 Lightning damage to Attacks,AddedLightningDamage9,Prefix,75,LightningDamage,Adds (1-4) to (60-71) Lightning damage to Attacks
+Ring 2,Sapphire Ring,85,+33 to Dexterity,Dexterity8,Suffix,74,Dexterity,+(31-33) to Dexterity
+Ring 2,Sapphire Ring,85,69% increased Mana Regeneration Rate,ManaRegeneration6,Suffix,79,ManaRegeneration,(60-69)% increased Mana Regeneration Rate
+Ring 2,Sapphire Ring,85,+27% to Chaos Resistance,ChaosResist6,Suffix,81,ChaosResistance,+(24-27)% to Chaos Resistance
+Helmet,Kamasan Tiara,85,100% increased Energy Shield,LocalIncreasedEnergyShieldPercent7_,Prefix,65,LocalEnergyShieldPercent,(92-100)% increased Energy Shield
+Helmet,Kamasan Tiara,85,+73 to maximum Energy Shield,LocalIncreasedEnergyShield8,Prefix,60,LocalEnergyShield,+(61-73) to maximum Energy Shield
+Helmet,Kamasan Tiara,85,+179 to maximum Life,IncreasedLife10,Prefix,65,IncreasedLife,+(160-179) to maximum Life
+Helmet,Kamasan Tiara,85,+45% to Fire Resistance,FireResist8,Suffix,82,FireResistance,+(41-45)% to Fire Resistance
+Helmet,Kamasan Tiara,85,+45% to Cold Resistance,ColdResist8,Suffix,82,ColdResistance,+(41-45)% to Cold Resistance
+Helmet,Kamasan Tiara,85,+45% to Lightning Resistance,LightningResist8,Suffix,82,LightningResistance,+(41-45)% to Lightning Resistance
+Weapon 1,Messer,85,179% increased Physical Damage,LocalIncreasedPhysicalDamagePercent8,Prefix,82,LocalPhysicalDamagePercent,(170-179)% increased Physical Damage
+Weapon 1,Messer,85,Adds 39 to 66 Physical Damage,LocalAddedPhysicalDamage9,Prefix,75,LocalPhysicalDamage,Adds (26-39) to (44-66) Physical Damage
+Weapon 1,Messer,85,100% increased Elemental Damage with Attacks,WeaponElementalDamage6_,Prefix,81,IncreasedWeaponElementalDamagePercent,(87-100)% increased Elemental Damage with Attacks
+Weapon 1,Messer,85,28% increased Attack Speed,LocalIncreasedAttackSpeed8,Suffix,77,LocalIncreasedAttackSpeed,(26-28)% increased Attack Speed
+Weapon 1,Messer,85,66% increased Critical Hit Chance,LocalIncreasedCriticalStrikeChance6,Suffix,73,LocalCriticalStrikeChance,(57-66)% increased Critical Hit Chance
+Weapon 1,Messer,85,+4 to Level of all Melee Skills,GlobalMeleeSkillGemLevelWeapon5,Suffix,81,GlobalIncreaseMeleeSkillGemLevel,+4 to Level of all Melee Skills
+Weapon 2,Messer,85,179% increased Physical Damage,LocalIncreasedPhysicalDamagePercent8,Prefix,82,LocalPhysicalDamagePercent,(170-179)% increased Physical Damage
+Weapon 2,Messer,85,Adds 39 to 66 Physical Damage,LocalAddedPhysicalDamage9,Prefix,75,LocalPhysicalDamage,Adds (26-39) to (44-66) Physical Damage
+Weapon 2,Messer,85,100% increased Elemental Damage with Attacks,WeaponElementalDamage6_,Prefix,81,IncreasedWeaponElementalDamagePercent,(87-100)% increased Elemental Damage with Attacks
+Weapon 2,Messer,85,28% increased Attack Speed,LocalIncreasedAttackSpeed8,Suffix,77,LocalIncreasedAttackSpeed,(26-28)% increased Attack Speed
+Weapon 2,Messer,85,66% increased Critical Hit Chance,LocalIncreasedCriticalStrikeChance6,Suffix,73,LocalCriticalStrikeChance,(57-66)% increased Critical Hit Chance
+Weapon 2,Messer,85,+4 to Level of all Melee Skills,GlobalMeleeSkillGemLevelWeapon5,Suffix,81,GlobalIncreaseMeleeSkillGemLevel,+4 to Level of all Melee Skills
+Ring 1,Ruby Ring,85,+139 to maximum Life,IncreasedLife8,Prefix,54,IncreasedLife,+(120-139) to maximum Life
+Ring 1,Ruby Ring,85,+179 to maximum Mana,IncreasedMana12,Prefix,75,IncreasedMana,+(165-179) to maximum Mana
+Ring 1,Ruby Ring,85,Adds 4 to 71 Lightning damage to Attacks,AddedLightningDamage9,Prefix,75,LightningDamage,Adds (1-4) to (60-71) Lightning damage to Attacks
+Ring 1,Ruby Ring,85,+33 to Dexterity,Dexterity8,Suffix,74,Dexterity,+(31-33) to Dexterity
+Ring 1,Ruby Ring,85,+33 to Intelligence,Intelligence8,Suffix,74,Intelligence,+(31-33) to Intelligence
+Ring 1,Ruby Ring,85,69% increased Mana Regeneration Rate,ManaRegeneration6,Suffix,79,ManaRegeneration,(60-69)% increased Mana Regeneration Rate
+Body Armour,Sacramental Robe,85,110% increased Energy Shield,LocalIncreasedEnergyShieldPercent8,Prefix,75,LocalEnergyShieldPercent,(101-110)% increased Energy Shield
+Body Armour,Sacramental Robe,85,+96 to maximum Energy Shield,LocalIncreasedEnergyShield11,Prefix,79,LocalEnergyShield,+(91-96) to maximum Energy Shield
+Body Armour,Sacramental Robe,85,+250 to maximum Life,IncreasedLife13,Prefix,80,IncreasedLife,+(225-250) to maximum Life
+Body Armour,Sacramental Robe,85,+45% to Fire Resistance,FireResist8,Suffix,82,FireResistance,+(41-45)% to Fire Resistance
+Body Armour,Sacramental Robe,85,+45% to Cold Resistance,ColdResist8,Suffix,82,ColdResistance,+(41-45)% to Cold Resistance
+Body Armour,Sacramental Robe,85,+33 to Intelligence,Intelligence8,Suffix,74,Intelligence,+(31-33) to Intelligence
+Body Armour,Sacramental Robe,85,110% increased Energy Shield,LocalIncreasedEnergyShieldPercent8,Prefix,75,LocalEnergyShieldPercent,(101-110)% increased Energy Shield
+Body Armour,Sacramental Robe,85,+96 to maximum Energy Shield,LocalIncreasedEnergyShield11,Prefix,79,LocalEnergyShield,+(91-96) to maximum Energy Shield
+Body Armour,Sacramental Robe,85,+250 to maximum Life,IncreasedLife13,Prefix,80,IncreasedLife,+(225-250) to maximum Life
+Body Armour,Sacramental Robe,85,+45% to Fire Resistance,FireResist8,Suffix,82,FireResistance,+(41-45)% to Fire Resistance
+Body Armour,Sacramental Robe,85,+45% to Cold Resistance,ColdResist8,Suffix,82,ColdResistance,+(41-45)% to Cold Resistance
+Body Armour,Sacramental Robe,85,+45% to Lightning Resistance,LightningResist8,Suffix,82,LightningResistance,+(41-45)% to Lightning Resistance
