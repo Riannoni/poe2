@@ -81,6 +81,7 @@ footer{margin-top:22px;color:var(--dim);font-size:14px}
 </nav>
 <small id="origin"></small>
 <h1 id="hero"></h1>
+<div id="combat" hidden style="margin:0 0 16px"><a id="combatLink" href="../guide/">Кнопки и Восхождение</a></div>
 <p>Иди по порядку от первого акта до карт. При смене акта продолжай с того же шага.</p>
 <section>
 <label for="points">Сколько обычных очков уже вложено?</label>
@@ -164,6 +165,9 @@ function start(){
  el('origin').textContent=(hero.className==='ведьмы'?'Ведьма':'Волшебница')+' → '+hero.ascName;
  el('ascTitle').textContent='Восхождение · '+hero.ascName;
  el('hero').textContent=hero.name;document.title=hero.name+' · Пассивные умения';
+ el('combat').hidden=!['swords','daggers'].includes(key);
+ el('combatLink').href='../guide/#'+(key==='daggers'?'daggers':'rotation');
+ el('combatLink').textContent=key==='daggers'?'Кинжалы · тени, мана и сравнение с Чаюлой →':'Мечи · кнопки, перезарядка Y и выбор Лича →';
  el('download').href=hero.file;input.max=hero.steps.length;
  draw('asc',hero.asc,hero.asc,true,true);
  const points=new URLSearchParams(settings.join('&')).get('points');

@@ -1,5 +1,7 @@
 # PoE 2 · Пять мили-магов
 
+**[Лич 1.9 · кнопки, рывок и сравнение Восхождений](docs/LICH-v1.9.md)** · [Открыть памятку](https://xavoks-oura.jo3.org/poe2/guide/) · [Таблицы и код](lab/results/v1.9/)
+
 **Итоги 1.7 · планировщик 1.6 · 15 декабря 2026 года · PoE 2 1.0.0b · Path of Building 2 v0.26.0**
 
 **[Прокачка 1.8 · все пять билдов без сброса, сравнение и файлы для игры](docs/PATHS-v1.8.md)** · [59 XML и расчёты](https://github.com/Riannoni/poe2/raw/main/lab/results/v1.8/paths.zip)

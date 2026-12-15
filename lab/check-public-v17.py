@@ -20,7 +20,7 @@ def validate(folder):
     assert not any(p.is_symlink() for p in folder.rglob('*'))
     files = {f.relative_to(folder).as_posix():digest(f.read_bytes()) for f in folder.rglob('*') if f.is_file()}
     data = json.loads((folder/'data.json').read_bytes())
-    assert len(files)==549 and data['meta']['revision']=='1.7'
+    assert len(files)==550 and data['meta']['revision']=='1.7'
     assert len(data['builds'])==5 and len(data['research17'])==132
     assert sum(len(b['variants'])+len(b['campaignProfiles']) for b in data['builds'])==200
     for b in data['builds']:
@@ -40,7 +40,9 @@ def validate(folder):
     page=(folder/'index.html').read_text()
     assert 'data-jump="latest"' in page and 'quickstart.zip' in page
     assert all(f+'?v=17' in page for f in ('styles.css','app.js'))
-    assert 'href="./witch/"' in page
+    assert 'href="./witch/"' in page and 'href="./guide/"' in page
+    from check_lich19 import verify
+    verify(folder)
     page = (folder/'witch/index.html').read_text()
     plans, _ = json.JSONDecoder().raw_decode(page.split('const data=', 1)[1])
     expected = dict(swords='MM-07B', daggers='MM-01B', chrono='MM-03B', storm='MM-06B', ghost='MM-02A')
@@ -97,7 +99,7 @@ def online(url, files):
     root=urlsplit(url)
     assert root.scheme=='https' and root.hostname and root.path.endswith('/')
     assert not root.query and not root.fragment and not root.username
-    checks=list(files.items())+[('',files['index.html']), ('witch/',files['witch/index.html'])]
+    checks=list(files.items())+[('',files['index.html']), ('witch/',files['witch/index.html']), ('guide/',files['guide/index.html'])]
     checks+=[(k+'?v=17',files[k]) for k in ('app.js','styles.css','data.json')]
     def worker(part):
         connection=http.client.HTTPSConnection(root.hostname, root.port, timeout=16)
