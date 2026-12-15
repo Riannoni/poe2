@@ -2,6 +2,8 @@
 from pathlib import Path
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+import csv
+import io
 import hashlib
 import http.client
 import json
@@ -18,7 +20,7 @@ def validate(folder):
     assert not any(p.is_symlink() for p in folder.rglob('*'))
     files = {f.relative_to(folder).as_posix():digest(f.read_bytes()) for f in folder.rglob('*') if f.is_file()}
     data = json.loads((folder/'data.json').read_bytes())
-    assert len(files)==545 and data['meta']['revision']=='1.7'
+    assert len(files)==549 and data['meta']['revision']=='1.7'
     assert len(data['builds'])==5 and len(data['research17'])==132
     assert sum(len(b['variants'])+len(b['campaignProfiles']) for b in data['builds'])==200
     for b in data['builds']:
@@ -41,7 +43,39 @@ def validate(folder):
     assert 'href="./witch/"' in page
     page = (folder/'witch/index.html').read_text()
     plans, _ = json.JSONDecoder().raw_decode(page.split('const data=', 1)[1])
-    for key, file in [('swords', 'MM-07B.build'), ('daggers', 'MM-01B.build')]:
+    expected = dict(swords='MM-07B', daggers='MM-01B', chrono='MM-03B', storm='MM-06B', ghost='MM-02A')
+    assert set(plans) == set(expected)
+    with zipfile.ZipFile(folder/'witch/paths.zip') as archive:
+        orders = json.loads(archive.read('reports/orders.json'))
+        rows = list(csv.DictReader(io.StringIO(archive.read('reports/comparison.csv').decode())))
+        audit = list(csv.DictReader(io.StringIO(archive.read('reports/reimport.csv').decode())))
+        assert len(rows) == len(audit) == 59 and sum(bool(r['TotalDPS_old']) for r in rows) == 54
+        assert {r['hero'] for r in rows} == set(expected.values())
+        for r in rows:
+            assert float(r['HitChance']) == 100 and float(r['netNoLeech']) > 0 and float(r['SpiritUnreserved']) >= 0
+            assert all(float(r[a]) >= float(r['Req'+a]) for a in ('Str', 'Dex', 'Int'))
+            if r['TotalDPS_old']:
+                for metric in ('TotalDPS', 'PhysicalMaximumHitTaken', 'TotalEHP', 'Speed'):
+                    assert float(r[metric]) >= float(r[metric+'_old'])
+        for r in audit:
+            hero = r['id'][:6]
+            assert hero in expected.values() and r['status'] == 'pass' and int(r['warnings']) == 0
+            xml = archive.read(hero+'/'+r['id']+'.xml')
+            assert digest(xml) == r['sha256']
+            tree = ET.fromstring(xml).find('Tree/Spec')
+            nodes = set(map(int, tree.get('nodes').split(',')))
+            steps = orders[hero]['ordinary']
+            asc = orders[hero]['ascendancy']
+            for seq in (steps, asc):
+                selected = set(seq) & nodes
+                assert selected == set(seq[:len(selected)])
+            for name, title in [('intNodes', 'Интеллект'), ('strNodes', 'Сила'), ('dexNodes', 'Ловкость')]:
+                values = tree.find('Overrides/AttributeOverride').get(name, '')
+                assert {int(x) for x in values.split(',') if x} == {int(x) for x, v in orders[hero]['attributes'].items() if v == title and int(x) in nodes}
+    for key, hero in expected.items():
+        file = hero+'.build'
+        assert [x['id'] for x in plans[key]['steps']] == orders[hero]['ordinary']
+        assert [x['id'] for x in plans[key]['asc']] == orders[hero]['ascendancy']
         guide = plans[key]
         build = json.loads((folder/'witch'/file).read_bytes())
         assert guide['file'] == file and guide['name'] == build['name']
