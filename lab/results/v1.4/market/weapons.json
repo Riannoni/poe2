@@ -1,0 +1,152 @@
+{
+  "budget": [
+    {
+      "pdps": 238.5,
+      "aps": 1.5,
+      "base": "Messer",
+      "raw": "Rarity: RARE\nTrade Blade 1\nMesser\nItem Level: 78\nQuality: 0\nLevelReq: 77\nImplicits: 2\nGrants Skill: Parry\nReady Stance has 25% less Movement Speed Penalty\n90% increased Physical Damage\nAdds 13 to 24 Physical Damage\nAdds 25 to 43 Fire Damage\n+26 to Dexterity\nLeeches 7.1% of Physical Damage as Mana\n34% increased Critical Hit Chance",
+      "pdpsTrade": 285.75,
+      "cost": {
+        "type": "~b/o",
+        "amount": 4,
+        "currency": "exalted"
+      }
+    },
+    {
+      "pdps": 258.0,
+      "aps": 1.5,
+      "base": "Messer",
+      "raw": "Rarity: RARE\nTrade Blade 2\nMesser\nItem Level: 82\nQuality: 13\nLevelReq: 77\nImplicits: 2\nGrants Skill: Parry\nReady Stance has 25% less Movement Speed Penalty\n47% increased Physical Damage\nAdds 25 to 52 Physical Damage\n+110 to Accuracy Rating\n+13% to Critical Damage Bonus\n35% reduced Attribute Requirements\nGain 39 Life per enemy killed",
+      "pdpsTrade": 273.75,
+      "cost": {
+        "type": "~b/o",
+        "amount": 5,
+        "currency": "exalted"
+      }
+    },
+    {
+      "pdps": 161.57,
+      "aps": 2.14,
+      "base": "Spectral Kris",
+      "raw": "Rarity: RARE\nTrade Dagger 1\nSpectral Kris\nItem Level: 84\nQuality: 0\nLevelReq: 76\nImplicits: 1\n+7 to Maximum Darkness\n107% increased Physical Damage\nAdds 27 to 40 Fire Damage\n+47 to Accuracy Rating\n22% increased Attack Speed\n25% reduced Attribute Requirements\n15% increased Light Radius",
+      "pdpsTrade": 194.74,
+      "cost": {
+        "type": "~b/o",
+        "amount": 5,
+        "currency": "exalted"
+      }
+    },
+    {
+      "pdps": 146.3,
+      "aps": 1.9,
+      "base": "Honed Dagger",
+      "raw": "Rarity: RARE\nTrade Dagger 2\nHoned Dagger\nItem Level: 72\nQuality: 0\nLevelReq: 72\nImplicits: 0\n42% increased Physical Damage\nAdds 13 to 22 Physical Damage\nAdds 8 to 13 Cold Damage\n+95 to Accuracy Rating\n25% reduced Attribute Requirements",
+      "pdpsTrade": 174.8,
+      "cost": {
+        "type": "~b/o",
+        "amount": 3,
+        "currency": "exalted"
+      }
+    }
+  ],
+  "reference": [
+    {
+      "pdps": 277.78,
+      "aps": 1.72,
+      "base": "Messer",
+      "raw": "Rarity: RARE\nTrade Blade 1\nMesser\nItem Level: 80\nQuality: 0\nLevelReq: 77\nImplicits: 2\nGrants Skill: Parry\nReady Stance has 25% less Movement Speed Penalty\n107% increased Physical Damage\nAdds 10 to 16 Physical Damage\n+74 to Accuracy Rating\n+25% to Critical Damage Bonus\n15% increased Attack Speed\nGain 36 Life per enemy killed",
+      "pdpsTrade": 332.82,
+      "cost": {
+        "type": "~b/o",
+        "amount": 1,
+        "currency": "divine"
+      }
+    },
+    {
+      "pdps": 307.12,
+      "aps": 1.75,
+      "base": "Messer",
+      "raw": "Rarity: RARE\nTrade Blade 2\nMesser\nItem Level: 79\nQuality: 0\nSockets: S\nLevelReq: 77\nImplicits: 2\nGrants Skill: Parry\nReady Stance has 25% less Movement Speed Penalty\n127% increased Physical Damage\nAdds 33 to 52 Cold Damage\n17% increased Attack Speed\nGain 31 Mana per enemy killed\n22% increased Critical Hit Chance\nAdds 9 to 16 Physical Damage",
+      "pdpsTrade": 369.25,
+      "cost": {
+        "type": "~b/o",
+        "amount": 1,
+        "currency": "divine"
+      }
+    },
+    {
+      "pdps": 289.08,
+      "aps": 2.19,
+      "base": "Honed Dagger",
+      "raw": "Rarity: RARE\nTrade Dagger 1\nHoned Dagger\nItem Level: 75\nQuality: 20\nSockets: S\nRune: Greater Iron Rune\nLevelReq: 72\nImplicits: 2\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n59% increased Physical Damage\nAdds 17 to 34 Physical Damage\nAdds 2 to 81 Lightning Damage\n+13% to Critical Damage Bonus\n15% increased Attack Speed\nLeeches 7.34% of Physical Damage as Life",
+      "pdpsTrade": 289.08,
+      "cost": {
+        "type": "~b/o",
+        "amount": 3,
+        "currency": "divine"
+      }
+    },
+    {
+      "pdps": 241.9,
+      "aps": 2.36,
+      "base": "Honed Dagger",
+      "raw": "Rarity: RARE\nTrade Dagger 2\nHoned Dagger\nItem Level: 74\nQuality: 0\nLevelReq: 72\nImplicits: 0\n68% increased Physical Damage\nAdds 22 to 38 Cold Damage\n24% increased Attack Speed\nGain 2 Mana per enemy killed\n+0.2 metres to Melee Strike Range with Daggers\nAdds 21 to 28 Physical Damage",
+      "pdpsTrade": 290.28,
+      "cost": {
+        "type": "~b/o",
+        "amount": 3,
+        "currency": "divine"
+      }
+    }
+  ],
+  "upgrade": [
+    {
+      "pdps": 316.48,
+      "aps": 1.72,
+      "base": "Messer",
+      "raw": "Rarity: RARE\nTrade Blade 1\nMesser\nItem Level: 82\nQuality: 0\nSockets: S\nLevelReq: 77\nImplicits: 2\nGrants Skill: Parry\nReady Stance has 25% less Movement Speed Penalty\n150% increased Physical Damage\n+182 to Accuracy Rating\n15% increased Attack Speed\n+2 to Level of all Melee Skills\nGain 44 Life per enemy killed\nAdds 6 to 11 Physical Damage",
+      "pdpsTrade": 379.26,
+      "cost": {
+        "type": "~b/o",
+        "amount": 5,
+        "currency": "divine"
+      }
+    },
+    {
+      "pdps": 311.73,
+      "aps": 1.85,
+      "base": "Messer",
+      "raw": "Rarity: RARE\nTrade Blade 2\nMesser\nItem Level: 79\nQuality: 0\nSockets: S\nRune: Greater Iron Rune\nLevelReq: 77\nImplicits: 4\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\nGrants Skill: Parry\nReady Stance has 25% less Movement Speed Penalty\nAdds 29 to 37 Physical Damage\nAdds 32 to 54 Cold Damage\n25% reduced Attribute Requirements\n+3 to Level of all Melee Skills\n54% increased Physical Damage\n+114 to Accuracy Rating\n23% increased Attack Speed",
+      "pdpsTrade": 373.7,
+      "cost": {
+        "type": "~b/o",
+        "amount": 10,
+        "currency": "divine"
+      }
+    },
+    {
+      "pdps": 256.06,
+      "aps": 2.17,
+      "base": "Honed Dagger",
+      "raw": "Rarity: RARE\nTrade Dagger 1\nHoned Dagger\nItem Level: 72\nQuality: 0\nSockets: S\nLevelReq: 72\nImplicits: 0\n77% increased Physical Damage\n+16 to Accuracy Rating\n14% increased Attack Speed\n+2 to Level of all Melee Skills\nCauses 33% increased Stun Buildup\nAdds 22 to 38 Physical Damage",
+      "pdpsTrade": 305.97,
+      "cost": {
+        "type": "~b/o",
+        "amount": 2,
+        "currency": "divine"
+      }
+    },
+    {
+      "pdps": 227.9,
+      "aps": 2.15,
+      "base": "Honed Dagger",
+      "raw": "Rarity: RARE\nTrade Dagger 2\nHoned Dagger\nItem Level: 80\nQuality: 0\nLevelReq: 72\nImplicits: 0\n53% increased Physical Damage\nAdds 26 to 40 Physical Damage\nAdds 2 to 24 Lightning Damage\n+118 to Accuracy Rating\n13% increased Attack Speed\n20% reduced Attribute Requirements\n+2 to Level of all Melee Skills",
+      "pdpsTrade": 274.13,
+      "cost": {
+        "type": "~b/o",
+        "amount": 2,
+        "currency": "divine"
+      }
+    }
+  ]
+}

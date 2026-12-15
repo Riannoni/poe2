@@ -1,0 +1,479 @@
+{
+  "dateUTC": "2026-12-15T04:00:00Z",
+  "league": "Conquerors of Wraeclast",
+  "source": "https://poe2economy.com/economy/conquerors-of-wraeclast/",
+  "currency": "exalted",
+  "rates": {
+    "uncut-skill-gem-20": 334.647,
+    "uncut-spirit-gem-20": 179.637,
+    "uncut-spirit-gem-8": 41.4297,
+    "uncut-skill-gem-19": 23.6864,
+    "uncut-spirit-gem-14": 16.5161,
+    "uncut-spirit-gem-9": 11.7714,
+    "uncut-spirit-gem-16": 11.2723,
+    "uncut-spirit-gem-15": 11.164,
+    "uncut-spirit-gem-19": 11.1477,
+    "uncut-spirit-gem-17": 10.537,
+    "uncut-spirit-gem-18": 7.7376,
+    "uncut-spirit-gem-4": 6.67164,
+    "uncut-support-gem-4": 5.34314,
+    "uncut-spirit-gem-11": 5.075,
+    "uncut-support-gem-3": 4.64427,
+    "uncut-support-gem-5": 4.56476,
+    "uncut-skill-gem-7": 3.7754,
+    "uncut-skill-gem-1": 3.76613,
+    "uncut-spirit-gem-5": 3.73171,
+    "uncut-spirit-gem-10": 3.30435,
+    "uncut-spirit-gem-7": 3.08108,
+    "uncut-skill-gem-8": 2.80374,
+    "uncut-spirit-gem-13": 2.61257,
+    "uncut-spirit-gem-12": 2.43448,
+    "uncut-skill-gem-11": 2.25,
+    "uncut-spirit-gem-6": 2.08696,
+    "uncut-skill-gem-16": 2.06507,
+    "uncut-skill-gem-5": 1.78261,
+    "uncut-support-gem-2": 1.70428,
+    "uncut-skill-gem-9": 1.5,
+    "uncut-skill-gem-10": 1.4898,
+    "uncut-skill-gem-3": 1.26923,
+    "uncut-skill-gem-17": 1.23776,
+    "uncut-skill-gem-15": 1.2325,
+    "uncut-skill-gem-4": 0.948052,
+    "uncut-skill-gem-2": 0.929577,
+    "uncut-skill-gem-13": 0.876325,
+    "uncut-skill-gem-18": 0.806392,
+    "uncut-skill-gem-12": 0.80303,
+    "uncut-skill-gem-14": 0.796992,
+    "uncut-support-gem-1": 0.688525,
+    "uncut-skill-gem-6": 0.615385,
+    "lesser-jewellers-orb": 0.121654501216545,
+    "greater-jewellers-orb": 9.12,
+    "perfect-jewellers-orb": 196.7,
+    "rakiatas-flow": 3105.65
+  },
+  "supportRank": {
+    "Close Combat II": 5,
+    "Rapid Attacks II": 4,
+    "Brutality II": 2,
+    "Chaos Attunement": 3,
+    "Elemental Armament II": 2,
+    "Efficiency II": 4,
+    "Lightning Attunement": 1,
+    "Living Lightning II": 4,
+    "Rage II": 4,
+    "Culling Strike II": 5,
+    "Clarity II": 4,
+    "Cooldown Recovery II": 4,
+    "Prolonged Duration II": 3,
+    "Shock": 1,
+    "Lasting Shock": 2,
+    "Magnified Area II": 3,
+    "Conceal": 1,
+    "Rapid Casting II": 4,
+    "Mobility": 3,
+    "Impale": 4
+  },
+  "costBySkill": {
+    "MM-01B": {
+      "Blade of Night": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-3": 1,
+          "uncut-support-gem-4": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 35.4997
+      },
+      "Shadow Assault": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-3": 1,
+          "uncut-support-gem-5": 1,
+          "uncut-support-gem-4": 1,
+          "greater-jewellers-orb": 1
+        },
+        "ex": 49.0628
+      },
+      "Shroud": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-4": 2,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 35.1829
+      },
+      "Time of Need": {
+        "level": 19,
+        "input": {
+          "uncut-spirit-gem-19": 1,
+          "uncut-support-gem-4": 2
+        },
+        "ex": 21.834
+      },
+      "Convalescence": {
+        "level": 19,
+        "input": {
+          "uncut-spirit-gem-19": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 26.5999
+      },
+      "Grim Bargain": {
+        "level": 19,
+        "input": {
+          "uncut-spirit-gem-19": 1
+        },
+        "ex": 11.1477
+      },
+      "Eclipse": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 39.1386
+      },
+      "Ethereal Knives": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-4": 2,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 36.1986
+      }
+    },
+    "MM-02A": {
+      "Blade of Night": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-3": 1,
+          "uncut-support-gem-4": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 35.4997
+      },
+      "Shadow Assault": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-3": 1,
+          "uncut-support-gem-5": 1,
+          "uncut-support-gem-4": 1,
+          "greater-jewellers-orb": 1
+        },
+        "ex": 49.0628
+      },
+      "Shroud": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-4": 2,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 35.1829
+      },
+      "Time of Need": {
+        "level": 11,
+        "input": {
+          "uncut-spirit-gem-11": 1,
+          "uncut-support-gem-4": 2
+        },
+        "ex": 15.7613
+      },
+      "Grim Bargain": {
+        "level": 19,
+        "input": {
+          "uncut-spirit-gem-19": 1
+        },
+        "ex": 11.1477
+      },
+      "Eclipse": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 39.1386
+      },
+      "Ethereal Knives": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-4": 2,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 36.1986
+      },
+      "Jagged Edge": {
+        "level": 19,
+        "input": {
+          "uncut-spirit-gem-19": 1,
+          "uncut-support-gem-3": 1
+        },
+        "ex": 15.792
+      }
+    },
+    "MM-03B": {
+      "Charged Slash": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-5": 1,
+          "uncut-support-gem-4": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-1": 1,
+          "greater-jewellers-orb": 1
+        },
+        "ex": 45.1071
+      },
+      "Earthrend": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-1": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 35.1829
+      },
+      "Sand Scour": {
+        "level": 10,
+        "input": {
+          "uncut-skill-gem-10": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-5": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 16.8625
+      },
+      "Rending Dash": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1
+        },
+        "ex": 23.6864
+      },
+      "Time of Need": {
+        "level": 19,
+        "input": {
+          "uncut-spirit-gem-19": 1,
+          "uncut-support-gem-4": 2
+        },
+        "ex": 21.834
+      },
+      "Convalescence": {
+        "level": 15,
+        "input": {
+          "uncut-spirit-gem-15": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 26.6162
+      },
+      "Blade Conduit": {
+        "level": 15,
+        "input": {
+          "uncut-skill-gem-15": 1,
+          "uncut-support-gem-4": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-2": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 9.0901
+      },
+      "Herald of Thunder": {
+        "level": 15,
+        "input": {
+          "uncut-spirit-gem-15": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 18.3227
+      }
+    },
+    "MM-06B": {
+      "Charged Slash": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-5": 1,
+          "uncut-support-gem-4": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-1": 1,
+          "greater-jewellers-orb": 1
+        },
+        "ex": 45.1071
+      },
+      "Earthrend": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-1": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 35.1829
+      },
+      "Sand Scour": {
+        "level": 10,
+        "input": {
+          "uncut-skill-gem-10": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-5": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 16.8625
+      },
+      "Rending Dash": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1
+        },
+        "ex": 23.6864
+      },
+      "Time of Need": {
+        "level": 19,
+        "input": {
+          "uncut-spirit-gem-19": 1,
+          "uncut-support-gem-4": 2
+        },
+        "ex": 21.834
+      },
+      "Convalescence": {
+        "level": 15,
+        "input": {
+          "uncut-spirit-gem-15": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 26.6162
+      },
+      "Blade Conduit": {
+        "level": 15,
+        "input": {
+          "uncut-skill-gem-15": 1,
+          "uncut-support-gem-4": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-2": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 9.0901
+      },
+      "Herald of Thunder": {
+        "level": 15,
+        "input": {
+          "uncut-spirit-gem-15": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 18.3227
+      }
+    },
+    "MM-07B": {
+      "Charged Slash": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-5": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-4": 1,
+          "greater-jewellers-orb": 1
+        },
+        "ex": 45.1071
+      },
+      "Earthrend": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-1": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 35.1829
+      },
+      "Sand Scour": {
+        "level": 10,
+        "input": {
+          "uncut-skill-gem-10": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-5": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 16.8625
+      },
+      "Rending Dash": {
+        "level": 19,
+        "input": {
+          "uncut-skill-gem-19": 1
+        },
+        "ex": 23.6864
+      },
+      "Time of Need": {
+        "level": 19,
+        "input": {
+          "uncut-spirit-gem-19": 1,
+          "uncut-support-gem-4": 2
+        },
+        "ex": 21.834
+      },
+      "Convalescence": {
+        "level": 15,
+        "input": {
+          "uncut-spirit-gem-15": 1,
+          "uncut-support-gem-4": 2,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 26.6162
+      },
+      "Blade Conduit": {
+        "level": 15,
+        "input": {
+          "uncut-skill-gem-15": 1,
+          "uncut-support-gem-4": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-2": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 9.0901
+      },
+      "Herald of Thunder": {
+        "level": 15,
+        "input": {
+          "uncut-spirit-gem-15": 1,
+          "uncut-support-gem-1": 1,
+          "uncut-support-gem-2": 1,
+          "uncut-support-gem-3": 1,
+          "lesser-jewellers-orb": 1
+        },
+        "ex": 18.3227
+      }
+    }
+  }
+}

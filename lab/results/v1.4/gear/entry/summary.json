@@ -1,0 +1,212 @@
+[
+  {
+    "buildId": "MM-01B",
+    "level": 90,
+    "dps": 1339.3650805277,
+    "es": 2051,
+    "life": 2394,
+    "mana": 1141,
+    "physMaxHit": 4673,
+    "eleMaxHit": 16689,
+    "netMana": 289.83373884252,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "a7fa0a9bf32da2527e30d5b590e877872a127453bde369e708ac29a756b5979b",
+    "openingMana": 961,
+    "manaCost": 29,
+    "manaPerSecond": 96.744388585608,
+    "manaRegen": 406.65,
+    "attributes": {
+      "str": [
+        139,
+        106
+      ],
+      "dex": [
+        106,
+        75
+      ],
+      "int": [
+        180,
+        137
+      ]
+    },
+    "notes": "Оружие с торгов без улучшений, основная атака 18-го уровня с четырьмя поддержками. На старте боя сохраните больше 35% маны для «Проводника некромантии»."
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 90,
+    "dps": 814.23747184764,
+    "es": 2051,
+    "life": 2139,
+    "mana": 1205,
+    "physMaxHit": 5986,
+    "eleMaxHit": 21378,
+    "netMana": 82.048674386545,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "112ed23fd8b527182c78d457b908ecb3226f846664d54cf93885db5be51e7337",
+    "openingMana": 1049,
+    "manaCost": 18,
+    "manaPerSecond": 53.685513647643,
+    "manaRegen": 155.2,
+    "attributes": {
+      "str": [
+        79,
+        58
+      ],
+      "dex": [
+        106,
+        75
+      ],
+      "int": [
+        240,
+        121
+      ]
+    },
+    "notes": "Оружие с торгов без улучшений, основная атака 18-го уровня с четырьмя поддержками. Проверьте ловкость и восстановление маны. До смены амулета убедитесь, что хватает Духа."
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 90,
+    "dps": 7660.6783261313,
+    "es": 1988,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 6240,
+    "eleMaxHit": 22286,
+    "netMana": 66.429070929071,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "8f639a645ebaebef2f0c013e92ee78cda29db20f13dcc136b04528796591b192",
+    "openingMana": 914,
+    "manaCost": 20,
+    "manaPerSecond": 56.7,
+    "manaRegen": 146.7,
+    "attributes": {
+      "str": [
+        194,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "notes": "Оружие с торгов без улучшений, основная атака 18-го уровня с четырьмя поддержками. В расчёте «Песчаное очищение» применяется раз в секунду."
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 90,
+    "dps": 7458.01487835,
+    "es": 1988,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 4963,
+    "eleMaxHit": 17725,
+    "netMana": 93.404070929071,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "56074852f88d6eb290830ff27e5cbc204f57d20abe344de71bb9432b4cc5c54e",
+    "openingMana": 848,
+    "manaCost": 20,
+    "manaPerSecond": 55.2,
+    "manaRegen": 187.8,
+    "attributes": {
+      "str": [
+        194,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "notes": "Оружие с торгов без улучшений, основная атака 18-го уровня с четырьмя поддержками. В расчёте «Песчаное очищение» применяется раз в секунду."
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 8211.547929,
+    "es": 1988,
+    "life": 2461,
+    "mana": 1119,
+    "physMaxHit": 4670,
+    "eleMaxHit": 16678,
+    "netMana": 348.45407092907,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "97ec08edb65a00ebcc3e8f09489dd27dcd30676016ddd37c9d4640a6cde05a54",
+    "openingMana": 940,
+    "manaCost": 20,
+    "manaPerSecond": 55.2,
+    "manaRegen": 442.85,
+    "attributes": {
+      "str": [
+        169,
+        106
+      ],
+      "dex": [
+        197,
+        113
+      ],
+      "int": [
+        170,
+        121
+      ]
+    },
+    "notes": "Оружие с торгов без улучшений, основная атака 18-го уровня с четырьмя поддержками. В расчёте «Песчаное очищение» применяется раз в секунду."
+  }
+]
