@@ -1,0 +1,212 @@
+[
+  {
+    "buildId": "MM-01B",
+    "level": 90,
+    "dps": 2075.355472009,
+    "es": 2051,
+    "life": 2394,
+    "mana": 1141,
+    "physMaxHit": 4673,
+    "eleMaxHit": 16689,
+    "netMana": 290.47740169386,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "bdd83c659929562ea0881ac2daeefb7fbb2966d3de76b976450d2b03e9649447",
+    "openingMana": 975,
+    "manaCost": 27,
+    "manaPerSecond": 97.76646,
+    "manaRegen": 406.65,
+    "attributes": {
+      "str": [
+        139,
+        98
+      ],
+      "dex": [
+        106,
+        88
+      ],
+      "int": [
+        180,
+        126
+      ]
+    },
+    "notes": "Оружие с тремя свойствами, основная атака 17-го уровня с четырьмя поддержками. Без рун, самоцвета и качества. На старте боя сохраните больше 35% маны для «Проводника некромантии»."
+  },
+  {
+    "buildId": "MM-02A",
+    "level": 90,
+    "dps": 1596.3030438084,
+    "es": 2051,
+    "life": 2139,
+    "mana": 1205,
+    "physMaxHit": 5986,
+    "eleMaxHit": 21378,
+    "netMana": 37.043622299922,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 4
+    },
+    "sha256": "c9f0a88463214ecda2c8b0fabb73dac237ec8bba5b7ac5be2b77ffe184ad8848",
+    "openingMana": 1052,
+    "manaCost": 27,
+    "manaPerSecond": 100.3563,
+    "manaRegen": 155.2,
+    "attributes": {
+      "str": [
+        79,
+        58
+      ],
+      "dex": [
+        106,
+        88
+      ],
+      "int": [
+        240,
+        121
+      ]
+    },
+    "notes": "Оружие с тремя свойствами, основная атака 17-го уровня с четырьмя поддержками. Без рун, самоцвета и качества. Проверьте ловкость и восстановление маны. До смены амулета убедитесь, что хватает Духа."
+  },
+  {
+    "buildId": "MM-03B",
+    "level": 90,
+    "dps": 9277.02989325,
+    "es": 1988,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 6240,
+    "eleMaxHit": 22286,
+    "netMana": 61.171437595738,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "2c791907cbafe381bd3cc4f9610c9c35f62cf4b34ef0a1ae59e10d8b8a0aef11",
+    "openingMana": 916,
+    "manaCost": 19,
+    "manaPerSecond": 62.1243,
+    "manaRegen": 146.7,
+    "attributes": {
+      "str": [
+        194,
+        98
+      ],
+      "dex": [
+        171,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "notes": "Оружие с тремя свойствами, основная атака 17-го уровня с четырьмя поддержками. Без рун, самоцвета и качества. В расчёте «Песчаное очищение» применяется раз в секунду."
+  },
+  {
+    "buildId": "MM-06B",
+    "level": 90,
+    "dps": 9031.605822,
+    "es": 1988,
+    "life": 2380,
+    "mana": 1027,
+    "physMaxHit": 4963,
+    "eleMaxHit": 17725,
+    "netMana": 90.035687075266,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "a3e303c541b1cfe1e0514bda08a22ce22efc47a7afb64b6b1d13568a82683d66",
+    "openingMana": 856,
+    "manaCost": 19,
+    "manaPerSecond": 60.4808,
+    "manaRegen": 187.8,
+    "attributes": {
+      "str": [
+        194,
+        98
+      ],
+      "dex": [
+        171,
+        113
+      ],
+      "int": [
+        145,
+        121
+      ]
+    },
+    "notes": "Оружие с тремя свойствами, основная атака 17-го уровня с четырьмя поддержками. Без рун, самоцвета и качества. В расчёте «Песчаное очищение» применяется раз в секунду."
+  },
+  {
+    "buildId": "MM-07B",
+    "level": 90,
+    "dps": 9915.11094,
+    "es": 1988,
+    "life": 2461,
+    "mana": 1119,
+    "physMaxHit": 4670,
+    "eleMaxHit": 16678,
+    "netMana": 345.08568707527,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 144,
+      "unreserved": 34
+    },
+    "sha256": "8a2e66a21b474a354b6c931578f27c45313ffc19c30ebfd635437645e6a84381",
+    "openingMana": 948,
+    "manaCost": 19,
+    "manaPerSecond": 60.4808,
+    "manaRegen": 442.85,
+    "attributes": {
+      "str": [
+        169,
+        98
+      ],
+      "dex": [
+        171,
+        113
+      ],
+      "int": [
+        170,
+        121
+      ]
+    },
+    "notes": "Оружие с тремя свойствами, основная атака 17-го уровня с четырьмя поддержками. Без рун, самоцвета и качества. В расчёте «Песчаное очищение» применяется раз в секунду."
+  }
+]
