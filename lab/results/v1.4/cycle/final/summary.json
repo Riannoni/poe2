@@ -1,0 +1,272 @@
+[
+  {
+    "buildId": "MM-01B",
+    "profile": "simple",
+    "file": "MM-01B-simple.xml",
+    "level": 90,
+    "dps": 28006.658095321,
+    "es": 4069,
+    "life": 3079,
+    "mana": 1694,
+    "physMaxHit": 7600,
+    "eleMaxHit": 27143,
+    "netMana": 271.91814377622,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 148,
+      "unreserved": 8
+    },
+    "sha256": "2c75317784367a278789d1f283c3d96cfcca6841f5a695d69dbdda3c31c40af3",
+    "openingMana": 1289,
+    "manaCost": 83,
+    "manaPerSecond": 387.25808,
+    "manaRegen": 707.1,
+    "attributes": {
+      "str": [
+        189,
+        122
+      ],
+      "dex": [
+        153,
+        88
+      ],
+      "int": [
+        247,
+        157
+      ]
+    },
+    "buttons": 6,
+    "notes": "«Крещендо II» даёт второй завершающий удар. Без проклятия и без смены нагрудника. Число урона в PoB относится к незавершающему удару. Рывки теней рассчитаны отдельно."
+  },
+  {
+    "buildId": "MM-01B",
+    "profile": "manual",
+    "file": "MM-01B-manual.xml",
+    "level": 90,
+    "dps": 32812.507842595,
+    "es": 4069,
+    "life": 3079,
+    "mana": 1694,
+    "physMaxHit": 7600,
+    "eleMaxHit": 27143,
+    "netMana": 260.05607229356,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 148,
+      "unreserved": 8
+    },
+    "sha256": "670030883d6a80ae093ab12f0c04b525604b674a5d255604fb74d192b8f4d850",
+    "openingMana": 1159,
+    "manaCost": 83,
+    "manaPerSecond": 387.25808,
+    "manaRegen": 707.1,
+    "attributes": {
+      "str": [
+        189,
+        122
+      ],
+      "dex": [
+        153,
+        88
+      ],
+      "int": [
+        247,
+        157
+      ]
+    },
+    "buttons": 7,
+    "notes": "«Крещендо II» даёт второй завершающий удар. «Отчаяние» вручную перед долгой фазой. На короткой фазе пропустите. Число урона в PoB относится к незавершающему удару. Рывки теней рассчитаны отдельно."
+  },
+  {
+    "buildId": "MM-01B",
+    "profile": "aura",
+    "file": "MM-01B-aura.xml",
+    "level": 90,
+    "dps": 30487.096674559,
+    "es": 4069,
+    "life": 2816,
+    "mana": 1694,
+    "physMaxHit": 7337,
+    "eleMaxHit": 26204,
+    "netMana": 203.41814377622,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 207,
+      "unreserved": 12
+    },
+    "sha256": "1b20bda49221b052cae7733606c4ffd37ffbaccc86ff6e2926e188016c488eda",
+    "openingMana": 1289,
+    "manaCost": 83,
+    "manaPerSecond": 387.25808,
+    "manaRegen": 638.6,
+    "attributes": {
+      "str": [
+        189,
+        122
+      ],
+      "dex": [
+        153,
+        88
+      ],
+      "int": [
+        247,
+        157
+      ]
+    },
+    "buttons": 6,
+    "notes": "«Крещендо II» даёт второй завершающий удар. «Отчаяние» через «Богохульство». Нагрудник отдаёт 237 здоровья за 59 Духа. Число урона в PoB относится к незавершающему удару. Рывки теней рассчитаны отдельно."
+  },
+  {
+    "buildId": "MM-02A",
+    "profile": "simple",
+    "file": "MM-02A-simple.xml",
+    "level": 90,
+    "dps": 19684.40289428,
+    "es": 4069,
+    "life": 2682,
+    "mana": 1623,
+    "physMaxHit": 9644,
+    "eleMaxHit": 34444,
+    "netMana": 46.335443822844,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 148,
+      "unreserved": 21
+    },
+    "sha256": "645737e3e218876076924f4a4853acb38182e9f8516a016260eecc2badedaa0d",
+    "openingMana": 1325,
+    "manaCost": 43,
+    "manaPerSecond": 205.1874,
+    "manaRegen": 289.5,
+    "attributes": {
+      "str": [
+        79,
+        72
+      ],
+      "dex": [
+        103,
+        88
+      ],
+      "int": [
+        257,
+        121
+      ]
+    },
+    "buttons": 6,
+    "notes": "«Крещендо II» даёт второй завершающий удар. Без проклятия и без смены нагрудника. Число урона в PoB относится к незавершающему удару. Рывки теней рассчитаны отдельно."
+  },
+  {
+    "buildId": "MM-02A",
+    "profile": "manual",
+    "file": "MM-02A-manual.xml",
+    "level": 90,
+    "dps": 22286.726511387,
+    "es": 4069,
+    "life": 2682,
+    "mana": 1623,
+    "physMaxHit": 9644,
+    "eleMaxHit": 34444,
+    "netMana": 34.108385525325,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 148,
+      "unreserved": 21
+    },
+    "sha256": "a98d90411c6b2acdf9d6c780f693a876d4d1ea065e961ac227b4c6f78365442b",
+    "openingMana": 1191,
+    "manaCost": 43,
+    "manaPerSecond": 205.1874,
+    "manaRegen": 289.5,
+    "attributes": {
+      "str": [
+        79,
+        72
+      ],
+      "dex": [
+        103,
+        88
+      ],
+      "int": [
+        257,
+        157
+      ]
+    },
+    "buttons": 7,
+    "notes": "«Крещендо II» даёт второй завершающий удар. «Отчаяние» вручную перед долгой фазой. На короткой фазе пропустите. Число урона в PoB относится к незавершающему удару. Рывки теней рассчитаны отдельно."
+  },
+  {
+    "buildId": "MM-02A",
+    "profile": "aura",
+    "file": "MM-02A-aura.xml",
+    "level": 90,
+    "dps": 21363.32135693,
+    "es": 4069,
+    "life": 2433,
+    "mana": 1623,
+    "physMaxHit": 9289,
+    "eleMaxHit": 33173,
+    "netMana": 46.335443822844,
+    "hitChance": 100,
+    "resists": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "spirit": {
+      "total": 207,
+      "unreserved": 10
+    },
+    "sha256": "ff33fa6f09a27b4d4311c3be74fe04df403702d577bab81bbfadae95098f03a9",
+    "openingMana": 1325,
+    "manaCost": 43,
+    "manaPerSecond": 205.1874,
+    "manaRegen": 289.5,
+    "attributes": {
+      "str": [
+        79,
+        72
+      ],
+      "dex": [
+        103,
+        88
+      ],
+      "int": [
+        257,
+        157
+      ]
+    },
+    "buttons": 6,
+    "notes": "«Крещендо II» даёт второй завершающий удар. «Отчаяние» через «Богохульство». Нагрудник отдаёт 237 здоровья за 59 Духа. Число урона в PoB относится к незавершающему удару. Рывки теней рассчитаны отдельно."
+  }
+]
