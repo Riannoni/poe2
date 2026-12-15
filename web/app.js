@@ -17,10 +17,10 @@
   };
   const colors = ['#d8b67d', '#b7a0e9', '#78c7b5', '#a8b7e5', '#8ccbd3'];
   const categories = [
-    ['early', 'Акты 1–3'], ['late', 'Акты 4–6'], ['boss', 'Боссы · основной DPS'],
+    ['early', 'Акты 1–3'], ['late', 'Акты 4–6'], ['boss', 'Боссы · основной урон в секунду'],
     ['clear', 'Зачистка'], ['defence', 'Защита'], ['comfort', 'Удобство'],
   ];
-  const tabs = [['roadmap', 'Прокачка'], ['skills', 'Навыки'], ['rotation', 'Ротация'], ['items', 'Экипировка'], ['passives', 'Пассивки']];
+  const tabs = [['roadmap', 'Прокачка'], ['skills', 'Навыки'], ['rotation', 'Ротация'], ['items', 'Экипировка'], ['passives', 'Дерево'], ['review','Сравнение с авторами'], ['tests','Эксперименты']];
   const icons = {
     download: '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     copy: '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="6" y="6" width="10" height="11" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M13 6V3H3v11h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -30,18 +30,24 @@
   function selectedBuild() { return state.data.builds.find((b) => b.id === state.buildId) || state.data.builds[0]; }
   function allProfiles(build) { return [...arr(build.variants), ...arr(build.campaignProfiles)]; }
   function selectedVariant(build) { return allProfiles(build).find((v) => v.id === state.variants[build.id]) || arr(build.variants)[0] || {}; }
-  function manaScope(profile) { return profile.manaScope === 'wholepanel' ? 'Вся активная панель' : profile.manaScope || (profile.kind === 'campaign' ? 'Основная атака; без utility и флакона' : ''); }
+  function manaScope(profile) { return profile.manaScope === 'wholepanel' ? 'Вся активная панель' : profile.manaScope || (profile.kind === 'campaign' ? 'Основная атака; без вспомогательных умений и флакона' : ''); }
   function color(build) { return colors[state.data.builds.indexOf(build) % colors.length]; }
   function accent(build) { return `style="--accent:${color(build)}"`; }
   function defaultVariant(build) {
     return arr(build.variants).find((v) => /practical.?90/i.test(`${v.id} ${v.label}`)) || arr(build.variants).find((v) => /practical|практич/i.test(`${v.id} ${v.label}`)) || arr(build.variants)[0];
   }
   function presetVariant(build, preset) {
+    const exact = allProfiles(build).find(v=>v.id===preset);
+    if(exact) return exact;
+    if(['boss90','auto90','boss100'].includes(preset)){
+      const base = preset==='boss100'?'ideal100':'practical90';
+      return build.variants.find(v=>v.id===base+(preset==='auto90'?'-auto':'-manual'))||build.variants.find(v=>v.id===base);
+    }
     const find = (name) => arr(build.variants).find((v) => `${v.id} ${v.label}`.toLowerCase().replace(/[-_\s]/g, '').includes(name));
     return find(preset) || (preset === 'recovery100' ? find('ideal100') : null) || (preset === 'practical90' ? arr(build.variants).find((v) => number(v.level) === 90) : null) || defaultVariant(build);
   }
   function comparisonPresets() {
-    return `<div class="comparison-presets"><span>Профили всех пяти билдов</span><div class="preset-buttons">${[['practical90','Уровень 90'],['ideal100','Урон 100'],['recovery100','Защита 100']].map(([id,label]) => {
+    return `<div class="comparison-presets"><span>Профили всех пяти билдов</span><div class="preset-buttons">${[['campaign-A1','Акт 1'],['campaign-A6','Акт 6'],['campaign-M75','Карты'],['practical90','Уровень 90'],['boss90','Босс 90'],['auto90','Аура 90'],['boss100','Босс 100'],['ideal100','Урон 100'],['recovery100','Защита 100']].map(([id,label]) => {
       const active=state.data.builds.every((b) => selectedVariant(b).id === presetVariant(b,id)?.id);
       return `<button type="button" class="profile-tab ${active?'is-active':''}" data-comparison-preset="${id}" aria-pressed="${active}">${label}</button>`;
     }).join('')}</div></div>`;
@@ -85,12 +91,12 @@
     });
     const builds = state.data.builds;
     if (state.mode === 'ratings') {
-      $('#comparison-caption').textContent = 'Места внутри выбранной пятёрки: 1 — наиболее предпочтительный по параметру; равные места допустимы. Оценки не являются замером времени убийства. Выберите строку, чтобы открыть подробный гайд и пояснения.';
+      $('#comparison-caption').textContent = 'Места внутри выбранной пятёрки: 1 — наиболее предпочтительный по параметру; равные места допустимы. Время убийства в игре не измерено. Выберите строку, чтобы открыть подробный гайд и пояснения.';
       $('#comparison-content').innerHTML = `<div class="table-shell" tabindex="0" role="region" aria-label="Сравнение пяти билдов по этапам и стилю игры"><table class="compare-table"><thead><tr><th scope="col">Билд</th>${categories.map(([, title]) => `<th scope="col">${title}</th>`).join('')}</tr></thead><tbody>${builds.map((b) => `<tr class="${b.id === state.buildId ? 'selected' : ''}"><td>${buildCell(b)}</td>${categories.map(([key]) => `<td>${rankCell(b.rankings?.[key])}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="scroll-hint">Таблица прокручивается по горизонтали</p>`;
     } else {
-      $('#comparison-caption').textContent = 'Числа для выбранного профиля каждого билда. Уровень и комплект вещей влияют на результат — сравнивайте сопоставимые этапы развития. Основной DPS не включает автоматически всю ротацию.';
+      $('#comparison-caption').textContent = 'Числа для выбранного профиля каждого билда. Уровень и комплект вещей влияют на результат — сравнивайте сопоставимые этапы развития. Вклад всей ротации не учтён.';
       const maxima = Object.fromEntries(['dps', 'es', 'physMaxHit', 'eleMaxHit'].map((key) => [key, Math.max(0, ...builds.map((b) => number(selectedVariant(b)[key]) || 0))]));
-      $('#comparison-content').innerHTML = `${comparisonPresets()}<div class="table-shell" tabindex="0" role="region" aria-label="Сравнение расчётных показателей Path of Building"><table class="compare-table"><thead><tr><th scope="col">Билд / профиль</th><th scope="col">Уровень</th><th scope="col">Основной DPS</th><th scope="col">Энерг. щит</th><th scope="col">Физ. макс. удар</th><th scope="col">Стих. макс. удар</th><th scope="col">Баланс маны/с</th></tr></thead><tbody>${builds.map((b) => { const v = selectedVariant(b); return `<tr class="${b.id === state.buildId ? 'selected' : ''}"><td>${buildCell(b, true)}</td><td><span class="compare-number">${fmt(v.level)}</span></td>${['dps', 'es', 'physMaxHit', 'eleMaxHit'].map((key) => `<td>${metricCell(b, key, maxima[key])}</td>`).join('')}<td><span class="compare-number ${number(v.netMana) < 0 ? 'negative' : number(v.netMana) > 0 ? 'positive' : ''}">${signed(v.netMana)}</span>${v.kind === 'campaign' ? '<small class="compare-scope">Только основная атака</small>' : ''}</td></tr>`; }).join('')}</tbody></table></div>${builds.some((build) => selectedVariant(build).kind === 'campaign') ? '<p class="metric-footnote campaign-mana-notice">В профилях кампании баланс маны рассчитан только для основной атаки, без utility-навыков и флакона. Он не описывает расход всей активной панели.</p>' : ''}<p class="metric-footnote">«Защита 100» выбирает профиль восстановления, если он предусмотрен; иначе остаётся основной профиль 100-го уровня. Профиль каждого билда также можно изменить отдельно. Полосы нормированы внутри каждого столбца.</p><p class="scroll-hint">Таблица прокручивается по горизонтали</p>`;
+      $('#comparison-content').innerHTML = `${comparisonPresets()}<div class="table-shell" tabindex="0" role="region" aria-label="Сравнение расчётных показателей Path of Building"><table class="compare-table"><thead><tr><th scope="col">Билд / профиль</th><th scope="col">Уровень</th><th scope="col">Урон в секунду</th><th scope="col">Энерг. щит</th><th scope="col">Физ. макс. удар</th><th scope="col">Стих. макс. удар</th><th scope="col">Баланс маны/с</th></tr></thead><tbody>${builds.map((b) => { const v = selectedVariant(b); return `<tr class="${b.id === state.buildId ? 'selected' : ''}"><td>${buildCell(b, true)}</td><td><span class="compare-number">${fmt(v.level)}</span></td>${['dps', 'es', 'physMaxHit', 'eleMaxHit'].map((key) => `<td>${metricCell(b, key, maxima[key])}${key==='dps'&&v.mode==='manual'?`<small class="compare-scope">${fmt(v.steadyDps)} с учётом времени на чары</small>`:''}</td>`).join('')}<td><span class="compare-number ${number(v.netMana) < 0 ? 'negative' : number(v.netMana) > 0 ? 'positive' : ''}">${signed(v.netMana)}</span>${v.kind === 'campaign' ? '<small class="compare-scope">Только основная атака</small>' : ''}</td></tr>`; }).join('')}</tbody></table></div>${builds.some((build) => selectedVariant(build).kind === 'campaign') ? '<p class="metric-footnote campaign-mana-notice">В профилях кампании баланс маны рассчитан только для основной атаки, без вспомогательных умений и флакона. Он не описывает расход всей активной панели.</p>' : ''}<p class="metric-footnote">«Босс» и «Аура» меняют кинжальные профили. Для мечей остаётся базовый комплект того же уровня. «Защита 100» выбирает профиль восстановления, если он предусмотрен; иначе остаётся основной профиль 100-го уровня. Профиль каждого билда также можно изменить отдельно. Полосы нормированы внутри каждого столбца.</p><p class="scroll-hint">Таблица прокручивается по горизонтали</p>`;
     }
   }
 
@@ -104,20 +110,18 @@
 
   function renderBuild() {
     const b = selectedBuild(), v = selectedVariant(b);
-    const link = url(v.download), guide = url(b.guideUrl);
+    const link = !window.OFFLINE ? url(v.download) : '', guide = url(b.guideUrl);
     const manaClass = number(v.netMana) < 0 ? 'negative' : number(v.netMana) > 0 ? 'positive' : '';
     const resists = v.resists || {};
     const hasResists = ['fire', 'cold', 'lightning', 'chaos'].some((key) => number(resists[key]) !== null);
     $('#build-detail').style.setProperty('--accent', color(b));
     $('#build-detail').innerHTML = `
       <header class="detail-header"><div class="detail-heading"><div class="detail-kicker"><span>${esc(b.className || '')}</span><span class="separator">/</span><span>${esc(b.ascendancy || '')}</span>${b.theme ? `<span class="separator">·</span><span>${esc(b.theme)}</span>` : ''}</div><h2>${esc(b.name)}</h2>${b.description ? `<p class="detail-description">${esc(b.description)}</p>` : ''}</div>${b.role ? `<span class="role-tag">${esc(b.role)}</span>` : ''}</header>
-      <div class="detail-body"><div class="profile-label"><span>Профиль персонажа</span><span class="profile-level">${number(v.level) !== null ? `Уровень ${fmt(v.level)}` : ''}${number(v.points) !== null ? ` · ${fmt(v.points)} очков` : ''}</span></div>
-      <div class="profile-tabs" role="group" aria-label="Профиль персонажа">${arr(b.variants).map((variant) => `<button type="button" class="profile-tab ${variant.id === v.id ? 'is-active' : ''}" data-profile="${esc(variant.id)}" aria-pressed="${variant.id === v.id}">${esc(variant.label || variant.id)}</button>`).join('')}</div>
-      ${arr(b.campaignProfiles).length ? `<div class="campaign-profile-picker"><label for="campaign-profile">Этап прокачки</label><select id="campaign-profile" data-campaign-profile><option value="" disabled ${arr(b.campaignProfiles).some((profile) => profile.id===v.id)?'':'selected'}>Выбрать этап кампании</option>${b.campaignProfiles.map((profile) => `<option value="${esc(profile.id)}" ${profile.id===v.id?'selected':''}>${esc(profile.label || profile.id)}</option>`).join('')}</select><span>Навыки, вещи и дерево для этого этапа</span></div>` : ''}
-      <div class="stats-grid">${stat('Основной DPS', fmt(v.dps), 'Расчёт Path of Building')}${stat('Энергетический щит', fmt(v.es), `Жизнь: ${fmt(v.life)}`)}${stat('Физ. макс. удар', fmt(v.physMaxHit), 'При условиях профиля')}${stat('Стих. макс. удар', fmt(v.eleMaxHit), 'При условиях профиля')}${stat('Баланс маны / с', signed(v.netMana), `${manaScope(v) ? manaScope(v) + '. ' : ''}Запас: ${fmt(v.mana)}`, manaClass)}</div>
+      <div class="detail-body">${stagePicker(b,v)}
+      <div class="stats-grid">${stat('Урон в секунду', fmt(v.dps), v.mainSkill+(v.mode==='manual'?' · '+fmt(v.steadyDps)+' с учётом времени на чары':''))}${stat('Энергетический щит', fmt(v.es), `Жизнь: ${fmt(v.life)}`)}${stat('Физ. макс. удар', fmt(v.physMaxHit), 'При условиях профиля')}${stat('Стих. макс. удар', fmt(v.eleMaxHit), 'При условиях профиля')}${stat('Баланс маны / с', signed(v.netMana), `${manaScope(v) ? manaScope(v) + '. ' : ''}Запас: ${fmt(v.mana)}`, manaClass)}</div>
       <div class="secondary-stats"><span>Шанс попадания <b>${percent(v.hitChance)}</b></span><span>Дух <b>${fmt(v.spirit?.unreserved)} / ${fmt(v.spirit?.total)}</b> свободно</span>${hasResists ? `<span class="resist-list">Сопротивления ${[['fire','Огонь'],['cold','Холод'],['lightning','Молния'],['chaos','Хаос']].map(([key,title]) => `<span class="resist ${key}" title="${title}"><span class="resist-dot" aria-hidden="true"></span>${percent(resists[key])}<span class="sr-only"> ${title}</span></span>`).join('')}</span>` : ''}</div>
       ${v.notes ? `<p class="profile-note">${esc(Array.isArray(v.notes) ? v.notes.join('\n') : v.notes)}</p>` : ''}
-      <div class="actions">${link ? `<a class="button button-primary" href="${link}" download><span class="button-icon">${icons.download}</span>Скачать PoB XML</a>` : '<button type="button" class="button button-primary" disabled>XML недоступен</button>'}<button type="button" class="button" data-copy-code ${v.code ? '' : 'disabled'}><span class="button-icon">${icons.copy}</span>Скопировать код PoB</button><button type="button" class="button button-subtle" data-show-code ${v.code ? '' : 'disabled'}>Показать код</button>${guide ? `<a class="button button-subtle" href="${guide}" target="_blank" rel="noopener noreferrer">Полный гайд</a>` : ''}<span class="export-hint">Импорт выбранного профиля в Path of Building 2</span></div><div id="manual-copy" hidden></div></div>
+      <div class="actions">${link ? `<a class="button button-primary" href="${link}" download><span class="button-icon">${icons.download}</span>Скачать PoB XML</a>` : '<button type="button" class="button button-primary" data-local-xml>Скачать PoB XML</button>'}<button type="button" class="button" data-copy-code ${v.code ? '' : 'disabled'}><span class="button-icon">${icons.copy}</span>Скопировать код PoB</button><button type="button" class="button button-subtle" data-show-code ${v.code ? '' : 'disabled'}>Показать код</button>${guide ? `<a class="button button-subtle" href="${guide}" target="_blank" rel="noopener noreferrer">Полный гайд</a>` : ''}<span class="export-hint">Импорт выбранного профиля в Path of Building 2</span></div><div id="manual-copy" hidden></div></div>
       <nav class="content-tabs" aria-label="Разделы гайда">${tabs.map(([id,label]) => `<button type="button" class="content-tab ${state.tab === id ? 'is-active' : ''}" data-content-tab="${id}" aria-pressed="${state.tab === id}">${label}</button>`).join('')}</nav><div id="content-panel" class="content-panel"></div>`;
     renderPanel();
   }
@@ -126,29 +130,61 @@
     return arr(items).length ? `<div class="stage-section"><h4>${esc(title)}</h4>${list(items, ordered ? 'ol' : 'ul')}</div>` : '';
   }
 
-  function renderRoadmap(b) {
-    const strengths = (arr(b.pros).length || arr(b.cons).length) ? `<div class="strengths-grid"><div class="strength-card"><h3>Сильные стороны</h3>${list(b.pros)}</div><div class="strength-card"><h3>Что нужно учитывать</h3>${list(b.cons)}</div></div>` : '';
-    const reasons = categories.filter(([key]) => b.rankings?.[key]?.reason);
-    const assessments = reasons.length ? `<details class="stage" style="margin-bottom:24px"><summary><span class="stage-title"><strong>Почему билд получил такие оценки</strong><small>Пояснения к сравнительной таблице</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="stage-body" style="padding-left:22px">${reasons.map(([key,title]) => `<div class="stage-section"><h4>${title}${number(b.rankings[key].rank) !== null ? ` · место ${fmt(b.rankings[key].rank)}` : ''}</h4><p style="font-size:1rem;line-height:1.65">${esc(b.rankings[key].reason)}</p></div>`).join('')}</div></details>` : '';
-    const stages = arr(b.roadmap);
-    return `${strengths}${assessments}<div class="panel-intro"><div><h3>Маршрут развития</h3><p>Двигайтесь по этапам. Условия перехода важнее одного лишь уровня персонажа.</p></div>${stages.length ? '<div class="roadmap-tools"><button type="button" class="small-action" data-expand-stages>Развернуть всё</button></div>' : ''}</div>${stages.length ? `<div class="timeline">${stages.map((s,i) => `<details class="stage roadmap-stage" ${i === 0 ? 'open' : ''}><summary><span class="stage-index">${String(i+1).padStart(2,'0')}</span><span class="stage-title"><strong>${esc(s.title || s.stage)}</strong>${s.stage && s.title ? `<small>${esc(s.stage)}</small>` : ''}</span>${s.level !== undefined && s.level !== null ? `<span class="stage-level">${esc(s.level)}${typeof s.level === 'number' ? ' ур.' : ''}</span>` : ''}<span class="chevron" aria-hidden="true">⌄</span></summary><div class="stage-body">${stageSection('Что делать',s.steps,true)}${stageSection('Навыки',s.skills)}<div class="stage-bottom-grid">${stageSection('Экипировка',s.gear)}${stageSection('Дерево',s.passives)}</div>${s.transition ? `<p class="transition"><strong>Переход дальше.</strong> ${esc(s.transition)}</p>` : ''}</div></details>`).join('')}</div>` : empty('Маршрут прокачки для этого билда пока не включён в данные.')}`;
-  }
 
+  const stages = ['Старт','Акт 1','Акт 2','Акт 3','Акт 4','Акт 5','Акт 6','Карты','Уровень 90','Уровень 100'];
+  const selectedStep = (b,v) => v.kind==='campaign' ? b.campaignProfiles.indexOf(v) : (Number(v.level)===90 ? 8 : 9);
+  const targetAt = (b,i) => i<8 ? b.campaignProfiles[i] : presetVariant(b,i===8?'practical90':'ideal100');
+  const shortSkill = s => s.name.split(' ·')[0].trim();
+  function stagePicker(b,v) {
+    const step=selectedStep(b,v);
+    const group=b.variants.filter(p=>Number(p.level)===Number(v.level));
+    const stats=`Ур. ${fmt(v.level)} · ${fmt(v.points)} очк. · ${fmt(v.buttons)} кноп.`;
+    return `<div class="profile-label"><strong>Этап развития</strong><span class="profile-level">${stats}</span></div>
+      <div class="step-bar" role="group" aria-label="Этап развития">${stages.map((s,i)=>`<button type="button" class="step ${i===step?'is-active':''}" data-profile="${esc(targetAt(b,i).id)}" aria-pressed="${i===step}"><span>${s}</span><small>${i<8?'ур. '+fmt(targetAt(b,i).level):'Комплекты'}</small></button>`).join('')}</div>
+      ${group.length>1?`<div class="profile-tabs" role="group" aria-label="Комплект">${group.map(p=>`<button type="button" class="profile-tab ${p===v?'is-active':''}" data-profile="${esc(p.id)}" aria-pressed="${p===v}">${esc(p.choice||p.label)}<small>${fmt(p.buttons)} кноп. · ${fmt(p.spirit.unreserved)} духа</small></button>`).join('')}</div>`:''}
+      ${v.tradeoff?`<div class="cost"><strong>${esc(v.choice)}.</strong> ${esc(v.tradeoff)}</div>`:''}
+      ${v.kind!=='campaign'&&b.variants.some(p=>p.id===v.id+'-manual')?`<p class="cost">На долгий бой с боссом рекомендуем <button class="small-action" data-profile="${esc(v.id)}-manual">ручное «Отчаяние»</button>. Для игры без дополнительной кнопки выберите ауру и проверьте потери защиты.</p>`:''}`;
+  }
+  function review(b) {
+    const a=b.review;
+    return `<div class="panel-intro"><div><h3>${esc(a.author)}</h3><p>${esc(a.match)}</p></div></div>
+      <div class="review-grid">${[['Почему я выбрал бы этот гайд',a.edge],['Что меняем у нас',a.fix],['Где остаётся разрыв',a.limit]].map(([k,t])=>`<article><h4>${k}</h4><p>${esc(t)}</p></article>`).join('')}</div>
+      <p class="transition">${esc(b.check)}</p><div class="actions">${a.links.map(([n,l])=>`<a class="source-link" href="${url(l)}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join('')}<a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/docs/COMPARISON-v1.3.md">Все пять сравнений</a></div>`;
+  }
+  function tests(b) {
+    return `<div class="panel-intro"><div><h3>За рамками рейтинга</h3><p>Для этих проверок нужны дополнительные условия. Указанные эффекты не прибавлены к обычным комплектам.</p></div></div>${b.experiments.map(x=>`<article class="cost"><h4>${esc(x.title)}</h4><p>${esc(x.verdict)}</p><p>${esc(x.detail)}</p><a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/lab/results/v1.3/experiments/${encodeURIComponent(x.xml)}">Экспериментальный XML</a></article>`).join('')||`<p>Для этого билда доступны обычные варианты с проклятием. Срабатывание от критов исследовано только у Лича теневых клинков.</p>`}<div class="actions"><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.3/experiments/">Результаты четырёх экспериментов</a></div>`;
+  }
+  function renderRoadmap(b) {
+    const v=selectedVariant(b), step=selectedStep(b,v), s=v.plan;
+    const primary=v.skills.filter(a=>a.enabled&&shortSkill(a)===v.mainSkill);
+    const more=step<9?targetAt(b,step+1):null;
+    return `<div class="panel-intro"><div><span class="eyebrow">${stages[step]} · ${esc(v.label)}</span><h3>${esc(s.title)}</h3></div>${more?`<button class="button" data-advance="${esc(more.id)}">Далее · ${stages[step+1]}</button>`:''}</div>
+    <div class="plan-grid"><article>${stageSection('Что делать сейчас',s.steps,true)}
+    <h4>Основная связка</h4>${primary.length ? primary.map(skill=>`<p class="main-gem">${esc(skill.name)}</p><div class="support-list">${skill.supports.map(x=>`<span class="support-chip">${esc(x)}</span>`).join('')||'Без поддержек'}</div>`).join(''):esc(v.mainSkill)}
+    <button class="small-action" data-jump="skills">Все камни этапа</button></article>
+    <article>${stageSection('Что поменять',v.changes)}${stageSection('Приоритет вещей',s.gear)}
+    <button class="small-action" data-jump="items">Показать комплект</button></article>
+    <article>${stageSection('Дерево и характеристики',s.passives)}<button class="small-action" data-jump="passives">Открыть дерево</button></article></div>
+    <p class="transition"><strong>${step===9?'Проверка комплекта.':'Условие перехода.'}</strong> ${esc(s.transition)}</p>
+    <div class="turns"><strong>На панели · ${fmt(v.buttons)}</strong><p>${v.actions.map(esc).join(' · ')}</p><strong>Работает автоматически</strong><p>${esc(v.automatic)}</p></div>
+    <div class="strengths-grid"><div class="strength-card"><h3>Сильные стороны</h3>${list(b.pros)}</div><div class="strength-card"><h3>Что нужно учитывать</h3>${list(b.cons)}</div></div>
+    <details class="stage"><summary>Как получены оценки</summary><div class="stage-body">${categories.map(([key,title])=>`<div class="stage-section"><h4>${esc(title)} · ${fmt(b.rankings[key].rank)} место</h4><p>${esc(b.rankings[key].reason)}</p></div>`).join('')}</div></details>`;
+  }
   function renderSkills(v) {
-    const skills = arr(v.skills);
+    const skills = [...arr(v.skills)].sort((a,b)=>Number(shortSkill(b)===v.mainSkill)-Number(shortSkill(a)===v.mainSkill));
     return `<div class="panel-intro"><div><h3>Навыки и поддержки</h3><p>Точный набор выбранного профиля. Отключённые группы показаны отдельно по статусу; они не считаются активной ротацией.</p></div></div>${skills.length ? `<div class="skill-grid">${skills.map((skill) => `<article class="skill-card ${skill.enabled === false ? 'is-disabled' : ''}"><div class="skill-top"><h4 class="skill-title"><span class="skill-icon" aria-hidden="true"></span>${esc(skill.name)}</h4><span class="skill-status">${skill.enabled === false ? 'Отключён' : 'Включён'}</span></div>${arr(skill.supports).length ? `<div class="support-list">${skill.supports.map((support) => `<span class="support-chip">${esc(support)}</span>`).join('')}</div>` : '<span class="no-supports">Без поддержек</span>'}</article>`).join('')}</div>` : empty('Список навыков отсутствует в этом профиле.')}`;
   }
 
   function renderRotation(b) {
-    const rotation = b.rotation || {}, buttons = b.buttons || {};
-    const campaignNotice = selectedVariant(b).kind === 'campaign' ? '<p class="profile-note campaign-rotation-note">Ниже — конечная ротация билда. Набор действий текущего этапа смотрите в разделах «Навыки» и «Прокачка».</p>' : '';
-    const counts = (buttons.regular !== undefined || buttons.max !== undefined) ? `<span class="button-count">Кнопки: <b>${esc(buttons.regular ?? '—')}</b> обычно${buttons.max !== undefined ? ` · до <b>${esc(buttons.max)}</b>` : ''}</span>` : '';
+    const v=selectedVariant(b), rotation=v.flow, buttons={regular:v.buttons};
+    const campaignNotice = `<div class="turns"><strong>На панели</strong><p>${v.actions.map(esc).join(' · ')}</p><strong>Работает автоматически</strong><p>${esc(v.automatic)}</p></div>`;
+    const counts = (buttons.regular !== undefined || buttons.max !== undefined) ? `<span class="button-count">Кнопки: <b>${esc(buttons.regular ?? '—')}</b> на панели${buttons.max !== undefined ? ` · до <b>${esc(buttons.max)}</b>` : ''}</span>` : '';
     return `<div class="panel-intro"><div><h3>Как играть</h3><p>Последовательность действий и условия, при которых работают основные усиления.</p></div>${counts}</div>${campaignNotice}<div class="rotation-grid">${[['clear','01 / КАРТЫ','Зачистка'],['boss','02 / ОДНА ЦЕЛЬ','Бой с боссом'],['safety','03 / КОНТРОЛЬ','Ресурсы и защита']].map(([key,kicker,title]) => `<article class="rotation-card"><span class="eyebrow">${kicker}</span><h3>${title}</h3>${arr(rotation[key]).length ? list(rotation[key],'ol','rotation-list') : '<p class="no-supports">Описание не включено в данные.</p>'}</article>`).join('')}</div>`;
   }
 
   function renderItems(v) {
     const items = arr(v.items);
-    return `<div class="panel-intro"><div><h3>Экипировка профиля</h3><p>Откройте предмет, чтобы посмотреть его исходные характеристики. Это расчётный комплект, а не список подтверждённых предложений на рынке.</p></div></div>${items.length ? `<div class="equipment-list">${items.map((item) => `<details class="equipment"><summary><span class="equipment-heading"><span class="equipment-slot">${esc(item.slot || '')}</span><span class="equipment-name">${esc(item.name || 'Предмет')}</span></span><span class="chevron" aria-hidden="true">⌄</span></summary><pre>${esc(item.raw || 'Исходные характеристики не включены в данные.')}</pre></details>`).join('')}</div>` : empty('Предметы отсутствуют в этом профиле.')}`;
+    return `<div class="panel-intro"><div><h3>Экипировка профиля</h3><p>Откройте предмет, чтобы посмотреть его характеристики. Это расчётный комплект, а не список подтверждённых предложений на рынке.</p></div></div>${items.length ? `<div class="equipment-list">${items.map((item) => `<details class="equipment"><summary><span class="equipment-heading"><span class="equipment-slot">${esc(item.slot || '')}</span><span class="equipment-name">${esc(item.name || 'Предмет')}</span></span><span class="chevron" aria-hidden="true">⌄</span></summary><pre>${esc(item.raw || 'Исходные характеристики не включены в данные.')}</pre></details>`).join('')}</div>` : empty('Предметы отсутствуют в этом профиле.')}`;
   }
 
   function treeMarkup(tree) {
@@ -179,15 +215,17 @@
   function renderPassives(v) {
     const passives = arr(v.passives);
     const tree = treeMarkup(v.tree);
+    const d=v.treeDelta;
+    const diff=`<details class="stage campaign-order"><summary>Изменения относительно «${esc(d.source)}» · вернуть ${d.refund.length}, заменить ${d.swap.length}, добавить ${d.gain.length}</summary><div class="stage-body">${stageSection('Вернуть',d.refund)}${stageSection('Заменить характеристику',d.swap)}${stageSection('Добавить, по номеру узла',d.gain)}${!d.refund.length&&!d.swap.length&&!d.gain.length?'Дерево совпадает.':''}</div></details>`;
     const order = v.kind === 'campaign' && arr(v.passiveOrder).length ? `<details class="passive-list-details campaign-order"><summary>Порядок взятия узлов на этом этапе <span class="chevron" aria-hidden="true">⌄</span></summary><ol class="passive-order-list">${v.passiveOrder.map((node) => `<li><span class="passive-order-point">${esc(node.point ?? '—')}</span><span>${esc(node.name || 'Узел дерева')}</span>${node.id !== undefined ? `<span class="passive-order-id">ID ${esc(node.id)}</span>` : ''}</li>`).join('')}</ol></details>` : '';
     const passiveCards = passives.length ? `<div class="passive-grid">${passives.map((passive) => `<article class="passive-card"><h4>${esc(passive.name || 'Узел дерева')}</h4>${arr(passive.stats).map((s) => `<p>${esc(s)}</p>`).join('')}${passive.id !== undefined ? `<span class="passive-id">ID ${esc(passive.id)}</span>` : ''}</article>`).join('')}</div>` : '';
-    return `<div class="panel-intro"><div><h3>Выбранные пассивные умения</h3><p>Показаны взятые узлы выбранного профиля. Порядок развития описан в разделе «Прокачка»; полное дерево доступно в файле PoB.</p></div></div>${order}${tree}${tree && passiveCards ? `<details class="passive-list-details"><summary>Все узлы списком <span class="chevron" aria-hidden="true">⌄</span></summary>${passiveCards}</details>` : passiveCards || (tree?'':empty('Список пассивных умений отсутствует в этом профиле.'))}`;
+    return `<div class="panel-intro"><div><h3>Выбранные пассивные умения</h3><p>Показаны взятые узлы выбранного профиля. Порядок развития описан в разделе «Прокачка»; полное дерево доступно в файле PoB.</p></div></div>${diff}${order}${tree}${tree && passiveCards ? `<details class="passive-list-details"><summary>Все узлы списком <span class="chevron" aria-hidden="true">⌄</span></summary>${passiveCards}</details>` : passiveCards || (tree?'':empty('Список пассивных умений отсутствует в этом профиле.'))}`;
   }
 
   function renderPanel() {
     const b = selectedBuild(), v = selectedVariant(b);
     treeView = null;
-    const renderers = { roadmap: () => renderRoadmap(b), skills: () => renderSkills(v), rotation: () => renderRotation(b), items: () => renderItems(v), passives: () => renderPassives(v) };
+    const renderers = { review: () => review(b), tests: () => tests(b), roadmap: () => renderRoadmap(b), skills: () => renderSkills(v), rotation: () => renderRotation(b), items: () => renderItems(v), passives: () => renderPassives(v) };
     $('#content-panel').innerHTML = (renderers[state.tab] || renderers.roadmap)();
     document.querySelectorAll('[data-content-tab]').forEach((button) => {
       const active = button.dataset.contentTab === state.tab;
@@ -285,9 +323,26 @@
       if (fromTable) $('#build-detail').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
       return;
     }
+
+    const advance=event.target.closest('[data-advance]');
+    if(advance){state.variants[state.buildId]=advance.dataset.advance; state.treeMode='main'; renderBuild();renderComparison();updateHash();$('.step-bar .is-active')?.focus(); return;}
+    const jump=event.target.closest('[data-jump]');
+    if(jump){state.tab=jump.dataset.jump;renderPanel();updateHash();$('.content-tab.is-active')?.focus();return;}
+    if(event.target.closest('[data-local-xml]')){
+      const v=selectedVariant(selectedBuild());
+      try{
+        const raw=atob(v.code.replace(/-/g,'+').replace(/_/g,'/'));
+        const bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));
+        const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate'));
+        new Response(stream).blob().then(blob=>{
+          const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=v.download.split('/').slice(-2).join('-');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+        }).catch(()=>showCode(v.code));
+      }catch{showCode(v.code)}
+      return;
+    }
     const profile = event.target.closest('[data-profile]');
     if (profile && state.data) {
-      state.variants[state.buildId] = profile.dataset.profile;
+      state.variants[state.buildId] = profile.dataset.profile; state.treeMode='main';
       renderBuild(); renderComparison(); updateHash();
       const current = [...document.querySelectorAll('[data-profile]')].find((button) => button.dataset.profile === state.variants[state.buildId]);
       current?.focus({ preventScroll: true }); return;
@@ -296,27 +351,11 @@
     if (tab && state.data) { state.tab = tab.dataset.contentTab; renderPanel(); updateHash(); return; }
     if (event.target.closest('[data-copy-code]') && state.data) { void copyCode(); return; }
     if (event.target.closest('[data-show-code]') && state.data) { showCode(selectedVariant(selectedBuild()).code); return; }
-    const expand = event.target.closest('[data-expand-stages]');
-    if (expand) {
-      const stages = [...document.querySelectorAll('.roadmap-stage')];
-      const shouldOpen = stages.some((stage) => !stage.open);
-      stages.forEach((stage) => { stage.open = shouldOpen; });
-      expand.textContent = shouldOpen ? 'Свернуть всё' : 'Развернуть всё';
-    }
   });
 
   document.addEventListener('focusin',(event) => {
     const node=event.target.closest('[data-tree-node]');
     if (node) selectTreeNode(node.dataset.treeNode);
-  });
-  document.addEventListener('change',(event) => {
-    if (!event.target.matches('[data-campaign-profile]') || !state.data) return;
-    const profile=arr(selectedBuild().campaignProfiles).find((item) => String(item.id)===event.target.value);
-    if (!profile) return;
-    state.variants[state.buildId]=profile.id;
-    state.treeMode='main';
-    renderBuild(); renderComparison(); updateHash();
-    $('#campaign-profile')?.focus({ preventScroll:true });
   });
   document.addEventListener('keydown',(event) => {
     const node=event.target.closest('[data-tree-node]');
@@ -355,7 +394,7 @@
 
   async function init() {
     try {
-      const response = await fetch('./data.json', { cache: 'no-cache' });
+      const response = window.OFFLINE ? {ok:true,json:()=>window.OFFLINE} : await fetch('./data.json?v=13', { cache: 'no-cache' });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       if (!data || !Array.isArray(data.builds) || !data.builds.length) throw new Error('В файле нет профилей билдов');
@@ -367,6 +406,7 @@
       if (tabs.some(([id]) => id === hash.get('tab'))) state.tab = hash.get('tab');
       renderMetadata(); renderComparison(); renderSelector(); renderBuild();
       $('#load-state').hidden = true; $('#app-content').hidden = false;
+      if(hash.has('build')) $('#build-detail').scrollIntoView({behavior:'instant'});
     } catch (error) {
       const target = $('#load-state');
       target.className = 'load-state error';
