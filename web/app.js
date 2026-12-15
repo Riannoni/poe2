@@ -34,7 +34,7 @@
   function color(build) { return colors[state.data.builds.indexOf(build) % colors.length]; }
   function accent(build) { return `style="--accent:${color(build)}"`; }
   function defaultVariant(build) {
-    return arr(build.variants).find((v) => /practical.?90/i.test(`${v.id} ${v.label}`)) || arr(build.variants).find((v) => /practical|практич/i.test(`${v.id} ${v.label}`)) || arr(build.variants)[0];
+    return arr(build.variants).find(v=>v.id==="entry90") || arr(build.variants).find((v) => /practical.?90/i.test(`${v.id} ${v.label}`)) || arr(build.variants).find((v) => /practical|практич/i.test(`${v.id} ${v.label}`)) || arr(build.variants)[0];
   }
   function presetVariant(build, preset) {
     const exact = allProfiles(build).find(v=>v.id===preset);
@@ -47,7 +47,7 @@
     return find(preset) || (preset === 'recovery100' ? find('ideal100') : null) || (preset === 'practical90' ? arr(build.variants).find((v) => number(v.level) === 90) : null) || defaultVariant(build);
   }
   function comparisonPresets() {
-    return `<div class="comparison-presets"><span>Профили всех пяти билдов</span><div class="preset-buttons">${[['campaign-A1','Акт 1'],['campaign-A6','Акт 6'],['campaign-M75','Карты'],['practical90','Уровень 90'],['boss90','Босс 90'],['auto90','Аура 90'],['boss100','Босс 100'],['ideal100','Урон 100'],['recovery100','Защита 100']].map(([id,label]) => {
+    return `<div class="comparison-presets"><span>Профили всех пяти билдов</span><div class="preset-buttons">${[['campaign-A1','Акт 1'],['campaign-A6','Акт 6'],['campaign-M75','Карты'],['entry90','Покупки · 18'],['field90','Редкие вещи'],['solo-shield','Щит'],['solo-focus','Фокус'],['solo-lightAura','Фокус и аура'],['solo-curse','Скипетр и аура'],['upgrade90','Оружие с уровнями'],['practical90','Эталон · 90'],['auto-practical90-aura','Дорогая аура'],['ideal100','Урон 100'],['recovery100','Защита 100']].map(([id,label]) => {
       const active=state.data.builds.every((b) => selectedVariant(b).id === presetVariant(b,id)?.id);
       return `<button type="button" class="profile-tab ${active?'is-active':''}" data-comparison-preset="${id}" aria-pressed="${active}">${label}</button>`;
     }).join('')}</div></div>`;
@@ -110,7 +110,7 @@
 
   function renderBuild() {
     const b = selectedBuild(), v = selectedVariant(b);
-    const link = !window.OFFLINE ? url(v.download) : '', guide = url(b.guideUrl);
+    const link = !window.OFFLINE && !location.pathname.endsWith('/web/') ? url(v.download) : '', guide = url(b.guideUrl);
     const manaClass = number(v.netMana) < 0 ? 'negative' : number(v.netMana) > 0 ? 'positive' : '';
     const resists = v.resists || {};
     const hasResists = ['fire', 'cold', 'lightning', 'chaos'].some((key) => number(resists[key]) !== null);
@@ -118,7 +118,7 @@
     $('#build-detail').innerHTML = `
       <header class="detail-header"><div class="detail-heading"><div class="detail-kicker"><span>${esc(b.className || '')}</span><span class="separator">/</span><span>${esc(b.ascendancy || '')}</span>${b.theme ? `<span class="separator">·</span><span>${esc(b.theme)}</span>` : ''}</div><h2>${esc(b.name)}</h2>${b.description ? `<p class="detail-description">${esc(b.description)}</p>` : ''}</div>${b.role ? `<span class="role-tag">${esc(b.role)}</span>` : ''}</header>
       <div class="detail-body">${stagePicker(b,v)}
-      <div class="stats-grid">${stat('Урон в секунду', fmt(v.dps), v.mainSkill+(v.mode==='manual'?' · '+fmt(v.steadyDps)+' с учётом времени на чары':''))}${stat('Энергетический щит', fmt(v.es), `Жизнь: ${fmt(v.life)}`)}${stat('Физ. макс. удар', fmt(v.physMaxHit), 'При условиях профиля')}${stat('Стих. макс. удар', fmt(v.eleMaxHit), 'При условиях профиля')}${stat('Баланс маны / с', signed(v.netMana), `${manaScope(v) ? manaScope(v) + '. ' : ''}Запас: ${fmt(v.mana)}`, manaClass)}</div>
+      <div class="stats-grid">${stat('Основная атака / с', fmt(v.dps), v.mainSkill+(v.mode==='manual'?' · '+fmt(v.steadyDps)+' с учётом времени на чары':''))}${stat('Энергетический щит', fmt(v.es), `Жизнь: ${fmt(v.life)}`)}${stat('Физ. макс. удар', fmt(v.physMaxHit), 'При условиях профиля')}${stat('Стих. макс. удар', fmt(v.eleMaxHit), 'При условиях профиля')}${stat('Баланс маны / с', signed(v.netMana), `${manaScope(v) ? manaScope(v) + '. ' : ''}Запас: ${fmt(v.mana)}`, manaClass)}</div>
       <div class="secondary-stats"><span>Шанс попадания <b>${percent(v.hitChance)}</b></span><span>Дух <b>${fmt(v.spirit?.unreserved)} / ${fmt(v.spirit?.total)}</b> свободно</span>${hasResists ? `<span class="resist-list">Сопротивления ${[['fire','Огонь'],['cold','Холод'],['lightning','Молния'],['chaos','Хаос']].map(([key,title]) => `<span class="resist ${key}" title="${title}"><span class="resist-dot" aria-hidden="true"></span>${percent(resists[key])}<span class="sr-only"> ${title}</span></span>`).join('')}</span>` : ''}</div>
       ${v.notes ? `<p class="profile-note">${esc(Array.isArray(v.notes) ? v.notes.join('\n') : v.notes)}</p>` : ''}
       <div class="actions">${link ? `<a class="button button-primary" href="${link}" download><span class="button-icon">${icons.download}</span>Скачать PoB XML</a>` : '<button type="button" class="button button-primary" data-local-xml>Скачать PoB XML</button>'}<button type="button" class="button" data-copy-code ${v.code ? '' : 'disabled'}><span class="button-icon">${icons.copy}</span>Скопировать код PoB</button><button type="button" class="button button-subtle" data-show-code ${v.code ? '' : 'disabled'}>Показать код</button>${guide ? `<a class="button button-subtle" href="${guide}" target="_blank" rel="noopener noreferrer">Полный гайд</a>` : ''}<span class="export-hint">Импорт выбранного профиля в Path of Building 2</span></div><div id="manual-copy" hidden></div></div>
@@ -133,26 +133,31 @@
 
   const stages = ['Старт','Акт 1','Акт 2','Акт 3','Акт 4','Акт 5','Акт 6','Карты','Уровень 90','Уровень 100'];
   const selectedStep = (b,v) => v.kind==='campaign' ? b.campaignProfiles.indexOf(v) : (Number(v.level)===90 ? 8 : 9);
-  const targetAt = (b,i) => i<8 ? b.campaignProfiles[i] : presetVariant(b,i===8?'practical90':'ideal100');
+  const targetAt = (b,i) => i<8 ? b.campaignProfiles[i] : presetVariant(b,i===8?'entry90':'ideal100');
   const shortSkill = s => s.name.split(' ·')[0].trim();
   function stagePicker(b,v) {
     const step=selectedStep(b,v);
     const group=b.variants.filter(p=>Number(p.level)===Number(v.level));
+    const sets=[...new Set(group.map(p=>p.tier))];
+    const variants=sets.map(t=>{
+      const kits=group.filter(p=>p.tier===t);
+      return `<details class="kits" ${t===v.tier?'open':''}><summary>${esc(t)} · ${kits.length}</summary><div class="profile-tabs" role="group" aria-label="${esc(t)}">${kits.map(p=>`<button type="button" class="profile-tab ${p===v?'is-active':''}" data-profile="${esc(p.id)}" aria-pressed="${p===v}">${esc(p.choice||p.label)}<small>${fmt(p.buttons)} кноп. · ${fmt(p.spirit.unreserved)} Духа</small></button>`).join('')}</div></details>`;
+    }).join('');
     const stats=`Ур. ${fmt(v.level)} · ${fmt(v.points)} очк. · ${fmt(v.buttons)} кноп.`;
     return `<div class="profile-label"><strong>Этап развития</strong><span class="profile-level">${stats}</span></div>
       <div class="step-bar" role="group" aria-label="Этап развития">${stages.map((s,i)=>`<button type="button" class="step ${i===step?'is-active':''}" data-profile="${esc(targetAt(b,i).id)}" aria-pressed="${i===step}"><span>${s}</span><small>${i<8?'ур. '+fmt(targetAt(b,i).level):'Комплекты'}</small></button>`).join('')}</div>
-      ${group.length>1?`<div class="profile-tabs" role="group" aria-label="Комплект">${group.map(p=>`<button type="button" class="profile-tab ${p===v?'is-active':''}" data-profile="${esc(p.id)}" aria-pressed="${p===v}">${esc(p.choice||p.label)}<small>${fmt(p.buttons)} кноп. · ${fmt(p.spirit.unreserved)} духа</small></button>`).join('')}</div>`:''}
+      ${group.length>1?variants:''}
       ${v.tradeoff?`<div class="cost"><strong>${esc(v.choice)}.</strong> ${esc(v.tradeoff)}</div>`:''}
       ${v.kind!=='campaign'&&b.variants.some(p=>p.id===v.id+'-manual')?`<p class="cost">На долгий бой с боссом рекомендуем <button class="small-action" data-profile="${esc(v.id)}-manual">ручное «Отчаяние»</button>. Для игры без дополнительной кнопки выберите ауру и проверьте потери защиты.</p>`:''}`;
   }
   function review(b) {
     const a=b.review;
-    return `<div class="panel-intro"><div><h3>${esc(a.author)}</h3><p>${esc(a.match)}</p></div></div>
+    return `<div class="cost"><strong>Лидеры poe.ninja · 15 декабря</strong><p>${esc(b.meta14)}</p><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/meta">Открыть расчёты и ограничения ↗</a></div><div class="panel-intro"><div><h3>${esc(a.author)}</h3><p>${esc(a.match)}</p></div></div>
       <div class="review-grid">${[['Почему я выбрал бы этот гайд',a.edge],['Что меняем у нас',a.fix],['Где остаётся разрыв',a.limit]].map(([k,t])=>`<article><h4>${k}</h4><p>${esc(t)}</p></article>`).join('')}</div>
       <p class="transition">${esc(b.check)}</p><div class="actions">${a.links.map(([n,l])=>`<a class="source-link" href="${url(l)}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join('')}<a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/docs/COMPARISON-v1.3.md">Все пять сравнений</a></div>`;
   }
   function tests(b) {
-    return `<div class="panel-intro"><div><h3>За рамками рейтинга</h3><p>Для этих проверок нужны дополнительные условия. Указанные эффекты не прибавлены к обычным комплектам.</p></div></div>${b.experiments.map(x=>`<article class="cost"><h4>${esc(x.title)}</h4><p>${esc(x.verdict)}</p><p>${esc(x.detail)}</p><a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/lab/results/v1.3/experiments/${encodeURIComponent(x.xml)}">Экспериментальный XML</a></article>`).join('')||`<p>Для этого билда доступны обычные варианты с проклятием. Срабатывание от критов исследовано только у Лича теневых клинков.</p>`}<div class="actions"><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.3/experiments/">Результаты четырёх экспериментов</a></div>`;
+    return `<div class="panel-intro"><div><h3>Условия срабатывания</h3><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/auto">Сравнить шок, критические удары и ауру ↗</a><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/solo">Открыть проверки второй руки ↗</a><h4>Опыты версии 1.3</h4><p>Для этих проверок нужны дополнительные условия. Указанные эффекты не прибавлены к обычным комплектам.</p></div></div>${b.experiments.map(x=>`<article class="cost"><h4>${esc(x.title)}</h4><p>${esc(x.verdict)}</p><p>${esc(x.detail)}</p><a class="source-link" href="https://github.com/Riannoni/poe2/blob/main/lab/results/v1.3/experiments/${encodeURIComponent(x.xml)}">Экспериментальный XML</a></article>`).join('')||`<p>Для этого билда доступны обычные варианты с проклятием. Срабатывание от критов исследовано только у Лича теневых клинков.</p>`}<div class="actions"><a class="source-link" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.3/experiments/">Результаты четырёх экспериментов</a></div>`;
   }
   function renderRoadmap(b) {
     const v=selectedVariant(b), step=selectedStep(b,v), s=v.plan;
@@ -177,7 +182,7 @@
 
   function renderRotation(b) {
     const v=selectedVariant(b), rotation=v.flow, buttons={regular:v.buttons};
-    const campaignNotice = `<div class="turns"><strong>На панели</strong><p>${v.actions.map(esc).join(' · ')}</p><strong>Работает автоматически</strong><p>${esc(v.automatic)}</p></div>`;
+    const campaignNotice = `${v.kind==='campaign'?'':'<p class="cost"><strong>Основные действия на геймпаде. </strong>'+esc(b.everyday)+'</p>'}<div class="turns"><strong>На панели</strong><p>${v.actions.map(esc).join(' · ')}</p><strong>Работает автоматически</strong><p>${esc(v.automatic)}</p></div>`;
     const counts = (buttons.regular !== undefined || buttons.max !== undefined) ? `<span class="button-count">Кнопки: <b>${esc(buttons.regular ?? '—')}</b> на панели${buttons.max !== undefined ? ` · до <b>${esc(buttons.max)}</b>` : ''}</span>` : '';
     return `<div class="panel-intro"><div><h3>Как играть</h3><p>Последовательность действий и условия, при которых работают основные усиления.</p></div>${counts}</div>${campaignNotice}<div class="rotation-grid">${[['clear','01 / КАРТЫ','Зачистка'],['boss','02 / ОДНА ЦЕЛЬ','Бой с боссом'],['safety','03 / КОНТРОЛЬ','Ресурсы и защита']].map(([key,kicker,title]) => `<article class="rotation-card"><span class="eyebrow">${kicker}</span><h3>${title}</h3>${arr(rotation[key]).length ? list(rotation[key],'ol','rotation-list') : '<p class="no-supports">Описание не включено в данные.</p>'}</article>`).join('')}</div>`;
   }
@@ -302,6 +307,15 @@
   document.addEventListener('click', (event) => {
     const treeMode=event.target.closest('[data-tree-mode]');
     if (treeMode && state.data) { state.treeMode=treeMode.dataset.treeMode; renderPanel(); return; }
+    const route=event.target.closest('[data-route]');
+    if(route&&state.data){
+      state.buildId=route.dataset.route;
+      const b=selectedBuild();
+      state.variants[b.id]=allProfiles(b).find(v=>v.id===(route.dataset.to||'campaign-start'))?.id||defaultVariant(b).id;
+      state.tab='roadmap';state.treeMode='main';
+      renderSelector();renderBuild();renderComparison();updateHash();
+      $('#build-detail').scrollIntoView({block:'start'});return;
+    }
     const preset=event.target.closest('[data-comparison-preset]');
     if (preset && state.data) {
       state.data.builds.forEach((b) => { state.variants[b.id]=presetVariant(b,preset.dataset.comparisonPreset)?.id; });
@@ -394,7 +408,7 @@
 
   async function init() {
     try {
-      const response = window.OFFLINE ? {ok:true,json:()=>window.OFFLINE} : await fetch('./data.json?v=13', { cache: 'no-cache' });
+      const response = window.OFFLINE ? {ok:true,json:()=>window.OFFLINE} : await fetch('./data.json?v=14', { cache: 'no-cache' });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       if (!data || !Array.isArray(data.builds) || !data.builds.length) throw new Error('В файле нет профилей билдов');
