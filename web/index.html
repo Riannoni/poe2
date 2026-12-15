@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#101214" />
     <meta name="description" content="Пять мили-билдов ведьмы и волшебницы в Path of Exile 2: сравнение, маршрут прокачки, навыки, экипировка и импорт в Path of Building." />
     <title>Мили-маги · PoE 2</title>
-    <link rel="stylesheet" href="./styles.css?v=14" />
-    <script src="./app.js?v=14" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=15" />
+    <script src="./app.js?v=15" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти к билдам</a>
@@ -18,7 +18,7 @@
       </a>
       <nav class="header-nav" aria-label="Навигация по странице">
         <a href="#comparison">Сравнение</a>
-        <a href="#build-detail">Гайды</a>
+        <a href="#guides-title">Гайды</a>
         <a href="#methodology">Методика</a>
         <a id="github-link" class="external-link" href="https://github.com/Riannoni/poe2" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
@@ -29,7 +29,7 @@
         <div>
           <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> АВТОРСКИЕ БИЛДЫ · ВЕДЬМА И ВОЛШЕБНИЦА</div>
           <h1 id="page-title">Магия в ближнем бою<span class="gold">.</span></h1>
-          <p>Мечи и кинжалы для ведьмы и волшебницы. Выберите персонажа и этап, чтобы увидеть связки камней, экипировку и дерево.</p>
+          <p>Для первого прохождения выберите Грозового лича. Если вам интереснее тени и кинжалы, начните с Лича теневых клинков.</p>
         </div>
         <div id="meta-badges" class="meta-badges" aria-label="Версия исследования"></div>
       </section>
@@ -40,19 +40,18 @@
       </div>
 
       <div id="app-content" hidden>
-        <section class="launch" aria-label="Выбор для старта">
-          <div class="launch-top"><h2>С чего начать</h2><a href="https://github.com/Riannoni/poe2/blob/main/docs/START-v1.4.md">Краткий гайд и покупки ↗</a></div>
-          <div class="routes">
-            <article><span>Ведьма · два меча</span><h3>Грозовой лич</h3><p>Мой выбор на первый вечер. Атакуйте «Заряженным разрезом», меняйте стойку «Песчаным очищением». Дополнительные клинки пригодятся на боссах.</p><div><button data-route="MM-07B">Со старта</button><button data-route="MM-07B" data-to="entry90">Пара за 9 В</button><button data-route="MM-07B" data-to="solo-budget18">Меч и фокус</button></div></article>
-            <article><span>Волшебница · два меча</span><h3>Хрономант с мечами</h3><p>Выше порог физического удара. Держите «Временной разрыв» на удобной кнопке для возврата после ошибки. Следите за маной.</p><div><button data-route="MM-03B">Со старта</button><button data-route="MM-03B" data-to="solo-shield">Меч и щит</button></div></article>
-            <article><span>Ведьма · кинжалы и тени</span><h3>Лич теневых клинков</h3><p>Начните с «Удара гадюки». Позже врывайтесь из «Покрова» и завершайте серию. У фокуса с автоматическим проклятием есть цена в здоровье.</p><div><button data-route="MM-01B">Со старта</button><button data-route="MM-01B" data-to="solo-better18">Кинжал и фокус</button></div></article>
+        <section class="section guide-section" aria-labelledby="guides-title">
+          <div class="section-heading">
+            <div><h2 id="guides-title">Выберите персонажа</h2></div><div><a class="guide-heading-link" href="https://github.com/Riannoni/poe2/blob/main/docs/START-v1.5.md">С чего начать ↗</a></div>
+            <span class="quiet-label">10 этапов · <span id="profile-count">179</span> профилей</span>
           </div>
-          <p>В — сфера возвышения. Цена за пару относится только к оружию на 15 декабря. Камни, броня и украшения считаются отдельно.</p>
-          <nav aria-label="Исследования"><a href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/market">Цены и поиск ↗</a><a href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/meta">Сравнение с игроками ↗</a><a href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/cycle">Цикл атаки ↗</a><a href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/solo">Вторая рука ↗</a><a href="https://github.com/Riannoni/poe2/tree/main/lab/results/v1.4/auto">Автоматизация ↗</a><a href="https://github.com/Riannoni/poe2/raw/main/offline-guide-v1.4.zip">Офлайн-гайд ↓</a></nav>
+          <div id="build-selector" class="build-selector" role="group" aria-label="Выбрать билд"></div>
+          <article id="build-detail" class="build-detail" aria-live="polite" aria-atomic="false"></article>
         </section>
+
         <section id="comparison" class="section comparison-section" aria-labelledby="comparison-title">
           <div class="section-heading">
-            <div><span class="eyebrow">01 / ВЫБОР ПЕРСОНАЖА</span><h2 id="comparison-title">Какой билд вам подходит</h2></div>
+            <div><span class="eyebrow">02 / ВЫБОР ПЕРСОНАЖА</span><h2 id="comparison-title">Какой билд вам подходит</h2></div>
             <div class="segmented" aria-label="Режим сравнения">
               <button type="button" class="is-active" data-compare-mode="ratings" aria-pressed="true">По стилю игры</button>
               <button type="button" data-compare-mode="metrics" aria-pressed="false">Расчёты PoB</button>
@@ -60,15 +59,6 @@
           </div>
           <p id="comparison-caption" class="section-caption"></p>
           <div id="comparison-content"></div>
-        </section>
-
-        <section class="section guide-section" aria-labelledby="guides-title">
-          <div class="section-heading">
-            <div><span class="eyebrow">02 / ПОДРОБНЫЕ ГАЙДЫ</span><h2 id="guides-title">Выберите свой стиль</h2></div>
-            <span class="quiet-label">10 этапов · 148 профилей</span>
-          </div>
-          <div id="build-selector" class="build-selector" role="group" aria-label="Выбрать билд"></div>
-          <article id="build-detail" class="build-detail" aria-live="polite" aria-atomic="false"></article>
         </section>
 
         <section id="methodology" class="section methodology" aria-labelledby="methodology-title">
