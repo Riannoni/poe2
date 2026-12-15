@@ -1,0 +1,149 @@
+﻿Файл выгрузки 1.4,Уровень,Татуировки,Регенерация маны,Защита,Восстановление от флакона,Заряды оберега,Запас силы,Запас интеллекта,Запас ловкости,Исходный XML с расхождением,SHA-256 XML
+downloads/campaign/MM-07B/start.xml,5,До татуировок,—,—,—,—,2,8,8,,08f26a35f3f0069151771820c13ba173a73e461563b90f3997a7263d55769ce5
+downloads/campaign/MM-07B/A1.xml,15,До татуировок,—,—,—,—,9,17,19,,f5e068944405fcc5ca058c35671df0ee27b9663923d5076e958c7a0408bf3e0c
+downloads/campaign/MM-07B/A2.xml,31,До татуировок,—,—,—,—,15,6,114,,aa49f2f7a691dc9b203dd0d5aa031586f9c4e6947fcd1baf83ee5a54a7fc471d
+downloads/campaign/MM-07B/A3.xml,45,До татуировок,Да,—,—,—,10,6,139,,a3cf6f3c69a0699be7d6baae09b1699ab6fdd53a0015fe5466055ad5ea7fcb44
+downloads/campaign/MM-07B/A4.xml,53,Сопротивления,Да,Да,—,—,6,6,158,lab/results/v1.4/campaign/MM-07B-53.xml,a47fb94cd182d5e2562fec4ee4001f019cd08151dbc15866eb53b6e6af1c5701
+downloads/campaign/MM-07B/A5.xml,60,Сопротивления,Да,Да,—,—,8,0,172,lab/results/v1.4/campaign/MM-07B-60.xml,7991b89e0e4d22740449411b4dba7ae3182a801966ed26aa076cfe47df264699
+downloads/campaign/MM-07B/A6.xml,65,Сопротивления,Да,Да,—,—,7,3,160,lab/results/v1.4/campaign/MM-07B-65.xml,32d99d1d57dd2e630fcdf181f9cac3d96e61f87e03cb0ec26aec00b1ffe68aa7
+downloads/campaign/MM-07B/M75.xml,75,Сопротивления,Да,Да,—,—,1,2,183,lab/results/v1.4/campaign/MM-07B-75.xml,fe851bf55f393c68767812c07566babbbbd2178a46f6a39023c639f0401153a5
+downloads/MM-07B-entry90.xml,90,Характеристики,Да,Да,Да,Да,63,49,84,,97ec08edb65a00ebcc3e8f09489dd27dcd30676016ddd37c9d4640a6cde05a54
+downloads/MM-07B-field90.xml,90,Характеристики,Да,Да,Да,Да,71,49,58,,8a2e66a21b474a354b6c931578f27c45313ffc19c30ebfd635437645e6a84381
+downloads/MM-07B-cheap90.xml,90,Характеристики,Да,Да,Да,Да,55,49,84,,f1a729eb749476cdf3126d50c166c52d246223c386a9f410bfa136d415514608
+downloads/MM-07B-upgrade90.xml,90,Характеристики,Да,Да,Да,Да,55,49,58,,95abb54d72933db3be48b9cc06253689cec74747719b67c267e8a29457880935
+downloads/MM-07B-solo-budget18.xml,90,Характеристики,Да,Да,Да,Да,49,45,96,,7d6bbd8353348cddeea0c9590b0647ec5767dc29954309ada9d6865ca23faa79
+downloads/MM-07B-solo-better18.xml,90,Характеристики,Да,Да,Да,Да,49,45,96,,a3eb6702d44ca3ac93f05a7a64350ac19148de0fad1f5229b7bcfbc54d5bfaa6
+downloads/MM-07B-solo-shield.xml,90,Характеристики,Да,Да,Да,Да,71,49,58,,d251e03908f24e61dcead9befb7adb0ea3ffc9b21f4be19c1a8ce8860e2ce6be
+downloads/MM-07B-solo-focus.xml,90,Характеристики,Да,Да,Да,Да,71,49,58,,77d405d544519ab2dabae396c6a342bd4835392543ebf6ae865b95b5e34ac778
+downloads/MM-07B-solo-sceptre.xml,90,Характеристики,Да,Да,Да,Да,71,49,58,,4d2c478f27b7ba17d5901de32fcedfd8054759b54d48d9d3c6dee2bfc18bc9af
+downloads/MM-07B-solo-great.xml,90,Характеристики,Да,Да,Да,Да,55,49,58,,b4479b26ef978fc7d53bf4678aa3a4bb6969177ac6ffe324fdad217f9a6cc76b
+downloads/MM-07B-solo-crownLight.xml,90,Характеристики,Да,Да,Да,Да,57,61,70,,7df36381dbbe1b06d2715e490a29d3f30534a4ed840c479c1ed95fd470bf9d0a
+downloads/MM-07B-solo-lightAura.xml,90,Характеристики,Да,Да,Да,Да,57,45,70,,2e285c45dd597d9043711e102a2388220f06f774646cf7f387ed13d0a7b91579
+downloads/MM-07B-solo-tradeAura.xml,90,Характеристики,Да,Да,Да,Да,49,45,96,,dc9b159769e07a54817227db4482fbd2bcf5275e1c387badcc02ed58fd63b6d2
+downloads/MM-07B-solo-lowAura.xml,90,Характеристики,Да,Да,Да,Да,49,45,96,,f03786d5cd5a408f3b5a0d6cbce34708459a475bec0bcf9cf964fe98ad564b01
+downloads/MM-07B-solo-strongAura.xml,90,Характеристики,Да,Да,Да,Да,41,45,70,,2340e3121f95a64211e69da8cee3765ed7243799210da76fb010a826628b6dcd
+downloads/MM-07B-solo-curse.xml,90,Характеристики,Да,Да,Да,Да,71,33,58,,b58d914398a437755f682e257c24d1d8489f7f67752d8eb314294c93a67b3793
+downloads/MM-07B-auto-practical90-aura.xml,90,Характеристики,Да,Да,Да,Да,99,81,110,,16ffeaa3d7b5774f2dd2ce0b5226a7c64fd8436a6afbcedf980db214ea685fd0
+downloads/MM-07B-auto-practical90-shock.xml,90,Характеристики,Да,Да,Да,Да,99,81,125,,0b173132b4e9b7cf672ce4ac4177f3b3e2d0058ee13e64d35905aaac8f0728f5
+downloads/MM-07B-practical90.xml,90,Характеристики,Да,Да,Да,Да,99,117,110,,732028bcd33e8e4e0776cbd5158acf0afcfe3903284ad622c9c4697ad7d794e0
+downloads/MM-07B-campaign100.xml,100,Характеристики,Да,Да,Да,Да,9,196,135,,da244b1591ea6eb39fa718ad235db09e299b36c56ea8272ed8efaedc30403898
+downloads/MM-07B-ideal100.xml,100,Характеристики,Да,Да,Да,Да,9,196,135,,0bf79654bb66fa2f19ab3a973eb3c6e5b9150f2ba5d1577fc7b932f94ab40e96
+downloads/MM-07B-recovery-campaign100.xml,100,Характеристики,Да,Да,Да,Да,99,48,77,,198131a1275c84f5f055a22e0d15bfd8e042394ee6c7bccb54de4f8ea575e4bb
+downloads/MM-07B-recovery100.xml,100,Характеристики,Да,Да,Да,Да,99,48,77,,adb0c10c628d038057365c2f2559ae299ee60c027fd98fc7fb57dec032e5fc41
+downloads/campaign/MM-03B/start.xml,5,До татуировок,—,—,—,—,2,8,8,,bc47abc65de234d903564ffafd3b52f65eaf2aa4a06dd11df41f03f3c4306189
+downloads/campaign/MM-03B/A1.xml,15,До татуировок,—,—,—,—,9,17,19,,4fd036aab52e323233219c70550b0ba7a853d48f97e312ad15804ac21113ec20
+downloads/campaign/MM-03B/A2.xml,31,До татуировок,—,—,—,—,19,6,109,,dad92d85d66df875da3bcbd22911a5d8c0ee88520a05144815b30f844b05ff78
+downloads/campaign/MM-03B/A3.xml,45,До татуировок,Да,—,—,—,19,6,134,,74ab85055e3a8af7a452a5ae728500cd182ee47e8549cd5ea71d92719f07710a
+downloads/campaign/MM-03B/A4.xml,53,Сопротивления,Да,Да,—,—,15,6,158,lab/results/v1.4/campaign/MM-03B-53.xml,47536bab2a553efa49a9f7ada84ef9d18ba4d08b6a49b4341235b2c5dd8f52c0
+downloads/campaign/MM-03B/A5.xml,60,Сопротивления,Да,Да,—,—,8,0,172,lab/results/v1.4/campaign/MM-03B-60.xml,37c902eb8c78bbbd664dfee43057889825e47fd8f4f89db266157f54c605f98e
+downloads/campaign/MM-03B/A6.xml,65,Сопротивления,Да,Да,—,—,7,3,160,lab/results/v1.4/campaign/MM-03B-65.xml,6a00d497be9174b3874a7a51be081b303e7e267ffaa128905ee05dc0145f82a7
+downloads/campaign/MM-03B/M75.xml,75,Сопротивления,Да,Да,—,—,1,2,178,lab/results/v1.4/campaign/MM-03B-75.xml,73cd1ce8f9779fe98b7226373fb18469961ffc2b27320fe1bf99b2896ea9b587
+downloads/MM-03B-entry90.xml,90,Характеристики,Да,Да,Да,Да,88,24,84,,8f639a645ebaebef2f0c013e92ee78cda29db20f13dcc136b04528796591b192
+downloads/MM-03B-field90.xml,90,Характеристики,Да,Да,Да,Да,96,24,58,,2c791907cbafe381bd3cc4f9610c9c35f62cf4b34ef0a1ae59e10d8b8a0aef11
+downloads/MM-03B-cheap90.xml,90,Характеристики,Да,Да,Да,Да,80,24,84,,4b231a3620d787123ab12bb9d6e4ebf74ebe67cbe153c308a6c3a96401e38cec
+downloads/MM-03B-upgrade90.xml,90,Характеристики,Да,Да,Да,Да,80,24,58,,081908cebb0024886b9ae6086559742785670e73e526d9cc5cf00daf2d41b140
+downloads/MM-03B-solo-shield.xml,90,Характеристики,Да,Да,Да,Да,96,24,58,,22b3d1fd0acc5b44e2918353ead3173816a8bdef232fcf3d62f7c016484d00bd
+downloads/MM-03B-solo-focus.xml,90,Характеристики,Да,Да,Да,Да,96,24,58,,5e65ec74570f3b86544cbffff0486faac9803e778aa950a1c2c437299582bb8c
+downloads/MM-03B-solo-sceptre.xml,90,Характеристики,Да,Да,Да,Да,96,24,58,,3b139061d71bf8dd50dd92c8783e8b987d0484a15970ab67e5ec3f60ad9c8e0b
+downloads/MM-03B-solo-great.xml,90,Характеристики,Да,Да,Да,Да,80,24,58,,e991563565f1edf1bc32b8ea085af9cb936d7112c826066acd45a07434d55bf1
+downloads/MM-03B-solo-crownLight.xml,90,Характеристики,Да,Да,Да,Да,82,36,70,,aaad12837fe65c8e160b4775f3091e46171c3a5b7760830b2b9da7acc22f23b4
+downloads/MM-03B-solo-lightAura.xml,90,Характеристики,Да,Да,Да,Да,82,20,70,,c3d0361859cf7681e82bc4769b653bb1b5b0522968c15de26af842cb71cb55f9
+downloads/MM-03B-solo-curse.xml,90,Характеристики,Да,Да,Да,Да,96,8,58,,86a6c5715e89d77ad7b1486ebcffec72308ac68508787cb322ae3ed6c0ab7d3e
+downloads/MM-03B-auto-practical90-aura.xml,90,Характеристики,Да,Да,Да,Да,74,6,60,,d2318154e6c8a73bfb056d5f22fb0aca44925f4407360ff53929c3ca8de6b76b
+downloads/MM-03B-practical90.xml,90,Характеристики,Да,Да,Да,Да,74,42,60,,f479f6c187bea5232976ce95e2f049125e5d6f5439ebeddf9ce31e196b30f161
+downloads/MM-03B-campaign100.xml,100,Характеристики,Да,Да,Да,Да,4,171,25,,54b6e2fea586da260cb71155f27cf37648901eebf20140f1e6c52d23a7ba8f35
+downloads/MM-03B-ideal100.xml,100,Характеристики,Да,Да,Да,Да,4,171,25,,b60c5f61bf9c52c223e6307e2c963fe0134a5a077135fa4823f948f4e4134353
+downloads/MM-03B-recovery-campaign100.xml,100,Характеристики,Да,Да,Да,Да,74,39,60,,f7f190cefbd805fd2538307bfbfa8e90f31b05e3941f13664d0bca900b01798d
+downloads/MM-03B-recovery100.xml,100,Характеристики,Да,Да,Да,Да,74,39,60,,f89390b933163c371c846c4454755e871116f805894628cc05a9cfc7212d929a
+downloads/campaign/MM-06B/start.xml,5,До татуировок,—,—,—,—,2,8,8,,bc47abc65de234d903564ffafd3b52f65eaf2aa4a06dd11df41f03f3c4306189
+downloads/campaign/MM-06B/A1.xml,15,До татуировок,—,—,—,—,9,17,19,,4fd036aab52e323233219c70550b0ba7a853d48f97e312ad15804ac21113ec20
+downloads/campaign/MM-06B/A2.xml,31,До татуировок,—,—,—,—,19,6,109,,7bdf11903d50d21628d8d23bd92db71daba049a81a56ff909fce5ecbe25f26b8
+downloads/campaign/MM-06B/A3.xml,45,До татуировок,Да,—,—,—,19,6,134,,edfb195d003870d987055ae5b0931540a1d4292849942d97cd511f625215168d
+downloads/campaign/MM-06B/A4.xml,53,Сопротивления,Да,Да,—,—,15,6,158,lab/results/v1.4/campaign/MM-06B-53.xml,32e85fbb2fbd891275c196ce65d5edbe2774df88f05d2e8c022874a3c8baf21d
+downloads/campaign/MM-06B/A5.xml,60,Сопротивления,Да,Да,—,—,8,0,172,lab/results/v1.4/campaign/MM-06B-60.xml,1ae607d38526842ef13f62488646dacc559677fe2ea586803ab18de1671459f3
+downloads/campaign/MM-06B/A6.xml,65,Сопротивления,Да,Да,—,—,7,3,160,lab/results/v1.4/campaign/MM-06B-65.xml,032ec115cdacb600faeab449bf7751a4cf6923c1e86ca1c3def8a4ffe9b4616f
+downloads/campaign/MM-06B/M75.xml,75,Сопротивления,Да,Да,—,—,1,2,178,lab/results/v1.4/campaign/MM-06B-75.xml,371b8ee0fd30060dab04461c8068dbc82052e2b4f43c6fbe933018511f4c7467
+downloads/MM-06B-entry90.xml,90,Характеристики,Да,Да,Да,Да,88,24,84,,56074852f88d6eb290830ff27e5cbc204f57d20abe344de71bb9432b4cc5c54e
+downloads/MM-06B-field90.xml,90,Характеристики,Да,Да,Да,Да,96,24,58,,a3e303c541b1cfe1e0514bda08a22ce22efc47a7afb64b6b1d13568a82683d66
+downloads/MM-06B-cheap90.xml,90,Характеристики,Да,Да,Да,Да,80,24,84,,8f0a4e98fd0a004dfa7ee82d4b3408ad6e6a580f159a32145a14a8e20495d271
+downloads/MM-06B-upgrade90.xml,90,Характеристики,Да,Да,Да,Да,80,24,58,,77b2b61501257aac3a2b226879a56ca89a1a0def66f44c3a19406b11170e9c5b
+downloads/MM-06B-solo-shield.xml,90,Характеристики,Да,Да,Да,Да,96,24,58,,4fe7f64438b9f4f62782e0181b4707f55649e91e5f918b35ce29e56f56b3e4d2
+downloads/MM-06B-solo-focus.xml,90,Характеристики,Да,Да,Да,Да,96,24,58,,ddc795a70de8e09498a55686517b5817ff4fe2b6b574ac8980ca0d8f62c18034
+downloads/MM-06B-solo-sceptre.xml,90,Характеристики,Да,Да,Да,Да,96,24,58,,71d06616dbf13323cc3c654093c169b228773ce60d9684bcbc88ed66bc6dbdec
+downloads/MM-06B-solo-great.xml,90,Характеристики,Да,Да,Да,Да,80,24,58,,a6fc17523a1a3c0121d00fa4d4a7445cc38e88c71594f76e8b6a8079c5b42bb1
+downloads/MM-06B-solo-crownLight.xml,90,Характеристики,Да,Да,Да,Да,82,36,70,,1e820162723a01506040b724bfd38e18a531f97bf971eccfe2a7a9494690c76d
+downloads/MM-06B-solo-lightAura.xml,90,Характеристики,Да,Да,Да,Да,82,20,70,,45f6886a90b120ae1ac4a2a9e8b8f918fd955cd331b1d6c3f925dc258b241e85
+downloads/MM-06B-solo-curse.xml,90,Характеристики,Да,Да,Да,Да,96,8,58,,292435f0ad755aecf5fbcec4b182b86aed4bb52878e02570ff6e1c5d1207ebe6
+downloads/MM-06B-auto-practical90-aura.xml,90,Характеристики,Да,Да,Да,Да,74,6,60,,ea7b255cda611b96c7d2573d97cbaced305a9a1701214bb1d3f6e4d6f4d1dd43
+downloads/MM-06B-practical90.xml,90,Характеристики,Да,Да,Да,Да,74,42,60,,fffd92ddaad2e384a77d6b77e9d3dd40acd5582d2511277ef70a5abc1e8264be
+downloads/MM-06B-campaign100.xml,100,Характеристики,Да,Да,Да,Да,4,171,25,,f01025fd88a72efa4655d4f73cec86a5d178016b4d1ba254261768eab2656d1f
+downloads/MM-06B-ideal100.xml,100,Характеристики,Да,Да,Да,Да,4,171,25,,197bb178d0f2f6fb7417fb998bbf8149ace73de1033f7ecfba3306a11970565c
+downloads/MM-06B-recovery-campaign100.xml,100,Характеристики,Да,Да,Да,Да,74,39,60,,4fb9c45e5596e395405fdd9b6509bde2d1f7830953806f1bf7104e6eb73e549e
+downloads/MM-06B-recovery100.xml,100,Характеристики,Да,Да,Да,Да,74,39,60,,5fca311d381fab88584a5debfb37e7b723035c95eab9be160f245b83e9ac2047
+downloads/campaign/MM-01B/start.xml,5,До татуировок,—,—,—,—,2,7,12,,aa7b16146b703db8ee124433013597b4932cf15b8f447dba5c7ecbdb73c37380
+downloads/campaign/MM-01B/A1.xml,15,До татуировок,—,—,—,—,7,3,41,,d3963e58ec0ffdca755ee53286abf81a554f6e38bd032ba1c08e22acb4a404e6
+downloads/campaign/MM-01B/A2.xml,31,До татуировок,—,—,—,—,21,4,81,,160e70e6761a59f5e4cbb1c87714d6d6581ec1a8b00167d2c0cc313831fba9d4
+downloads/campaign/MM-01B/A3.xml,45,До татуировок,Да,—,—,—,29,2,116,,09e9a91bfbaf33c34a4e546961afeed392bde9cbbd6ca45c4daa58358906c563
+downloads/campaign/MM-01B/A4.xml,53,Сопротивления,Да,Да,—,—,35,1,112,lab/results/v1.4/campaign/MM-01B-53.xml,20b1e6ad040406aa2ffaf9c5b94719d1e9ba0a7b3a07034c5d9e752f635516a9
+downloads/campaign/MM-01B/A5.xml,60,Сопротивления,Да,Да,—,—,2,4,103,lab/results/v1.4/campaign/MM-01B-60.xml,5294ad3a15ecc4b629a8f8566ce09d1bd4393582b8d521b7f8c050f418f0153e
+downloads/campaign/MM-01B/A6.xml,65,Сопротивления,Да,Да,—,—,6,3,100,lab/results/v1.4/campaign/MM-01B-65.xml,819e8d988290bda6444ef78c839910fe5af9942400287d5f3f5d75a3d1f8ccfa
+downloads/campaign/MM-01B/M75.xml,75,Сопротивления,Да,Да,—,—,12,4,91,lab/results/v1.4/campaign/MM-01B-75.xml,e9978f3c05c564a6c337420148ff565b689aade48d4b16c953e42d85917a27e4
+downloads/MM-01B-entry90.xml,90,Характеристики,Да,Да,Да,Да,33,43,31,,a7fa0a9bf32da2527e30d5b590e877872a127453bde369e708ac29a756b5979b
+downloads/MM-01B-field90.xml,90,Характеристики,Да,Да,Да,Да,41,54,18,,bdd83c659929562ea0881ac2daeefb7fbb2966d3de76b976450d2b03e9649447
+downloads/MM-01B-cheap90.xml,90,Характеристики,Да,Да,Да,Да,25,33,26,,a063016ba039c3995b9eef1fe678c0f68e5a295277ed493646665e6ccee560c8
+downloads/MM-01B-upgrade90.xml,90,Характеристики,Да,Да,Да,Да,25,33,18,,ed7e855e57ad4ce809a89c854c9ce08c200fe372ea1446b3a7d928726e6b3636
+downloads/MM-01B-solo-budget18.xml,90,Характеристики,Да,Да,Да,Да,19,55,43,,03b8f4875e73dd9d436176c63cb3ca7d1de806041fec96b8df038909701197a6
+downloads/MM-01B-solo-better18.xml,90,Характеристики,Да,Да,Да,Да,19,55,43,,210717c51549d5a1d325f496943cb94221245565b857e2a4f350937dca5c58b4
+downloads/MM-01B-solo-shield.xml,90,Характеристики,Да,Да,Да,Да,41,54,18,,44ab996787afe3c234e71f4453471d322ba0431295464a5ad172648707e7f0b2
+downloads/MM-01B-solo-focus.xml,90,Характеристики,Да,Да,Да,Да,41,54,18,,116bca54afef9a9990d9535ae80c7c837f7a52b5417bd1f7e5a7a94508bc6707
+downloads/MM-01B-solo-sceptre.xml,90,Характеристики,Да,Да,Да,Да,41,54,18,,7027e9f66f1206ae9a0e362982f826b195abe53d827a2d0910a8ea74c2c67067
+downloads/MM-01B-solo-crownLight.xml,90,Характеристики,Да,Да,Да,Да,27,66,30,,8e8e02bf9f1ad1ad3e877c210439c7c6bcf46cee3ad79d8dd4732395ed5c8eff
+downloads/MM-01B-solo-lightAura.xml,90,Характеристики,Да,Да,Да,Да,27,55,30,,54db68fb3f98b1b3e71d85360928d8aecc0bdc18c57f1a5029e6cc3486b0514c
+downloads/MM-01B-solo-tradeAura.xml,90,Характеристики,Да,Да,Да,Да,19,55,43,,80113d2f76e4fd018b80bd9db735281d6da18488a7fc6209615093083ebef48a
+downloads/MM-01B-solo-lowAura.xml,90,Характеристики,Да,Да,Да,Да,19,55,43,,46ded82c6b4b076ccb706319ff29449fbf2a38f83827eac3fd63fcbf9643a3cb
+downloads/MM-01B-solo-strongAura.xml,90,Характеристики,Да,Да,Да,Да,11,45,30,,e55d12ac89ae0ba74ce2a9a2fc7dfdb693cb67a6891d59f46002c84c504fcb41
+downloads/MM-01B-solo-curse.xml,90,Характеристики,Да,Да,Да,Да,41,43,18,,f88a7082db97e1a558d873e24870a012bda990a5d6cb3ec062e79ae697161a19
+downloads/MM-01B-auto-practical90-aura.xml,90,Характеристики,Да,Да,Да,Да,67,90,65,,d97897aaee3b84d3774b9412c741e5d53be0f207f4aa696b5d577654dd925b0b
+downloads/MM-01B-auto-ideal100-repeat.xml,100,Характеристики,Да,Да,Да,Да,36,71,14,,c95e2aea5dfffc3cb99c4ab991db21617ecf4d7d827cf8c3d0c0afb038474a46
+downloads/MM-01B-cycle-simple.xml,90,Характеристики,Да,Да,Да,Да,67,90,65,,2c75317784367a278789d1f283c3d96cfcca6841f5a695d69dbdda3c31c40af3
+downloads/MM-01B-cycle-manual.xml,90,Характеристики,Да,Да,Да,Да,67,90,65,,670030883d6a80ae093ab12f0c04b525604b674a5d255604fb74d192b8f4d850
+downloads/MM-01B-cycle-aura.xml,90,Характеристики,Да,Да,Да,Да,67,90,65,,1b20bda49221b052cae7733606c4ffd37ffbaccc86ff6e2926e188016c488eda
+downloads/MM-01B-practical90.xml,90,Характеристики,Да,Да,Да,Да,67,90,65,,21e2dbc18d7acf135c098fdd3a17c757d0807bf673f72fa5ff9bbd303bf8f665
+downloads/MM-01B-campaign100.xml,100,Характеристики,Да,Да,Да,Да,36,71,14,,8789e195a86405f873348dadb231acbb996aac5edec290680f0d97224c9e4f81
+downloads/MM-01B-ideal100.xml,100,Характеристики,Да,Да,Да,Да,36,71,14,,c2df9401742d3fd1120124e7f2a027a0ec097cb19678db307720e01b9c4fc36f
+downloads/MM-01B-aura100.xml,100,Характеристики,Да,Да,Да,Да,36,71,14,,37c1bcc7f906fecb8a89f68f54bbc9309b0207bcebe3ec584a388fde88551dd7
+downloads/MM-01B-practical90-manual.xml,90,Характеристики,Да,Да,Да,Да,67,90,65,,3c8d68ee11e0240472fcd04be946194bc97a0028cea2bf0ac20373d17e514716
+downloads/MM-01B-practical90-auto.xml,90,Характеристики,Да,Да,Да,Да,67,90,65,,faf272b17e3c6b90b24b72fbb62f82f0409fe136520b08b47df31ce3d87cdc54
+downloads/MM-01B-ideal100-manual.xml,100,Характеристики,Да,Да,Да,Да,36,71,14,,67c7f1f51a9dccf4b2cddfaf4d6a3a401f72ce7960b749cb68fbe658641dcd57
+downloads/campaign/MM-02A/start.xml,5,До татуировок,—,—,—,—,2,7,12,,32dc93b5c42e34bc6db0de3295459e86d479f0785cb360ad1993f96ca97799ab
+downloads/campaign/MM-02A/A1.xml,15,До татуировок,—,—,—,—,7,3,41,,b77b5d9fbc1e6b3c5ed25b93d8eefa04e85603a7a86b90b1b7fe34f77dfe42ad
+downloads/campaign/MM-02A/A2.xml,31,До татуировок,—,—,—,—,16,4,81,,65335f2ed4f8541fc21db473244d291dd7611629ad0ec13fd27f4944446cfc19
+downloads/campaign/MM-02A/A3.xml,45,До татуировок,Да,—,—,—,24,2,116,,cbc953171cc0f55c4d9ad0130f9379f884da51ed28d146c5b24ccfae808181bc
+downloads/campaign/MM-02A/A4.xml,53,Сопротивления,Да,Да,—,—,30,1,112,lab/results/v1.4/campaign/MM-02A-53.xml,6e613d8527e14e0eb7c240e45faca39177a92511b5dcf58d1c7fb4cd284f578b
+downloads/campaign/MM-02A/A5.xml,60,Сопротивления,Да,Да,—,—,2,10,108,lab/results/v1.4/campaign/MM-02A-60.xml,55bca628c4e37fcf3cdd2daef10e2f1f30ce80d99f8ded08c85a50231b32610c
+downloads/campaign/MM-02A/A6.xml,65,Сопротивления,Да,Да,—,—,6,3,105,lab/results/v1.4/campaign/MM-02A-65.xml,f483a5d71c9006cc528ea38761f3807360feef0fe1e3b7edd295d5813028bc3d
+downloads/campaign/MM-02A/M75.xml,75,Сопротивления,Да,Да,—,—,12,7,106,lab/results/v1.4/campaign/MM-02A-75.xml,336a287038ea147a6b6a367ec9a5b9bfd3d8b99a8263ad7c7cbcf7192a4abaf7
+downloads/MM-02A-entry90.xml,90,Характеристики,Да,Да,Да,Да,21,119,31,,112ed23fd8b527182c78d457b908ecb3226f846664d54cf93885db5be51e7337
+downloads/MM-02A-field90.xml,90,Характеристики,Да,Да,Да,Да,21,119,18,,c9f0a88463214ecda2c8b0fabb73dac237ec8bba5b7ac5be2b77ffe184ad8848
+downloads/MM-02A-cheap90.xml,90,Характеристики,Да,Да,Да,Да,21,119,26,,d53bb0b466d5f4b8a2950abefdaa5217994be8563eab897a85917ab594a42c9e
+downloads/MM-02A-upgrade90.xml,90,Характеристики,Да,Да,Да,Да,21,119,18,,2898b51d4ba8623b74a53fe7e7ff7b70eb2b0ac7052a22e4de5504fc2c700258
+downloads/MM-02A-solo-shield.xml,90,Характеристики,Да,Да,Да,Да,20,119,18,,416828e36f4098abe5e3076c0201276950afc89958307eec1581819881a1c094
+downloads/MM-02A-solo-focus.xml,90,Характеристики,Да,Да,Да,Да,21,119,18,,617002cc439017b9ab2913d19da10c904af0a07395b9fd2b07937c043e7f19ce
+downloads/MM-02A-solo-sceptre.xml,90,Характеристики,Да,Да,Да,Да,21,119,18,,e418cdfaec0a12b1d8d6a7a39cf0adaeef3ef150025a632cde27f0a4d0c637bc
+downloads/MM-02A-solo-crownLight.xml,90,Характеристики,Да,Да,Да,Да,7,131,30,,ab5a755ff242408e8c16d259bdd9f9e923508c2de9e5be63f6ce0dff6d064ca6
+downloads/MM-02A-solo-lightAura.xml,90,Характеристики,Да,Да,Да,Да,7,115,30,,4c1691443d0a83402fd425b36ec48c7644bd91c4981d465229dddf6e02a91899
+downloads/MM-02A-solo-curse.xml,90,Характеристики,Да,Да,Да,Да,21,103,18,,00471c4808d31e87129baab4f7987e064a0e04ee197337dae37f2f19870f065c
+downloads/MM-02A-auto-practical90-aura.xml,90,Характеристики,Да,Да,Да,Да,7,100,15,,72253186761203cc01ef611fa1fadd9d1a8bb9df8869260a7b230e252cc98df1
+downloads/MM-02A-auto-ideal100-aura.xml,100,Характеристики,Да,Да,Да,Да,1,111,2,,819d38a1cf45ea6cf269755708c4190cac1eb4615ccfe75e15fef9e4e28c5014
+downloads/MM-02A-auto-ideal100-repeat.xml,100,Характеристики,Да,Да,Да,Да,1,111,2,,3250c44fcaf6d0c43c70130de4c13bae726bddd169e663f8534c883bc1fd3928
+downloads/MM-02A-cycle-simple.xml,90,Характеристики,Да,Да,Да,Да,7,136,15,,645737e3e218876076924f4a4853acb38182e9f8516a016260eecc2badedaa0d
+downloads/MM-02A-cycle-manual.xml,90,Характеристики,Да,Да,Да,Да,7,100,15,,a98d90411c6b2acdf9d6c780f693a876d4d1ea065e961ac227b4c6f78365442b
+downloads/MM-02A-cycle-aura.xml,90,Характеристики,Да,Да,Да,Да,7,100,15,,ff33fa6f09a27b4d4311c3be74fe04df403702d577bab81bbfadae95098f03a9
+downloads/MM-02A-practical90.xml,90,Характеристики,Да,Да,Да,Да,7,136,15,,94845a58da4e51739e4e50c2b2424ff5633bd45895142031e8915b02b3c888e1
+downloads/MM-02A-campaign100.xml,100,Характеристики,Да,Да,Да,Да,1,111,2,,cd70b1d6a32b11c5d8c01e3ecfeae698f98474613f7acdfee433e060270d35ca
+downloads/MM-02A-ideal100.xml,100,Характеристики,Да,Да,Да,Да,1,111,2,,1e8381d8bc6d813ed0eb039e4c1db4a605a88cf7dc19edc249d2913520377ff0
+downloads/MM-02A-compact100.xml,100,Характеристики,Да,Да,Да,Да,1,152,12,,4c59cc11243b0cbc222e1a43b628d6e97aee07788f5df8b59b28df1439c4b421
+downloads/MM-02A-practical90-manual.xml,90,Характеристики,Да,Да,Да,Да,7,100,15,,f9736e3bdb9d203101b684c39145507c3379a51820face7e85fb5e29543c77eb
+downloads/MM-02A-practical90-auto.xml,90,Характеристики,Да,Да,Да,Да,7,100,15,,a71b68940d501ad7fef489ebb447b46b6f2ea6016be3a3c432c9f32f9b972d86
+downloads/MM-02A-ideal100-auto.xml,100,Характеристики,Да,Да,Да,Да,1,111,2,,c8bfa7ab851c19d3b76e62f770dde55ba53b166dea51881fca9c31a5bb5eee2d
+downloads/MM-02A-ideal100-manual.xml,100,Характеристики,Да,Да,Да,Да,1,111,2,,8eae7d7eefa0bb33a3cb207d76d1f35ec728faa5dad7e7814d37555558b3be2e
