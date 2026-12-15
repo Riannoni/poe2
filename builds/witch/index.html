@@ -71,6 +71,7 @@ footer{margin-top:22px;color:var(--dim);font-size:14px}
 <p>Учитывай и очки за задания. Очки Восхождения учитываются отдельно. Если ранее шёл другим путём, сверь уже взятые узлы с полным списком.</p>
 </section>
 <div aria-live="polite">
+<p id="recent" style="margin-top:16px;font-size:15px"></p>
 <h2 id="now">Ближайшие шаги</h2>
 <ol id="next"></ol>
 </div>
@@ -111,6 +112,9 @@ function set(value,edit=false){
  el('minus').disabled=!n;el('plus').disabled=n===total;
  el('count').textContent='из '+total;
  el('progress').max=total;el('progress').value=n;
+ const recent=el('recent');
+ recent.hidden=n===0;
+ recent.textContent=n?'Для сверки · '+hero.steps.slice(Math.max(0,n-2),n).map(x=>x.n+'. '+x.name).join(' · '):'';
  el('now').textContent=n===total?'Все обычные очки по плану вложены':'Ближайшие шаги';
  draw('next',hero.steps.slice(n,n+4),hero.steps);
  if(el('full').open)draw('all',hero.steps,hero.steps,false,true);
@@ -141,4 +145,3 @@ start();
 </script>
 </body>
 </html>
-
