@@ -1,4 +1,4 @@
-"""Verify the two 1.13 game plans, PoB comparison and site downloads."""
+"""Verify game plans 01 (1.14) and 06R (1.13), PoB comparison and site downloads."""
 import csv
 import json
 from pathlib import Path
@@ -20,7 +20,7 @@ def verify(folder, plans, heart):
     assert storm()['passives'] == json.loads(OLD)['passives']
     assert rupture()['passives'][:-2] == json.loads((site/'MM-08B.build').read_text())['passives'][:-2]
     assert [p['id'] for p in rupture()['passives'][-2:]] == ['AscendancyWitch3Small2','AscendancyWitch3Notable2']
-    for code, build, anchor in [('07B',storm(),'storm113'),('08R',rupture(),'dual06R')]:
+    for code, build, anchor in [('07B',storm(),'arc114'),('08R',rupture(),'dual06R')]:
         file = 'MM-'+code+'.build'
         assert (site/file).read_bytes() == pack(build).encode()
         assert build['link'].endswith('#'+anchor) and 'id="'+anchor+'"' in guide
@@ -41,6 +41,17 @@ def verify(folder, plans, heart):
             for s in live:
                 links=[g['id'].split('/')[-1] for g in s.get('support_skills',[]) if active(g)]
                 assert len(links)==len(set(links))<=5
+                if code=='07B' and s['id'].endswith('SkillGemSandScour'):
+                    wanted = ['SupportGemInspiration'] if level<16 else [
+                        'SupportGemLightningInfusion',
+                        'SupportGemLivingLightning' + ('Two' if level>=46 else '')]
+                    if 32<=level<=75:
+                        wanted += ['SupportGemInspiration']
+                    if level>=76:
+                        wanted += ['SupportGemInspirationTwo','SupportGemRageTwo','SupportGemCullingStrikeTwo']
+                    assert links == wanted
+                    living = [g for g in s['support_skills'] if active(g) and 'LivingLightning' in g['id']]
+                    assert all(g['id'].startswith('Metadata/Items/Gem/') for g in living)
                 if s['id'].endswith('SkillGemSkewer'):
                     assert len(links)==2+(level>=45)+(level>=75)+(level>=90)
                     assert ('SupportGemChaosInfusion' in links)==(level>=54)
@@ -77,5 +88,5 @@ def verify(folder, plans, heart):
         else:
             assert result['54','fast']>result['54','A']
     assert [round(float(r['dps'])) for r in rows('rupture/rotations.csv') if r['tag']=='master' and r['window']=='4' and r['taps']=='2' and r['delay'] in ('0','0.1')]==[70704,60078]
-    print('Release 1.13 verified, 01 and 06R at all 100 levels, 06R PoB and four combat reports.')
+    print('Release 1.14 verified, 01 with Living Lightning and 06R at all 100 levels, 06R PoB and four combat reports.')
     return {**heart,'ascendancy':asc}

@@ -1,4 +1,4 @@
-"""Generate the level-aware 01 and 06R game plans from the audited 1.12 inputs."""
+"""Generate 01 (1.14) and 06R (1.13) using the audited 1.12 inputs."""
 import copy
 import gzip
 import hashlib
@@ -51,8 +51,8 @@ def skewer(chaos):
 
 def storm():
     plan = json.loads(OLD)
-    plan.update(link=LINK+'storm113', description=(
-        '01 · Грозовой лич · 1.13. Два меча, шаги 1–110 и В1–В8 отдельно. X → A для вращения, Y для выхода. '
+    plan.update(link=LINK+'arc114', description=(
+        '01 · Грозовой лич · 1.14. Два меча, шаги 1–110 и В1–В8. С 16-го Живая молния на X. Попади взмахом X → A для вращения, Y для выхода. '
         'В 22–44 попробуй Пронзание по боссу, с 45-го держи обычную A. С 60-го при наличии пятого ранга поставь Свирепость III. '
         'На картах оставь Вестник грома. Для защиты можно сменить его на Богохульство со Слабостью вручную. Мана выше 35%.'))
     attack = plan['skills'][0]
@@ -66,6 +66,28 @@ def storm():
             g['level_interval'][0] = 60
             g['additional_text'] = 'Свирепость III · ранг 5. До получения оставь Быстрые атаки II.'
     attack['support_skills'] = [g for g in links if not g['id'].endswith('GemInspirationTwo')]
+    sand = next(s for s in plan['skills'] if s['id'].endswith('SkillGemSandScour'))
+    sand['additional_text'] = '\n'.join(sand['additional_text'].splitlines()[:2]) + (
+        '\nX · Попади взмахом по врагу. В стойке нажми A для вращения или RB для клинков.'
+        '\nС 16-го поставь в X Власть молний и Живую молнию I. На A оставь свои камни. '
+        'Когда доступен ранг 4, замени I на II. Если X уже наносит урон молнией с вещей, вместо Власти можно взять Эффективность.'
+        '\nПока нет нужных камней или не хватает маны, оставь Эффективность. Третье гнездо открывай по возможности.')
+    # The game uses singular Gem for Living Lightning, plural Gems for Lightning Infusion.
+    def living(suffix, text, start, end):
+        return dict(id='Metadata/Items/Gem/SupportGemLivingLightning'+suffix,
+                    additional_text=text, level_interval=[start, end])
+
+    sand['support_skills'] = [
+        support('Inspiration', 'Эффективность I · до получения Живой молнии', 1, 15),
+        support('LightningInfusion', 'Власть молний · отдельная копия для X. Нужна, пока взмах не наносит урон молнией с вещей.', 16),
+        living('', 'Живая молния I · ранг 2. Задень врага взмахом X с уроном молнией, затем нажми A.', 16, 45),
+        living('Two', 'Живая молния II · ранг 4. Замени I, когда получишь II. Для RB с 76-го нужна ещё одна копия.', 46, 100),
+        support('Inspiration', 'Эффективность I · в третье гнездо или вместо Власти, если у X есть молния с вещей.', 32, 75),
+        support('InspirationTwo', 'Эффективность II · в третье гнездо. С молнией на вещах можно поставить вместо Власти.', 76),
+        support('RageTwo', 'Свирепость II · в свободное гнездо после молний и Эффективности.', 76),
+        dict(id='Metadata/Items/Gem/SupportGemCullingStrikeTwo', level_interval=[76, 100],
+             additional_text='Добивание II · при наличии свободного гнезда.'),
+    ]
     plan['skills'].append(skewer(False))
     # Keep both swords from entry90. The old 90+ gear was a separate focus experiment.
     items = []
