@@ -1,0 +1,188 @@
+{
+ "safe": [
+  {
+   "n": 111,
+   "id": 45522,
+   "sid": "lightning6",
+   "name": "Урон хаосом",
+   "fromNode": 64046
+  },
+  {
+   "n": 112,
+   "id": 34006,
+   "sid": "energy_shield21",
+   "name": "Энергетический щит",
+   "fromNode": 15408
+  },
+  {
+   "n": 113,
+   "id": 4061,
+   "sid": "energy_shield43",
+   "name": "Энергетический щит",
+   "fromNode": 29432
+  },
+  {
+   "n": 114,
+   "id": 14658,
+   "sid": "dexterity42",
+   "name": "Сила",
+   "fromNode": 26598
+  },
+  {
+   "n": 115,
+   "id": 12253,
+   "sid": "dexterity41",
+   "name": "Сила",
+   "fromNode": 14658
+  },
+  {
+   "n": 116,
+   "id": 41017,
+   "sid": "attributes26",
+   "name": "Интеллект",
+   "fromNode": 12253
+  },
+  {
+   "n": 117,
+   "id": 45012,
+   "sid": "attack18",
+   "name": "Урон от атак",
+   "fromNode": 41017
+  },
+  {
+   "n": 118,
+   "id": 64462,
+   "sid": "mana_leech2",
+   "name": "Урон от атак (+10%)",
+   "fromNode": 45012
+  },
+  {
+   "n": 119,
+   "id": 53150,
+   "sid": "accuracy30",
+   "name": "Острый клинок",
+   "fromNode": 64462
+  },
+  {
+   "n": 120,
+   "id": 8631,
+   "sid": "criticals5_",
+   "name": "Критический урон",
+   "fromNode": 30979
+  },
+  {
+   "n": 121,
+   "id": 32660,
+   "sid": "criticals4",
+   "name": "Критический урон",
+   "fromNode": 8631
+  },
+  {
+   "n": 122,
+   "id": 24483,
+   "sid": "criticals27",
+   "name": "Прямой подход",
+   "fromNode": 32660
+  },
+  {
+   "n": 123,
+   "id": 8908,
+   "sid": "evasion_and_energy_shield20",
+   "name": "Уклонение и энергетический щит",
+   "fromNode": 24165
+  }
+ ],
+ "risk": [
+  {
+   "n": 111,
+   "id": 52191,
+   "sid": "chaos33_",
+   "name": "Горизонт событий",
+   "fromNode": 20782
+  },
+  {
+   "n": 112,
+   "id": 57724,
+   "sid": "chaos20_",
+   "name": "Урон хаосом",
+   "fromNode": 52191
+  },
+  {
+   "n": 113,
+   "id": 54883,
+   "sid": "chaos21",
+   "name": "Урон хаосом",
+   "fromNode": 57724
+  },
+  {
+   "n": 114,
+   "id": 34473,
+   "sid": "chaos32",
+   "name": "Спагеттификация",
+   "fromNode": 54883
+  },
+  {
+   "n": 115,
+   "id": 14658,
+   "sid": "dexterity42",
+   "name": "Сила",
+   "fromNode": 26598
+  },
+  {
+   "n": 116,
+   "id": 12253,
+   "sid": "dexterity41",
+   "name": "Сила",
+   "fromNode": 14658
+  },
+  {
+   "n": 117,
+   "id": 41017,
+   "sid": "attributes26",
+   "name": "Интеллект",
+   "fromNode": 12253
+  },
+  {
+   "n": 118,
+   "id": 45012,
+   "sid": "attack18",
+   "name": "Урон от атак",
+   "fromNode": 41017
+  },
+  {
+   "n": 119,
+   "id": 64462,
+   "sid": "mana_leech2",
+   "name": "Урон от атак (+10%)",
+   "fromNode": 45012
+  },
+  {
+   "n": 120,
+   "id": 53150,
+   "sid": "accuracy30",
+   "name": "Острый клинок",
+   "fromNode": 64462
+  },
+  {
+   "n": 121,
+   "id": 45522,
+   "sid": "lightning6",
+   "name": "Урон хаосом",
+   "fromNode": 64046
+  },
+  {
+   "n": 122,
+   "id": 34006,
+   "sid": "energy_shield21",
+   "name": "Энергетический щит",
+   "fromNode": 15408
+  },
+  {
+   "n": 123,
+   "id": 4061,
+   "sid": "energy_shield43",
+   "name": "Энергетический щит",
+   "fromNode": 29432
+  }
+ ]
+}

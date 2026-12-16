@@ -123,13 +123,13 @@ def main():
                           dict(title='Исходные таблицы и проверки', url=GH+'lab/results/v1.7/check.py')]
     (target/'data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',',':')))
 
-    html = (source/'index.html').read_text().replace('?v=16','?v=111')
-    html = one(html, '<title>Мили-маги · PoE 2</title>', '<title>Мили-маги 1.11 · PoE 2</title>')
+    html = (source/'index.html').read_text().replace('?v=16','?v=112')
+    html = one(html, '<title>Мили-маги · PoE 2</title>', '<title>Мили-маги 1.12 · PoE 2</title>')
     html = one(html, '<div id="build-selector"', (UI/'intro.html').read_text().strip()+'\n          <div id="build-selector"')
     html = html.replace('Пять мили-билдов','Шесть мили-билдов')
     (target/'index.html').write_text(html)
     js = (source/'app.js').read_text()
-    js = one(js, './data.json?v=16', './data.json?v=111')
+    js = one(js, './data.json?v=16', './data.json?v=112')
     js = one(js, "['roadmap', 'Прокачка']", "['roadmap', 'Прокачка'], ['latest', 'Итоги 1.7']")
     js = one(js, '  function renderPanel() {', (UI/'latest.js').read_text()+'\n  function renderPanel() {')
     js = one(js, '    const renderers = { review:',
@@ -140,7 +140,7 @@ def main():
              "if(wasLatest||state.tab==='latest'||$('#content-panel').getBoundingClientRect().top>innerHeight*.62)")
     js = one(js, "if (fromTable) $('#build-detail')", "if (fromTable || state.tab==='latest') $('#build-detail')")
     marker = "</span></button>`).join('');"
-    chaos = ('<a class="build-choice chaos-guide" href="./guide/#dual06">'
+    chaos = ('<a class="build-choice chaos-guide" href="./guide/#growth">'
              '<span class="choice-top">Ведьма · два меча</span>'
              '<span class="choice-name">Лич хаоса ↗</span>'
              '<span class="choice-weapon">06 · Гайд, пассивки и PoB</span></a>')
@@ -158,9 +158,23 @@ def main():
     shutil.copyfile(release/'optimization/profiles.zip', target/'witch/chaos-pob.zip')
     with zipfile.ZipFile(release/'elements/evidence.zip') as archive:
         (target/'witch/04-fire.xml').write_bytes(archive.read('04-fire24-check.xml'))
+    release = ROOT/'lab/results/v1.12'
+    profiles = {f.name: f.read_bytes() for f in (release/'attacks').glob('*.xml')}
+    for group in ('gear', 'wither', 'tree', 'cap', 'combos'):
+        with zipfile.ZipFile(release/group/'profiles.zip') as archive:
+            for name in archive.namelist():
+                assert Path(name).name == name and name.endswith('.xml') and name not in profiles
+                profiles[name] = archive.read(name)
+    assert len(profiles) == 46
+    (target/'witch/112').mkdir()
+    with zipfile.ZipFile(target/'witch/chaos-112.zip', 'w') as archive:
+        for name, payload in sorted(profiles.items()):
+            (target/'witch/112'/name).write_bytes(payload)
+            archive.writestr(zipfile.ZipInfo(name, (2026, 12, 16, 0, 0, 0)), payload,
+                             compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
     count = sum(p.is_file() for p in target.rglob('*'))
-    assert count==553, count
-    print('Public guide 1.11 with planner 1.7:',count,'files, 200 planner profiles, 132 research XML')
+    assert count==600, count
+    print('Public guide 1.12 with planner 1.7:',count,'files, 200 planner profiles, 132 research XML')
 
 
 if __name__ == '__main__':

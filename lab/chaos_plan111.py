@@ -12,7 +12,13 @@ page = routes / "index.html"
 html = page.read_text()
 before, tail = html.split("const data=", 1)
 plans, end = json.JSONDecoder().raw_decode(tail)
-order = json.loads((root / "lab/results/v1.11/path/order.json").read_text())
+release = root / "lab/results/v1.12"
+order = json.loads((release/"path/normal.json").read_text())
+late = json.loads((release/"path/delayed.json").read_text())
+extra = json.loads((release/"tree/extension.json").read_text())["safe"]
+assert len(order["ordinary"]) == 110 and len(extra) == 13
+assert set(late["ordinary"]) == set(order["ordinary"]) and late["attributes"] == order["attributes"]
+order["ordinary"].extend(n["id"] for n in extra)
 raw = (src / "TreeData/1_0/tree.lua").read_text()
 groups = {int(i): body for i, body in re.findall(
     r"^\t\t\[(\d+)\]=\{\n(.*?)^\t\t\}[,]?\s*$", raw, re.S | re.M) if "skill="+i in body}
@@ -37,8 +43,8 @@ def gem(code, text, low, high=100, singular=False):
 plan = json.loads((routes / "MM-07B.build").read_text())
 base = plans["swords"]
 plan.update(name="06 · Мечи · Лич хаоса",
-            link="https://github.com/Riannoni/poe2/blob/main/docs/CHAOS-v1.11.md",
-            description="Ведьма → Лич. Шаги 1–110, В1–В8 отдельно. Первые 21 обычное очко как у 01. До уникального меча играй молнией. С 54-го при наличии Benevolence (44 силы, 62 ловкости) переходи на хаос. Без него оставь старые поддержки. На картах вручную собери Богохульство + Отчаяние. Для взрывов вместо В7–В8 возьми путь к Разрыву души. Сохраняй больше 35% маны. Подробности и модель PoB по ссылке.")
+            link="https://github.com/Riannoni/poe2/blob/main/docs/CHAOS-v1.12.md",
+            description="Ведьма → Лич. Шаги 1–123 по наличию очков, В1–В8 отдельно. Первые 21 обычное очко как у 01. До уникального меча играй молнией. С 54-го при наличии Benevolence (44 силы, 62 ловкости) переходи на хаос. Без него оставь старые поддержки. На картах вручную собери Богохульство + Отчаяние. Для взрывов вместо В7–В8 возьми путь к Разрыву души. Сохраняй больше 35% маны. Подробности и модель PoB по ссылке.")
 entry = dict(name=plan["name"], file="MM-08B.build", ascName="Лич", className="ведьмы",
              steps=[], asc=base["asc"])
 assert order["ascendancy"] == [x["id"] for x in entry["asc"]]
@@ -47,6 +53,7 @@ names.update(dict.fromkeys([55909, 26885, 59775, 20782, 858, 58387, 52454, 46604
                             12367, 36358, 19112], "Урон хаосом"))
 names.update({42857:"Урон от атак", 10364:"Урон от атак", 64046:"Энтропия",
               2138:"Впасть в безумие", 3492:"Пустота"})
+names.update({n["id"]: n["name"] for n in extra})
 steps = entry["steps"]
 asc = plan["passives"][-8:]
 plan["passives"] = []
@@ -67,7 +74,7 @@ for idx, node in enumerate(order["ordinary"], 1):
     seen[node] = idx
 plan["passives"].extend(asc)
 assert steps[:21] == base["steps"][:21] and steps[21]["id"] != base["steps"][21]["id"]
-assert len(set(s["id"] for s in plan["passives"])) == len(plan["passives"]) == 118
+assert len(set(s["id"] for s in plan["passives"])) == len(plan["passives"]) == 131
 
 attack, sand, earth, dash, wind, ghost, need, heal, blade, herald = plan["skills"]
 attack["additional_text"] += "\nС 54-го только с Benevolence. Без него оставь Власть молний, Стихийное оружие II и Быстрые атаки II. Меняй поддержки по наличию гнёзд."
@@ -106,6 +113,21 @@ for slot in plan["inventory_slots"]:
         slot["additional_text"] = "Благослонность (Benevolence) · Меч командира\nУровень 54, 44 силы и 62 ловкости. Даёт Воплощение хаоса и Прорыв сквозь реальность. Пока его нет, оставь второй редкий меч и молнию."
     elif slot["inventory_id"] == "BodyArmour1" and low >= 76:
         slot["additional_text"] += "\nСобери вручную Богохульство + Отчаяние 18/0. С 144 духа и подходящими характеристиками цель — 20/20 у обоих и у Заряженного разреза. Убери Ясность ума II, добавь Возвышенное проклятие."
+    if high == 89:
+        advice = {
+            "Weapon1": "Качество 20%. Руна охоты Фаррул для редких врагов и боссов.",
+            "Offhand1": "Сравни в первую очередь добавленный урон хаосом. Руна агонии Фенумы.",
+            "Helm1": "Качество 20%. Идол Эгрина. Цель для свободного префикса — +67 к щиту.",
+            "Gloves1": "Качество 20%. Идол Сирриуса. Цель — добавленный урон молнией к атакам.",
+            "Boots1": "Качество 20%. Безупречная руна железа. Цель — +54 к щиту.",
+            "BodyArmour1": "Качество 20%. Две Безупречные руны железа.",
+            "Amulet1": "Мастер на все руки. Дальше 47% увеличения максимума щита. На +3 к ближнему бою переходи, только если хватает маны.",
+            "Ring1": "Если есть место, ищи добавленный урон от молнии к атакам.",
+            "Ring2": "Если есть место, ищи добавленный урон от молнии к атакам.",
+        }
+        note = advice.get(slot["inventory_id"])
+        if note:
+            slot["additional_text"] += "\n" + note
 game_ids = set(re.findall(r'gameId = "([^"]+)"', (src / "Data/Gems.lua").read_text()))
 for skill in plan["skills"]:
     for gem_info in [skill, *skill.get("support_skills", [])]:
@@ -118,6 +140,14 @@ for lvl in range(1, 101):
         assert len(links) == len(set(links)) <= 5
     slots = [(q["inventory_id"], q["slot_x"]) for q in plan["inventory_slots"] if active(q, lvl)]
     assert len(set(slots)) == len(slots) > 0
+entry["late"] = []
+seen = {54447: 0}
+for idx, node in enumerate(late["ordinary"] + [n["id"] for n in extra], 1):
+    prev = max(seen[n] for n in edges[node] if n in seen)
+    row = next(s for s in steps if s["id"] == node)
+    entry["late"].append({**row, "from": prev, "n": idx})
+    seen[node] = idx
+assert entry["late"][:27] == steps[:27] and entry["late"][27] != steps[27]
 plans["chaos"] = entry
 (routes / entry["file"]).write_text(pack(plan))
 page.write_text(before + "const data=" + pack(plans) + tail[end:])

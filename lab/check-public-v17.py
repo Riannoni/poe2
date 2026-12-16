@@ -20,7 +20,7 @@ def validate(folder):
     assert not any(p.is_symlink() for p in folder.rglob('*'))
     files = {f.relative_to(folder).as_posix():digest(f.read_bytes()) for f in folder.rglob('*') if f.is_file()}
     data = json.loads((folder/'data.json').read_bytes())
-    assert len(files)==553 and data['meta']['revision']=='1.7'
+    assert len(files)==600 and data['meta']['revision']=='1.7'
     assert len(data['builds'])==5 and len(data['research17'])==132
     assert sum(len(b['variants'])+len(b['campaignProfiles']) for b in data['builds'])==200
     for b in data['builds']:
@@ -39,7 +39,7 @@ def validate(folder):
     assert data['research17']['MM-07B-budget-arc.xml']['model']['move']==29403
     page=(folder/'index.html').read_text()
     assert 'data-jump="latest"' in page and 'quickstart.zip' in page
-    assert all(f+'?v=111' in page for f in ('styles.css','app.js'))
+    assert all(f+'?v=112' in page for f in ('styles.css','app.js'))
     assert 'href="./witch/"' in page and 'href="./guide/"' in page
     from check_lich19 import verify
     verify(folder)
@@ -77,7 +77,9 @@ def validate(folder):
                 values = tree.find('Overrides/AttributeOverride').get(name, '')
                 assert {int(x) for x in values.split(',') if x} == {int(x) for x, v in orders[hero]['attributes'].items() if v == title and int(x) in nodes}
     from check_chaos111 import verify as verify_chaos
-    orders['MM-08B'] = verify_chaos(folder, plans)
+    original = verify_chaos(folder, plans)
+    from check_chaos112 import verify as verify_growth
+    orders['MM-08B'] = verify_growth(folder, plans, original)
     expected['chaos'] = 'MM-08B'
     for key, hero in expected.items():
         file = hero+'.build'
@@ -87,9 +89,10 @@ def validate(folder):
         build = json.loads((folder/'witch'/file).read_bytes())
         assert guide['file'] == file and guide['name'] == build['name']
         nodes = build['passives']
-        assert len(nodes) == len({x['id'] for x in nodes}) == 118
+        ordinary = 123 if key == 'chaos' else 110
+        assert len(nodes) == len({x['id'] for x in nodes}) == ordinary + 8
         assert all('level_interval' not in x and x['weapon_set'] == 0 for x in nodes)
-        for group, offset, length, prefix in [('steps', 0, 110, 'Шаг '), ('asc', 110, 8, 'В')]:
+        for group, offset, length, prefix in [('steps', 0, ordinary, 'Шаг '), ('asc', ordinary, 8, 'В')]:
             assert len(guide[group]) == length
             for i, step in enumerate(guide[group], 1):
                 assert step['n'] == i and 0 <= step['from'] < i
@@ -105,7 +108,7 @@ def online(url, files):
     assert root.scheme=='https' and root.hostname and root.path.endswith('/')
     assert not root.query and not root.fragment and not root.username
     checks=list(files.items())+[('',files['index.html']), ('witch/',files['witch/index.html']), ('guide/',files['guide/index.html'])]
-    checks+=[(k+'?v=111',files[k]) for k in ('app.js','styles.css','data.json')]
+    checks+=[(k+'?v=112',files[k]) for k in ('app.js','styles.css','data.json')]
     def worker(part):
         connection=http.client.HTTPSConnection(root.hostname, root.port, timeout=16)
         try:

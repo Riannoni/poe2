@@ -1,0 +1,205 @@
+skill,part,origin,tag,classification,rawAttackDPS,mana,manaPerSec,cooldown,speed,supports,missing,valid
+Charged Slash,1,scan,ref,DIRECT,20912.21145,48,160.66983,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Charged Slash,2,scan,part2,DIRECT,12311.67255,48,83.52,,1.74,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Cyclone,1,scan,ref,HAND_COUNT,6736.631,0,70.83333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Cyclone,2,scan,part2,HAND_COUNT,3729.55163,0,70.83333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Gladiator's Prowess,1,scan,ref,HAND_COUNT,5263.44963,89,137.26765,,1.54233,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Bloodied Blade,1,scan,ref,PART,5437.17531,89,118.29793,,1.32919,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Haemorrhage,1,scan,ref,PART,10095.05484,43,153.76144,,3.57585,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Haemorrhage,2,scan,part2,PART,7597.30931,43,115.71737,,2.6911,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Perforate,1,scan,ref,PART,16276.98434,42,140.09064,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Perforate,2,scan,part2,PART,5816.44036,42,140.09064,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Engage,1,scan,ref,DIRECT,13697.99013,99,254.01051,,2.56576,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Skewer,1,scan,ref,DIRECT,28632.38739,174,312.5099,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Eviscerate,1,scan,ref,FRENZY,20825.31231,122,438.23227,,3.59207,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Sand Scour,1,scan,ref,DIRECT,10008.43861,78,146.22464,,1.87467,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Blade Conduit,1,scan,ref,REJECT,,178,35.48644,5.016,0.19936,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,Rage III,False
+Earthrend,1,scan,ref,DIRECT,5792.89295,48,135.18915,,2.81644,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Rending Dash,1,scan,ref,COOLDOWN,1150.83211,132,32,4.125,0.24242,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Sword Slash,1,scan,ref,DIRECT,22766.9541,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Tear Through Reality,1,scan,ref,COOLDOWN,2178.19574,38,9.43865,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Tear Through Reality,2,scan,part2,NO_HIT,,38,9.43865,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Skewer,1,sweep,stock,DIRECT,28632.38739,174,312.5099,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Skewer,1,sweep,cheap,DIRECT,28632.38739,88,158.05098,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Skewer,1,sweep,master,DIRECT,30056.9054,157,281.97732,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,,True
+Skewer,1,sweep,poison,UNAVAILABLE_1_0,,174,312.5099,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Skewer,1,sweep,crit,DIRECT,29096.86239,145,260.42492,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Skewer,1,sweep,area,REJECT,,145,260.42492,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,Concentrated Area,False
+Skewer,1,sweep,norage,DIRECT,28329.49705,188,318.24895,,1.69281,Chaos Attunement / Close Combat II / Rapid Attacks II / Physical Mastery / Esh's Radiance,,True
+Skewer,1,sweep,light,DIRECT,28232.8645,174,294.54956,,1.69281,Chaos Attunement / Close Combat II / Rapid Attacks II / Lightning Attunement / Esh's Radiance,,True
+Skewer,1,sweep,free,DIRECT,26986.84788,105,177.74542,,1.69281,Chaos Attunement / Close Combat II / Rapid Attacks II / Efficiency II / Esh's Radiance,,True
+Skewer,1,sweep,steady,DIRECT,26986.84788,174,294.54956,,1.69281,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage I / Esh's Radiance,,True
+Skewer,1,sweep,budget,DIRECT,26986.84788,174,294.54956,,1.69281,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage II / Esh's Radiance,,True
+Skewer,1,sweep,chaos,REJECT,,145,260.42492,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Chaos Mastery,Chaos Mastery,False
+Skewer,1,sweep,momentum,DIRECT,28632.38739,174,312.5099,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Momentum,,True
+Skewer,1,sweep,heavy,DIRECT,25834.97023,145,234.9811,,1.62056,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Heavy Swing,,True
+Skewer,1,sweep,strike,REJECT,,145,260.42492,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Direstrike II,Direstrike II,False
+Skewer,1,sweep,long,DIRECT,29809.48159,145,260.42492,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Supercritical,,True
+Skewer,1,sweep,trigger,DIRECT,28632.38739,174,312.5099,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Shock,,True
+Skewer,1,sweep,cruel,DIRECT,28632.38739,159,285.56939,,1.79603,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Execute III,,True
+Skewer,1,sweep,nocha,DIRECT,26373.88288,157,281.97732,,1.79603,Physical Mastery / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Skewer,1,sweep,noclose,DIRECT,25538.73573,157,281.97732,,1.79603,Chaos Attunement / Physical Mastery / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Skewer,1,sweep,norapid,DIRECT,26602.08869,188,298.84353,,1.58959,Chaos Attunement / Close Combat II / Physical Mastery / Rage III / Esh's Radiance,,True
+Skewer,1,sweep,shock,DIRECT,26986.84788,208,352.10522,,1.69281,Chaos Attunement / Close Combat II / Rapid Attacks II / Shock / Esh's Radiance,,True
+Skewer,1,sweep,poison2,UNAVAILABLE_1_0,,208,352.10522,,1.69281,Chaos Attunement / Close Combat II / Rapid Attacks II / Poison III / Esh's Radiance,,True
+Sword Slash,1,sweep,stock,DIRECT,22766.9541,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Sword Slash,1,sweep,cheap,DIRECT,22766.9541,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Sword Slash,1,sweep,master,REJECT,,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Physical Mastery,False
+Sword Slash,1,sweep,poison,UNAVAILABLE_1_0,,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Sword Slash,1,sweep,crit,DIRECT,23136.28399,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Sword Slash,1,sweep,area,DIRECT,22766.9541,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Sword Slash,1,sweep,norage,REJECT,,0,0,,3.1438,Chaos Attunement / Close Combat II / Rapid Attacks II / Physical Mastery / Esh's Radiance,Physical Mastery,False
+Sword Slash,1,sweep,light,DIRECT,22448.81931,0,0,,3.1438,Chaos Attunement / Close Combat II / Rapid Attacks II / Lightning Attunement / Esh's Radiance,,True
+Sword Slash,1,sweep,free,DIRECT,21458.50846,0,0,,3.1438,Chaos Attunement / Close Combat II / Rapid Attacks II / Efficiency II / Esh's Radiance,,True
+Sword Slash,1,sweep,steady,DIRECT,21458.50846,0,0,,3.1438,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage I / Esh's Radiance,,True
+Sword Slash,1,sweep,budget,DIRECT,21458.50846,0,0,,3.1438,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage II / Esh's Radiance,,True
+Sword Slash,1,sweep,chaos,REJECT,,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Chaos Mastery,Chaos Mastery,False
+Sword Slash,1,sweep,momentum,DIRECT,22766.9541,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Momentum,,True
+Sword Slash,1,sweep,heavy,DIRECT,20542.59652,0,0,,3.00961,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Heavy Swing,,True
+Sword Slash,1,sweep,strike,REJECT,,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Direstrike II,Direstrike II,False
+Sword Slash,1,sweep,long,DIRECT,23702.92711,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Supercritical,,True
+Sword Slash,1,sweep,trigger,DIRECT,22766.9541,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Shock,,True
+Sword Slash,1,sweep,cruel,DIRECT,22766.9541,0,0,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Execute III,,True
+Sword Slash,1,sweep,nocha,REJECT,,0,0,,3.33549,Physical Mastery / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,Physical Mastery,False
+Sword Slash,1,sweep,noclose,REJECT,,0,0,,3.33549,Chaos Attunement / Physical Mastery / Rapid Attacks II / Rage III / Esh's Radiance,Physical Mastery,False
+Sword Slash,1,sweep,norapid,REJECT,,0,0,,2.9521,Chaos Attunement / Close Combat II / Physical Mastery / Rage III / Esh's Radiance,Physical Mastery,False
+Sword Slash,1,sweep,shock,DIRECT,21458.50846,0,0,,3.1438,Chaos Attunement / Close Combat II / Rapid Attacks II / Shock / Esh's Radiance,,True
+Sword Slash,1,sweep,poison2,UNAVAILABLE_1_0,,0,0,,3.1438,Chaos Attunement / Close Combat II / Rapid Attacks II / Poison III / Esh's Radiance,,True
+Tear Through Reality,1,sweep,stock,COOLDOWN,2178.19574,38,9.43865,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Tear Through Reality,2,sweep,stock-tear,NO_HIT,,38,9.43865,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Tear Through Reality,1,sweep,cheap,COOLDOWN,2178.19574,19,4.71932,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Tear Through Reality,2,sweep,cheap-tear,NO_HIT,,19,4.71932,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Tear Through Reality,1,sweep,master,REJECT,,32,7.94834,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Physical Mastery,False
+Tear Through Reality,2,sweep,master-tear,NO_HIT,,32,7.94834,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Physical Mastery,False
+Tear Through Reality,1,sweep,poison,UNAVAILABLE_1_0,,38,9.43865,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Tear Through Reality,2,sweep,poison-tear,NO_HIT,,38,9.43865,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Tear Through Reality,1,sweep,crit,COOLDOWN,2213.53027,32,7.94834,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Tear Through Reality,2,sweep,crit-tear,NO_HIT,,32,7.94834,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Tear Through Reality,1,sweep,area,COOLDOWN,2178.19574,32,7.94834,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Tear Through Reality,2,sweep,area-tear,NO_HIT,,32,7.94834,4.026,0.24839,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Tear Through Reality,1,sweep,cdr,COOLDOWN,3054.48138,50,17.41553,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Rage III / Esh's Radiance,,True
+Tear Through Reality,2,sweep,cdr-tear,NO_HIT,,50,17.41553,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Rage III / Esh's Radiance,,True
+Tear Through Reality,1,sweep,cheapcd,COOLDOWN,3054.48138,30,10.44932,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Efficiency II / Esh's Radiance,,True
+Tear Through Reality,2,sweep,cheapcd-tear,NO_HIT,,30,10.44932,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Efficiency II / Esh's Radiance,,True
+Tear Through Reality,1,sweep,cdmaster,COOLDOWN,3264.45697,54,18.80878,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Chaos Mastery / Esh's Radiance,,True
+Tear Through Reality,2,sweep,cdmaster-tear,NO_HIT,,54,18.80878,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Chaos Mastery / Esh's Radiance,,True
+Tear Through Reality,1,sweep,cdlight,REJECT,,50,17.41553,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Lightning Mastery / Esh's Radiance,Lightning Mastery,False
+Tear Through Reality,2,sweep,cdlight-tear,NO_HIT,,50,17.41553,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Lightning Mastery / Esh's Radiance,Lightning Mastery,False
+Tear Through Reality,1,sweep,cdxoph,COOLDOWN,3054.48138,50,17.41553,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Rage III / Xoph's Pyre,,True
+Tear Through Reality,2,sweep,cdxoph-tear,NO_HIT,,50,17.41553,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Rage III / Xoph's Pyre,,True
+Tear Through Reality,1,sweep,cdignite,COOLDOWN,3054.48138,60,20.89864,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Ignite III / Xoph's Pyre,,True
+Tear Through Reality,2,sweep,cdignite-tear,NO_HIT,,60,20.89864,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Ignite III / Xoph's Pyre,,True
+Tear Through Reality,1,sweep,cdarea,COOLDOWN,3054.48138,50,17.41553,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Concentrated Area / Esh's Radiance,,True
+Tear Through Reality,2,sweep,cdarea-tear,NO_HIT,,50,17.41553,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Concentrated Area / Esh's Radiance,,True
+Tear Through Reality,1,sweep,cdcheap,COOLDOWN,3264.45697,28,9.7527,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Efficiency II / Chaos Mastery,,True
+Tear Through Reality,2,sweep,cdcheap-tear,NO_HIT,,28,9.7527,2.871,0.34831,Chaos Attunement / Close Combat II / Cooldown Recovery II / Efficiency II / Chaos Mastery,,True
+Cyclone,1,sweep,stock,HAND_COUNT,6736.631,0,70.83333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Cyclone,1,sweep,cheap,HAND_COUNT,6736.631,0,35,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Cyclone,1,sweep,master,REJECT,,0,58.33333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Physical Mastery,False
+Cyclone,1,sweep,poison,UNAVAILABLE_1_0,,0,70.83333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Cyclone,1,sweep,crit,HAND_COUNT,6845.90573,0,58.33333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Cyclone,1,sweep,area,HAND_COUNT,6736.631,0,58.33333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Cyclone,1,sweep,move,HAND_COUNT,6736.631,0,70.83333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Momentum,,True
+Cyclone,1,sweep,over,HAND_COUNT,6736.631,0,70.83333,,5.49869,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Overchannel,,True
+Cyclone,1,sweep,overmove,HAND_COUNT,6378.93378,0,85,,5.20673,Chaos Attunement / Close Combat II / Rapid Attacks II / Momentum / Overchannel,,True
+Cyclone,1,sweep,overarea,HAND_COUNT,5603.92314,0,85,,4.57414,Chaos Attunement / Close Combat II / Concentrated Area / Momentum / Overchannel,,True
+Cyclone,1,sweep,overfast,HAND_COUNT,6378.93378,0,85,,5.20673,Chaos Attunement / Close Combat II / Rapid Attacks II / Overchannel / Esh's Radiance,,True
+Charged Slash,1,sweep,stock,DIRECT,20912.21145,48,160.66983,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Charged Slash,1,sweep,cheap,DIRECT,20912.21145,24,80.33492,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Charged Slash,1,sweep,master,REJECT,,39,130.54424,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Physical Mastery,False
+Charged Slash,1,sweep,poison,UNAVAILABLE_1_0,,48,160.66983,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Charged Slash,1,sweep,crit,DIRECT,21251.46072,39,130.54424,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Charged Slash,1,sweep,area,DIRECT,20912.21145,39,130.54424,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Charged Slash,1,sweep,norage,REJECT,,48,152.17627,,3.17034,Chaos Attunement / Close Combat II / Rapid Attacks II / Physical Mastery / Esh's Radiance,Physical Mastery,False
+Charged Slash,1,sweep,light,DIRECT,20721.73925,48,152.17627,,3.17034,Chaos Attunement / Close Combat II / Rapid Attacks II / Lightning Attunement / Esh's Radiance,,True
+Charged Slash,1,sweep,free,DIRECT,19806.72009,29,91.93983,,3.17034,Chaos Attunement / Close Combat II / Rapid Attacks II / Efficiency II / Esh's Radiance,,True
+Charged Slash,1,sweep,steady,DIRECT,19806.72009,48,152.17627,,3.17034,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage I / Esh's Radiance,,True
+Charged Slash,1,sweep,budget,DIRECT,19806.72009,48,152.17627,,3.17034,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage II / Esh's Radiance,,True
+Charged Slash,1,sweep,chaos,REJECT,,39,130.54424,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Chaos Mastery,Chaos Mastery,False
+Charged Slash,1,sweep,momentum,DIRECT,20912.21145,48,160.66983,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Momentum,,True
+Charged Slash,1,sweep,heavy,DIRECT,18701.22874,39,116.7422,,2.99339,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Heavy Swing,,True
+Charged Slash,1,sweep,strike,REJECT,,39,130.54424,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Direstrike II,Direstrike II,False
+Charged Slash,1,sweep,long,DIRECT,21771.95276,39,130.54424,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Supercritical,,True
+Charged Slash,1,sweep,trigger,DIRECT,20912.21145,48,160.66983,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Shock,,True
+Charged Slash,1,sweep,cruel,DIRECT,20912.21145,43,143.93339,,3.34729,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Execute III,,True
+Charged Slash,1,sweep,nocha,REJECT,,39,130.54424,,3.34729,Physical Mastery / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,Physical Mastery,False
+Charged Slash,1,sweep,noclose,REJECT,,39,130.54424,,3.34729,Chaos Attunement / Physical Mastery / Rapid Attacks II / Rage III / Esh's Radiance,Physical Mastery,False
+Charged Slash,1,sweep,norapid,REJECT,,48,144.39051,,3.00814,Chaos Attunement / Close Combat II / Physical Mastery / Rage III / Esh's Radiance,Physical Mastery,False
+Charged Slash,1,sweep,shock,DIRECT,19806.72009,57,180.70932,,3.17034,Chaos Attunement / Close Combat II / Rapid Attacks II / Shock / Esh's Radiance,,True
+Charged Slash,1,sweep,poison2,UNAVAILABLE_1_0,,57,180.70932,,3.17034,Chaos Attunement / Close Combat II / Rapid Attacks II / Poison III / Esh's Radiance,,True
+Gladiator's Prowess,1,sweep,stock,HAND_COUNT,5263.44963,89,137.26765,,1.54233,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Gladiator's Prowess,1,sweep,cheap,HAND_COUNT,5263.44963,45,69.40499,,1.54233,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Gladiator's Prowess,1,sweep,master,HAND_COUNT,5533.44271,80,123.38665,,1.54233,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,,True
+Gladiator's Prowess,1,sweep,poison,UNAVAILABLE_1_0,,89,137.26765,,1.54233,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Gladiator's Prowess,1,sweep,crit,HAND_COUNT,5348.83307,74,114.13265,,1.54233,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Gladiator's Prowess,1,sweep,area,HAND_COUNT,5263.44963,74,114.13265,,1.54233,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Bloodied Blade,1,sweep,stock,PART,5437.17531,89,118.29793,,1.32919,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Bloodied Blade,1,sweep,cheap,PART,5437.17531,45,59.81356,,1.32919,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Bloodied Blade,1,sweep,master,PART,5699.56779,80,106.33522,,1.32919,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,,True
+Bloodied Blade,1,sweep,poison,UNAVAILABLE_1_0,,89,118.29793,,1.32919,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Bloodied Blade,1,sweep,crit,PART,5525.3793,74,98.36008,,1.32919,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Bloodied Blade,1,sweep,area,PART,5437.17531,74,98.36008,,1.32919,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Haemorrhage,1,sweep,stock,PART,10095.05484,43,153.76144,,3.57585,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Haemorrhage,1,sweep,cheap,PART,10095.05484,22,78.66864,,3.57585,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Haemorrhage,1,sweep,master,PART,10594.3934,38,135.8822,,3.57585,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,,True
+Haemorrhage,1,sweep,poison,UNAVAILABLE_1_0,,43,153.76144,,3.57585,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Haemorrhage,1,sweep,crit,PART,10258.81454,36,128.73051,,3.57585,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Haemorrhage,1,sweep,area,PART,10095.05484,36,128.73051,,3.57585,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Perforate,1,sweep,stock,PART,16276.98434,42,140.09064,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Perforate,1,sweep,cheap,PART,16276.98434,21,70.04532,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Perforate,1,sweep,master,PART,17086.94401,37,123.41319,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,,True
+Perforate,1,sweep,poison,UNAVAILABLE_1_0,,42,140.09064,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Perforate,1,sweep,crit,PART,16541.02829,34,113.40671,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Perforate,1,sweep,area,PART,16276.98434,34,113.40671,,3.33549,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Engage,1,sweep,stock,DIRECT,13697.99013,99,254.01051,,2.56576,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Engage,1,sweep,cheap,DIRECT,13697.99013,50,128.28814,,2.56576,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Engage,1,sweep,master,REJECT,,83,212.95831,,2.56576,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Physical Mastery,False
+Engage,1,sweep,poison,UNAVAILABLE_1_0,,99,254.01051,,2.56576,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Engage,1,sweep,crit,DIRECT,13920.19699,83,212.95831,,2.56576,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Engage,1,sweep,area,DIRECT,13697.99013,83,212.95831,,2.56576,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Eviscerate,1,sweep,stock,FRENZY,20825.31231,122,438.23227,,3.59207,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Eviscerate,1,sweep,cheap,FRENZY,20825.31231,62,222.7082,,3.59207,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Eviscerate,1,sweep,master,FRENZY,22474.72673,110,395.12746,,3.59207,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,,True
+Eviscerate,1,sweep,poison,UNAVAILABLE_1_0,,122,438.23227,,3.59207,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Eviscerate,1,sweep,crit,FRENZY,21163.13648,102,366.39092,,3.59207,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Eviscerate,1,sweep,area,FRENZY,20825.31231,102,366.39092,,3.59207,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Sand Scour,1,sweep,stock,DIRECT,10008.43861,78,146.22464,,1.87467,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Sand Scour,1,sweep,cheap,DIRECT,10008.43861,39,73.11232,,1.87467,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Sand Scour,1,sweep,master,REJECT,,64,119.9792,,1.87467,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Physical Mastery,False
+Sand Scour,1,sweep,poison,UNAVAILABLE_1_0,,78,146.22464,,1.87467,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Sand Scour,1,sweep,crit,DIRECT,10170.79408,64,119.9792,,1.87467,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Sand Scour,1,sweep,area,DIRECT,10008.43861,64,119.9792,,1.87467,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Blade Conduit,1,sweep,stock,REJECT,,178,35.48644,5.016,0.19936,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,Rage III,False
+Blade Conduit,1,sweep,cheap,REJECT,,89,17.74322,5.016,0.19936,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,Rage III,False
+Blade Conduit,1,sweep,master,REJECT,,148,29.50558,5.016,0.19936,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Rage III / Physical Mastery,False
+Blade Conduit,1,sweep,poison,UNAVAILABLE_1_0,,178,35.48644,5.016,0.19936,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,Rage III,False
+Blade Conduit,1,sweep,crit,REJECT,,148,29.50558,5.016,0.19936,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,Rage III,False
+Blade Conduit,1,sweep,area,REJECT,,148,29.50558,5.016,0.19936,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,Rage III,False
+Blade Conduit,1,sweep,cdr,REJECT,,232,61.66932,3.762,0.26582,Chaos Attunement / Close Combat II / Cooldown Recovery II / Rage III / Esh's Radiance,Rage III,False
+Blade Conduit,1,sweep,cheapcd,COOLDOWN,2174.9573,139,36.94843,3.762,0.26582,Chaos Attunement / Close Combat II / Cooldown Recovery II / Efficiency II / Esh's Radiance,,True
+Blade Conduit,1,sweep,cdmaster,REJECT,,232,61.66932,3.762,0.26582,Chaos Attunement / Close Combat II / Cooldown Recovery II / Chaos Mastery / Esh's Radiance,Chaos Mastery,False
+Blade Conduit,1,sweep,cdlight,COOLDOWN,2285.39901,251,66.71983,3.762,0.26582,Chaos Attunement / Close Combat II / Cooldown Recovery II / Lightning Mastery / Esh's Radiance,,True
+Blade Conduit,1,sweep,cdxoph,REJECT,,232,61.66932,3.762,0.26582,Chaos Attunement / Close Combat II / Cooldown Recovery II / Rage III / Xoph's Pyre,Rage III,False
+Blade Conduit,1,sweep,cdignite,COOLDOWN,2174.9573,278,73.89686,3.762,0.26582,Chaos Attunement / Close Combat II / Cooldown Recovery II / Ignite III / Xoph's Pyre,,True
+Blade Conduit,1,sweep,cdarea,COOLDOWN,2174.9573,232,61.66932,3.762,0.26582,Chaos Attunement / Close Combat II / Cooldown Recovery II / Concentrated Area / Esh's Radiance,,True
+Blade Conduit,1,sweep,cdcheap,REJECT,,117,31.10048,3.762,0.26582,Chaos Attunement / Close Combat II / Cooldown Recovery II / Efficiency II / Chaos Mastery,Chaos Mastery,False
+Earthrend,1,sweep,stock,DIRECT,5792.89295,48,135.18915,,2.81644,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Earthrend,1,sweep,cheap,DIRECT,5792.89295,24,67.59458,,2.81644,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Earthrend,1,sweep,master,REJECT,,40,112.65763,,2.81644,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,Physical Mastery,False
+Earthrend,1,sweep,poison,UNAVAILABLE_1_0,,48,135.18915,,2.81644,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Earthrend,1,sweep,crit,DIRECT,5886.86597,40,112.65763,,2.81644,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Earthrend,1,sweep,area,DIRECT,5792.89295,40,112.65763,,2.81644,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Rending Dash,1,sweep,stock,COOLDOWN,1150.83211,132,32,4.125,0.24242,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance,,True
+Rending Dash,1,sweep,cheap,COOLDOWN,1150.83211,67,16.24242,4.125,0.24242,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II,,True
+Rending Dash,1,sweep,master,COOLDOWN,1230.37533,118,28.60606,4.125,0.24242,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Physical Mastery,,True
+Rending Dash,1,sweep,poison,UNAVAILABLE_1_0,,132,32,4.125,0.24242,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III,,True
+Rending Dash,1,sweep,crit,COOLDOWN,1169.5011,110,26.66667,4.125,0.24242,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical,,True
+Rending Dash,1,sweep,area,COOLDOWN,1150.83211,110,26.66667,4.125,0.24242,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area,,True
+Rending Dash,1,sweep,cdr,COOLDOWN,1616.33723,172,58.56316,2.937,0.34048,Chaos Attunement / Close Combat II / Cooldown Recovery II / Rage III / Esh's Radiance,,True
+Rending Dash,1,sweep,cheapcd,COOLDOWN,1616.33723,103,35.0698,2.937,0.34048,Chaos Attunement / Close Combat II / Cooldown Recovery II / Efficiency II / Esh's Radiance,,True
+Rending Dash,1,sweep,cdmaster,REJECT,,172,58.56316,2.937,0.34048,Chaos Attunement / Close Combat II / Cooldown Recovery II / Chaos Mastery / Esh's Radiance,Chaos Mastery,False
+Rending Dash,1,sweep,cdlight,REJECT,,172,58.56316,2.937,0.34048,Chaos Attunement / Close Combat II / Cooldown Recovery II / Lightning Mastery / Esh's Radiance,Lightning Mastery,False
+Rending Dash,1,sweep,cdxoph,COOLDOWN,1616.33723,172,58.56316,2.937,0.34048,Chaos Attunement / Close Combat II / Cooldown Recovery II / Rage III / Xoph's Pyre,,True
+Rending Dash,1,sweep,cdignite,COOLDOWN,1616.33723,206,70.1396,2.937,0.34048,Chaos Attunement / Close Combat II / Cooldown Recovery II / Ignite III / Xoph's Pyre,,True
+Rending Dash,1,sweep,cdarea,COOLDOWN,1616.33723,172,58.56316,2.937,0.34048,Chaos Attunement / Close Combat II / Cooldown Recovery II / Concentrated Area / Esh's Radiance,,True
+Rending Dash,1,sweep,cdcheap,REJECT,,87,29.62206,2.937,0.34048,Chaos Attunement / Close Combat II / Cooldown Recovery II / Efficiency II / Chaos Mastery,Chaos Mastery,False

@@ -1,5 +1,7 @@
 # PoE 2 · Шесть мили-магов
 
+**[1.12 · Лич хаоса с двумя мечами](docs/CHAOS-v1.12.md)** · [Гайд и выбор экипировки](https://xavoks-oura.jo3.org/poe2/guide/#growth) · [Маршрут 1–123](https://xavoks-oura.jo3.org/poe2/witch/#chaos) · [46 профилей PoB](https://xavoks-oura.jo3.org/poe2/witch/chaos-112.zip) · [Расчёты и проверки](lab/results/v1.12/)
+
 **[1.11 · Лич хаоса, огонь и холод для мечей](docs/CHAOS-v1.11.md)** · [Гайд 06](https://xavoks-oura.jo3.org/poe2/guide/#dual06) · [Сравнить стихии](https://xavoks-oura.jo3.org/poe2/guide/#elements) · [Расчёты и модели](lab/results/v1.11/)
 
 Для первой ведьмы без уникального меча рекомендую 01. Если планируете переход на Benevolence с 54-го уровня, у 06 первые 21 очко совпадают с 01. Модели конверсии требуют проверки в игре. Два кинжальных плана остались прежними.
