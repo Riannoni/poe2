@@ -1,4 +1,5 @@
 """Rebuild plan 06 and the step data. Set P to PoB2 0.26.0 src."""
+import gzip
 import json
 import os
 import re
@@ -40,7 +41,8 @@ def gem(code, text, low, high=100, singular=False):
     return dict(id="Metadata/Items/"+("Gem/" if singular else "Gems/")+code,
                 additional_text=text, level_interval=[low, high])
 
-plan = json.loads((routes / "MM-07B.build").read_text())
+# 06 was derived from the 1.9 storm plan, before 01 acquired its own Skewer timings.
+plan = json.loads(gzip.decompress((root / "lab/results/v1.13/01-before.build.gz").read_bytes()))
 base = plans["swords"]
 plan.update(name="06 · Мечи · Лич хаоса",
             link="https://github.com/Riannoni/poe2/blob/main/docs/CHAOS-v1.12.md",

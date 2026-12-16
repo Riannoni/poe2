@@ -1,5 +1,6 @@
 """Cross-check release 1.11 against measured outputs and the five existing plans."""
 import csv
+import gzip
 import hashlib
 import json
 from pathlib import Path
@@ -30,7 +31,11 @@ def active(item, level):
 def verify(folder, plans):
     witch = folder / "witch"
     for plan, digest in ORIGINALS.items():
-        assert hashlib.sha256((witch/(plan+".build")).read_bytes()).hexdigest() == digest
+        raw = (witch/(plan+".build")).read_bytes()
+        if plan == "MM-07B":
+            # 1.13 updates 01 in place. Its original data remains pinned for the 1.11 comparison.
+            raw = gzip.decompress((ROOT.parent/"v1.13/01-before.build.gz").read_bytes())
+        assert hashlib.sha256(raw).hexdigest() == digest
     order = json.loads((ROOT/"path/order.json").read_text())
     assert plans["chaos"]["steps"][:21] == plans["swords"]["steps"][:21]
     assert plans["chaos"]["steps"][21]["id"] == 42857

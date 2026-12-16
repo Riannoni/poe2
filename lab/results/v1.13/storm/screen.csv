@@ -1,0 +1,45 @@
+profile,skill,tag,direct,shock,cost,spirit,continuousNet,dps,usesA,usesS,minMana,threshold,valid,supports
+entry18,Charged Slash,plan,10692.7486,3.6551,33,34,346.1591,12628.0213,78,0,877.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+entry18,Skewer,plan,7504.6482,0.6547,123,34,236.2781,6887.4404,0,37,787.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+entry18,Skewer,physical,7082.7273,0.548,112,34,256.3751,6482.6746,0,37,798.0,372.05,True,Lightning Attunement / Physical Mastery / Rapid Attacks II / Close Combat II / Rage III
+entry18,Skewer,efficient,6721.8737,0.5237,62,34,347.7251,6146.5643,0,37,848.0,372.05,True,Lightning Attunement / Efficiency II / Rapid Attacks II / Close Combat II / Rage III
+entry18,Skewer,replaceLight,4979.6944,0.1248,134,34,216.1811,4505.506,0,37,776.0,372.05,True,Physical Mastery / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+entry18,Skewer,chaos,5420.3239,0.0996,134,34,216.1811,4880.942,0,37,776.0,372.05,True,Chaos Attunement / Physical Mastery / Rapid Attacks II / Close Combat II / Rage III
+entry18,Skewer,esh,7073.3466,0.8957,148,34,206.1431,5126.2291,0,36,762.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Esh's Radiance
+entry18,Skewer,heavy,6065.1389,0.5237,103,34,291.2036,5979.3218,0,36,807.0,372.05,True,Lightning Attunement / Heavy Swing / Rapid Attacks II / Close Combat II / Rage III
+entry18,Skewer,cheap,7073.3466,0.6547,74,34,333.5711,5075.5738,0,36,836.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Efficiency II
+entry18,Charged Slash,esh,10810.5039,4.3158,40,34,328.3991,10438.4746,78,0,870.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Esh's Radiance
+entry18,Charged Slash,cheap,10185.7649,3.6551,20,34,394.6991,9724.913,78,0,890.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Efficiency II
+entry20,Charged Slash,plan,11797.3342,4.0323,39,34,325.2791,14493.3879,78,0,871.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+entry20,Skewer,plan,8367.1435,0.7212,145,34,196.0841,7702.299,0,37,765.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+entry20,Skewer,physical,7932.3057,0.6059,131,34,221.6621,7274.1965,0,37,779.0,372.05,True,Lightning Attunement / Physical Mastery / Rapid Attacks II / Close Combat II / Rage III
+entry20,Skewer,efficient,7505.1689,0.577,73,34,327.6281,6878.8882,0,37,837.0,372.05,True,Lightning Attunement / Efficiency II / Rapid Attacks II / Close Combat II / Rage III
+entry20,Skewer,replaceLight,5606.6835,0.138,157,34,174.1601,5068.3808,0,37,753.0,372.05,True,Physical Mastery / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+entry20,Skewer,chaos,6096.3848,0.1104,157,34,174.1601,5482.9761,0,37,753.0,372.05,True,Chaos Attunement / Physical Mastery / Rapid Attacks II / Close Combat II / Rage III
+entry20,Skewer,esh,7886.2731,0.9867,174,34,161.3711,5736.2142,0,36,736.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Esh's Radiance
+entry20,Skewer,heavy,6771.9053,0.577,121,34,261.5306,6692.0231,0,36,789.0,372.05,True,Lightning Attunement / Heavy Swing / Rapid Attacks II / Close Combat II / Rage III
+entry20,Skewer,cheap,7886.2731,0.7212,88,34,309.4631,5674.6895,0,36,822.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Efficiency II
+entry20,Charged Slash,esh,11926.6049,4.7609,48,34,301.8791,11978.3695,78,0,862.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Esh's Radiance
+entry20,Charged Slash,cheap,11237.9778,4.0323,24,34,381.4391,11158.0536,78,0,886.0,372.05,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Efficiency II
+guard20,Charged Slash,plan,142339.5558,39.4959,87,33,302.3955,176192.3404,97,0,1167.0,553.35,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+guard20,Skewer,plan,111832.0504,10.2781,323,33,-65.4266,125551.599,0,49,832.25,553.35,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+guard20,Skewer,physical,102021.3083,8.6421,287,33,18.7615,114047.3485,0,49,967.0,553.35,True,Lightning Attunement / Physical Mastery / Rapid Attacks II / Close Combat II / Rage III
+guard20,Skewer,efficient,96932.5076,8.2225,161,33,313.4201,108193.3609,0,49,1093.0,553.35,True,Lightning Attunement / Efficiency II / Rapid Attacks II / Close Combat II / Rage III
+guard20,Skewer,replaceLight,78801.8871,5.3533,344,33,-114.5364,86214.8354,0,49,661.9226,553.35,True,Physical Mastery / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+guard20,Skewer,chaos,75923.9884,4.2829,344,33,-114.5364,81770.4923,0,49,661.9226,553.35,True,Chaos Attunement / Physical Mastery / Rapid Attacks II / Close Combat II / Rage III
+guard20,Skewer,esh,107019.0458,12.5301,387,33,-163.0817,98057.1761,0,48,462.9662,553.35,False,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Esh's Radiance
+guard20,Skewer,heavy,87462.0902,8.2225,269,33,122.3167,96310.953,0,44,985.0,553.35,True,Lightning Attunement / Heavy Swing / Rapid Attacks II / Close Combat II / Rage III
+guard20,Skewer,cheap,105404.9211,10.2781,194,33,262.3212,95958.9377,0,48,1060.0,553.35,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Efficiency II
+guard20,Charged Slash,esh,140973.3287,44.5979,104,33,248.6355,141918.538,96,0,1150.0,553.35,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Esh's Radiance
+guard20,Charged Slash,cheap,135590.6976,39.4959,53,33,465.0387,136451.0655,96,0,1201.0,553.35,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Efficiency II
+focus20,Charged Slash,plan,24494.3871,14.4671,39,32,245.0891,30413.4286,78,0,898.0,381.5,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+focus20,Skewer,plan,13288.1809,1.771,145,32,113.6666,13741.9822,0,42,792.0,381.5,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+focus20,Skewer,physical,12827.9957,1.4877,131,32,139.6856,13164.5707,0,42,806.0,381.5,True,Lightning Attunement / Physical Mastery / Rapid Attacks II / Close Combat II / Rage III
+focus20,Skewer,efficient,12172.735,1.4171,73,32,247.4786,12473.4927,0,42,864.0,381.5,True,Lightning Attunement / Efficiency II / Rapid Attacks II / Close Combat II / Rage III
+focus20,Skewer,replaceLight,11020.9634,0.6333,157,32,91.3646,11038.3047,0,42,780.0,381.5,True,Physical Mastery / Elemental Armament II / Rapid Attacks II / Close Combat II / Rage III
+focus20,Skewer,chaos,11855.1708,0.5065,157,32,91.3646,11806.2439,0,42,780.0,381.5,True,Chaos Attunement / Physical Mastery / Rapid Attacks II / Close Combat II / Rage III
+focus20,Skewer,esh,12700.8008,2.8168,174,32,78.0401,10867.11,0,42,763.0,381.5,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Esh's Radiance
+focus20,Skewer,heavy,10934.8298,1.4171,121,32,181.1396,10594.1554,0,36,816.0,381.5,True,Lightning Attunement / Heavy Swing / Rapid Attacks II / Close Combat II / Rage III
+focus20,Skewer,cheap,12537.4362,1.771,88,32,228.8411,10480.2188,0,42,849.0,381.5,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Efficiency II
+focus20,Charged Slash,esh,25566.8076,19.3943,48,32,221.8691,26057.0888,78,0,889.0,381.5,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Esh's Radiance
+focus20,Charged Slash,cheap,23248.9098,14.4671,24,32,302.5091,23518.0919,78,0,913.0,381.5,True,Lightning Attunement / Elemental Armament II / Rapid Attacks II / Close Combat II / Efficiency II

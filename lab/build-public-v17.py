@@ -123,13 +123,13 @@ def main():
                           dict(title='Исходные таблицы и проверки', url=GH+'lab/results/v1.7/check.py')]
     (target/'data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',',':')))
 
-    html = (source/'index.html').read_text().replace('?v=16','?v=112')
-    html = one(html, '<title>Мили-маги · PoE 2</title>', '<title>Мили-маги 1.12 · PoE 2</title>')
+    html = (source/'index.html').read_text().replace('?v=16','?v=113')
+    html = one(html, '<title>Мили-маги · PoE 2</title>', '<title>Мили-маги 1.13 · PoE 2</title>')
     html = one(html, '<div id="build-selector"', (UI/'intro.html').read_text().strip()+'\n          <div id="build-selector"')
     html = html.replace('Пять мили-билдов','Шесть мили-билдов')
     (target/'index.html').write_text(html)
     js = (source/'app.js').read_text()
-    js = one(js, './data.json?v=16', './data.json?v=112')
+    js = one(js, './data.json?v=16', './data.json?v=113')
     js = one(js, "['roadmap', 'Прокачка']", "['roadmap', 'Прокачка'], ['latest', 'Итоги 1.7']")
     js = one(js, '  function renderPanel() {', (UI/'latest.js').read_text()+'\n  function renderPanel() {')
     js = one(js, '    const renderers = { review:',
@@ -152,7 +152,7 @@ def main():
     shutil.copyfile(UI/'guide.html', target/'guide/index.html')
     (target/'witch').mkdir()
     shutil.copyfile(ROOT/'lab/results/v1.8/paths.zip', target/'witch/paths.zip')
-    for filename in ('index.html', 'MM-07B.build', 'MM-01B.build', 'MM-03B.build', 'MM-06B.build', 'MM-02A.build', 'MM-08B.build'):
+    for filename in ('index.html', 'MM-07B.build', 'MM-01B.build', 'MM-03B.build', 'MM-06B.build', 'MM-02A.build', 'MM-08B.build', 'MM-08R.build'):
         shutil.copyfile(ROOT/'builds/witch'/filename, target/'witch'/filename)
     release = ROOT/'lab/results/v1.11'
     shutil.copyfile(release/'optimization/profiles.zip', target/'witch/chaos-pob.zip')
@@ -172,9 +172,11 @@ def main():
             (target/'witch/112'/name).write_bytes(payload)
             archive.writestr(zipfile.ZipInfo(name, (2026, 12, 16, 0, 0, 0)), payload,
                              compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
+    xml = ROOT/'lab/results/v1.13/rupture/06R-MODEL-rupture-full-Skewer9.xml'
+    shutil.copyfile(xml, target/'witch'/xml.name)
     count = sum(p.is_file() for p in target.rglob('*'))
-    assert count==600, count
-    print('Public guide 1.12 with planner 1.7:',count,'files, 200 planner profiles, 132 research XML')
+    assert count==602, count
+    print('Public guide 1.13 with planner 1.7:',count,'files, 200 planner profiles, 132 research XML')
 
 
 if __name__ == '__main__':

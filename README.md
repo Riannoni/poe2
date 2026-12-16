@@ -1,5 +1,7 @@
 # PoE 2 · Шесть мили-магов
 
+**[1.13 · Грозовой лич и отдельный план 06R «Разрыв души»](lab/results/v1.13/)** · [Игра за 01](https://xavoks-oura.jo3.org/poe2/guide/#storm113) · [Игра за 06R](https://xavoks-oura.jo3.org/poe2/guide/#dual06R) · [Дерево 06R](https://xavoks-oura.jo3.org/poe2/witch/#rupture) · [01 для игры](builds/witch/MM-07B.build) · [06R для игры](builds/witch/MM-08R.build)
+
 **[1.12 · Лич хаоса с двумя мечами](docs/CHAOS-v1.12.md)** · [Гайд и выбор экипировки](https://xavoks-oura.jo3.org/poe2/guide/#growth) · [Маршрут 1–123](https://xavoks-oura.jo3.org/poe2/witch/#chaos) · [46 профилей PoB](https://xavoks-oura.jo3.org/poe2/witch/chaos-112.zip) · [Расчёты и проверки](lab/results/v1.12/)
 
 **[1.11 · Лич хаоса, огонь и холод для мечей](docs/CHAOS-v1.11.md)** · [Гайд 06](https://xavoks-oura.jo3.org/poe2/guide/#dual06) · [Сравнить стихии](https://xavoks-oura.jo3.org/poe2/guide/#elements) · [Расчёты и модели](lab/results/v1.11/)

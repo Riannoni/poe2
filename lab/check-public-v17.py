@@ -20,7 +20,7 @@ def validate(folder):
     assert not any(p.is_symlink() for p in folder.rglob('*'))
     files = {f.relative_to(folder).as_posix():digest(f.read_bytes()) for f in folder.rglob('*') if f.is_file()}
     data = json.loads((folder/'data.json').read_bytes())
-    assert len(files)==600 and data['meta']['revision']=='1.7'
+    assert len(files)==602 and data['meta']['revision']=='1.7'
     assert len(data['builds'])==5 and len(data['research17'])==132
     assert sum(len(b['variants'])+len(b['campaignProfiles']) for b in data['builds'])==200
     for b in data['builds']:
@@ -39,7 +39,7 @@ def validate(folder):
     assert data['research17']['MM-07B-budget-arc.xml']['model']['move']==29403
     page=(folder/'index.html').read_text()
     assert 'data-jump="latest"' in page and 'quickstart.zip' in page
-    assert all(f+'?v=112' in page for f in ('styles.css','app.js'))
+    assert all(f+'?v=113' in page for f in ('styles.css','app.js'))
     assert 'href="./witch/"' in page and 'href="./guide/"' in page
     from check_lich19 import verify
     verify(folder)
@@ -48,7 +48,7 @@ def validate(folder):
     page = (folder/'witch/index.html').read_text()
     plans, _ = json.JSONDecoder().raw_decode(page.split('const data=', 1)[1])
     expected = dict(swords='MM-07B', daggers='MM-01B', chrono='MM-03B', storm='MM-06B', ghost='MM-02A')
-    assert set(plans) == set(expected) | {'chaos'}
+    assert set(plans) == set(expected) | {'chaos', 'rupture'}
     with zipfile.ZipFile(folder/'witch/paths.zip') as archive:
         orders = json.loads(archive.read('reports/orders.json'))
         rows = list(csv.DictReader(io.StringIO(archive.read('reports/comparison.csv').decode())))
@@ -81,6 +81,9 @@ def validate(folder):
     from check_chaos112 import verify as verify_growth
     orders['MM-08B'] = verify_growth(folder, plans, original)
     expected['chaos'] = 'MM-08B'
+    from check_lich113 import verify as verify_plans
+    orders['MM-08R'] = verify_plans(folder, plans, orders['MM-08B'])
+    expected['rupture'] = 'MM-08R'
     for key, hero in expected.items():
         file = hero+'.build'
         assert [x['id'] for x in plans[key]['steps']] == orders[hero]['ordinary']
@@ -89,7 +92,7 @@ def validate(folder):
         build = json.loads((folder/'witch'/file).read_bytes())
         assert guide['file'] == file and guide['name'] == build['name']
         nodes = build['passives']
-        ordinary = 123 if key == 'chaos' else 110
+        ordinary = 123 if key in ('chaos','rupture') else 110
         assert len(nodes) == len({x['id'] for x in nodes}) == ordinary + 8
         assert all('level_interval' not in x and x['weapon_set'] == 0 for x in nodes)
         for group, offset, length, prefix in [('steps', 0, ordinary, 'Шаг '), ('asc', ordinary, 8, 'В')]:
@@ -108,7 +111,7 @@ def online(url, files):
     assert root.scheme=='https' and root.hostname and root.path.endswith('/')
     assert not root.query and not root.fragment and not root.username
     checks=list(files.items())+[('',files['index.html']), ('witch/',files['witch/index.html']), ('guide/',files['guide/index.html'])]
-    checks+=[(k+'?v=112',files[k]) for k in ('app.js','styles.css','data.json')]
+    checks+=[(k+'?v=113',files[k]) for k in ('app.js','styles.css','data.json')]
     def worker(part):
         connection=http.client.HTTPSConnection(root.hostname, root.port, timeout=16)
         try:
