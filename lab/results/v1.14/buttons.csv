@@ -1,0 +1,25 @@
+pack,skill,gem,supports,mana,free,mainLightningHit,otherLightningHit,aDirect,boltEffect
+17,Earthrend,3,Efficiency I,5,0,0,0,63.249916,False
+17,Earthrend,3,Efficiency I + Living Lightning I,5,0,0,0,63.249916,True
+17,Earthrend,3,Lightning Attunement + Living Lightning I,6,0,1.75,1.75,63.249916,True
+17,Earthrend,3,Efficiency I + Lightning Attunement + Living Lightning I,5,0,1.75,1.75,63.249916,True
+17,Sand Scour,3,Efficiency I,7,0,0,0,63.249916,False
+17,Sand Scour,3,Efficiency I + Living Lightning I,7,0,0,0,63.249916,True
+17,Sand Scour,3,Lightning Attunement + Living Lightning I,10,0,1.75,2.1,63.249916,True
+17,Sand Scour,3,Efficiency I + Lightning Attunement + Living Lightning I,7,0,1.75,2.1,63.249916,True
+17,Rending Dash,5,Efficiency I,17,0,0,0,63.249916,False
+17,Rending Dash,5,Efficiency I + Living Lightning I,17,0,0,0,63.249916,True
+17,Rending Dash,5,Lightning Attunement + Living Lightning I,23,0,3.5,3.5,63.249916,True
+17,Rending Dash,5,Efficiency I + Lightning Attunement + Living Lightning I,17,0,3.5,3.5,63.249916,True
+17,Charged Slash,5,Lightning Attunement + Elemental Armament I,9,0,12.95,13.3,63.249916,False
+17,Charged Slash,5,Lightning Attunement + Living Lightning I,8,0,10.5,10.85,52.706024,True
+17,Charged Slash,5,Lightning Attunement + Elemental Armament I + Living Lightning I,9,0,12.95,13.3,63.249916,True
+entry,Earthrend,18,Efficiency II + Lightning Attunement + Living Lightning II,15,34,176.5,152,11797.334193,True
+entry,Sand Scour,10,Efficiency II + Rage II + Culling Strike II,12,34,30.5,22.5,11797.334193,False
+entry,Sand Scour,10,Efficiency II + Rage II + Culling Strike II + Living Lightning II,12,34,30.5,22.5,11797.334193,True
+entry,Sand Scour,10,Efficiency II + Rage II + Culling Strike II + Lightning Attunement + Living Lightning II,12,34,155.5,134,11797.334193,True
+entry,Rending Dash,18,Efficiency I + Cooldown Recovery II,60,34,77.5,57,11797.334193,False
+entry,Rending Dash,18,Efficiency I + Cooldown Recovery II + Living Lightning II,60,34,77.5,57,11797.334193,True
+entry,Rending Dash,18,Efficiency I + Cooldown Recovery II + Lightning Attunement + Living Lightning II,60,34,396.5,341.5,11797.334193,True
+entry,Herald of Thunder,15,Lightning Attunement + Elemental Armament II + Magnified Area II,0,34,259,223,11797.334193,False
+entry,Herald of Thunder,15,Lightning Attunement + Elemental Armament II + Magnified Area II + Living Lightning II,0,34,259,223,11797.334193,True
