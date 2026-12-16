@@ -123,12 +123,13 @@ def main():
                           dict(title='Исходные таблицы и проверки', url=GH+'lab/results/v1.7/check.py')]
     (target/'data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',',':')))
 
-    html = (source/'index.html').read_text().replace('?v=16','?v=17')
-    html = one(html, '<title>Мили-маги · PoE 2</title>', '<title>Мили-маги 1.7 · PoE 2</title>')
+    html = (source/'index.html').read_text().replace('?v=16','?v=111')
+    html = one(html, '<title>Мили-маги · PoE 2</title>', '<title>Мили-маги 1.11 · PoE 2</title>')
     html = one(html, '<div id="build-selector"', (UI/'intro.html').read_text().strip()+'\n          <div id="build-selector"')
+    html = html.replace('Пять мили-билдов','Шесть мили-билдов')
     (target/'index.html').write_text(html)
     js = (source/'app.js').read_text()
-    js = one(js, './data.json?v=16', './data.json?v=17')
+    js = one(js, './data.json?v=16', './data.json?v=111')
     js = one(js, "['roadmap', 'Прокачка']", "['roadmap', 'Прокачка'], ['latest', 'Итоги 1.7']")
     js = one(js, '  function renderPanel() {', (UI/'latest.js').read_text()+'\n  function renderPanel() {')
     js = one(js, '    const renderers = { review:',
@@ -138,17 +139,28 @@ def main():
     js = one(js, "if($('#content-panel').getBoundingClientRect().top>innerHeight*.62)",
              "if(wasLatest||state.tab==='latest'||$('#content-panel').getBoundingClientRect().top>innerHeight*.62)")
     js = one(js, "if (fromTable) $('#build-detail')", "if (fromTable || state.tab==='latest') $('#build-detail')")
+    marker = "</span></button>`).join('');"
+    chaos = ('<a class="build-choice chaos-guide" href="./guide/#dual06">'
+             '<span class="choice-top">Ведьма · два меча</span>'
+             '<span class="choice-name">Лич хаоса ↗</span>'
+             '<span class="choice-weapon">06 · Гайд, пассивки и PoB</span></a>')
+    js = one(js, marker+"\n  }\n  function gemLine", marker[:-1]+"+"+json.dumps(chaos,ensure_ascii=False)+";\n  }\n  function gemLine")
+    js = js.replace('Профили всех пяти билдов', 'Профили 01–05 · версия 1.7')
     (target/'app.js').write_text(js)
     (target/'styles.css').write_text((source/'styles.css').read_text()+'\n'+(UI/'latest.css').read_text())
     (target/'guide').mkdir()
     shutil.copyfile(UI/'guide.html', target/'guide/index.html')
     (target/'witch').mkdir()
     shutil.copyfile(ROOT/'lab/results/v1.8/paths.zip', target/'witch/paths.zip')
-    for filename in ('index.html', 'MM-07B.build', 'MM-01B.build', 'MM-03B.build', 'MM-06B.build', 'MM-02A.build'):
+    for filename in ('index.html', 'MM-07B.build', 'MM-01B.build', 'MM-03B.build', 'MM-06B.build', 'MM-02A.build', 'MM-08B.build'):
         shutil.copyfile(ROOT/'builds/witch'/filename, target/'witch'/filename)
+    release = ROOT/'lab/results/v1.11'
+    shutil.copyfile(release/'optimization/profiles.zip', target/'witch/chaos-pob.zip')
+    with zipfile.ZipFile(release/'elements/evidence.zip') as archive:
+        (target/'witch/04-fire.xml').write_bytes(archive.read('04-fire24-check.xml'))
     count = sum(p.is_file() for p in target.rglob('*'))
-    assert count==550, count
-    print('Public planner 1.7:',count,'files, 200 planner profiles, 132 research XML')
+    assert count==553, count
+    print('Public guide 1.11 with planner 1.7:',count,'files, 200 planner profiles, 132 research XML')
 
 
 if __name__ == '__main__':

@@ -20,7 +20,7 @@ def validate(folder):
     assert not any(p.is_symlink() for p in folder.rglob('*'))
     files = {f.relative_to(folder).as_posix():digest(f.read_bytes()) for f in folder.rglob('*') if f.is_file()}
     data = json.loads((folder/'data.json').read_bytes())
-    assert len(files)==550 and data['meta']['revision']=='1.7'
+    assert len(files)==553 and data['meta']['revision']=='1.7'
     assert len(data['builds'])==5 and len(data['research17'])==132
     assert sum(len(b['variants'])+len(b['campaignProfiles']) for b in data['builds'])==200
     for b in data['builds']:
@@ -39,7 +39,7 @@ def validate(folder):
     assert data['research17']['MM-07B-budget-arc.xml']['model']['move']==29403
     page=(folder/'index.html').read_text()
     assert 'data-jump="latest"' in page and 'quickstart.zip' in page
-    assert all(f+'?v=17' in page for f in ('styles.css','app.js'))
+    assert all(f+'?v=111' in page for f in ('styles.css','app.js'))
     assert 'href="./witch/"' in page and 'href="./guide/"' in page
     from check_lich19 import verify
     verify(folder)
@@ -48,7 +48,7 @@ def validate(folder):
     page = (folder/'witch/index.html').read_text()
     plans, _ = json.JSONDecoder().raw_decode(page.split('const data=', 1)[1])
     expected = dict(swords='MM-07B', daggers='MM-01B', chrono='MM-03B', storm='MM-06B', ghost='MM-02A')
-    assert set(plans) == set(expected)
+    assert set(plans) == set(expected) | {'chaos'}
     with zipfile.ZipFile(folder/'witch/paths.zip') as archive:
         orders = json.loads(archive.read('reports/orders.json'))
         rows = list(csv.DictReader(io.StringIO(archive.read('reports/comparison.csv').decode())))
@@ -76,6 +76,9 @@ def validate(folder):
             for name, title in [('intNodes', 'Интеллект'), ('strNodes', 'Сила'), ('dexNodes', 'Ловкость')]:
                 values = tree.find('Overrides/AttributeOverride').get(name, '')
                 assert {int(x) for x in values.split(',') if x} == {int(x) for x, v in orders[hero]['attributes'].items() if v == title and int(x) in nodes}
+    from check_chaos111 import verify as verify_chaos
+    orders['MM-08B'] = verify_chaos(folder, plans)
+    expected['chaos'] = 'MM-08B'
     for key, hero in expected.items():
         file = hero+'.build'
         assert [x['id'] for x in plans[key]['steps']] == orders[hero]['ordinary']
@@ -102,7 +105,7 @@ def online(url, files):
     assert root.scheme=='https' and root.hostname and root.path.endswith('/')
     assert not root.query and not root.fragment and not root.username
     checks=list(files.items())+[('',files['index.html']), ('witch/',files['witch/index.html']), ('guide/',files['guide/index.html'])]
-    checks+=[(k+'?v=17',files[k]) for k in ('app.js','styles.css','data.json')]
+    checks+=[(k+'?v=111',files[k]) for k in ('app.js','styles.css','data.json')]
     def worker(part):
         connection=http.client.HTTPSConnection(root.hostname, root.port, timeout=16)
         try:

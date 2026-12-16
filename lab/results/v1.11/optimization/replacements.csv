@@ -1,0 +1,143 @@
+branch,slot,support,OK,A0,spin0,A30,spin30,A_mana_s,supports
+heart,0,stock,True,18007.110488,10601.136814,22170.625591,13080.736933,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance
+heart,1,Lightning Mastery,True,16574.327388,9757.415678,20407.487925,12038.307143,120.502373,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Lightning Mastery
+heart,2,Lightning Mastery,True,15929.016053,9462.890403,19613.882337,11676.683442,120.502373,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Lightning Mastery
+heart,3,Lightning Mastery,True,16974.976195,9988.803213,20768.341543,12249.795302,129.349831,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Lightning Mastery
+heart,4,Lightning Mastery,True,17890.293539,10554.207169,23256.21579,13719.770739,136.324576,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Lightning Mastery
+heart,5,Lightning Mastery,True,18888.82155,11119.611124,23256.21579,13719.770739,120.502373,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Lightning Mastery
+heart,1,Pinpoint Critical,True,16058.480093,9452.344155,19769.968333,11663.256565,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Pinpoint Critical
+heart,2,Pinpoint Critical,True,15433.767582,9168.111192,19003.6889,11312.236841,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Pinpoint Critical
+heart,3,Pinpoint Critical,True,16445.110427,9677.539731,20120.067029,11868.682393,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Pinpoint Critical
+heart,4,Pinpoint Critical,True,17331.856578,10225.324999,22530.283392,13292.924281,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Pinpoint Critical
+heart,5,Pinpoint Critical,True,18299.216015,10773.110267,22530.283392,13292.924281,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical
+heart,1,Supercritical,True,16451.762335,9683.848874,20254.154529,11948.914188,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Supercritical
+heart,2,Supercritical,True,15811.740154,9392.659091,19469.122442,11589.290257,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Supercritical
+heart,3,Supercritical,True,16847.863857,9914.557241,20612.840611,12159.349993,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Supercritical
+heart,4,Supercritical,True,17756.327104,10475.758594,23082.087143,13618.471992,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Supercritical
+heart,5,Supercritical,True,18747.377919,11036.959948,23082.087143,13618.471992,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Supercritical
+heart,1,Inexorable Critical,True,17821.227283,10489.981375,21940.160035,12943.614841,133.891525,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Inexorable Critical
+heart,2,Inexorable Critical,True,17127.894648,10174.566957,21089.828525,12554.02983,133.891525,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Inexorable Critical
+heart,3,Inexorable Critical,True,18250.308835,10739.88607,22328.748619,13171.496097,144.390508,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Inexorable Critical
+heart,4,Inexorable Critical,True,19234.394116,11347.804149,25003.546631,14752.075629,152.176271,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Inexorable Critical
+heart,5,Inexorable Critical,True,20307.941694,11955.722228,25003.546631,14752.075629,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Inexorable Critical
+heart,1,Poison III,True,15802.144347,9301.452687,19454.382687,11477.069007,133.891525,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Poison III
+heart,2,Poison III,True,15187.410459,9021.754078,18700.325966,11131.657383,133.891525,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Poison III
+heart,3,Poison III,True,16182.601496,9523.055104,19798.884249,11679.229405,144.390508,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Poison III
+heart,4,Poison III,True,17055.192753,10062.095959,22170.625591,13080.736933,152.176271,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Poison III
+heart,5,Poison III,True,18007.110488,10601.136814,22170.625591,13080.736933,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III
+heart,1,Concentrated Area,True,15802.144347,9301.452687,19454.382687,11477.069007,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Concentrated Area
+heart,2,Concentrated Area,True,15187.410459,9021.754078,18700.325966,11131.657383,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Concentrated Area
+heart,3,Concentrated Area,True,16182.601496,9523.055104,19798.884249,11679.229405,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Concentrated Area
+heart,4,Concentrated Area,True,17055.192753,10062.095959,22170.625591,13080.736933,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Concentrated Area
+heart,5,Concentrated Area,True,18007.110488,10601.136814,22170.625591,13080.736933,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area
+heart,1,Efficiency II,True,15802.144347,9301.452687,19454.382687,11477.069007,66.945763,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Efficiency II
+heart,2,Efficiency II,True,15187.410459,9021.754078,18700.325966,11131.657383,66.945763,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Efficiency II
+heart,3,Efficiency II,True,16182.601496,9523.055104,19798.884249,11679.229405,72.195254,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Efficiency II
+heart,4,Efficiency II,True,17055.192753,10062.095959,22170.625591,13080.736933,76.088136,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Efficiency II
+heart,5,Efficiency II,True,18007.110488,10601.136814,22170.625591,13080.736933,66.945763,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II
+heart,1,Shock,True,15802.144347,9301.452687,19454.382687,11477.069007,133.891525,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Shock
+heart,2,Shock,True,15187.410459,9021.754078,18700.325966,11131.657383,133.891525,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Shock
+heart,3,Shock,True,16182.601496,9523.055104,19798.884249,11679.229405,144.390508,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Shock
+heart,4,Shock,True,17055.192753,10062.095959,22170.625591,13080.736933,152.176271,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Shock
+heart,5,Shock,True,18007.110488,10601.136814,22170.625591,13080.736933,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Shock
+heart,1,Lasting Shock,True,15802.144347,9301.452687,19454.382687,11477.069007,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Lasting Shock
+heart,2,Lasting Shock,True,15187.410459,9021.754078,18700.325966,11131.657383,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Lasting Shock
+heart,3,Lasting Shock,True,16182.601496,9523.055104,19798.884249,11679.229405,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Lasting Shock
+heart,4,Lasting Shock,True,17055.192753,10062.095959,22170.625591,13080.736933,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Lasting Shock
+heart,5,Lasting Shock,True,18007.110488,10601.136814,22170.625591,13080.736933,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Lasting Shock
+heart,1,Heavy Projectiles II,True,18083.780102,10786.416857,22265.936115,13307.483002,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Heavy Projectiles II
+heart,2,Heavy Projectiles II,True,17574.012317,10374.816385,21638.097265,12801.299025,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Heavy Projectiles II
+heart,3,Heavy Projectiles II,True,18521.997057,11041.982898,22661.127063,13542.014674,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Heavy Projectiles II
+heart,4,Heavy Projectiles II,True,19520.732193,11667.000798,25375.741243,15167.056435,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Heavy Projectiles II
+heart,5,Heavy Projectiles II,True,20610.261431,12292.018698,25375.741243,15167.056435,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Heavy Projectiles II
+heart,1,Culling Strike II,True,15802.144347,9301.452687,19454.382687,11477.069007,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Culling Strike II
+heart,2,Culling Strike II,True,15187.410459,9021.754078,18700.325966,11131.657383,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Culling Strike II
+heart,3,Culling Strike II,True,16182.601496,9523.055104,19798.884249,11679.229405,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Culling Strike II
+heart,4,Culling Strike II,True,17055.192753,10062.095959,22170.625591,13080.736933,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Culling Strike II
+heart,5,Culling Strike II,True,18007.110488,10601.136814,22170.625591,13080.736933,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Culling Strike II
+heart,1,Execute III,True,15802.144347,9301.452687,19454.382687,11477.069007,123.849661,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Execute III
+heart,2,Execute III,True,15187.410459,9021.754078,18700.325966,11131.657383,123.849661,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Execute III
+heart,3,Execute III,True,16182.601496,9523.055104,19798.884249,11679.229405,132.357966,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Execute III
+heart,4,Execute III,True,17055.192753,10062.095959,22170.625591,13080.736933,139.494915,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Execute III
+heart,5,Execute III,True,18007.110488,10601.136814,22170.625591,13080.736933,123.849661,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Execute III
+heart,1,Brutality II,True,16119.807174,9492.783273,19865.989966,11726.026914,133.891525,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Brutality II
+heart,2,Brutality II,True,15448.112817,9179.73188,19036.165113,11336.929236,133.891525,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Brutality II
+heart,3,Brutality II,True,16468.078222,9694.928343,20166.459121,11901.51325,144.390508,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Brutality II
+heart,4,Brutality II,True,17356.062832,10243.697871,22582.23287,13329.69484,152.176271,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Brutality II
+heart,5,Brutality II,True,18324.773315,10792.4674,22582.23287,13329.69484,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Brutality II
+heart,1,Overextend,True,16416.647849,9663.17881,20210.923619,11923.409043,127.196949,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Overextend
+heart,2,Overextend,True,15777.992603,9372.610172,19427.565875,11564.553345,127.196949,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Overextend
+heart,3,Overextend,True,16811.903729,9893.394963,20568.84297,12133.397528,138.374237,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Overextend
+heart,4,Overextend,True,17718.42795,10453.398452,23032.818951,13589.405232,145.835593,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Overextend
+heart,5,Overextend,True,18707.363464,11013.40194,23032.818951,13589.405232,127.196949,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Overextend
+rupture,0,stock,True,16550.366822,9743.774709,20378.312857,12023.108968,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance
+rupture,1,Lightning Mastery,True,15045.476026,8857.944969,18524.185427,10928.778231,120.502373,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Lightning Mastery
+rupture,2,Lightning Mastery,True,14640.674343,8697.575471,18026.88521,10732.317007,120.502373,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Lightning Mastery
+rupture,3,Lightning Mastery,True,15598.77753,9179.844516,19088.246732,11259.144488,129.349831,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Lightning Mastery
+rupture,4,Lightning Mastery,True,16439.888083,9699.458356,21374.859622,12610.241826,136.324576,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Lightning Mastery
+rupture,5,Lightning Mastery,True,17357.463232,10219.072197,21374.859622,12610.241826,120.502373,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Lightning Mastery
+rupture,1,Pinpoint Critical,True,14578.116656,8579.864297,17944.632058,10588.352907,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Pinpoint Critical
+rupture,2,Pinpoint Critical,True,14184.597248,8426.174255,17464.514337,10397.514206,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Pinpoint Critical
+rupture,3,Pinpoint Critical,True,15114.739761,8894.873869,18493.507094,10909.059183,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Pinpoint Critical
+rupture,4,Pinpoint Critical,True,15929.750239,9398.357295,20708.875131,12218.146284,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Pinpoint Critical
+rupture,5,Pinpoint Critical,True,16818.852577,9901.840722,20708.875131,12218.146284,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Pinpoint Critical
+rupture,1,Supercritical,True,14935.160344,8789.993805,18384.1243,10847.676434,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Supercritical
+rupture,2,Supercritical,True,14531.994503,8632.539208,17892.236128,10652.164083,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Supercritical
+rupture,3,Supercritical,True,15484.926385,9112.723845,18946.416374,11176.233588,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Supercritical
+rupture,4,Supercritical,True,16319.897906,9628.538403,21216.039169,12517.381619,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Supercritical
+rupture,5,Supercritical,True,17230.775929,10144.35296,21216.039169,12517.381619,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Supercritical
+rupture,1,Inexorable Critical,True,16178.437473,9521.694771,19914.49907,11750.678002,133.891525,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Inexorable Critical
+rupture,2,Inexorable Critical,True,15741.681372,9351.131453,19381.624506,11538.89133,133.891525,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Inexorable Critical
+rupture,3,Inexorable Critical,True,16773.969094,9871.308586,20523.511188,12106.573037,144.390508,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Inexorable Critical
+rupture,4,Inexorable Critical,True,17678.44782,10430.061902,22982.056799,13559.361801,152.176271,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Inexorable Critical
+rupture,5,Inexorable Critical,True,18665.151884,10988.815218,22982.056799,13559.361801,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Inexorable Critical
+rupture,1,Poison III,True,14345.400681,8442.904885,17658.177294,10419.329537,133.891525,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Poison III
+rupture,2,Poison III,True,13958.16868,8291.668527,17185.731384,10231.537055,133.891525,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Poison III
+rupture,3,Poison III,True,14873.457408,8752.882366,18198.307296,10734.918722,144.390508,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Poison III
+rupture,4,Poison III,True,15675.457562,9248.328537,20378.312857,12023.108968,152.176271,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Poison III
+rupture,5,Poison III,True,16550.366822,9743.774709,20378.312857,12023.108968,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III
+rupture,1,Concentrated Area,True,14345.400681,8442.904885,17658.177294,10419.329537,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Concentrated Area
+rupture,2,Concentrated Area,True,13958.16868,8291.668527,17185.731384,10231.537055,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Concentrated Area
+rupture,3,Concentrated Area,True,14873.457408,8752.882366,18198.307296,10734.918722,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Concentrated Area
+rupture,4,Concentrated Area,True,15675.457562,9248.328537,20378.312857,12023.108968,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Concentrated Area
+rupture,5,Concentrated Area,True,16550.366822,9743.774709,20378.312857,12023.108968,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Concentrated Area
+rupture,1,Efficiency II,True,14345.400681,8442.904885,17658.177294,10419.329537,66.945763,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Efficiency II
+rupture,2,Efficiency II,True,13958.16868,8291.668527,17185.731384,10231.537055,66.945763,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Efficiency II
+rupture,3,Efficiency II,True,14873.457408,8752.882366,18198.307296,10734.918722,72.195254,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Efficiency II
+rupture,4,Efficiency II,True,15675.457562,9248.328537,20378.312857,12023.108968,76.088136,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Efficiency II
+rupture,5,Efficiency II,True,16550.366822,9743.774709,20378.312857,12023.108968,66.945763,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Efficiency II
+rupture,1,Shock,True,14345.400681,8442.904885,17658.177294,10419.329537,133.891525,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Shock
+rupture,2,Shock,True,13958.16868,8291.668527,17185.731384,10231.537055,133.891525,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Shock
+rupture,3,Shock,True,14873.457408,8752.882366,18198.307296,10734.918722,144.390508,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Shock
+rupture,4,Shock,True,15675.457562,9248.328537,20378.312857,12023.108968,152.176271,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Shock
+rupture,5,Shock,True,16550.366822,9743.774709,20378.312857,12023.108968,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Shock
+rupture,1,Lasting Shock,True,14345.400681,8442.904885,17658.177294,10419.329537,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Lasting Shock
+rupture,2,Lasting Shock,True,13958.16868,8291.668527,17185.731384,10231.537055,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Lasting Shock
+rupture,3,Lasting Shock,True,14873.457408,8752.882366,18198.307296,10734.918722,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Lasting Shock
+rupture,4,Lasting Shock,True,15675.457562,9248.328537,20378.312857,12023.108968,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Lasting Shock
+rupture,5,Lasting Shock,True,16550.366822,9743.774709,20378.312857,12023.108968,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Lasting Shock
+rupture,1,Heavy Projectiles II,True,16416.878234,9790.391144,20214.920548,12083.567153,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Heavy Projectiles II
+rupture,2,Heavy Projectiles II,True,16152.182019,9535.720558,19887.493779,11766.301065,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Heavy Projectiles II
+rupture,3,Heavy Projectiles II,True,17023.98833,10149.167108,20831.260582,12447.322569,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Heavy Projectiles II
+rupture,4,Heavy Projectiles II,True,17941.948485,10723.648265,23326.672006,13941.001277,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Heavy Projectiles II
+rupture,5,Heavy Projectiles II,True,18943.359563,11298.129422,23326.672006,13941.001277,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Heavy Projectiles II
+rupture,1,Culling Strike II,True,14345.400681,8442.904885,17658.177294,10419.329537,110.460508,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Culling Strike II
+rupture,2,Culling Strike II,True,13958.16868,8291.668527,17185.731384,10231.537055,110.460508,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Culling Strike II
+rupture,3,Culling Strike II,True,14873.457408,8752.882366,18198.307296,10734.918722,120.325424,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Culling Strike II
+rupture,4,Culling Strike II,True,15675.457562,9248.328537,20378.312857,12023.108968,126.813559,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Culling Strike II
+rupture,5,Culling Strike II,True,16550.366822,9743.774709,20378.312857,12023.108968,110.460508,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Culling Strike II
+rupture,1,Execute III,True,14345.400681,8442.904885,17658.177294,10419.329537,123.849661,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Execute III
+rupture,2,Execute III,True,13958.16868,8291.668527,17185.731384,10231.537055,123.849661,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Execute III
+rupture,3,Execute III,True,14873.457408,8752.882366,18198.307296,10734.918722,132.357966,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Execute III
+rupture,4,Execute III,True,15675.457562,9248.328537,20378.312857,12023.108968,139.494915,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Execute III
+rupture,5,Execute III,True,16550.366822,9743.774709,20378.312857,12023.108968,123.849661,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Execute III
+rupture,1,Brutality II,True,14663.063508,8634.235471,18069.784573,10668.287444,133.891525,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Brutality II
+rupture,2,Brutality II,True,14218.871039,8449.646329,17521.570531,10436.808908,133.891525,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Brutality II
+rupture,3,Brutality II,True,15158.934134,8924.755604,18565.882168,10957.202567,144.390508,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Brutality II
+rupture,4,Brutality II,True,15976.327641,9429.93045,20789.920136,12272.066875,152.176271,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Brutality II
+rupture,5,Brutality II,True,16868.029649,9935.105295,20789.920136,12272.066875,133.891525,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Brutality II
+rupture,1,Overextend,True,14903.281443,8771.232242,18344.883921,10824.522548,127.196949,Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance / Overextend
+rupture,2,Overextend,True,14500.976891,8614.113765,17854.046682,10629.427486,127.196949,Chaos Attunement / Rapid Attacks II / Rage III / Esh's Radiance / Overextend
+rupture,3,Overextend,True,15451.874008,9093.272955,18905.978045,11152.378731,138.374237,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Overextend
+rupture,4,Overextend,True,16285.063293,9607.986518,21170.756665,12490.664178,145.835593,Chaos Attunement / Close Combat II / Rapid Attacks II / Esh's Radiance / Overextend
+rupture,5,Overextend,True,17193.997058,10122.700081,21170.756665,12490.664178,127.196949,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Overextend

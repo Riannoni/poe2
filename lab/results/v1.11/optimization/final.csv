@@ -1,0 +1,21 @@
+branch,variant,OK,A0,A30,A30_shocked,spin0,spin30,proj0,A_freeze,spin_freeze,proj_freeze,shock1_pct,shock2_pct,A_poison,A_ignite,A_mana_s,regen_s,supports
+heart,esh,True,20912.211447,25749.44297,32186.803713,12311.672551,15190.498081,11882.823826,0,0,0,5.607653,8.822126,0,0,160.669831,429.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance
+heart,tul,True,20912.211447,25749.44297,,12311.672551,15190.498081,11882.823826,0.06016,0.068125,0.078779,0,0,0,0,160.669831,429.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Tul's Stillness
+heart,poison,True,20912.211447,25749.44297,,12311.672551,15190.498081,11882.823826,0,0,0,0,0,1813.831222,0,160.669831,429.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III
+heart,mastery,True,21943.61596,27016.610025,,12917.366847,15939.132227,12456.276668,0,0,0,0,0,0,0,140.586102,429.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Lightning Mastery
+heart,xoph,True,20912.211447,25749.44297,,12311.672551,15190.498081,11882.823826,0,0,0,0,0,0,755.781508,160.669831,429.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Xoph's Pyre
+heart,uul,True,20912.211447,25749.44297,,12311.672551,15190.498081,11882.823826,0,0,0,0,0,0,0,160.669831,429.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Uul-Netol's Embrace
+heart,fastcrit,True,21771.952758,26808.005746,,12817.796694,15814.984151,12371.345022,0,0,0,0,0,0,0,130.544237,429.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Supercritical
+heart,execute,True,20912.211447,25749.44297,,12311.672551,15190.498081,11882.823826,0,0,0,0,0,0,0,143.93339,429.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Execute III
+heart,quick,True,19720.25399,24126.461046,30158.076307,11603.73632,14231.36806,11191.680052,0,0,0,5.885275,9.256192,0,0,150.40678,429.3,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Lightning Mastery
+heart,stock,True,18007.110488,22170.625591,26604.750709,10601.136814,13080.736933,10263.48366,0,0,0,4.829567,7.595644,0,0,133.891525,502.3,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance
+rupture,esh,True,19219.788357,23666.692421,29583.365527,11315.915008,13962.36926,10922.588823,0,0,0,5.153906,8.108073,0,0,160.669831,430.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance
+rupture,tul,True,19219.788357,23666.692421,,11315.915008,13962.36926,10922.588823,0.055291,0.062623,0.072407,0,0,0,0,160.669831,430.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Tul's Stillness
+rupture,poison,True,19219.788357,23666.692421,,11315.915008,13962.36926,10922.588823,0,0,0,0,0,1667.265363,0,160.669831,430.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Poison III
+rupture,mastery,True,20168.324894,24829.209757,,11873.663813,14649.732489,11449.13934,0,0,0,0,0,0,0,140.586102,430.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Lightning Mastery
+rupture,xoph,True,19219.788357,23666.692421,,11315.915008,13962.36926,10922.588823,0,0,0,0,0,0,687.519765,160.669831,430.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Xoph's Pyre
+rupture,uul,True,19219.788357,23666.692421,,11315.915008,13962.36926,10922.588823,0,0,0,0,0,0,0,160.669831,430.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Uul-Netol's Embrace
+rupture,fastcrit,True,20009.94746,24639.625514,,11781.130167,14536.358556,11371.617205,0,0,0,0,0,0,0,130.544237,430.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Supercritical
+rupture,execute,True,19219.788357,23666.692421,,11315.915008,13962.36926,10922.588823,0,0,0,0,0,0,0,143.93339,430.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Execute III
+rupture,quick,True,18124.83823,22173.061736,27716.32717,10666.172578,13080.118294,10286.790168,0,0,0,5.409139,8.507346,0,0,150.40678,430.8,Chaos Attunement / Close Combat II / Rage III / Esh's Radiance / Lightning Mastery
+rupture,stock,True,16550.366822,20378.312857,24453.975428,9743.774709,12023.108968,9432.055417,0,0,0,4.43821,6.981823,0,0,133.891525,503.8,Chaos Attunement / Close Combat II / Rapid Attacks II / Rage III / Esh's Radiance

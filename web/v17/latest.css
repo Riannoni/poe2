@@ -28,3 +28,8 @@
 #latest-result .rows17 article{padding:14px}
 #latest-result .foot17{gap:12px}
 }
+#build-selector{grid-template-columns:repeat(3,minmax(0,1fr))}
+#build-selector .build-choice{grid-column:auto}
+#build-selector .chaos-guide{--accent:#cea9ff;display:block;text-decoration:none;background:linear-gradient(120deg,#30223e,#191c20);border-color:#614578}
+#build-selector .chaos-guide:hover,#build-selector .chaos-guide:focus-visible{border-color:var(--accent)}
+@media(max-width:720px){#build-selector{grid-template-columns:repeat(2,minmax(0,1fr))}}
