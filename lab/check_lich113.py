@@ -1,4 +1,4 @@
-"""Verify game plans 01 (1.14) and 06R (1.13), PoB comparison and site downloads."""
+"""Verify game plans 01 (2.1) and 06R (2.1), PoB comparison and site downloads."""
 import csv
 import json
 from pathlib import Path
@@ -17,13 +17,15 @@ def verify(folder, plans, heart):
     asc = heart['ascendancy'][:6] + [62797, 23352]
     assert [a['id'] for a in plans['rupture']['asc']] == asc
     assert [a['from'] for a in plans['rupture']['asc'][-2:]] == [0,7]
-    assert storm()['passives'] == json.loads(OLD)['passives']
+    assert storm()['passives'][-8:] == json.loads(OLD)['passives'][-8:]
+    assert [s['n'] for s in plans['swords']['steps'] if s['id'] in (22613,61419)] == [79,83]
     assert rupture()['passives'][:-2] == json.loads((site/'MM-08B.build').read_text())['passives'][:-2]
     assert [p['id'] for p in rupture()['passives'][-2:]] == ['AscendancyWitch3Small2','AscendancyWitch3Notable2']
     for code, build, anchor in [('07B',storm(),'arc114'),('08R',rupture(),'dual06R')]:
         file = 'MM-'+code+'.build'
         assert (site/file).read_bytes() == pack(build).encode()
-        assert build['link'].endswith('#'+anchor) and 'id="'+anchor+'"' in guide
+        assert build['link'].endswith('#01/3' if code=='07B' else '#06R/5')
+        assert 'id="'+anchor+'"' in guide
         assert 'href="../witch/'+file+'"' in guide and build['ascendancy']=='Witch3'
         for level in range(1,101):
             def active(obj):
@@ -34,9 +36,10 @@ def verify(folder, plans, heart):
             assert len(ids)==len(live)<=9
             assert 'SkillGemChargedSlash' in ids and 'SkillGemBlasphemy' not in ids
             assert ('SkillGemSkewer' in ids)==(22<=level<=(44 if code=='07B' else 100))
-            assert ('SkillGemDespair' in ids)==(code=='08R' and level>=76)
+            assert ('SkillGemDespair' in ids)==(code=='08R' and level>=66)
             if code=='08R':
-                assert 'SkillGemBladeConduit' not in ids
+                assert ('SkillGemBladeConduit' in ids) == (level >= 31)
+                assert 'SkillGemEarthrend' not in ids
                 assert len(live)+(level>=76)<=9
             for s in live:
                 links=[g['id'].split('/')[-1] for g in s.get('support_skills',[]) if active(g)]
@@ -88,5 +91,5 @@ def verify(folder, plans, heart):
         else:
             assert result['54','fast']>result['54','A']
     assert [round(float(r['dps'])) for r in rows('rupture/rotations.csv') if r['tag']=='master' and r['window']=='4' and r['taps']=='2' and r['delay'] in ('0','0.1')]==[70704,60078]
-    print('Release 1.14 verified, 01 with Living Lightning and 06R at all 100 levels, 06R PoB and four combat reports.')
+    print('Verified 01 with Blade Conduit and 06R at all 100 levels, 06R PoB and four combat reports.')
     return {**heart,'ascendancy':asc}

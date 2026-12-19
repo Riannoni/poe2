@@ -14,6 +14,7 @@ UI = ROOT / 'web/guides'
 PLANS = ROOT / 'builds/witch'
 sys.path.insert(0, str(UI))
 from export_daggers import revise
+from jewel_endgame import variant
 
 NAMES = ['Грозовой лич', 'Лич теневых клинков', 'Хрономант с мечами',
          'Ткач бурь с мечами', 'Призрачный хрономант', 'Лич хаоса', 'Лич хаоса']
@@ -49,17 +50,25 @@ def make_data(site, assets):
         guide.update(name=name,slug=slug,file=src.name,ascName=path['ascName'],
                      origin=path['className'].capitalize().replace('Ведьмы','Ведьма').replace('Волшебницы','Волшебница'),
                      trials=[s['name'] for s in path['asc']])
+        alt = variant(key,path,plan)
+        if alt:
+            build, steps = alt
+            guide['respec'] = src.stem+'-jewels.build'
+            (site/'plans'/guide['respec']).write_text(json.dumps(build,ensure_ascii=False,separators=(',',':')))
+            g = trees['maps'][key]
+            guide['maps'] = dict(nodes=[[s['name'],s['from'],*pos,s['id']] for s,pos in zip(steps,g['nodes'])],
+                                 edges=g['edges'])
         graph = trees[key]
         if isinstance(graph,str):
             graph=trees[graph]
         assert len(graph['nodes'])==len(path['steps'])
-        guide['nodes']=[[s['name'],s['from'],*pos] for s,pos in zip(path['steps'],graph['nodes'])]
+        guide['nodes']=[[s['name'],s['from'],*pos,s['id']] for s,pos in zip(path['steps'],graph['nodes'])]
         guide['edges']=graph['edges']
         if 'late' in path:
             index={s['id']:s['n'] for s in path['steps']}
             guide['late']=[[index[s['id']],s['from']] for s in path['late']]
         if key=='06R':
-            for field in ('nodes','edges','late'):
+            for field in ('nodes','edges','late','maps'):
                 assert heroes['06'][field]==guide.pop(field)
         for stage,level in zip(guide['stages'],LEVELS):
             assert all(stage[f] for f in ('goal','boss','clear'))

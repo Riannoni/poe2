@@ -41,7 +41,7 @@ def verify(folder):
         def active(x):
             start,end=x.get('level_interval',[1,100])
             return start<=level<=end
-        assert active(skill) == (level >= 6)
+        assert active(skill) == (level >= 14)
         for group in plan['skills']:
             if not active(group):
                 continue

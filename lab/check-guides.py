@@ -29,13 +29,41 @@ def validate(folder):
     for code, hero in data.items():
         plan = json.loads((folder/'plans'/hero['file']).read_bytes())
         assert plan['name'].startswith(code+' · ')
+        if code in ('01','06','06R'):
+            assert (folder/'witch'/hero['file']).read_bytes()==(folder/'plans'/hero['file']).read_bytes()
+            for level in range(1,101):
+                def on(obj):
+                    lo,hi=obj.get('level_interval',[1,100])
+                    return lo<=level<=hi
+                live=[s for s in plan['skills'] if on(s)]
+                ids={s['id'].split('/')[-1] for s in live}
+                assert len(ids)==len(live) and len(ids)+int(code!='01' and level>=66)<=9
+                assert 'SkillGemEarthrend' not in ids
+                assert ('SkillGemBladeConduit' in ids)==(level>=31)
+                assert ('SkillGemRendingDash' in ids)==(level>=14)
+                for gem in live:
+                    ids2=[g['id'] for g in gem.get('support_skills',[]) if on(g)]
+                    assert len(ids2)==len(set(ids2))<=5
+            assert [i for i,p in enumerate(plan['passives'],1) if p['id'].startswith('jewel_slot')]==([79,83] if code=='01' else [65])
+            assert all(g['id']!='SkillGemEarthrend' for stage in hero['stages'] for g in stage['skills'])
+        if code not in ('02','05'):
+            alt=json.loads((folder/'plans'/hero['respec']).read_bytes())
+            assert alt['skills']==plan['skills'] and alt['passives'][-8:]==plan['passives'][-8:]
+            assert len(alt['passives'])==len(plan['passives'])==len({p['id'] for p in alt['passives']})
+            assert sum(p['id'].startswith('jewel_slot') for p in alt['passives'][:110])==(2 if code in ('03','04') else 3)
+            maps=data[code[:2]]['maps']
+            assert len(maps['nodes'])==len(alt['passives'])-8
+            assert len({n[5] for n in maps['nodes']})==len(maps['nodes'])
+            for i,(name,prev,x,y,major,node_id) in enumerate(maps['nodes'],1):
+                assert alt['passives'][i-1]['additional_text'].splitlines()[0]==f'Шаг {i} · {name}'
+                assert (i==1 and prev==0) or (0<prev<i and [prev,i] in maps['edges'])
         route = data[code[:2]]
         length = 123 if code.startswith('06') else 110
         assert len(route['nodes']) == length
         assert len(plan['passives']) == len({p['id'] for p in plan['passives']}) == length+8
         edges = {tuple(sorted(e)) for e in route['edges']}
         assert all(1 <= a < b <= length for a,b in edges)
-        for i,(name,prev,x,y,major) in enumerate(route['nodes'],1):
+        for i,(name,prev,x,y,major,node_id) in enumerate(route['nodes'],1):
             assert plan['passives'][i-1]['additional_text'].splitlines()[0] == f'Шаг {i} · {name}'
             assert (i == 1 and prev == 0) or (0 < prev < i and (prev,i) in edges)
         if 'late' in route:

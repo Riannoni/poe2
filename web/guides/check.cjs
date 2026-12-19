@@ -53,6 +53,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
       const label=id+'/'+(i+1);
       if(!location.hash.startsWith('#'+label)||!$('h1').textContent||$('#builds [aria-current]').dataset.hero!==id.slice(0,2)||$('#chapters [aria-current]').dataset.stage!==String(i))bad.push(label+' route');
       if(!$('#hero .download').href.endsWith('.build')||all('.gem').length<2||all('.trial').length!==4||all('.slots>div').length!==10||all('#next .step').length!==3||!$('#preview .graph'))bad.push(label+' content');
+      if(!$('#jewels')||Boolean($('#jewels .download'))===['02','05'].includes(id))bad.push(label+' jewels');
       if(/undefined|NaN|\[object Object\]/.test($('#page').textContent))bad.push(label+' text');
       all('.card details').forEach(e=>e.open=true);
       if(document.documentElement.scrollWidth>innerWidth+1)bad.push(label+' width '+document.documentElement.scrollWidth+' '+all('section,header,nav,button,div,p,h1,h2,h3').filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,3).map(e=>e.id||e.className).join('/'));
@@ -82,6 +83,42 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  await go('#build=MM-07B&profile=campaign-A3&tab=skills');await page.waitForFunction(()=>location.hash.startsWith('#01/3/skills'),{timeout:2500});
  await go('');assert.match(page.url(),/#01\/3/);assert.equal(await page.$eval('#points',e=>e.value),'20');
  console.log('Legacy, local state, tree, mobile, calculator OK');
+ await go('#01/3/transition&points=38');
+ await page.waitForFunction(()=>document.querySelector('#transition')?.open);
+ assert.match(await page.$eval('#delta',e=>e.textContent),/36 из 38/);
+ assert.equal(await page.$$eval('#delta li',l=>l.length),4);
+ await click('[data-op=plus]');
+ assert.match(await page.$eval('#delta',e=>e.textContent),/36 из 39/);
+ await go('#01/7/jewels');
+ await page.waitForFunction(()=>document.querySelector('#jewels')?.open);
+ assert.match(await page.$eval('#jewels summary',e=>e.textContent),/79, 83/);
+ await click('#jewels a[href*="route=maps"]');
+ await page.waitForFunction(()=>document.querySelector('[data-path="maps"]')?.getAttribute('aria-current')==='true');
+ assert.equal(await page.$eval('#points',e=>e.value),'110');
+ await click('[data-op=minus]');
+ await page.reload();await page.waitForSelector('#preview .graph');
+ assert.equal(await page.$eval('#points',e=>e.value),'109');
+ await click('[data-path="base"]');
+ assert.equal(await page.$eval('#points',e=>e.value),'39');
+ for(const w of [320,390,1440]){
+   await size(w,900);
+   for(const id of ['01','03','04','06','06R']){
+     await go('#'+id+'/7/tree&route=maps');
+     await page.waitForFunction(id=>location.hash.startsWith('#'+id+'/7/')&&document.querySelector('[data-path="maps"]')?.hasAttribute('aria-current')&&document.querySelector('#hero .download')?.href===document.querySelector('#jewels .download')?.href,{timeout:4000},id);
+     const file=await page.$eval('#hero .download',e=>e.href);
+     assert.ok(file.endsWith('-jewels.build'));
+     const alt=JSON.parse(fs.readFileSync(path.join(root,'plans',path.basename(file)),'utf8'));
+     await click('#jewels details summary');
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+     await click('#preview');
+     const names=await page.$$eval('#routeList b',els=>els.map(e=>e.textContent));
+     assert.deepEqual(names,alt.passives.slice(0,-8).map(x=>x.additional_text.split('\n')[0].split(' · ')[1]));
+     await page.keyboard.press('Escape');
+     await click('[data-path="base"]');
+     assert.ok(!(await page.$eval('#hero .download',e=>e.href)).endsWith('-jewels.build'));
+   }
+ }
+ console.log('Transition, saved progress, 15 alternate trees and matching game downloads OK');
  assert.deepEqual(errors,[]);
  console.log('QA OK');
  } finally {

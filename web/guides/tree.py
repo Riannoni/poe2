@@ -5,6 +5,8 @@ import json, math, os, re, sys
 from pathlib import Path
 
 root = Path(os.environ.get("R", "."))
+sys.path.insert(0,str(root/"lab"))
+from jewel_endgame import variant
 tree = (Path(os.environ["P"])/"TreeData/1_0/tree.lua").read_text(encoding="utf-8")
 plan = root/"builds/witch"
 heroes = json.loads(re.search(r'^const data=(.+);$', (plan/"index.html").read_text(encoding="utf-8"),re.M)[1])
@@ -64,9 +66,21 @@ def route(hero, alternate=False):
     return dict(nodes=xy,edges=edges)
 
 out={}
+variants={}
 for hero in heroes.values():
     key=hero["name"].split(' · ')[0]
     graph=route(hero)
+    altplan = variant(key,hero,json.loads((plan/hero['file']).read_bytes()))
+    if altplan:
+        build, steps = altplan
+        for i,s in enumerate(steps,1):
+            assert field(nodes[s['id']],'stringId')==build['passives'][i-1]['id']
+            if i!=1:
+                assert 0<s['from']<i and tuple(sorted([steps[s['from']-1]['id'],s['id']])) in connections, (key,i,s)
+        index = {s['id']:s['n'] for s in steps}
+        assert len(index)==len(steps)
+        variants[key] = dict(nodes=[node_position(nodes[s['id']]) for s in steps],
+                             edges=sorted(sorted((index[a],index[b])) for a,b in connections if a in index and b in index))
     out[key]=next((old for old,existing in out.items() if existing==graph),graph)
     if 'late' in hero:
         alt=route(hero,True)
@@ -74,4 +88,5 @@ for hero in heroes.values():
         assert sorted(alt['nodes'])==sorted(graph['nodes'])
     print(key,len(graph['nodes']),len(graph['edges']),sum(p[2] for p in graph['nodes']),'significant nodes',file=sys.stderr)
 assert set(out)=={'01','02','03','04','05','06','06R'}
+out['maps']=variants
 print(json.dumps(out,separators=(',',':')))

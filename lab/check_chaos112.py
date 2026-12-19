@@ -1,5 +1,6 @@
 """Verify the standalone 06 release including both passive routes and the 46 public imports."""
 import csv
+import jewel_routes
 import hashlib
 import json
 from pathlib import Path
@@ -28,7 +29,7 @@ def verify(folder, plans, old):
     assert route["steps"][27] != route["late"][27]
     for key, order in (("steps", normal), ("late", late)):
         order["ordinary"].extend(s["id"] for s in tail)
-        assert [x["id"] for x in route[key]] == order["ordinary"]
+        assert [x["id"] for x in route[key]] == jewel_routes.updated(order["ordinary"],late=key=="late")
         assert len(set(order["ordinary"])) == 123
         assert all(0 <= x["from"] < i == x["n"] for i, x in enumerate(route[key], 1))
     assert len(rows("path/comparison.csv")) == 133

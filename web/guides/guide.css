@@ -272,3 +272,14 @@ dialog:has(.fulltree){width:min(1060px,96vw)}
  .branch button{font-size:12px;padding:6px}
  .download{font-size:13px}
 }
+
+.pathselect{margin:12px 0}
+#tree .delta{list-style:none;padding:0;margin:6px 0 14px}
+.delta li{display:flex;align-items:baseline;gap:12px;padding:5px 0;font-size:14px;line-height:1.4}
+.delta li+li{border-top:1px solid var(--edge)}
+.delta span{flex:none;color:var(--glow);font-variant-numeric:tabular-nums;width:2em;text-align:right}
+.diffstat{color:var(--gold);font-weight:600}
+#jewels .download{margin:10px 0 5px}
+#tree details{scroll-margin-top:calc(var(--nav) + 60px)}
+#tree details details{margin-bottom:5px}
+#tree .all{white-space:normal;height:auto;min-height:40px}

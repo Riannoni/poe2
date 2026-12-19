@@ -84,6 +84,9 @@ def validate(folder):
     from check_lich113 import verify as verify_plans
     orders['MM-08R'] = verify_plans(folder, plans, orders['MM-08B'])
     expected['rupture'] = 'MM-08R'
+    import jewel_routes
+    for hero in ('MM-07B','MM-08B','MM-08R'):
+        orders[hero]['ordinary'] = jewel_routes.updated(orders[hero]['ordinary'],storm=hero=='MM-07B')
     for key, hero in expected.items():
         file = hero+'.build'
         assert [x['id'] for x in plans[key]['steps']] == orders[hero]['ordinary']
