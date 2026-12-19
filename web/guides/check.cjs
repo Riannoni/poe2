@@ -1,0 +1,91 @@
+// Pass the output of lab/build-guides.py with its default /poe2/ prefix.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const c=require('@sparticuz/chromium'), p=require('puppeteer-core');
+const root=fs.realpathSync(process.argv[2]);
+assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
+(async()=>{
+ const server=require('node:http').createServer((req,res)=>{
+   const raw=req.url.split('?')[0];
+   if(!/^\/poe2(?:\/|$)/.test(raw)||raw.includes('..')){res.writeHead(404);res.end();return}
+   let name=path.join(root,raw.substring(5));
+   if(fs.existsSync(name)&&fs.statSync(name).isDirectory())name=path.join(name,'index.html');
+   if(!fs.existsSync(name)){res.writeHead(404);res.end();return}
+   const mime={css:'text/css',js:'application/javascript',html:'text/html; charset=utf-8',json:'application/json',webp:'image/webp'};
+   res.setHeader("Content-Type",mime[name.split('.').pop()]||'application/octet-stream');
+   res.end(fs.readFileSync(name))
+ });
+ const browser=await p.launch({args:c.args,executablePath:await c.executablePath(),headless:true});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ const origin='http://127.0.0.1:'+server.address().port+'/poe2';
+ const page=await browser.newPage(),errors=[];
+ page.on('pageerror',e=>errors.push(String(e)));
+ page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+ const size=(width,height)=>page.setViewport({width,height,deviceScaleFactor:1});
+ const go=async part=>{
+   await page.goto(origin+'/'+part,{waitUntil:"load"});
+   await page.waitForSelector('#preview .graph',{timeout:5000})
+ };
+ const click=s=>page.evaluate(s=>document.querySelector(s).click(),s);
+ try{
+ await size(1440,1050);
+ await page.goto(origin,{waitUntil:'load'});
+ await page.waitForSelector('#preview .graph',{timeout:5000});
+ assert.equal(await page.$eval('.download',e=>e.href),origin+'/plans/MM-07B.build');
+ await go('guide#gear116');
+ assert.match(page.url(),/#01\/3\/calculator/);
+ await go('witch#ghost&points=18');
+ assert.match(page.url(),/#05\/2\/tree/);
+ await page.evaluate(()=>localStorage.clear());
+ await page.goto('about:blank');
+ await go('#01/3');
+ let total=0;
+ for(const width of [320,390,768,1024,1440]){
+  await size(width,890);
+  const problems=await page.evaluate(()=>{
+  const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],bad=[];
+  const ids=all('#builds button').map(b=>b.dataset.hero);
+  if(ids.length!==6)throw Error('wrong build count');ids.push('06R');
+  for(const id of ids){
+    $(id==='06R'?'button[data-branch="06R"]':'#builds [data-hero="'+id+'"]').click();
+    if(id==='06')$('button[data-branch="06"]').click();
+    for(let i=0;i<7;i++){
+      $('#chapters [data-stage="'+i+'"]').click();
+      const label=id+'/'+(i+1);
+      if(!location.hash.startsWith('#'+label)||!$('h1').textContent||$('#builds [aria-current]').dataset.hero!==id.slice(0,2)||$('#chapters [aria-current]').dataset.stage!==String(i))bad.push(label+' route');
+      if(!$('#hero .download').href.endsWith('.build')||all('.gem').length<2||all('.trial').length!==4||all('.slots>div').length!==10||all('#next .step').length!==3||!$('#preview .graph'))bad.push(label+' content');
+      if(/undefined|NaN|\[object Object\]/.test($('#page').textContent))bad.push(label+' text');
+      all('.card details').forEach(e=>e.open=true);
+      if(document.documentElement.scrollWidth>innerWidth+1)bad.push(label+' width '+document.documentElement.scrollWidth+' '+all('section,header,nav,button,div,p,h1,h2,h3').filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,3).map(e=>e.id||e.className).join('/'));
+      if(all('.hero-text,#chapters,#chapters button,.card,.gem,#builds,.fight,.gear-row,.actions').some(e=>e.clientWidth&&e.scrollWidth>e.clientWidth+2))bad.push(label+' inside '+all('.hero-text,#chapters,#chapters button,.card,.gem,#builds,.fight,.gear-row,.actions').filter(e=>e.clientWidth&&e.scrollWidth>e.clientWidth+2).map(e=>(e.id||e.className)+':'+e.scrollWidth+'/'+e.clientWidth));
+    }
+  }
+  return bad;
+  });
+  if(problems.length){console.log(width,problems.length,problems.slice(0,5));errors.push('overflow or data '+width)}
+  total+=49;
+ }
+ console.log('Guides tested:',total);
+ await click('#timing');assert.match(page.url(),/route=late/);
+ await click('#preview');assert.equal(await page.$$eval('[data-idx]',l=>l.length),123);
+ await click('[data-idx="50"]');await click('[data-op=set]');assert.equal(await page.$eval('#points',e=>e.value),'50');
+ await page.reload();await page.waitForSelector('#preview .graph');assert.equal(await page.$eval('#points',e=>e.value),'50');assert.ok(await page.$eval('#timing',e=>e.checked));
+ await click('[data-op=plus]');await click('[data-stage="5"]');assert.equal(await page.$eval('#points',e=>e.value),'51');
+ await click('[data-op=minus]');await click('[data-branch="06"]');assert.equal(await page.$eval('#points',e=>e.value),'50');
+ await size(390,900);await page.click('#mobile');await page.click('#picker [data-hero="01"]');await page.click('[data-stage="2"]');
+ await page.click('[data-op=help]');assert.match(await page.$eval('#popup',e=>e.innerText),/BuildPlanner/);await page.keyboard.press('Escape');
+ await go('witch/#swords&points=20');assert.equal(await page.$eval('#points',e=>e.value),'20');console.log('Tree steps',await page.$eval('#next',e=>e.textContent.slice(0,96)));
+ await page.$eval('#preview [data-node="15"] circle',e=>e.dispatchEvent(new MouseEvent('click',{bubbles:true})));
+ assert.equal(await page.$eval('#routeList [aria-current]',e=>e.dataset.idx),'15');await page.keyboard.press('Escape');
+ await go('guide/#gear116');assert.ok(await page.$eval('#calculator',e=>e.open));assert.match(await page.$eval('#result',e=>e.innerText),/112[.,]8/);
+ await go('guide/#dual06R');assert.match(page.url(),/#06R\/5/);assert.match(await page.$eval('.download',e=>e.href),/MM-08R/);
+ await go('guide/#rb115');assert.match(page.url(),/#01\/3/);
+ await go('#build=MM-07B&profile=campaign-A3&tab=skills');await page.waitForFunction(()=>location.hash.startsWith('#01/3/skills'),{timeout:2500});
+ await go('');assert.match(page.url(),/#01\/3/);assert.equal(await page.$eval('#points',e=>e.value),'20');
+ console.log('Legacy, local state, tree, mobile, calculator OK');
+ assert.deepEqual(errors,[]);
+ console.log('QA OK');
+ } finally {
+   await browser.close();
+   server.close();
+ }
+})().catch(e=>{console.error(e);process.exit(1)});
