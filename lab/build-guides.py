@@ -120,6 +120,8 @@ def main():
         (site/'v2/art'/k).write_bytes(data)
     with concurrent.futures.ThreadPoolExecutor(5) as pool:
         list(pool.map(art,assets))
+    # Keep the optional campaign switch independent of the main guide and saved progress.
+    shutil.copytree(UI/'01j',site/'01j')
     payload=make_data(site,assets)
     resources={'guide.js':(UI/'guide.js').read_bytes(),'guide.css':(UI/'guide.css').read_bytes(),'heroes.json':payload}
     html=(UI/'index.html').read_text().replace('__GUIDE_ROOT__',args.prefix)
