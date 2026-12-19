@@ -26,6 +26,44 @@ SLOTS = ['Weapon1','Offhand1','BodyArmour1','Helm1','Gloves1','Boots1','Belt1','
 def read(file):
     return json.loads(file.read_bytes())
 
+def use_storm_campaign(guide, original, site):
+    """Match the installed 01J by passive id. Keep the 2.1 graph for migration and the map variant."""
+    src = UI/'01j'/'01J.build'
+    main = read(src)
+    prior = guide['nodes']
+    assert main['ascendancy'] == original['ascendancy'] == 'Witch3'
+    assert main['passives'][-8:] == original['passives'][-8:]
+    assert all(main[k] == original[k] for k in ('skills','inventory_slots'))
+    ids = {p['id']:n for n,p in enumerate(original['passives'][:-8],1)}
+    ordinary = main['passives'][:-8]
+    translation = {0:0, **{ids[p['id']]:n for n,p in enumerate(ordinary,1)}}
+    assert len(ordinary) == len(prior) == len(ids) == len(translation)-1 == 110
+    nodes = []
+    for n,p in enumerate(ordinary,1):
+        previous = ids[p['id']]
+        oldname, parent, x, y, major, node_id = prior[previous-1]
+        step, name = p['additional_text'].splitlines()[0].split(' · ',1)
+        assert step == f'Шаг {n}' and translation[parent] < n
+        if name != oldname:
+            assert {name,oldname} <= {'Сила','Ловкость','Интеллект'}
+        nodes.append([name,translation[parent],x,y,major,node_id])
+    edges = sorted(sorted([translation[a],translation[b]]) for a,b in guide['edges'])
+    sockets = [n for n,p in enumerate(ordinary,1) if p['id'].startswith('jewel_slot')]
+    assert sockets == [49,68]
+    guide.update(file=src.name, campaign='01J', previous=prior, nodes=nodes, edges=edges)
+    for folder in ('plans','witch'):
+        shutil.copyfile(src,site/folder/src.name)
+    # Regenerate the data on the old-to-new switch page from the same game plan.
+    info = site/'01j'/'index.html'
+    steps = [[n,ids[p['id']],*nodes[n-1][:-1]] for n,p in enumerate(ordinary,1)]
+    text, count = re.subn(r'const steps=\[.*?\], el=id',lambda _: 'const steps='+json.dumps(steps,ensure_ascii=False,separators=(',',':'))+', el=id',info.read_text(encoding='utf-8'))
+    assert count == 1
+    info.write_text(text,encoding='utf-8')
+    for stage in guide['stages']:
+        stage['goal'] = stage['goal'].replace('{firstSocket}',str(sockets[0])).replace('{secondSocket}',str(sockets[1]))
+    return main
+
+
 def make_data(site, assets):
     paths = json.loads(re.search(r'^const data=(.+);$',(PLANS/'index.html').read_text(), re.M)[1])
     trees = read(UI/'tree.json')
@@ -64,6 +102,8 @@ def make_data(site, assets):
         assert len(graph['nodes'])==len(path['steps'])
         guide['nodes']=[[s['name'],s['from'],*pos,s['id']] for s,pos in zip(path['steps'],graph['nodes'])]
         guide['edges']=graph['edges']
+        if key == '01':
+            plan = use_storm_campaign(guide, plan, site)
         if 'late' in path:
             index={s['id']:s['n'] for s in path['steps']}
             guide['late']=[[index[s['id']],s['from']] for s in path['late']]
@@ -120,7 +160,7 @@ def main():
         (site/'v2/art'/k).write_bytes(data)
     with concurrent.futures.ThreadPoolExecutor(5) as pool:
         list(pool.map(art,assets))
-    # Keep the optional campaign switch independent of the main guide and saved progress.
+    # Keep the migration guide and downloadable PoB profiles at their original URLs.
     shutil.copytree(UI/'01j',site/'01j')
     payload=make_data(site,assets)
     resources={'guide.js':(UI/'guide.js').read_bytes(),'guide.css':(UI/'guide.css').read_bytes(),'heroes.json':payload}

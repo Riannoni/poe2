@@ -71,15 +71,16 @@ function initial(){
    num=({start:1,A1:1,A2:2,A3:3,A4:4,A5:5,A6:5,M75:6})[(old.get('profile')||'').replace('campaign-','')]||7;
    anchor=({gear:'gear',tree:'tree',skills:'skills'})[old.get('tab')];
  }
+ if(id==='01J')id='01';
  if(!Object.hasOwn(data,id))id=read('build');
  code=Object.hasOwn(data,id)?id:'01';
  chapter=clamp(num||read('chapter')||1,7,1)-1;
  maps=chapter===6&&!!data[code].respec&&params.get('route')==='maps';
  late=!maps&&code.startsWith('06')&&(params.get('route')==='late'||(!path&&read('timing')==='late'));
  load(params.get('points'));
- if(!['gear','tree','skills','play','asc','calculator','jewels','transition'].includes(anchor)||!byId(anchor))anchor='';
+ if(!['gear','tree','skills','play','asc','calculator','jewels','transition','migration'].includes(anchor)||!byId(anchor))anchor='';
  setHash(route(anchor),true);
- if(['calculator','jewels','transition'].includes(anchor))byId(anchor).open=true;
+ if(['calculator','jewels','transition','migration'].includes(anchor))byId(anchor).open=true;
  if(anchor)requestAnimationFrame(()=>byId(anchor).scrollIntoView());
 }
 function adaptPath(){
@@ -94,6 +95,7 @@ function adaptPath(){
 }
 function load(manual=null){
  hero=data[code];stage=hero.stages[chapter];chaos=code.startsWith('06');dagger=['02','05'].includes(code);
+ const campaign=!maps&&hero.campaign;
  art={'Лич':'lich','Хрономант':'chrono','Ткач бурь':'storm'}[hero.ascName];
  adaptPath();
  if(manual!==null)save(pointsKey(),clamp(manual,nodes.length));
@@ -106,10 +108,10 @@ function load(manual=null){
  byId('builds').innerHTML=pickList();
  byId('mobile').innerHTML='<span>'+hero.name+'</span>'+icon('down');
  byId('hero').innerHTML=`<img class="hero-art ${art}" fetchpriority="high" src="${sprite(art)}" alt="">
-  <div class="hero-text"><div class="kicker">${hero.origin} ${icon('next')} ${hero.ascName}<i></i>${dagger?'Два кинжала':'Два меча'}</div>
+  <div class="hero-text"><div class="kicker">${campaign?campaign+'<i></i>':''}${hero.origin} ${icon('next')} ${hero.ascName}<i></i>${dagger?'Два кинжала':'Два меча'}</div>
   <h1>${hero.name}</h1>
   <p>${esc(hero.intro)}</p>
-  <div class="actions"><a class="download" href="./plans/${maps?hero.respec:hero.file}" download>${icon('download')}${maps?'Скачать план':'Скачать билд'}</a>${btn('help','Как установить билд','help')}${btn('share','Скопировать ссылку на этап','share')}</div></div>`;
+  <div class="actions"><a class="download" href="./plans/${maps?hero.respec:hero.file}" download>${icon('download')}${maps?'Скачать план':campaign?'Скачать '+campaign:'Скачать билд'}</a>${btn('help','Как установить билд','help')}${btn('share','Скопировать ссылку на этап','share')}</div></div>`;
  byId('chapters').innerHTML=names.map((n,i)=>'<button data-stage="'+i+'"'+active(chapter===i)+'>'+n+'</button>').join('');
  byId('focus').innerHTML=(chaos?`<div class="branch"><b>Четвёртое испытание</b><div><button data-branch="06"${active(code==='06')}>Очерневшее сердце</button><button data-branch="06R"${active(code==='06R')}>Разрыв души</button></div></div>`:'')+
   `<div class="aim"><strong>Ур. ${levels[chapter]}</strong><span>${mark(stage.goal)}</span></div>`;
@@ -197,17 +199,34 @@ function comparePaths(a,b,n,from,to){
 function transition(){
  if(!chaos&&code!=='01')return '';
  if(maps)return '';
- const name=chaos?'Переход с 01 на этот путь':'Переход на Лича хаоса';
+ const name=chaos?'Переход с 01J на этот путь':'Переход на Лича хаоса';
  return '<details id="transition"><summary>'+name+'</summary>'+
   '<p>Сначала найди «Благослонность» (Benevolence). Меч требует уровень 54, 44 силы и 62 ловкости. До него оставь молнию. С мечом смени поддержку A на «Власть хаоса», в 06R также смени её на LB. Клинок на RB оставь ради заряженной земли.</p>'+
   '<p>У 06 и 06R одинаковые обычные узлы. У 06 сохрани «Очерневшее сердце». У 06R в четвёртом испытании выбери «Разрыв души» для взрывов проклятых врагов. На одиночной цели без прислужников взрывы не сработают.</p>'+
   '<div id="delta"></div>'+
   (chaos?'':'<a class="all" href="#06R/5/tree">Посмотреть 06R '+icon('next')+'</a>')+'</details>';
 }
+function migration(){
+ if(!hero.previous||maps)return '';
+ return '<details id="migration"><summary>Переход со старого 01 на 01J</summary>'+
+  '<p>Счётчик хранит число вложенных очков. Сверь уже взятые узлы с 01J. Укажи выше число обычных очков, без восхождения.</p>'+
+  '<p>Если ты ещё на старом 01, дождись ветки молнии. При 51 очке совпадают 37 пассивок. С изумрудом перенеси 14 очков, без него пока оставь узел 10 старого плана и перенеси 13.</p>'+
+  '<a class="all" href="./01j/">Порядок замены на 51 очке '+icon('next')+'</a>'+
+  '<div id="priorDelta"></div></details>';
+}
 function jewelRoutes(){
  if(!hero.respec||chapter!==6)return '';
- return '<div class="branch pathselect"><b>План дерева</b><div><button data-path="base"'+active(!maps)+'>Основной</button><button data-path="maps"'+active(maps)+'>'+ (chaos||code==='01'?'3 гнезда':'2 гнезда')+'</button></div></div>'+
+ return '<div class="branch pathselect"><b>План дерева</b><div><button data-path="base"'+active(!maps)+'>'+(hero.campaign?'Основной · 01J':'Основной')+'</button><button data-path="maps"'+active(maps)+'>'+ (chaos||code==='01'?'3 гнезда':'2 гнезда')+'</button></div></div>'+
   (maps?'<p class="hint">Перестройка на 110 очках. У этого плана отдельная отметка прогресса. Скачать его можно и вверху страницы.</p>':'');
+}
+function stormJewels([first,second]){
+ const before='На шагах '+first+' и '+second+' откроются гнёзда для самоцветов. Считай обычные очки отдельно от восхождения.';
+ const act3='Первое гнездо на шаге '+first+' доступно от узла 47 рядом с «Чистой мощью». Начни с изумруда на урон от атак и скорость атаки. Затем возьми «Предел разрушения» и укрепи щит на шагах 52–55.';
+ const act4='Второе гнездо на шаге '+second+' идёт после «Глубокого транса». Если второго камня нет, после шага 59 пройди 69–73 к «Молниеносному», затем вернись к 60–68.';
+ if(chapter<2)return before+' При переходе со старого 01 можно подождать до третьего акта. На 15-м и 31-м уровнях обычная A в модели старого плана сильнее.';
+ if(chapter===2)return act3+' Второй изумруд понадобится к шагу '+second+'.';
+ if(chapter===3)return act4;
+ return 'Проверь гнёзда на шагах '+first+' и '+second+'. Поставь два изумруда или замени один сапфиром на щит и урон от стихий. К 75-му уровню для комплекта из примера нужно 94 ловкости.';
 }
 function jewels(){
  const id=mainKey();
@@ -215,29 +234,30 @@ function jewels(){
  const path=nodes.map((v,i)=>v[0]==='Гнездо для самоцвета'?i+1:null).filter(Boolean);
  const where=path.length?(path.length===1?'шаг ':'шаги ')+path.join(', '):id==='02'?'от шага 81':'от шага 93';
  const entry=maps?'Номера над этим текстом относятся к перестроенному дереву. Сначала собери самоцветы и проверь запас маны.':
-   sword?'В начале третьего акта ближайшее гнездо стоит пять очков через поджог. Сохрани их для молнии. После «Глубокого транса» возьми гнездо на шаге 79. На шаге 83 добавь второй изумруд или сапфир на щит и стихии. Шаги 84–85 усиливают щит. К 75-му уровню для комплекта из примера нужно 94 ловкости.':
+   sword?stormJewels(path):
    chaos?'До смены меча бери изумруд. С Benevolence подойдёт сапфир на щит и хаос. На шаге 110 за гнездом возьми «Меридиан души». Если пока пропускаешь гнездо, отложи и этот узел.':
    mage?'С готовым изумрудом гнездо можно взять сразу после шага 62 и пропустить на 97-м.':
    id==='02'?'При перестройке на картах вместо шага 11 открой гнездо рядом с 81-м. Второе возьми у шага 88 вместо шага 10. Начни с двух изумрудов.':
    'При готовом изумруде на картах замени шаг 11 гнездом у шага 93. Дальше выгоднее расширить его «Голосами».';
- const buy=sword?'На амулет подойдёт «Мастер на все руки». Для обычной A сравни «Призму убеждений» +3 к «Заряженному разрезу» и «Манию величия» с «Острым клинком» и «Порывом клинков».':
+ const early=sword&&!maps&&chapter<4;
+ const buy=early?'Если найдёшь «Манию величия» с «Острым клинком» и «Мастером на все руки», проверь её на боссе. Тот же узел на амулете второй раз не сработает.':sword?'На амулет подойдёт «Мастер на все руки». Для обычной A сравни «Призму убеждений» +3 к «Заряженному разрезу» и «Манию величия» с «Острым клинком» и «Порывом клинков».':
    chaos?'Если упираешься в ману, сравни «Манию величия» с «Чистым хаосом» и «Эффективным сотворением» с обычным изумрудом. «Призма убеждений» +3 к «Заряженному разрезу» усиливает A и вращение, но не LB.':
    mage?'В первое гнездо подойдут «Голоса» с двумя или тремя изумрудами. Во второе нужен сапфир с 15% максимума щита, уроном от стихий и бонусом критического урона.':
    id==='02'?'В два разных гнезда можно поставить «Голоса» с изумрудами и «Призму убеждений» с +3 к «Нападению из тени».':
    'Начни с «Голосов» на два или три изумруда. При стабильной мане переходи на четыре. С «Призмой» в долгой серии мана убывает.';
- const verdict=sword?'Для четырёх изумрудов начни с «Голосов» на три и ещё одного изумруда в дереве. С «Мастером на все руки» перестройка на три гнезда и «Голоса» на два дают ещё 5% урона обычной A, но запас восстановления маны снижается с 311 до 246 в секунду.':
+ const verdict=early?'Сравнение на 42-м уровне при 51 обычном очке и четырёх очках восхождения. Обычная A по боссу даёт 766 урона/с в старом 01, 1 010 в 01J с пустым гнездом и 1 093 с редким изумрудом. С «Голосами» на три и тремя такими изумрудами получается 1 271.':sword?'Для четырёх изумрудов начни с «Голосов» на три и ещё одного изумруда в дереве. С «Мастером на все руки» перестройка на три гнезда и «Голоса» на два дают ещё 5% урона обычной A, но запас восстановления маны снижается с 311 до 246 в секунду.':
    chaos?'Для трёх изумрудов оставь основной путь и поставь «Голоса» на три. Урон A совпадает с перестройкой на три гнезда.'+
    (code==='06R'?' На серии LB остаётся +77 маны/с вместо +41. С «Призмой» +3 к «Пронзанию» и двумя изумрудами в трёх гнёздах замени мастерство на «Эффективность II». Баланс меняется с −23 до +130 маны/с.':
    ' С непрерывной A остаётся +200 маны/с вместо +164.'):'';
  const sockets=hero.respec?(mage?2:3):0;
  const source=data[id];
- const diff=sockets?comparePaths(maps?source.nodes:nodes,source.maps.nodes,110,late?'поздний':'основной',sockets+' гнезда'):'';
+ const diff=sockets?comparePaths(maps?source.nodes:nodes,source.maps.nodes,110,late?'поздний':sword?'01J':'основной',sockets+' гнезда'):'';
  return '<details id="jewels"'+(maps?' open':'')+'><summary>Самоцветы · '+where+'</summary>'+
    '<p>'+entry+'</p><p>На изумруде ищи 8–12% урона от атак и 2–4% скорости атаки. Для боссов добавь 12–18% урона от ударов по редким и уникальным врагам, затем 12–18% бонуса критического урона. Без камня пропусти гнездо.</p>'+
    (sword||chaos?'<p><b>Как получить четыре самоцвета</b></p><p>Одни «Голоса» занимают одно гнездо. Для четырёх изумрудов в одном гнезде нужны «Голоса» на четыре. С двумя гнёздами дерева хватит версии на три, с тремя — на два. Остальные гнёзда дерева заполни напрямую. Внутренние гнёзда появятся слева от портрета в центре дерева.</p>':'')+
-   (verdict?'<p><b>Стоит ли сбрасывать очки?</b></p><p>'+verdict+'</p><small>Модель PoB на 110 очках с RB по готовности, без входящих ударов. Цены и наличие сочетаний на рынке не проверялись.</small>':'')+
+   (early?'<p><b>Что даёт первое гнездо</b></p><p>'+verdict+'</p><small>Модель PoB с одинаковой экипировкой. Поддерживай ману выше 35% после второго испытания.</small><a class="all" href="./01j/#comparison">Сравнение самоцветов и профили PoB '+icon('next')+'</a>':verdict?'<p><b>Стоит ли сбрасывать очки?</b></p><p>'+verdict+'</p><small>Модель PoB на 110 очках с RB по готовности, без входящих ударов. Цены и наличие сочетаний на рынке не проверялись.</small>':'')+
    '<p>'+buy+' Уникальные самоцветы внутрь «Голосов» не ставятся.</p>'+
-   (verdict?'<a class="all" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v2.1" target="_blank" rel="noopener">Сравнение в PoB '+icon('external')+'</a>':'')+
+   (verdict&&!early?'<a class="all" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v2.1" target="_blank" rel="noopener">Сравнение в PoB '+icon('external')+'</a>':'')+
    (sockets?'<details><summary>Что поменять на 110 очках</summary>'+diff+'<p>На боссе проверь меткость и расход маны без убийств.'+(sword||chaos?' Держи больше 35% маны.':'')+'</p></details>'+
    (!maps?'<a class="all" href="#'+code+'/7/tree&route=maps">Посмотреть дерево на '+sockets+' гнезда '+icon('next')+'</a>':'')+
    '<a class="download" href="./plans/'+hero.respec+'" download>'+icon('download')+'План на '+sockets+' гнезда</a>':'')+
@@ -249,7 +269,7 @@ function buildTree(){
  `${jewelRoutes()}<div class="pointbar"><label for="points">Вложено очков</label><div><button data-op="minus" aria-label="На одно очко меньше">−</button><input id="points" type="number" inputmode="numeric" min="0" max="${nodes.length}" value="${points}"><span>/ ${nodes.length}</span><button data-op="plus" aria-label="На одно очко больше">+</button></div></div>
  <button class="visual" data-op="expand" aria-label="Посмотреть маршрут по шагам" id="preview"></button>
  <div id="next" aria-live="polite"></div><button class="all" data-op="expand">Все шаги ${icon('next')}</button>
- ${jewels()}${transition()}
+ ${jewels()}${migration()}${transition()}
  ${chaos&&!maps?'<details><summary>Когда появится Benevolence?</summary><label class="late"><input id="timing" type="checkbox" '+(late?'checked':'')+'> После 65-го уровня</label><p>До меча играй молниями. Поздний путь меняет порядок с 28-го очка только на сайте. В файле игры основной порядок.</p></details>':''}`;
  paintTree();
  byId('points').oninput=e=>{if(e.target.value!=='')setPoint(e.target.value,true)};
@@ -258,7 +278,8 @@ function buildTree(){
 }
 function paintTree(){
  const done=points===nodes.length;
- if(byId('delta'))byId('delta').innerHTML=comparePaths(data['01'].nodes,chaos?nodes:data['06'].nodes,points,'01',chaos&&late?'06 поздний':'06 / 06R');
+ if(byId('priorDelta'))byId('priorDelta').innerHTML=comparePaths(hero.previous,nodes,points,'01','01J');
+ if(byId('delta'))byId('delta').innerHTML=comparePaths(data['01'].nodes,chaos?nodes:data['06'].nodes,points,'01J',chaos&&late?'06 поздний':'06 / 06R');
  document.querySelector('label[for=points]').textContent=read(pointsKey())===null?'Пример для этапа':'Вложено очков';
  byId('preview').innerHTML=graph(Math.min(nodes.length,points+1));
  byId('next').innerHTML='<div class="micro">'+(done?'Все очки распределены':'Следующие шаги')+'</div>'+nodes.slice(points,points+3).map((_,i)=>'<div class="step">'+ascFrom(i+points+1)+'</div>').join('');
@@ -321,7 +342,7 @@ function calculate(){
  byId('result').textContent=phys+sum>0?'Физический '+fmt(phys)+' · Стихии '+fmt(sum)+' · Всего '+fmt(phys+sum)+' урона/с':'Укажи диапазон от меньшего к большему и скорость больше нуля.';
 }
 function install(){
- showDialog(pane,'Как установить билд',`<ol><li>Скачай план <b>${hero.name}${code==='06R'?' · Разрыв души':''}</b> в формате .build.</li><li>Помести файл в папку <b>BuildPlanner</b> своей установки.<p>Windows</p><code>%USERPROFILE%\\Documents\\My Games\\Path of Exile 2\\BuildPlanner</code><p>SteamOS и Bazzite</p><code>steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/BuildPlanner</code></li><li>Открой в игре «План билда», выбери ${code}${maps?' с пометкой о гнёздах':''} и назначь умения на кнопки вручную.</li></ol><a class="download" href="./plans/${maps?hero.respec:hero.file}" download>${icon('download')}Скачать .build</a>`);
+ showDialog(pane,'Как установить билд',`<ol><li>Скачай план <b>${!maps&&hero.campaign?hero.campaign+' · ':''}${hero.name}${code==='06R'?' · Разрыв души':''}</b> в формате .build.</li><li>Помести файл в папку <b>BuildPlanner</b> своей установки.<p>Windows</p><code>%USERPROFILE%\\Documents\\My Games\\Path of Exile 2\\BuildPlanner</code><p>SteamOS и Bazzite</p><code>steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/BuildPlanner</code></li><li>Открой в игре «План билда», выбери ${code}${maps?' с пометкой о гнёздах':''} и назначь умения на кнопки вручную.</li></ol><a class="download" href="./plans/${maps?hero.respec:hero.file}" download>${icon('download')}Скачать .build</a>`);
 }
 async function share(){
  const url=location.href.split('#')[0]+route(location.hash.split('&')[0].split('/')[2]);

@@ -28,7 +28,23 @@ def validate(folder):
         assert files['v2/art/'+name] == sha, name
     for code, hero in data.items():
         plan = json.loads((folder/'plans'/hero['file']).read_bytes())
-        assert plan['name'].startswith(code+' · ')
+        assert plan['name'].startswith(('01J' if code=='01' else code)+' · ')
+        if code=='01':
+            assert hero['file']=='01J.build' and hero['campaign']=='01J'
+            assert files['plans/01J.build']==files['01j/01J.build']==files['witch/01J.build']
+            assert len(hero['previous'])==len(hero['nodes'])==110
+            assert len({n[5] for n in hero['nodes']})==110
+            assert {n[5] for n in hero['previous']}=={n[5] for n in hero['nodes']}
+            assert len({n[5] for n in hero['previous'][:51]} & {n[5] for n in hero['nodes'][:51]})==37
+            assert [i for i,n in enumerate(hero['nodes'],1) if n[0]=='Гнездо для самоцвета']==[49,68]
+            assert hero['nodes'][48][1]==47 and hero['nodes'][67][1]==67
+            assert hero['trials'][:4]==['Здоровье','Бездушная форма','Мана','Проводник некромантии']
+            goals=[s['goal'] for s in hero['stages']]
+            assert 'шаге 49' in goals[2] and 'шаге 68' in goals[3]
+            assert all('79 и 83' not in t and 'Socket}' not in t for t in goals)
+            old=json.loads((folder/'plans/MM-07B.build').read_bytes())['passives']
+            by_id={s[5]:p['id'] for s,p in zip(hero['previous'],old)}
+            assert [by_id[n[5]] for n in hero['nodes']]==[p['id'] for p in plan['passives'][:-8]]
         if code in ('01','06','06R'):
             assert (folder/'witch'/hero['file']).read_bytes()==(folder/'plans'/hero['file']).read_bytes()
             for level in range(1,101):
@@ -44,7 +60,7 @@ def validate(folder):
                 for gem in live:
                     ids2=[g['id'] for g in gem.get('support_skills',[]) if on(g)]
                     assert len(ids2)==len(set(ids2))<=5
-            assert [i for i,p in enumerate(plan['passives'],1) if p['id'].startswith('jewel_slot')]==([79,83] if code=='01' else [65])
+            assert [i for i,p in enumerate(plan['passives'],1) if p['id'].startswith('jewel_slot')]==([49,68] if code=='01' else [65])
             assert all(g['id']!='SkillGemEarthrend' for stage in hero['stages'] for g in stage['skills'])
         if code not in ('02','05'):
             alt=json.loads((folder/'plans'/hero['respec']).read_bytes())
