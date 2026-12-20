@@ -20,7 +20,7 @@ NAMES = ['Грозовой лич', 'Лич теневых клинков', 'Х�
          'Ткач бурь с мечами', 'Призрачный хрономант', 'Лич хаоса', 'Лич хаоса']
 ORDER = ['01','02','03','04','05','06','06R']
 SLUGS = ['swords','daggers','chrono','storm','ghost','chaos','rupture']
-LEVELS = [15,31,45,53,65,75,90]
+LEVELS = [15,31,45,53,60,65,75,90]
 SLOTS = ['Weapon1','Offhand1','BodyArmour1','Helm1','Gloves1','Boots1','Belt1','Amulet1','Ring1','Ring2']
 
 def read(file):
@@ -33,7 +33,12 @@ def use_storm_campaign(guide, original, site):
     prior = guide['nodes']
     assert main['ascendancy'] == original['ascendancy'] == 'Witch3'
     assert main['passives'][-8:] == original['passives'][-8:]
-    assert all(main[k] == original[k] for k in ('skills','inventory_slots'))
+    assert main['inventory_slots'] == original['inventory_slots']
+    # The archived 01 has a shorter LB window and a different action bar hint.
+    def other_skills(build):
+        return [{k:v for k,v in s.items() if k!='additional_text'} for s in build['skills']
+                if not s['id'].endswith('/SkillGemSkewer')]
+    assert other_skills(main) == other_skills(original)
     ids = {p['id']:n for n,p in enumerate(original['passives'][:-8],1)}
     ordinary = main['passives'][:-8]
     translation = {0:0, **{ids[p['id']]:n for n,p in enumerate(ordinary,1)}}
@@ -73,7 +78,7 @@ def make_data(site, assets):
         src = PLANS / path['file']
         plan = read(src)
         guide = read(UI/(key+'.json'))
-        assert plan['name'].startswith(key+' · ') and len(guide['stages'])==7
+        assert plan['name'].startswith(key+' · ') and len(guide['stages'])==len(LEVELS)
         assert len(guide['asc'])==4 and len(guide['priority'])==3
         assert len(plan['passives']) == len(path['steps'])+8
         for s,p in zip(path['steps'],plan['passives']):
@@ -91,6 +96,8 @@ def make_data(site, assets):
         alt = variant(key,path,plan)
         if alt:
             build, steps = alt
+            if key == '01':
+                build['skills'] = read(UI/'01j'/'01J.build')['skills']
             guide['respec'] = src.stem+'-jewels.build'
             (site/'plans'/guide['respec']).write_text(json.dumps(build,ensure_ascii=False,separators=(',',':')))
             g = trees['maps'][key]
@@ -172,6 +179,6 @@ def main():
     (site/'index.html').write_text(html)
     for sub in ('guide','witch'):
         (site/sub/'index.html').write_text((UI/'legacy.html').read_text().replace('OLD_PATH',sub).replace('__GUIDE_ROOT__',args.prefix))
-    print('6 builds, 7 paths, 49 stages,',len(assets),'images,',len(payload),'bytes of guide data')
+    print('6 builds, 7 paths, 56 stages,',len(assets),'images,',len(payload),'bytes of guide data')
 if __name__=='__main__':
     main()

@@ -2,12 +2,12 @@
 <body style="background:#101116;color:#ede8df"><a href="../" style="color:inherit">Перейти к гайдам</a>
 <script>
 const [old,...opts]=location.hash.slice(1).split('&');
-const map={storm113:'01/3',arc114:'01/2',rb115:'01/3',rotation:'01/1',dash:'01/2',gear116:'01/3/calculator',lich:'01/2/asc',swords:'01/1',daggers:'02/1',dual02:'02/7',dual05:'05/7',dual06:'06/5',dual06R:'06R/5',growth:'06/7',growthPlus:'06/7',chaos:'06/5',elements:'04/7',dual:'01/7',chrono:'03/1',storm:'04/1',ghost:'05/1',rupture:'06R/5'};
+const map={storm113:'01/3',arc114:'01/2',rb115:'01/3',rotation:'01/1',dash:'01/2',gear116:'01/3/calculator',lich:'01/2/asc',swords:'01/1',daggers:'02/1',dual02:'02/8',dual05:'05/8',dual06:'06/5',dual06R:'06R/5',growth:'06/8',growthPlus:'06/8',chaos:'06/5',elements:'04/8',dual:'01/8',chrono:'03/1',storm:'04/1',ghost:'05/1',rupture:'06R/5'};
 const p=new URLSearchParams(opts.join('&'));
 let target=map[old]||'01/1';
 if('OLD_PATH'==='witch'){
  const count=Math.max(0,Number(p.get('points'))||0);
- const phase=1+[18,38,56,68,86,96].filter(n=>n<=count).length;
+ const phase=1+[18,38,56,68,79,88,98].filter(n=>n<=count).length;
  target=target.split('/')[0]+'/'+phase+'/tree';
  if(p.has('points'))target+='&points='+Math.min(123,Math.floor(count));
  if(p.get('route')==='late')target+='&route=late';

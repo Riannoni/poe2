@@ -54,6 +54,16 @@ def validate(folder):
                 live=[s for s in plan['skills'] if on(s)]
                 ids={s['id'].split('/')[-1] for s in live}
                 assert len(ids)==len(live) and len(ids)+int(code!='01' and level>=66)<=9
+                if code=='01':
+                    assert ('SkillGemSkewer' in ids) == (level >= 22)
+                    if level>=22:
+                        skewer=next(g for g in live if g['id'].endswith('/SkillGemSkewer'))
+                        linked=[g['id'].split('/')[-1] for g in skewer['support_skills'] if on(g)]
+                        expected=['SupportGemLightningInfusion',('SupportGemInspiration' if level<=30 else
+                            'SupportGemMartialTempo' if level<=45 else 'SupportGemMartialTempoTwo')]
+                        if level>=45:
+                            expected.append('SupportGemInspiration' if level<76 else 'SupportGemInspirationTwo')
+                        assert linked==expected,(level,linked)
                 assert 'SkillGemEarthrend' not in ids
                 assert ('SkillGemBladeConduit' in ids)==(level>=31)
                 assert ('SkillGemRendingDash' in ids)==(level>=14)
@@ -92,8 +102,18 @@ def validate(folder):
                     assert 0 < prev < i and tuple(sorted([cur,late[prev-1][0]])) in edges
         for i,name in enumerate(hero['trials'],1):
             assert plan['passives'][length+i-1]['additional_text'].splitlines()[0] == f'В{i} · {name}'
-        assert len(hero['trials']) == 8 and len(hero['stages']) == 7
-        for s in hero['stages']:
+        assert len(hero['trials']) == 8 and len(hero['stages']) == 8
+        assert hero['stages'][4]['goal']!=hero['stages'][5]['goal']
+        assert hero['stages'][4]['boss']!=hero['stages'][5]['boss']
+        for pos,s in enumerate(hero['stages']):
+            if code=='01':
+                on_lb=[g for g in s['skills'] if g['key']=='LB']
+                assert [g['id'] for g in on_lb]==(['SkillGemSkewer'] if pos else [])
+                if pos:
+                    assert 'LB' in s['boss']
+                if pos>=2:
+                    assert on_lb[0]['supports']==['Власть молний','Быстрые атаки I' if pos==2 else 'Быстрые атаки II',
+                        'Эффективность I' if pos<7 else 'Эффективность II']
             assert len(s['items']) == 10 and all(s['items'])
             assert all(s[k] for k in ('clear','boss','goal','skills'))
             for gem in s['skills']:

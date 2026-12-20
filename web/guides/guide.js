@@ -18,10 +18,22 @@ const shapes={
 const icon=n=>'<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+shapes[n]+'"/></svg>';
 const sprite=n=>'./v2/art/'+n+'.webp';
 const pics=['ChargedSlash','BladeOfNight','TemporalRift','HeraldOfThunder','ShadowAssault','EssenceRupture'];
-const names=['Акт I','Акт II','Акт III','Акт IV','Интерлюдии','Первые карты','Эндгейм'];
-const levels=['1–15','16–31','32–45','46–53','54–65','66–75','76–100'];
-const starts=[0,18,38,56,68,86,96];
-const targets=[18,38,56,68,86,96,110];
+const names=['Акт I','Акт II','Акт III','Акт IV','Акт V','Акт VI','Карты','Эндгейм'];
+const levels=['1–15','16–31','32–45','46–53','54–60','61–64','65–75','76–100'];
+const starts=[0,18,38,56,68,79,88,98];
+const targets=[18,38,56,68,79,88,98,110];
+const endgame=names.length-1;
+function rewards(){
+ if(chapter===4)return '<details class="rewards"><summary>Ориат · 4 очка, 40 духа и 5% здоровья</summary>'+
+  '<p><b>Водохранилища.</b> Освободи водяное колесо и используй флакон из Укрытия, чтобы получить 5% увеличения максимума здоровья.</p>'+
+  '<p><b>Великая арена.</b> После Тракса забери Веронику и заверши задание в Укрытии. Используй книгу на 2 очка.</p>'+
+  '<p><b>Заражённая крипта.</b> Уничтожь Сердце Скверны, победи босса и используй череп. Награда даёт 40 духа.</p>'+
+  '<p><b>Притон удовольствий.</b> Победи Армандо и используй книгу ещё на 2 очка.</p></details>';
+ if(chapter===5)return '<details class="rewards"><summary>Сны и Зверь · последние 4 очка кампании</summary>'+
+  '<p>Из Осквернённых просторов пройди сны Асалы, Дориани и Тавакаи. Затем открой Сон Орианы. За победу над Орианой полагается книга на 2 очка.</p>'+
+  '<p>Пройди Территорию Зверя и победи Зверя в Средоточии кошмара. В Убежище в зиккурате поговори с Дориани и забери последние 2 очка перед картами.</p></details>';
+ return '';
+}
 const slots=['Правая рука','Левая рука','Нагрудник','Шлем','Перчатки','Сапоги','Пояс','Амулет','Кольцо','Кольцо'];
 const heroes=['01','02','03','04','05','06'];
 const read=k=>{try{return localStorage.getItem('riannoni.poe2.'+k)}catch{return null}};
@@ -68,14 +80,18 @@ function initial(){
  if(path.startsWith('build=')){
    const old=new URLSearchParams(location.hash.slice(1));
    id=heroes.find(k=>data[k].file===old.get('build')+'.build')||'01';
-   num=({start:1,A1:1,A2:2,A3:3,A4:4,A5:5,A6:5,M75:6})[(old.get('profile')||'').replace('campaign-','')]||7;
+   num=({start:1,A1:1,A2:2,A3:3,A4:4,A5:5,A6:6,M75:7})[(old.get('profile')||'').replace('campaign-','')]||8;
    anchor=({gear:'gear',tree:'tree',skills:'skills'})[old.get('tab')];
  }
  if(id==='01J')id='01';
  if(!Object.hasOwn(data,id))id=read('build');
  code=Object.hasOwn(data,id)?id:'01';
- chapter=clamp(num||read('chapter')||1,7,1)-1;
- maps=chapter===6&&!!data[code].respec&&params.get('route')==='maps';
+ // Preserve links to the old seventh-stage map trees and saved pre-six-act tabs.
+ if(num==='7'&&params.get('route')==='maps')num='8';
+ const saved=Number(read('chapter'))||1;
+ const resolved=!read('sixActs')&&saved>=6?saved+1:saved;
+ chapter=clamp(num||resolved,names.length,1)-1;
+ maps=chapter===endgame&&!!data[code].respec&&params.get('route')==='maps';
  late=!maps&&code.startsWith('06')&&(params.get('route')==='late'||(!path&&read('timing')==='late'));
  load(params.get('points'));
  if(!['gear','tree','skills','play','asc','calculator','jewels','transition','migration'].includes(anchor)||!byId(anchor))anchor='';
@@ -100,7 +116,7 @@ function load(manual=null){
  adaptPath();
  if(manual!==null)save(pointsKey(),clamp(manual,nodes.length));
  points=clamp(read(pointsKey())??(maps?110:starts[chapter]),nodes.length);
- save('build',code);save('chapter',chapter+1);
+ save('build',code);save('chapter',chapter+1);save('sixActs',1);
  if(chaos){if(!maps)save('timing',late?'late':'main');save('chaos',code)}
  byId('page').hidden=false;byId('loading').hidden=true;
  document.title=hero.name+' · '+names[chapter]+' · PoE 2';
@@ -114,16 +130,16 @@ function load(manual=null){
   <div class="actions"><a class="download" href="./plans/${maps?hero.respec:hero.file}" download>${icon('download')}${maps?'Скачать план':campaign?'Скачать '+campaign:'Скачать билд'}</a>${btn('help','Как установить билд','help')}${btn('share','Скопировать ссылку на этап','share')}</div></div>`;
  byId('chapters').innerHTML=names.map((n,i)=>'<button data-stage="'+i+'"'+active(chapter===i)+'>'+n+'</button>').join('');
  byId('focus').innerHTML=(chaos?`<div class="branch"><b>Четвёртое испытание</b><div><button data-branch="06"${active(code==='06')}>Очерневшее сердце</button><button data-branch="06R"${active(code==='06R')}>Разрыв души</button></div></div>`:'')+
-  `<div class="aim"><strong>Ур. ${levels[chapter]}</strong><span>${mark(stage.goal)}</span></div>`;
+  `<div class="aim"><strong>${[4,5].includes(chapter)?'Зоны':'Ур.'} ${levels[chapter]}</strong><span>${mark(stage.goal)}</span></div>`+rewards();
  byId('play').innerHTML=heading('sword','Как играть')+`<div class="fight"><div><h3>Зачистка</h3><p>${mark(stage.clear)}</p></div><div><h3>Босс</h3><p>${mark(stage.boss)}</p></div></div>`;
  skillList();buildTree();ascendancy();equipment();
 }
 function navigate(id,phase){
  if(byId('picker').open)byId('picker').close();
  const change=code!==id;
- code=id;chapter=clamp(phase,6);
+ code=id;chapter=clamp(phase,endgame);
  const hadMaps=maps;
- maps=maps&&chapter===6&&!!data[code].respec&&(!change||code.startsWith('06')&&chaos);
+ maps=maps&&chapter===endgame&&!!data[code].respec&&(!change||code.startsWith('06')&&chaos);
  if(change||hadMaps)late=!maps&&code.startsWith('06')&&read('timing')==='late';
  const sticky=byId('chapters').getBoundingClientRect().top<=Math.max(1,byId('rail').getBoundingClientRect().height*(innerWidth<=900?1:0))+1;
  load();setHash(route());
@@ -137,13 +153,13 @@ function skillList(){
   ${s.supports.length?'<p>'+s.supports.map(esc).join(' <i>›</i> ')+'</p>':''}
   ${s.tip?'<small>'+mark(s.tip)+'</small>':''}</div></div>`).join('');
  let note='';
- if(code==='04'&&chapter===6)note='<details><summary>Тройной залп на боссе</summary><p>При 200 духа и стабильном шоке выключи «Богохульство» и «Вестник грома». В «Сотворение чар при стихийном состоянии» 14-го уровня вложи «Проводник молнии» 13, «Морозную бомбу» 18, «Эффективность II», «Уязвимость к стихиям» 20 и «Возвышенное проклятие». При нехватке маны верни ауру.</p></details>';
- if((code==='01'||code==='06R')&&[1,2].includes(chapter))note='<details><summary>Как «Пронзание» меняет полоску здоровья?</summary><p>«Пронзание» с двумя мечами отмечает два участка по 8% здоровья, при тяжёлом оглушении — по 16%. Пока здоровье в отмеченном участке, твой урон повышен на 20%. Новые участки можно создать после следующего тяжёлого оглушения.</p></details>';
- const when=chapter===6?'Ориентир на 90-й уровень.':'К концу этапа.';
+ if(code==='04'&&chapter===endgame)note='<details><summary>Тройной залп на боссе</summary><p>При 200 духа и стабильном шоке выключи «Богохульство» и «Вестник грома». В «Сотворение чар при стихийном состоянии» 14-го уровня вложи «Проводник молнии» 13, «Морозную бомбу» 18, «Эффективность II», «Уязвимость к стихиям» 20 и «Возвышенное проклятие». При нехватке маны верни ауру.</p></details>';
+ if(stage.skills.some(g=>g.id==='SkillGemSkewer'))note='<details><summary>Как «Пронзание» меняет полоску здоровья?</summary><p>«Пронзание» с двумя мечами отмечает два участка по 8% здоровья, при тяжёлом оглушении — по 16%. Пока здоровье в отмеченном участке, твой урон повышен на 20%. Новые участки можно создать после следующего тяжёлого оглушения.</p></details>';
+ const when=chapter===endgame?'Ориентир на 90-й уровень.':'К концу этапа.';
  byId('skills').innerHTML=heading('gem','Умения и поддержки')+'<p class="hint">'+when+' Ставь поддержки слева направо по числу гнёзд.</p>'+rows+note;
 }
 function ascendancy(){
- const html=hero.asc.map((desc,i)=>`<details class="trial" ${[1,2,5,6][i]===chapter?'open':''}><summary><span>${i+1}</span>${esc(hero.trials[i*2+1])}</summary><small>${esc(hero.trials[i*2])} → ${esc(hero.trials[i*2+1])}</small><p>${esc(desc)}</p></details>`).join('');
+ const html=hero.asc.map((desc,i)=>`<details class="trial" ${[1,2,6,7][i]===chapter?'open':''}><summary><span>${i+1}</span>${esc(hero.trials[i*2+1])}</summary><small>${esc(hero.trials[i*2])} → ${esc(hero.trials[i*2+1])}</small><p>${esc(desc)}</p></details>`).join('');
  byId('asc').innerHTML=heading('asc','Восхождение')+'<p class="hint">По два очка после каждого испытания.</p>'+html;
 }
 function ascFrom(index){
@@ -162,7 +178,7 @@ function graph(at,expanded=false){
  const xy=visible.map(([,,x,y])=>[((x-left-width/2)*z+w/2).toFixed(2),((y-top-height/2)*z+h/2).toFixed(2)]);
  const parts=['<svg class="graph" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" aria-hidden="true">'];
  const scale=expanded?1.55:1;
- const goal=chapter===6?end:targets[chapter];
+ const goal=chapter===endgame?end:targets[chapter];
  const color=n=>n<=points?'done':n<=goal?'future':'later';
  const highlight=at-1;
  const parent=nodes[highlight][1];
@@ -215,7 +231,7 @@ function migration(){
   '<div id="priorDelta"></div></details>';
 }
 function jewelRoutes(){
- if(!hero.respec||chapter!==6)return '';
+ if(!hero.respec||chapter!==endgame)return '';
  return '<div class="branch pathselect"><b>План дерева</b><div><button data-path="base"'+active(!maps)+'>'+(hero.campaign?'Основной · 01J':'Основной')+'</button><button data-path="maps"'+active(maps)+'>'+ (chaos||code==='01'?'3 гнезда':'2 гнезда')+'</button></div></div>'+
   (maps?'<p class="hint">Перестройка на 110 очках. У этого плана отдельная отметка прогресса. Скачать его можно и вверху страницы.</p>':'');
 }
@@ -259,7 +275,7 @@ function jewels(){
    '<p>'+buy+' Уникальные самоцветы внутрь «Голосов» не ставятся.</p>'+
    (verdict&&!early?'<a class="all" href="https://github.com/Riannoni/poe2/tree/main/lab/results/v2.1" target="_blank" rel="noopener">Сравнение в PoB '+icon('external')+'</a>':'')+
    (sockets?'<details><summary>Что поменять на 110 очках</summary>'+diff+'<p>На боссе проверь меткость и расход маны без убийств.'+(sword||chaos?' Держи больше 35% маны.':'')+'</p></details>'+
-   (!maps?'<a class="all" href="#'+code+'/7/tree&route=maps">Посмотреть дерево на '+sockets+' гнезда '+icon('next')+'</a>':'')+
+   (!maps?'<a class="all" href="#'+code+'/8/tree&route=maps">Посмотреть дерево на '+sockets+' гнезда '+icon('next')+'</a>':'')+
    '<a class="download" href="./plans/'+hero.respec+'" download>'+icon('download')+'План на '+sockets+' гнезда</a>':'')+
    '</details>';
 }
@@ -293,8 +309,8 @@ function setPoint(n,editing=false){
 }
 function openTree(){
  selected=Math.min(points+1,nodes.length);
- const target=chapter===6?nodes.length:targets[chapter];
- showDialog(pane,'Путь по дереву',`<p class="hint">${names[chapter]} · ориентир к концу этапа — ${target} обычных очков. Иди с первого пропущенного шага. Очки Восхождения считаются отдельно.</p>
+ const target=chapter===endgame?nodes.length:targets[chapter];
+ showDialog(pane,'Путь по дереву',`<p class="hint">${names[chapter]} · ориентир к концу этапа — ${target} обычных очков. У героя другого уровня число очков может отличаться. Иди с первого пропущенного шага. Очки Восхождения считаются отдельно.</p>
  <div class="fulltree"><div><div class="visual" id="map"></div><div id="peek" class="step" aria-live="polite"></div><button class="download" data-op="set">Отметить до этого шага</button></div>
  <div id="routeList">${nodes.map((_,i)=>'<button data-idx="'+(i+1)+'" class="step">'+ascFrom(i+1)+'</button>').join('')}</div></div>`);
  showNode(selected,true);
@@ -311,8 +327,8 @@ function showNode(n,center){
 function equipment(){
  const item=stage.items;
 
- const life=['20–35','30–50','40–70','60–80','65–90','70–100','80–120'][chapter];
- const res=['Закрывай холод перед финальным боссом.','Подними сопротивление молнии перед Джаманрой.','Набери 50–60% каждой стихии, затем доведи до 75%.','Перед интерлюдиями набери 75% каждой стихии.','Проверяй 75% каждой стихии при смене зоны.','Цель — 75% каждой стихии и положительное сопротивление хаосу.','Сохраняй 75% каждой стихии и поднимай сопротивление хаосу.'][chapter];
+ const life=['20–35','30–50','40–70','60–80','65–90','65–90','70–100','80–120'][chapter];
+ const res=['Закрывай холод перед финальным боссом.','Подними сопротивление молнии перед Джаманрой.','Набери 50–60% каждой стихии, затем доведи до 75%.','К концу четвёртого акта постарайся довести сопротивления стихиям до 75%.','После прибытия в Ориат проверь сопротивления всем трём стихиям. Цель — 75%.','Перед Зверем проверь сопротивления стихиям и подними сопротивление хаосу.','Цель — 75% каждой стихии и положительное сопротивление хаосу.','Сохраняй 75% каждой стихии и поднимай сопротивление хаосу.'][chapter];
  let weapon=hero.priority[0];
  if(chaos&&chapter<4)weapon=data['01'].priority[0];
  const labels=[dagger?'Кинжалы':'Мечи','Броня и пояс','Бижутерия'];
@@ -321,8 +337,8 @@ function equipment(){
  const rows=tips.map((t,i)=>'<div class="gear-row"><h3>'+labels[i]+'</h3><p>'+esc(t)+'</p></div>').join('');
  const examples=item.map((n,i)=>'<div><span>'+slots[i]+'</span><b>'+esc(n)+'</b></div>').join('');
  byId('gear').innerHTML=heading('shield','Снаряжение')+`<div class="gear-tips">${rows}</div>
- <p class="targets">${res} Ищи на броне +${life} здоровья, на сапогах — ${[10,15,20,25,25,30,30][chapter]}% скорости передвижения.</p><p class="hint">${esc(hero.defense)}</p>
- <details><summary>Примеры вещей ${chapter===6?'на 90-м уровне':'к концу этапа'}</summary><div class="slots">${examples}</div></details>
+ <p class="targets">${res} Ищи на броне +${life} здоровья, на сапогах — ${[10,15,20,25,25,25,30,30][chapter]}% скорости передвижения.</p><p class="hint">${esc(hero.defense)}</p>
+ <details><summary>Примеры вещей ${chapter===endgame?'на 90-м уровне':'к концу этапа'}</summary><div class="slots">${examples}</div></details>
  <details id="calculator"><summary>Калькулятор урона ${dagger?'кинжала':'меча'}</summary>
  <p>Введи числа из верхних строк одного оружия. Качество уже учтено. Если стихии нет, оставь её поле пустым.</p>
  <div id="numbers">${['Физический','Молния','Огонь','Холод','Атак в сек.'].map((l,i)=>'<label>'+l+'<input maxlength="20" value="'+['45–75','1–20','','','1,60'][i]+'" placeholder="—"></label>').join('')}</div>

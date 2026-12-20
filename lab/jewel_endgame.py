@@ -75,7 +75,7 @@ def variant(key, path, source):
     count = sum(s['name']==SOCKET for s in steps)
     assert count == (2 if key in ('03','04') else 3)
     plan['name']=key+' · '+path['name'].split(' · ')[-1]+' · '+str(count)+' гнезда'
-    plan['link']='https://xavoks-oura.jo3.org/poe2/#'+key+'/7/tree&route=maps'
+    plan['link']='https://xavoks-oura.jo3.org/poe2/#'+key+'/8/tree&route=maps'
     tip = ('Нужен сапфир с 15% максимума щита.' if count==2 else
            'Проверь требования предметов и камней, меткость и ману в бою без убийств. При нехватке маны верни основной путь.')
     plan['description']=f'Перестройка на 110 обычных очках. {tip} Кампания и её нумерация шагов в основном плане.'

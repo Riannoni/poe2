@@ -48,9 +48,21 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
   for(const id of ids){
     $(id==='06R'?'button[data-branch="06R"]':'#builds [data-hero="'+id+'"]').click();
     if(id==='06')$('button[data-branch="06"]').click();
-    for(let i=0;i<7;i++){
+    for(let i=0;i<8;i++){
       $('#chapters [data-stage="'+i+'"]').click();
       const label=id+'/'+(i+1);
+      const tabs=all('#chapters button').map(e=>e.textContent);
+      if(tabs.join('|')!=='Акт I|Акт II|Акт III|Акт IV|Акт V|Акт VI|Карты|Эндгейм')bad.push(label+' tabs');
+      if([4,5].includes(i)){
+       if(!$('#focus .rewards')||!$('#focus .aim').textContent.includes(i===4?'54–60':'61–64'))bad.push(label+' rewards');
+       else $('#focus .rewards').open=true;
+      }
+      if(/интерлюд/i.test($('#page').textContent))bad.push(label+' interludes');
+      if(id==='01'){
+        const lb=all('#skills .gem h3').filter(t=>t.textContent.includes('Пронзание')&&t.querySelector('kbd')?.textContent==='LB');
+        if(lb.length!==(i===0?0:1))bad.push(label+' LB');
+        if(i>=2&&!$('#play').textContent.includes('LB'))bad.push(label+' rotation');
+      }
       if(!location.hash.startsWith('#'+label)||!$('h1').textContent||$('#builds [aria-current]').dataset.hero!==id.slice(0,2)||$('#chapters [aria-current]').dataset.stage!==String(i))bad.push(label+' route');
       if(!$('#hero .download').href.endsWith('.build')||all('.gem').length<2||all('.trial').length!==4||all('.slots>div').length!==10||all('#next .step').length!==3||!$('#preview .graph'))bad.push(label+' content');
       if(id==='01'&&(!$('#hero .download').href.endsWith('/plans/01J.build')||!$('#hero .kicker').innerText.includes('01J')||$('#jewels summary').textContent!=='Самоцветы · шаги 49, 68'||!$('#migration')||/79 и 83|шаге 79|шаге 83/.test($('#page').textContent)))bad.push(label+' 01J');
@@ -64,7 +76,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
   return bad;
   });
   if(problems.length){console.log(width,problems.length,problems.slice(0,5));errors.push('overflow or data '+width)}
-  total+=49;
+  total+=56;
  }
  console.log('Guides tested:',total);
  await click('#timing');assert.match(page.url(),/route=late/);
@@ -111,7 +123,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  assert.equal(await page.$$eval('#delta li',l=>l.length),14);
  await click('[data-op=plus]');
  assert.match(await page.$eval('#delta',e=>e.textContent),/32 из 39/);
- await go('#01/7/jewels');
+ await go('#01/8/jewels');
  await page.waitForFunction(()=>document.querySelector('#jewels')?.open);
  assert.match(await page.$eval('#jewels summary',e=>e.textContent),/49, 68/);
  await click('#jewels a[href*="route=maps"]');
@@ -125,8 +137,8 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  for(const w of [320,390,1440]){
    await size(w,900);
    for(const id of ['01','03','04','06','06R']){
-     await go('#'+id+'/7/tree&route=maps');
-     await page.waitForFunction(id=>location.hash.startsWith('#'+id+'/7/')&&document.querySelector('[data-path="maps"]')?.hasAttribute('aria-current')&&document.querySelector('#hero .download')?.href===document.querySelector('#jewels .download')?.href,{timeout:4000},id);
+     await go('#'+id+'/8/tree&route=maps');
+     await page.waitForFunction(id=>location.hash.startsWith('#'+id+'/8/')&&document.querySelector('[data-path="maps"]')?.hasAttribute('aria-current')&&document.querySelector('#hero .download')?.href===document.querySelector('#jewels .download')?.href,{timeout:4000},id);
      const file=await page.$eval('#hero .download',e=>e.href);
      assert.ok(file.endsWith('-jewels.build'));
      const alt=JSON.parse(fs.readFileSync(path.join(root,'plans',path.basename(file)),'utf8'));
@@ -140,7 +152,20 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.ok(!(await page.$eval('#hero .download',e=>e.href)).endsWith('-jewels.build'));
    }
  }
- console.log('Transition, saved progress, 15 alternate trees and matching game downloads OK');
+ await go('#01/7/tree&route=maps');
+ await page.waitForFunction(()=>location.hash.startsWith('#01/8/tree')&&document.querySelector('[data-path="maps"]')?.hasAttribute('aria-current'));
+ await go('#build=MM-07B&profile=campaign-A6&tab=skills');
+ await page.waitForFunction(()=>location.hash.startsWith('#01/6/skills'));
+ assert.equal(await page.$eval('#chapters [aria-current]',e=>e.textContent),'Акт VI');
+ await page.evaluate(()=>{localStorage.clear();localStorage.setItem('riannoni.poe2.chapter','6')});
+ await page.goto('about:blank');await go('');
+ assert.equal(await page.$eval('#chapters [aria-current]',e=>e.textContent),'Карты');
+ await click('[data-stage="4"]');assert.equal(await page.$eval('#points',e=>e.value),'68');
+ await click('[data-stage="5"]');assert.equal(await page.$eval('#points',e=>e.value),'79');
+ await page.reload();await page.waitForSelector('#preview .graph');
+ assert.equal(await page.$eval('#chapters [aria-current]',e=>e.textContent),'Акт VI');
+ await click('[data-stage="6"]');assert.equal(await page.$eval('#points',e=>e.value),'88');
+ console.log('Acts V and VI, Skewer, progress, legacy URLs, 15 alternate trees and game downloads OK');
  assert.deepEqual(errors,[]);
  console.log('QA OK');
  } finally {

@@ -82,6 +82,11 @@ h2 .icon{color:var(--gold);width:21px;height:21px}
 h3{font-size:15px;line-height:1.4}
 .hint,small{font-size:13px;color:var(--muted);line-height:1.5}
 .hint{margin:8px 0 4px}
+.rewards{margin:0 0 16px;padding:0 14px;border:1px solid var(--edge);background:var(--card);border-radius:11px}
+#focus .rewards{margin-bottom:18px}
+.rewards summary{font-size:14px}
+.rewards p{line-height:1.55;margin:6px 0;color:var(--text)}
+.rewards b{color:var(--gold)}
 .fight{display:grid;grid-template-columns:1fr 1fr;margin-top:19px}
 .fight>div:first-child{padding-right:17px}
 .fight>div+div{padding-left:20px;border-left:1px solid #343744}
@@ -230,7 +235,6 @@ dialog:has(.fulltree){width:min(1060px,96vw)}
  .aim strong{font-size:12px;padding:3px 7px}
  #chapters{min-height:80px;flex-wrap:wrap;padding:3px 0 5px}
  #chapters button{flex:1 0 24%;font-size:13px;border-radius:6px}
- #chapters button:nth-child(n+5){flex-basis:33%}
  #chapters button[aria-current]{background:#e0bb821a}
  #chapters button[aria-current]:after{inset:auto 12px 0}
  .gear-tips{display:grid;grid-template-columns:1fr;gap:12px}
