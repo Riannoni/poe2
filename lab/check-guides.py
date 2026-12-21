@@ -15,7 +15,7 @@ def digest(body):
 
 
 def validate_catalog(folder, files, data):
-    """Check all public routes, stage assets, and the standalone level-100 plans."""
+    """Check all public routes, stage assets, and the standalone level-90 and level-100 plans."""
     index = json.loads((folder/'v2/catalog.json').read_bytes())
     order = ['01','06','07','02','03','04','05']
     assert list(index['builds']) == order
@@ -89,6 +89,48 @@ def validate_catalog(folder, files, data):
             assert len(gems) == len(sockets) == 3
             assert all(g[0] in p['additional_text'] for g,p in zip(gems,sockets)), code
 
+        assert ('budget' in entry) == (code in ('06','07'))
+        if 'budget' in entry:
+            budget = entry['budget']
+            assert budget['file'] == entry['file'].replace('.build','-200.build')
+            assert budget['profile'] == code+'-budget'
+            funded = check_tree(budget,budget['file'],110,entry['trials'])
+            assert funded['passives'][-8:] == normal['passives'][-8:]
+            assert funded['link'].endswith(f'#{code}/8/tree')
+            expected = [n.copy() for n in peak['nodes'][:110]]
+            for step in (91,92,93):
+                expected[step-1][0] = 'Ловкость'
+            assert budget['nodes'] == expected
+            assert sorted(budget['edges']) == sorted(e for e in peak['edges'] if max(e)<=110)
+            slots = [i for i,n in enumerate(expected,1) if n[0]=='Гнездо для самоцвета']
+            assert slots == [61,101,106]
+            xml = ET.parse(folder/'v2/budget'/(budget['profile']+'.xml'))
+            assert xml.find('Build').get('level')=='90' and xml.find('Build').get('ascendClassName')=='Lich'
+            spec = xml.find('Tree/Spec')
+            assert {n[5] for n in expected} <= set(map(int,spec.get('nodes').split(',')))
+            attr = spec.find('Overrides/AttributeOverride')
+            for label,key in [('Сила','strNodes'),('Ловкость','dexNodes'),('Интеллект','intNodes')]:
+                assert {n[5] for n in expected if n[0]==label} == set(map(int,attr.get(key).split(',')))
+            jewels = {int(s.get('nodeId')):s.get('itemId') for s in spec.findall('Sockets/Socket')}
+            assert set(jewels) == {expected[i-1][5] for i in slots}
+            items = {s.get('id'):s.text for s in xml.findall('Items/Item')}
+            for i,label in zip(slots,('Emerald','Heart of the Well','Emerald')):
+                assert label in items[jewels[expected[i-1][5]]]
+            assert all(x in [g.get('nameSpec') for g in xml.findall('.//Skill/Gem')]
+                       for x in ('Blasphemy','Despair','Heightened Curse','Clarity II'))
+            hands = {s['inventory_id'] for s in funded['inventory_slots']} & {'Weapon2','Offhand2'}
+            assert hands == ({'Weapon2','Offhand2'} if code=='07' else set())
+            for i, level in [(5,64),(6,75)]:
+                gear = entry['stages'][i]['gear']
+                byslot = {item['inventory_id']:item['additional_text'].splitlines()[0]
+                          for item in normal['inventory_slots']
+                          if item['level_interval'][0]<=level<=item['level_interval'][1]}
+                for pos, slot in enumerate(('Weapon1','Offhand1','BodyArmour1','Helm1','Gloves1',
+                                            'Boots1','Belt1','Amulet1','Ring1','Ring2')):
+                    assert byslot[slot]==gear[pos][0], (code,level,slot)
+                assert byslot['Gloves1']=='Длань мудрости и деяния'
+            assert [n['id'] for n in normal['passives'][-8:]] == [n['id'] for n in funded['passives'][-8:]]
+
         for i,stage in enumerate(entry['stages']):
             assert all(stage[k] for k in ('clear','boss','goal','skills'))
             assert len(stage['gear'])==10, (code,i)
@@ -108,18 +150,25 @@ def validate_catalog(folder, files, data):
             if code not in profiles:
                 assert shown == {g['id']:g['supports'] for g in source['stages'][i]['skills']}
                 continue
-            assert len(stage['gems']) == (0,0,1,2,2,2,2,2,3)[i], (code,i)
+            budget_stage = i==7 and 'budget' in entry
+            assert len(stage['gems']) == (3 if budget_stage else (0,0,1,2,2,2,2,2,3)[i]), (code,i)
             level = (15,31,45,53,60,65,75,90,100)[i]
             def live(g):
                 lo,hi = g.get('level_interval',[1,100])
                 return lo<=level<=hi
-            available = [g for g in (final if i==8 else normal)['skills'] if live(g)]
+            available = [g for g in (final if i==8 else funded if budget_stage else normal)['skills'] if live(g)]
             native = {g['id'].split('/')[-1]:[s['additional_text'].split(' · ')[0]
                 for s in g.get('support_skills',[]) if live(s)] for g in available}
             assert len(native)==len(available) and len(native)+int('SkillGemBlasphemy' in shown)<=9
+            if budget_stage:
+                assert 'SkillGemBlasphemy' in shown
+                assert shown['SkillGemSkewer'][-1]=='Эффективность II'
+                assert 'Ясность ума II' in shown['SkillGemTimeOfNeed']
             if 'SkillGemBlasphemy' in shown:
                 nested = shown.pop('SkillGemBlasphemy')
                 assert nested[0] == 'Отчаяние'
+                if budget_stage:
+                    assert nested == ['Отчаяние','Возвышенное проклятие']
                 if i==8:
                     assert nested == (['Отчаяние','Возвышенное проклятие'] if code=='07' else ['Отчаяние'])
                 shown['SkillGemDespair'] = []

@@ -5,6 +5,7 @@ import json
 
 from endplans import END_PROFILES, make_endplans
 from gear import gear
+from budgetplans import apply_budget
 from gems import gems
 
 UI = Path(__file__).parent
@@ -85,6 +86,8 @@ def catalog(site, heroes, summary):
             for skill in stage['skills']:
                 for name in skill['supports']:
                     assert name in groups, (code,i,name)
+        if code in ('06','07'):
+            apply_budget(site, code, entry, groups)
         body = pack(entry)
         index['builds'][code] = [entry['name'],entry['style'],hashlib.sha256(body).hexdigest()[:10]]
         (site/'v2'/f'guide-{code}.json').write_bytes(body)

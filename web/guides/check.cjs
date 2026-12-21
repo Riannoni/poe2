@@ -76,6 +76,16 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  await click('[data-op=plus]');
  await check('#06/6/tree','06RJ.build','#06/6/tree');
  assert.equal(await value('#points'),'65');
+ await check('#06/8/transition','06RJ-200.build','#06/8/transition');
+ assert.equal(await value('#points'),'0');
+ assert.equal(await value('#compareCount'),'110');
+ await page.waitForFunction(()=>document.querySelector('#delta')?.innerText.includes('06RJ → 06RJ-200'));
+ await click('[data-op=plus]');
+ await check('#06/6/shopping','06RJ.build','#06/6/shopping');
+ assert.equal(await value('#points'),'65');
+ assert.ok(await page.$eval('#shopping',e=>e.open));
+ await check('#06/8/tree','06RJ-200.build','#06/8/tree');
+ assert.equal(await value('#points'),'1');
  await check('#07M/6/skills','07.build','#07/6/skills');
  assert.match(await txt('#skills'),/Наступление/);
  await click('[data-op=tips]');assert.ok(await count('.skill details[open]'));
@@ -107,7 +117,8 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
    const item=JSON.parse(fs.readFileSync(path.join(root,'v2/guide-'+id+'.json')));
    for(let i=0;i<item.stages.length;i++){
     const name='#'+id+'/'+(i+1);
-    const file=i===8?item.peak.file:item.file;
+    const budget=i===7&&!!item.budget;
+    const file=i===8?item.peak.file:budget?item.budget.file:item.file;
     await check(name,file,name);
     const stage=item.stages[i];
     assert.equal(await count('.skill'),stage.skills.length,name);
@@ -116,7 +127,16 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
     assert.equal(await count('.tabs [data-stage]'),item.stages.length);
     assert.equal(await count('.trial'),4);
     assert.equal(await count('#toc a'),await count('section'));
-    if(i===8){
+    if(item.budget&&[5,6,7].includes(i)){
+     assert.ok(await count('details#shopping a[href*="/trade2/"]'),name);
+     await page.$eval('#shopping',e=>e.open=true);
+    }
+    if(budget){
+     assert.equal(await page.$eval('#points',e=>e.max),'110');
+     assert.equal(await count('.jewel'),3);
+     assert.equal(await count('#links [href="./v2/budget/'+item.budget.profile+'.xml"]'),1);
+    }
+    if(i===8||budget){
      assert.equal(await count('#preview .socket'),3);
      assert.equal(await count('#links [href$=".xml"]'),1);
     }

@@ -554,5 +554,33 @@
   "ItemWayfarerJacket.webp": [
     "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
     "491c5b130c69eeabc011909088612deba95e159a2b19c8643aed71865a04e247"
+  ],
+  "ItemAmethystRing.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/AmethystRing.webp",
+    "f0e1477481c4c80070462bd39d7344d7e9833498d48b3a486bca76dab9b38071"
+  ],
+  "ItemMagusTiara.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt11.webp",
+    "d0a50927092491804f9cdfe6c6a41003cd9fe260619237762f226cc30bc2674e"
+  ],
+  "ItemMoltenShortsword.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword05.webp",
+    "45d2dad16d5b429aaf4f9189ae73e400e7910beaf35b7ef67edcb131ce289dd2"
+  ],
+  "ItemPlateBelt.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt05.webp",
+    "cc09de22ccb5a73cdf1347ddd54f950e8935859b0c28977cd8106cf7ba3262a5"
+  ],
+  "ItemPrismaticRing.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/PrismaticRing.webp",
+    "f2b447b61d630b593e4d8defd4523f8a6cd44ac3e3bdc5e4aeabf51e41c812f9"
+  ],
+  "ItemStellarAmulet.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/StellarAmulet.webp",
+    "d25e0f4b65483fe2b51a29a2fe93ce8f13118bb2263f408a10ed0fb5d446d574"
+  ],
+  "ItemVileRobe.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt03.webp",
+    "e7b2a91b1b0938a22968be04709567e3f40c95d71770376f6bf79c1ec49469ab"
   ]
 }

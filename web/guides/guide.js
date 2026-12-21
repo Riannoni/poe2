@@ -44,14 +44,15 @@ function showDialog(d,title,body){
 }
 names.push('Максимум'); levels.push('100'); starts.push(0); targets.push(123);
 const pane=byId('popup'),endgame=7,repo='https://github.com/Riannoni/poe2';
-let tipTimer,index,hero,chapter,code,nodes,edges,points,stage,selected,dagger,peak,maps,kit;
+let tipTimer,index,hero,chapter,code,nodes,edges,points,stage,selected,dagger,peak,maps,kit,budget;
 let requestId=0,current='overview',zoom=1,slot=0,sections=[];
 const cache=new Map();
-const pointsKey=()=>code+(peak?'.max26':maps?'.maps':code==='06'?'.pair':'')+'.points';
-const planFile=()=>peak?hero.peak.file:maps?hero.respec:hero.file;
+const pointsKey=()=>code+(peak?'.max26':budget?'.budget27':maps?'.maps':code==='06'?'.pair':'')+'.points';
+const planFile=()=>peak?hero.peak.file:budget?budget.file:maps?hero.respec:hero.file;
 const route=(anchor='',n=chapter,id=code)=>'#'+id+'/'+(n+1)+(anchor?'/'+anchor:'')+(maps&&id===code&&n===7?'&route=maps':'');
 const img=(file,alt='')=>'<img loading="lazy" src="'+sprite(file)+'" alt="'+esc(alt)+'">';
 const ext=(url,title)=>'<a class="link" href="'+url+'" rel="noopener" target="_blank">'+esc(title)+' '+icon('external')+'</a>';
+const stageTarget=()=>hero.budget&&chapter===6?110:targets[chapter];
 const stageNames=()=>names.slice(0,hero.stages.length);
 const pic=id=>'SkillGem'+pics[heroes.indexOf(id)];
 const art=()=>({'Лич':'lich','Хрономант':'chrono','Ткач бурь':'storm'})[hero.ascName];
@@ -62,7 +63,7 @@ function ascFrom(index){
 }
 function graph(at,expanded=false){
  const end=nodes.length;
- const max=expanded?end:Math.min(end,Math.max(28,targets[chapter]+5,at+6));
+ const max=expanded?end:Math.min(end,Math.max(28,stageTarget()+5,at+6));
  const visible=nodes.slice(0,max);
  const xs=visible.map(a=>a[2]),ys=visible.map(a=>a[3]);
  const w=expanded?900:540,h=expanded?560:260;
@@ -71,7 +72,7 @@ function graph(at,expanded=false){
  const xy=visible.map(([,,x,y])=>[((x-left-width/2)*z+w/2).toFixed(2),((y-top-height/2)*z+h/2).toFixed(2)]);
  const parts=['<svg class="graph" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" aria-hidden="true">'];
  const scale=expanded?1.55:1;
- const goal=chapter>=endgame?end:targets[chapter];
+ const goal=chapter>=endgame?end:stageTarget();
  const color=n=>n<=points?'done':n<=goal?'future':'later';
  const highlight=at-1;
  const parent=nodes[highlight][1];
@@ -108,7 +109,7 @@ function comparePaths(a,b,n,from,to){
 }
 function openTree(){
  selected=Math.min(points+1,nodes.length);
- zoom=1;const target=chapter>=endgame?nodes.length:targets[chapter];
+ zoom=1;const target=chapter>=endgame?nodes.length:stageTarget();
  showDialog(pane,'Путь по дереву',`<p class="hint">${names[chapter]} · ориентир к концу этапа — ${target} обычных очков. У героя другого уровня число очков может отличаться. Иди с первого пропущенного шага. Очки Восхождения считаются отдельно.</p>
  <div class="fulltree"><div><div class="visual" id="map"></div><div class="zoom"><button data-op="out" aria-label="Отдалить">−</button><button data-op="reset">Вся ветка</button><button data-op="in" aria-label="Приблизить">+</button></div><div id="peek" class="step" aria-live="polite"></div><button class="download" data-op="set">Отметить до этого шага</button></div>
  <div id="routeList">${nodes.map((_,i)=>'<button data-idx="'+(i+1)+'" class="step">'+ascFrom(i+1)+'</button>').join('')}</div></div>`);
@@ -137,7 +138,7 @@ function calculate(){
  byId('result').textContent=phys+sum+rawChaos>0?'Физический '+fmt(phys)+' · Стихии '+fmt(sum)+(kit?' · Хаос '+fmt(rawChaos):'')+' · Всего '+fmt(phys+sum+rawChaos)+' урона/с':'Укажи диапазон от меньшего к большему и скорость больше нуля.';
 }
 function install(){
- showDialog(pane,'Как установить билд',`<ol><li>Скачай план <b>${planFile()}</b> в формате .build.</li><li>Помести файл в папку <b>BuildPlanner</b> своей установки.<p>Windows</p><code>%USERPROFILE%\\Documents\\My Games\\Path of Exile 2\\BuildPlanner</code><p>SteamOS и Bazzite</p><code>steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/BuildPlanner</code></li><li>Открой в игре «План билда», выбери план ${esc(hero.name)} и назначь умения на кнопки вручную. ${kit&&chapter>=6?'Собери «Богохульство» вручную. Вложи «Отчаяние»'+(code==='07'&&peak?' и «Возвышенное проклятие»':'')+'. Включи ауру.':''}</li></ol><a class="download" href="./plans/${planFile()}" download>${icon('download')}Скачать .build</a>`);
+ showDialog(pane,'Как установить билд',`<ol><li>Скачай план <b>${planFile()}</b> в формате .build.</li><li>Помести файл в папку <b>BuildPlanner</b> своей установки.<p>Windows</p><code>%USERPROFILE%\\Documents\\My Games\\Path of Exile 2\\BuildPlanner</code><p>SteamOS и Bazzite</p><code>steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/BuildPlanner</code></li><li>Открой в игре «План билда», выбери план ${esc(hero.name)} и назначь умения на кнопки вручную. ${kit&&chapter>=6?'Собери «Богохульство» вручную. Вложи «Отчаяние»'+(budget||(code==='07'&&peak)?' и «Возвышенное проклятие»':'')+'. Включи ауру.':''}</li></ol><a class="download" href="./plans/${planFile()}" download>${icon('download')}Скачать .build</a>`);
 }
 
 function calculator(){
@@ -163,14 +164,65 @@ function header(){
     <p>${esc(hero.intro)}</p>
     <div class="actions">
      <a class="download" href="./plans/${file}" download>${icon('download')}Скачать ${hero.peak?title:'.build'}</a>
+     ${canShop()?jump('shopping','Покупки по уровням'):''}
      ${btn('install','Как установить план','help')}${btn('share','Скопировать ссылку с прогрессом','share')}
     </div>
   </div>`;
  byId('chapters').innerHTML='<div class="tabs">'+stageNames().map((n,i)=>`<button data-stage="${i}"${active(i===chapter)}>${n}</button>`).join('')+
   '</div><div class="dock"><button data-op="builds" aria-label="Выбрать билд">'+img(pic(code))+icon('down')+'</button><button data-op="stages">'+names[chapter]+icon('down')+'</button><button data-op="contents"><span id="part">Обзор</span>'+icon('down')+'</button></div>';
 }
+const levelLabel=i=>hero.budget&&i===7?'90–99':hero.budget&&i===6?'65–89':levels[i];
+const canShop=()=>hero.budget&&chapter>=5&&chapter<=7;
+const tradeUrl=k=>'https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/'+hero.budget.trade[k];
+const tradeSlots=['bladePlus','benehi','chest90','helm90','howa','boots90','belt90','am3','rcha','ringtop'];
+function shopping(){
+ if(!canShop())return '';
+ const ev=code==='07';
+ const row=(id,what,price,why)=>`<div class="buy"><div>${id?ext(tradeUrl(id),what):'<b>'+esc(what)+'</b>'}<small>${esc(price)}</small></div><p>${mark(why)}</p></div>`;
+ return `<details id="shopping"><summary>Что покупать по уровням · до 200 div</summary>
+ <p>Один комплект для Хаоса и Потрошения. Купи его один раз. Цены в лиге Conquerors of Wraeclast на 21 декабря 2026 года. Ссылки открывают поиск аналогов. Сверяй уровень и требования конкретного лота.</p>
+ <h3>64 · Сначала оружие и перчатки</h3>
+ ${row('benehi','Благослонность','5 div','В левую руку I с 54-го. Нужно 44 силы и 62 ловкости. Ищи +14% к шансу крита и выше, ориентир по хаосу 152–341.')}
+ <p>${ext(tradeUrl('bene'),'Все варианты меча')} · от 79 хаосов. Оставь два редких кольца.</p>
+ ${row('howa','Длань мудрости и деяния','3 хаоса','Обычные витые обмотки. От 24 ловкости и интеллекта для экипировки. В расчёте сами перчатки дают +19 ловкости и +24 интеллекта.')}
+ ${ev?row('tusk','Два «Зелёных бивня»','по 1 хаосу','Оба в комплект II. «Наступление» на RB привяжи только к нему. Для X на I подними качество «Потрошения» до 20%.'):''}
+ ${row('s65','Временный меч справа','3–5 экзальтов','Если свой слабее 300 урона/с, ищи скорость от 1,55 атаки/с. В фильтре есть вещи до 65-го включительно.')}
+ ${row('em','Изумруды на шаги 49 и 65','35 хаосов – 2 div за шт.','Урон атак, 3% скорости атак и бонус критического урона. Проверь открытые гнёзда.')}
+ <p>${ext(tradeUrl('em2'),'Дешевле с двумя свойствами')} · если гнёзда пока пустые.</p>
+ <h3>64 · Если проседают защита и мана</h3>
+ ${row('rcha','Кольцо с аметистом','1 div','С 56-го. Здоровье, мана, регенерация маны, холод и хаос.')}
+ ${row('belt90','Ремень из пластин','80 хаосов','С 52-го. Важны +30 силы, здоровье, мана и сопротивления.')}
+ ${row('helm90','Тиара волшебника','5 div','С 61-го при 86 интеллекта. Ориентир 403 щита, здоровье и сопротивления.')}
+ ${row('am3','Звёздный амулет +3','20 div','Доступен с 63-го. Отложи до проверки маны. +3 к ближнему бою повышает расход. В модели +45 духа, +7 ко всем характеристикам и 61% регенерации маны.')}
+ <h3>65–66 · Начало карт</h3>
+ ${row('chest90','Нечестивое облачение','10 div','С 65-го при 121 интеллекта. Цель 694 щита и +240 здоровья. Проверь сопротивления вместе с кольцами.')}
+ ${row('ringtop','Радужное кольцо','1 div','С 65-го. В этом комплекте нужны +24 интеллекта, холод, мана и её регенерация.')}
+ ${row('','Богохульство и Отчаяние','камни 16-го уровня','С 66-го при 116 интеллекта. Выключи оба танца, вложи «Отчаяние» вручную. Вместе с «Часом нужды» без поддержек нужно 90 духа.'+(ev?' Подними «Наступление» до 16 для трёх зарядов.':''))}
+ <h3>75–89 · Основа для боссов</h3>
+ ${row('boots90','Сандалии хранителя песков','21 div','С 75-го при 101 интеллекта. Скорость 30%, щит 322, три сопротивления стихиям. Можно оставить временные.')}
+ ${row('bladePlus','Оплавленный короткий меч','25 div','С 79-го при 82 силы и 102 ловкости. Справа на I. +4 к ближнему бою, скорость, добавленный урон и руна агонии Фенумы. Сначала проверь расход маны.')}
+ <p>На 78-м повысь камни проклятия до 18 при 137 интеллекта, на 84-м доступны камни 19. Сохрани два гнезда дерева прокачки до перехода.</p>
+ <h3>90 · Когда готово новое дерево</h3>
+ ${row('rare4','Два изумруда','14 и 20 div','Шаги 61 и 106. Четвёртое свойство усиливает удары по редким и уникальным целям. Хорошие старые изумруды можно перенести.')}
+ ${row('heart','Сердце Колодца','9 div','Шаг 101. Ищи именно дополнительный урон хаосом и щит от нагрудника. В расчёте 13% и 45%.')}
+ ${row('','Сияние Иш','около 18 div','Доступно с 65-го, в плане стоит пятым на A. Покупай при готовом гнезде. Затем доведи основные камни до 20/20.')}
+ <div class="callout">Вещи и три самоцвета ≈134 div. Вместе с основными камнями, качеством и гнёздами ориентир 173–175 div. Оставь 25 div на замену лотов, руны и помазание. Промежуточные вещи оплачиваются отдельно.</div>
+ <p><a class="link" data-jump="gear" href="#${code}/8/gear">Комплект на 90-й</a> · <a class="link" data-jump="transition" href="#${code}/8/transition">Сравнить деревья</a> · <a class="link" data-jump="links" href="#${code}/8/links">Профили</a></p>
+ </details>`;
+}
+function budgetOverview(){
+ const ev=code==='07';
+ return `<div class="stats"><div>${mark(ev?'X · удар одной рукой':'LB · урон/с')}<b>${ev?'26 938':'118 724'}</b></div><div>Щит<b>5 378</b></div><div>Мана/с на ${mark('LB')}<b>+166</b></div></div>
+ <div class="callout">На шагах 91–93 выбери ловкость. Вложи «Отчаяние» и «Возвышенное проклятие» в «Богохульство» вручную. Перед сбросом ${jump('transition','сравни деревья')} и проверь ${jump('links','профиль PoB')}.</div>
+ <details><summary>Что проверено в Path of Building</summary>
+ <p>90-й уровень, 2 412 здоровья, 1 169 маны, все четыре сопротивления по 75%. В комплекте I 114 силы, 103 ловкости и 200 интеллекта. Запас ловкости всего одно очко. При 145 духа остаётся ${budget.spirit}.</p>
+ <p>Босс 82-го уровня в 2 м, 0% сопротивления хаосу до «Отчаяния», −20% после. Без шока и запаса свирепости. Конверсия «Благослонности» задана вручную в PoB 2 v0.26.0.</p>
+ <p>${mark('A даёт 83 614 урона/с, непрерывное LB даёт 118 724. При исходных 50% сопротивления у цели LB даёт 69 256. В баланс маны включён «Проводящий клинок» по перезарядке.'+(ev?' Для X указан отдельный удар. Не все удары серии обязательно попадут в одну цель.':''))}</p>
+ </details>`;
+}
 function overview(){
  let body=`<p class="goal">${mark(stage.goal)}</p>`;
+ if(budget)body+=budgetOverview();
  if(peak){
   const [amount,unit,shield,balance]=hero.peak.stats;
   body+=`<div class="stats"><div>${mark(unit)}<b>${amount}</b></div><div>Щит<b>${shield}</b></div><div>Мана/с на ${mark(kit?'LB':'A')}<b>${balance}</b></div></div>
@@ -180,19 +232,21 @@ function overview(){
    <p>${kit?'Слева результат без истощения, справа результат при пяти наложениях примерно через 7,1 с рядом с целью. «Истощающее расщепление» отключает постепенный урон. «Горизонт событий» отнимает 3% жизни и щита при использовании умения хаоса. Конверсия урона мечом сама по себе этот тег не даёт. ':''}${code==='07'?'На X показан средний удар одной руки. Серия зависит от зарядов. Отдельно непрерывное LB даёт 321 249 урона/с. ':''}Это расчёт для выбранных предметов. Время на уклонение и движение босса в него не входит.</p>
   </details>`;
  }
+ if(hero.budget&&chapter===6)body+='<p><a class="link" data-jump="gear" href="#'+code+'/8/gear">Какие вещи оставить для 90-го уровня</a></p>';
+ body+=shopping();
  body+=`<div class="pros"><div><b>Сильная сторона</b>${mark(hero.traits[0])}</div><div><b>Слабое место</b>${mark(hero.traits[1])}</div></div>`;
- return section('overview','Обзор',body,`<span class="tag">${names[chapter]} · ур. ${levels[chapter]}</span>`);
+ return section('overview','Обзор',body,`<span class="tag">${names[chapter]} · ур. ${levelLabel(chapter)}</span>`);
 }
 function play(){
  const swap=code==='07'&&chapter>=2;
- const note=swap?`<div class="callout swap">${img('ItemGreentusk')}<span><b>С 41-го уровня</b> · На комплекте II ${peak?'поставь два «Зелёных бивня»':'поставь «Зелёный бивень» слева, справа подойдёт быстрый меч'} и оставь там только RB. Остальные атаки привяжи к комплекту I. После попадания RB дождись зарядов, затем нажми X один раз.</span></div>`:'';
+ const note=swap?`<div class="callout swap">${img('ItemGreentusk')}<span><b>С 41-го уровня</b> · На комплекте II ${(peak||budget||chapter>=5)?'поставь два «Зелёных бивня»':'поставь «Зелёный бивень» слева, справа подойдёт быстрый меч'} и оставь там только RB. Остальные атаки привяжи к комплекту I. После попадания RB дождись зарядов, затем нажми X один раз.</span></div>`:'';
  return section('play','Как играть',`<div class="fights"><div><h3>Зачистка</h3><p>${mark(stage.clear)}</p></div><div><h3>Босс</h3><p>${mark(stage.boss)}</p></div></div>${note}`, '<span class="tag">Геймпад</span>');
 }
 function jewelSection(){
  const steps=nodes.flatMap((n,i)=>n[0].includes('Гнездо')?[i+1]:[]);
  let rows=stage.gems;
  if(!rows.length&&steps.length){
-   rows=steps.filter(s=>s<=(chapter>=7?nodes.length:targets[chapter])).map(()=>['Изумруд','ItemEmerald','Скорость атак, урон атак и бонус критического урона.']);
+   rows=steps.filter(s=>s<=(chapter>=7?nodes.length:stageTarget())).map(()=>['Изумруд','ItemEmerald','Скорость атак, урон атак и бонус критического урона.']);
  }
  if(!steps.length&&!rows.length)return '';
  const sub=rows.length?rows.map(([name,p,hint],i)=>`
@@ -201,7 +255,7 @@ function jewelSection(){
  (peak?'<p class="hint">Для четырёх изумрудов нужны «Голоса» с четырьмя гнёздами. Это один самоцвет в дереве.</p>':''));
 }
 function equipment(){
- const priority=kit&&chapter>=4?[1,0,7,2,8,9,5,4,3,6]:chapter>=5?[0,1,4,2,7,8,9,5,3,6]:[0,1,5,2,8,9,7,6,3,4];
+ const priority=budget?[1,4,8,6,3,2,9,7,5,0]:kit&&chapter>=4?[1,0,7,2,8,9,5,4,3,6]:chapter>=5?[0,1,4,2,7,8,9,5,3,6]:[0,1,5,2,8,9,7,6,3,4];
  const buttons=stage.gear.map(([name,p,,unique],i)=>`
   <button type="button" class="slot s${i}${unique?' unique':''}" data-slot="${i}" title="${slots[i]} · ${esc(name)}" aria-label="${slots[i]} · ${esc(name)}">
    ${img(p)}<span>${priority.indexOf(i)+1}</span>
@@ -218,7 +272,7 @@ function equipment(){
    <div class="prio"><h3>Порядок улучшений</h3>${priority.map((i,n)=>`<button data-slot="${i}" aria-label="${slots[i]} ${n+1}">${img(stage.gear[i][1])}</button>`).join('')}</div>
    </div>
   </div>
-  ${code==='07'&&chapter>=2?'<p class="hint">На схеме основной комплект. Для «Наступления» во втором комплекте нужен «Зелёный бивень» слева.</p>':''}
+  ${code==='07'&&chapter>=2?'<p class="hint">На схеме основной комплект. Для «Наступления» во втором комплекте '+(peak||budget||chapter>=5?'два «Зелёных бивня».':'нужен «Зелёный бивень» слева.')+'</p>':''}
   <details><summary>Характеристики всех предметов</summary>${priority.map(i=>`<div class="allgear">${img(stage.gear[i][1])}<div><small>${slots[i]}</small><h3>${esc(stage.gear[i][0])}</h3><p>${esc(stage.gear[i][2])}</p></div></div>`).join('')}</details>
   ${rings}${calculator()}`, '<span class="tag">Выбери предмет</span>');
 }
@@ -228,28 +282,33 @@ function selectSlot(n){
  const [main,swap]=stats.split(' · Набор II · ');
  const parts=main.split(' · ');
  const extra=swap?'<details><summary>Комплект II</summary><p>'+esc(swap)+'</p></details>':'';
- byId('item').innerHTML=`<small>${slots[n]} · ${unique?'Уникальный предмет':'Редкий предмет'}</small><h3 class="${unique?'orange':''}">${esc(name)}</h3><ul>${parts.map(v=>'<li>'+esc(v)+'</li>').join('')}</ul>${extra}`;
+ byId('item').innerHTML=`<small>${slots[n]} · ${unique?'Уникальный предмет':'Редкий предмет'}</small><h3 class="${unique?'orange':''}">${esc(name)}</h3><ul>${parts.map(v=>'<li>'+esc(v)+'</li>').join('')}</ul>${extra}${budget?ext(tradeUrl(tradeSlots[n]),'Найти на торговле'):''}`;
  document.querySelectorAll('[data-slot]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.slot===n)));
 }
 function skills(){
+ const late=hero.budget&&chapter===6?`<details><summary>Что добавить с 76-го уровня</summary>
+   <p>Поставь «Эффективность II» в «Проводящий клинок» и «Ускорение перезарядки II» в «Час нужды», если хватает духа.</p>
+   <p>${code==='07'?'В «Потрошении» замени «Эффективность I» на «Эффективность II».':'На второй панели добавь «Оздоровление» с ускорением перезарядки II, продлением II и эффективностью II. В «Песчаном очищении» замени «Эффективность I» на «Эффективность II». В свободные гнёзда добавь «Свирепость II» и «Добивание II».'}</p>
+   <p>С 78-го используй «Отчаяние» и «Богохульство» 18-го уровня при 137 интеллекта.</p>
+   </details>`:'';
  const cards=stage.skills.map((s,i)=>`
   <article class="skill"><h3>${img(s.id)}<span>${esc(s.name)}</span>${mark(s.key)}</h3>
    <ol>${s.supports.map(n=>`<li>${img(index.groups[n])}<span>${esc(n)}</span></li>`).join('')||'<li class="hint">Без поддержек</li>'}</ol>
    ${s.tip?`<details><summary>Как использовать</summary><p>${mark(s.tip)}</p></details>`:''}
   </article>`).join('');
- const spirit=peak?('Свободно '+hero.peak.spirit+' духа'):'';
+ const spirit=peak||budget?('Свободно '+(budget||hero.peak).spirit+' духа'):'';
  const charge=code==='07'&&chapter>=2?'<details><summary>Почему не срабатывает «Потрошение»</summary><p>'+mark('Для X нужен заряд ярости. Свирепость для этого не подходит. Попади RB левым мечом из комплекта II и дождись заряда. Не жми RB, пока идёт серия. С двумя зарядами без добиваний получится 6 ударов, с тремя — 9. При качестве 20% это 8 и 12 ударов.')+'</p></details>':'';
  const extra=stage.skills.some(s=>s.id==='SkillGemSkewer')?'<details><summary>Что означают отметки «Пронзания»</summary><p>С двумя мечами ты отмечаешь два участка по 8% здоровья, при тяжёлом оглушении по 16%. Внутри отметки урон повышен на 20%. Новые отметки можно поставить после следующего тяжёлого оглушения.</p></details>':'';
  return section('skills','Умения и поддержки',`
-  <div class="line"><small>${peak?'Связки из PoB.':'К концу этапа.'} Ставь поддержки сверху вниз по числу гнёзд.</small><button class="link" data-op="tips">Все подсказки</button></div>
-  <div class="cards">${cards}</div>${charge}${extra}`,`<span class="tag">${spirit}</span>`);
+  <div class="line"><small>${(peak||budget)?'Связки из PoB.':'К концу этапа.'} Ставь поддержки сверху вниз по числу гнёзд.</small><button class="link" data-op="tips">Все подсказки</button></div>
+  <div class="cards">${cards}</div>${late}${charge}${extra}`,`<span class="tag">${spirit}</span>`);
 }
 
 
 function tree(){
  const hasDiff=!!hero.peak||maps;
  const swapLink=hero.maps&&chapter===7?'<p><a class="link" href="#'+code+'/8/tree'+(maps?'':'&route=maps')+'">'+(maps?'Вернуться к дереву прокачки':'Показать дерево с самоцветами для карт')+'</a></p>':'';
- const planned=chapter>=7?nodes.length:targets[chapter];
+ const planned=chapter>=7?nodes.length:stageTarget();
  return section('tree','Дерево пассивок',`
  <div class="pointbar"><label for="points"></label><div><button data-op="minus" aria-label="На одно очко меньше">−</button>
  <input id="points" type="number" inputmode="numeric" min="0" max="${nodes.length}" value="${points}"><span>/ ${nodes.length}</span>
@@ -257,9 +316,9 @@ function tree(){
  <button class="visual" data-op="expand" aria-label="Открыть маршрут по шагам" id="preview"></button>
  <div class="line"><small><span class="dot">●</span> Вложено　<span class="dot future">●</span> До ${planned} очков　<span class="dot socket">●</span> Гнездо</small><button class="link" data-op="expand">Все шаги ${icon("expand")}</button></div>
  <div id="next" aria-live="polite"></div>
- ${hasDiff?`<details id="transition"><summary>${peak||maps?'Что поменять в дереве прокачки':code==='01'?'Переход со старого плана 01':'Как перейти с Грозового лича'}</summary>
+ ${hasDiff?`<details id="transition"><summary>${peak||budget||maps?'Что поменять в дереве прокачки':code==='01'?'Переход со старого плана 01':'Как перейти с Грозового лича'}</summary>
  <p>Укажи число обычных очков, которое хочешь сравнить. Отметки в гайде сохраняются отдельно.</p>
- <label class="diff-label">Сравнить до шага <input type="number" inputmode="numeric" id="compareCount" min="1" max="${nodes.length}" value="${peak||maps?nodes.length:points||planned}"></label>
+ <label class="diff-label">Сравнить до шага <input type="number" inputmode="numeric" id="compareCount" min="1" max="${nodes.length}" value="${peak||budget||maps?nodes.length:points||planned}"></label>
  <div id="delta"></div></details>`:''}${swapLink}`,btn('expand','Открыть всё дерево','expand'));
 }
 async function differences(){
@@ -267,7 +326,7 @@ async function differences(){
  if(!target||!byId('transition').open)return;
  const count=clamp(byId('compareCount').value,nodes.length,1);
  target.textContent='Сверяю узлы…';
- const source=peak||maps?hero:code==='01'?{nodes:hero.previous,file:'01.build'}:await getHero('01');
+ const source=peak||budget||maps?hero:code==='01'?{nodes:hero.previous,file:'01.build'}:await getHero('01');
  if(!target.isConnected)return;
  const later=nodes.slice(source.nodes.length,count);
  target.innerHTML=comparePaths(source.nodes,nodes,count,source.file.replace('.build',''),planFile().replace('.build',''))+
@@ -284,7 +343,7 @@ function paintTree(){
 function setPoint(n,editing=false){
  points=clamp(n,nodes.length);save(pointsKey(),points);
  if(!editing||Number(byId('points').value)!==points)byId('points').value=points;
- if(!peak&&!maps&&byId('compareCount')){byId('compareCount').value=points||1;differences()}
+ if(!peak&&!budget&&!maps&&byId('compareCount')){byId('compareCount').value=points||1;differences()}
  paintTree();
  history.replaceState(null,'',route('tree'));
 }
@@ -322,8 +381,10 @@ function links(){
  return section('links','Файлы и обновления',`
  <div class="line files"><a class="link" href="./plans/${planFile()}" download>${icon('download')} ${planFile()}</a>
  ${peak?`<a class="link" download href="./v2/maximum/${hero.peak.profile}.xml">${icon('download')} Профиль PoB</a>`:''}
+ ${budget?`<a class="link" download href="./v2/budget/${budget.profile}.xml">${icon('download')} Профиль PoB</a>`:''}
  <button class="link" data-op="install">Установка</button></div>
  <details><summary>Что изменилось · 21 декабря 2026</summary>
+ ${hero.budget?'<p>С 90-го уровня в «Эндгейме» есть комплект до 200 div с отдельным деревом, файлом для игры и профилем PoB. В шестом акте и на картах открыт список покупок по уровням.</p>':''}
  <p>${hero.peak?'Для каждого направления оставлен один путь от первого акта до «Максимума». Последний этап открывает итоговое дерево и профиль PoB. ':''}Экипировку можно изучать по слотам. У каждого камня есть иконка, у наград за задания — отметки.</p>
  <p>${ext(repo,'История и расчёты на GitHub')} · ${ext('https://poe2db.tw/ru/Quest','Задания PoE 2')}</p></details>`);
 }
@@ -415,18 +476,18 @@ async function resolve(){
   const alt=n===endgame&&!!next.maps&&params.get('route')==='maps';
   const reset=code!==id||n!==chapter||alt!==maps||params.has('points');
   if(reset){
-   code=id;hero=next;chapter=n;stage=hero.stages[n];maps=alt;peak=n===8;
+   code=id;hero=next;chapter=n;stage=hero.stages[n];maps=alt;peak=n===8;budget=n===7&&hero.budget;
    dagger=['02','05'].includes(id);kit=['06','07'].includes(id);
    slot=kit&&chapter>=4?1:0;
-   ({nodes,edges}=peak?hero.peak:maps?hero.maps:hero);
+   ({nodes,edges}=peak?hero.peak:maps?hero.maps:budget||hero);
    if(params.has('points'))save(pointsKey(),clamp(params.get('points'),nodes.length));
-   points=clamp(read(pointsKey())??starts[chapter],nodes.length);
+   points=clamp(read(pointsKey())??(budget?0:starts[chapter]),nodes.length);
    save('build',code);save('chapter',chapter+1);save('sixActs',1);
    document.body.dataset.build=code;
    byId('page').hidden=false;byId('loading').hidden=true;
    render();
   }
-  const dest=[...sections.map(x=>x[0]),'rings','transition','calculator'].includes(anchor)&&byId(anchor)?anchor:'';
+  const dest=[...sections.map(x=>x[0]),'rings','transition','calculator','shopping'].includes(anchor)&&byId(anchor)?anchor:'';
   history.replaceState(null,'',route(dest));
   target(dest);
  }catch(e){fail(e)}
@@ -454,7 +515,7 @@ const actions={
  top:()=>navigate(route()),
  builds:()=>showDialog(pane,'Выбери билд','<div class="choices">'+Object.entries(index.builds).sort(([a],[b])=>index.order.indexOf(a)-index.order.indexOf(b)).map(([id,[name,style]])=>`
  <button data-hero="${id}"${active(code===id)}>${img(pic(id))}<span><b>${esc(name)}</b><small>${esc(style)}</small></span></button>`).join('')+'</div>'),
- stages:()=>showDialog(pane,'Этап развития','<div class="mobile-stages">'+stageNames().map((name,i)=>`<button data-stage="${i}"${active(chapter===i)}>${name}<small>ур. ${levels[i]}</small></button>`).join('')+'</div>'),
+ stages:()=>showDialog(pane,'Этап развития','<div class="mobile-stages">'+stageNames().map((name,i)=>`<button data-stage="${i}"${active(chapter===i)}>${name}<small>ур. ${levelLabel(i)}</small></button>`).join('')+'</div>'),
  contents:()=>showDialog(pane,'Содержание','<nav class="mini-toc">'+tocRows()+'</nav>'),
  tips:b=>{
    const all=[...document.querySelectorAll('.skill details')],open=all.some(d=>!d.open);

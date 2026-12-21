@@ -356,3 +356,19 @@ footer button{white-space:nowrap;color:var(--gold)}
 #map .graph{max-width:none}
 @media(min-width:741px){.inventory{align-items:start}.doll{align-self:start}}
 @media(min-width:581px) and (max-width:660px){.skill h3{flex-wrap:wrap}}
+
+/* Purchase order for the two sword builds */
+#shopping summary{color:var(--gold)}
+#shopping h3{margin:22px 0 6px;font-size:16px}
+.buy{padding:10px 0}
+.buy+.buy{border-top:1px solid var(--edge)}
+.buy>div{display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
+.buy small{color:var(--light);font-variant-numeric:tabular-nums;white-space:nowrap}
+.buy p{margin:4px 0 0;color:var(--muted)}
+#shopping .callout{margin:14px 0}
+.actions{flex-wrap:wrap}
+.actions .link{padding:6px 4px;order:1}
+@media(max-width:820px){
+ .actions .link{flex-basis:100%;padding:5px 0 0}
+ .actions .link:after{content:' ↓'}
+}
