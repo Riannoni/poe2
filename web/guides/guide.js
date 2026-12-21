@@ -65,6 +65,7 @@ function pickList(){
 function route(anchor=''){
  let h=code+'/'+(chapter+1);
  if(anchor) h+='/'+anchor;
+ if(anchor==='maximum')h+=maxTierQuery();
  if(read(pointsKey())!==null||anchor==='tree')h+='&points='+points;
  if(maps)h+='&route=maps';
  else if(rare)h+='&route=rare';
@@ -97,9 +98,10 @@ function initial(){
  if(!maps)setMode(chaosMenu()&&params.get('route')!=='maps'?(params.get('route')||(!path?read('timing'):'base')):'base');
  else {rare=false;pair=false;late=false}
  load(params.get('points'));
- if(!['gear','tree','skills','play','asc','calculator','jewels','transition','migration','compare','upgrade'].includes(anchor)||!byId(anchor))anchor='';
+ if(!['gear','tree','skills','play','asc','calculator','jewels','transition','migration','compare','upgrade','maximum'].includes(anchor)||!byId(anchor))anchor='';
+ if(anchor==='maximum')applyMaxTier(params.get('tier')==='damage'?2:params.get('tier')==='90'?0:1);
  setHash(route(anchor),true);
- if(['calculator','jewels','transition','migration','compare','upgrade'].includes(anchor))byId(anchor).open=true;
+ if(['calculator','jewels','transition','migration','compare','upgrade','maximum'].includes(anchor))byId(anchor).open=true;
  if(anchor)requestAnimationFrame(()=>byId(anchor).scrollIntoView());
 }
 function adaptPath(){
@@ -139,9 +141,10 @@ function load(manual=null){
   <div class="actions"><a class="download" href="./plans/${planFile()}" download>${icon('download')}${maps?'Скачать план':chaosMenu()?'Скачать '+routeCode():campaign?'Скачать '+campaign:'Скачать билд'}</a>${btn('help','Как установить билд','help')}${btn('share','Скопировать ссылку на этап','share')}</div></div>`;
  byId('chapters').innerHTML=names.map((n,i)=>'<button data-stage="'+i+'"'+active(chapter===i)+'>'+n+'</button>').join('');
  byId('focus').innerHTML=(chaosMenu()?strategy():hybrid()?chargePanel():'')+
-  `<div class="aim"><strong>${[4,5].includes(chapter)?'Зоны':'Ур.'} ${levels[chapter]}</strong><span>${mark(stage.goal)}</span></div>`+rewards()+lichCompare();
+  `<div class="aim"><strong>${[4,5].includes(chapter)?'Зоны':'Ур.'} ${levels[chapter]}</strong><span>${mark(stage.goal)}</span></div>`+rewards()+lichCompare()+maxPanel();
  byId('play').innerHTML=heading('sword','Как играть')+`<div class="fight"><div><h3>Зачистка</h3><p>${mark(stage.clear)}</p></div><div><h3>Босс</h3><p>${mark(stage.boss)}</p></div></div>`;
  skillList();buildTree();ascendancy();equipment();
+ if(byId('maximum'))byId('jewels').insertAdjacentHTML('beforeend',maxLink());
 }
 function navigate(id,phase){
  if(byId('picker').open)byId('picker').close();

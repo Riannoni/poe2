@@ -222,6 +222,58 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  await page.evaluate(()=>document.querySelectorAll('details').forEach(e=>e.open=true));
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  console.log('07 and 07M, comparison and gear OK');
+ await page.goto('about:blank');
+ await go('#06/8/maximum');
+ await page.waitForSelector('#maximum[open]');
+ for(const width of [320,390,768,1024,1440]){
+   await size(width,890);
+   for(const id of ['01','06R','06','07']){
+     await page.evaluate(k=>{location.hash='#'+k+'/8/maximum'},id);
+     await page.waitForFunction(k=>document.querySelector('#maximum[open] [aria-current]')?.hash==='#'+k+'/8/maximum',{},id);
+     const before=await page.$eval('#points',e=>e.value);
+     for(const tier of [0,1,2]){
+       await click('[data-peak="'+tier+'"]');
+       const verdict=await page.evaluate(async({tier,id})=>{
+         const sel=s=>document.querySelector('#maximum '+s);
+         const panel=document.querySelector('#maximum');
+         panel.querySelectorAll('details').forEach(el=>el.open=true);
+         if(document.documentElement.scrollWidth>innerWidth+1)return 'viewport';
+         for(const el of panel.querySelectorAll('table,summary,dd,a,li,.max-scores div,.max-path label')){
+           if(el.clientWidth>0&&el.scrollWidth>el.clientWidth+2)return el.outerHTML.slice(0,160);
+         }
+         if(!sel('[aria-pressed=true]')||sel('[aria-pressed=true]').dataset.peak!==String(tier))return 'tier';
+         if(panel.querySelectorAll('.max-path label').length!==(tier?13:0))return 'nodes';
+         if(/undefined|NaN|\[object Object\]/.test(panel.textContent))return 'values';
+         const a=sel('#maxLoadout a[download]');
+         const doc=new DOMParser().parseFromString(await (await fetch(a.href)).text(),'application/xml');
+         if(doc.querySelector('Build')?.getAttribute('level')!==(tier?'100':'90'))return 'level';
+         const nodes=doc.querySelector('Spec').getAttribute('nodes').split(',');
+         if(nodes.length!==(tier?133:120))return 'tree';
+         if([...panel.querySelectorAll('.max-path small')].some(s=>!nodes.includes(s.textContent)))return 'metadata';
+         if(tier===2&&id!=='01'&&!nodes.includes('59451'))return 'keystone';
+         if(tier===2&&id==='06'&&!/396\s777/.test(sel('.max-scores').textContent))return 'late DPS';
+         return 'ok';
+       },{id,tier});
+       assert.equal(verdict,'ok',[width,id,tier,verdict].join(' · '));
+     }
+     await click('.max-path input');
+     const checked=await page.$eval('.max-path input',e=>e.checked);
+     await click('[data-peak="1"]');await click('[data-peak="2"]');
+     assert.equal(await page.$eval('.max-path input',e=>e.checked),checked);
+     assert.equal(await page.$eval('#points',e=>e.value),before);
+   }
+ }
+ console.log('Maximum: 60 profiles and screen combinations, downloads, independent progress OK');
+ await page.goto('about:blank');
+ await go('#06/8/maximum&tier=damage');
+ await page.waitForSelector('#maximum[open] [data-peak="2"][aria-pressed=true]');
+ assert.match(await page.$eval('.max-scores',d=>d.textContent),/396\s777/);
+ await click('#maximum .max-picks a[href*="07/8"]');
+ await page.waitForFunction(()=>location.hash.startsWith('#07/8/maximum&tier=damage')&&/77\s175/.test(document.querySelector('.max-scores').textContent));
+ await click('#maximum [data-peak="0"]');
+ await page.reload();await page.waitForSelector('#maximum[open] [data-peak="0"][aria-pressed=true]');
+ assert.match(await page.$eval('.max-scores',d=>d.textContent),/54\s008/);
+ console.log('Direct links to peak and level 90 OK');
  assert.deepEqual(errors,[]);
  console.log('QA OK');
  } finally {
