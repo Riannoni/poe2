@@ -1,0 +1,79 @@
+run,case,skill,effective_level,supports,hit_dps,ignite_dps_estimate,mana_cost,tear_seconds,last_processed_hand_ignite_multiplier
+plain-real,06-real,Charged Slash,27,5,91941,10466,73,,1
+plain-real,06-real,Skewer,27,5,130554,25937,134,,1
+plain-real,06-real,Tear Through Reality,25,4,—,26298,57,8.28,1
+plain-real,06-real50,Charged Slash,27,5,53632,6105,73,,1
+plain-real,06-real50,Skewer,27,5,76156,15130,134,,1
+plain-real,06-real50,Tear Through Reality,25,4,—,15341,57,8.28,1
+plain-real,06-old18,Charged Slash,27,5,93705,10431,73,,1
+plain-real,06-old18,Skewer,27,5,133061,25912,134,,1
+plain-real,06-old18,Tear Through Reality,25,4,—,27220,57,8.28,1
+p7-real,06-real,Charged Slash,27,5,91941,39978,73,,3.82
+p7-real,06-real,Skewer,27,5,130554,99080,134,,3.82
+p7-real,06-real,Tear Through Reality,25,4,—,151115,57,8.28,9.55
+p7-real,06-real50,Charged Slash,27,5,53632,23321,73,,3.82
+p7-real,06-real50,Skewer,27,5,76156,57797,134,,3.82
+p7-real,06-real50,Tear Through Reality,25,4,—,88151,57,8.28,9.55
+p7-real,06-old18,Charged Slash,27,5,93705,33275,73,,3.19
+p7-real,06-old18,Skewer,27,5,133061,82660,134,,3.19
+p7-real,06-old18,Tear Through Reality,25,4,—,130614,57,8.28,7.975
+plain-up,06-up20,Charged Slash,27,5,91941,10466,73,,1
+plain-up,06-up20,Skewer,27,5,130554,25937,134,,1
+plain-up,06-up20,Tear Through Reality,28,5,—,35003,62,8.28,1
+plain-up,06-def,Charged Slash,27,5,82037,9338,73,,1
+plain-up,06-def,Skewer,27,5,116488,23143,134,,1
+plain-up,06-def,Tear Through Reality,25,4,—,23464,57,8.28,1
+p7-up,06-up20,Charged Slash,27,5,91941,39978,73,,3.82
+p7-up,06-up20,Skewer,27,5,130554,99080,134,,3.82
+p7-up,06-up20,Tear Through Reality,28,5,—,201133,62,8.28,9.55
+p7-up,06-def,Charged Slash,27,5,82037,35670,73,,3.82
+p7-up,06-def,Skewer,27,5,116488,88406,134,,3.82
+p7-up,06-def,Tear Through Reality,25,4,—,134830,57,8.28,9.55
+plain,06,Charged Slash,27,5,93705,10431,73,,1
+plain,06,Skewer,27,5,133061,25912,134,,1
+plain,06,Tear Through Reality,28,5,—,36229,62,8.28,1
+plain,06-model13-final,Charged Slash,27,5,93705,10431,73,,1
+plain,06-model13-final,Skewer,27,5,133061,25912,134,,1
+plain,06-model13-final,Tear Through Reality,20,3,—,14329,41,8.28,1
+plain,06-better20-final,Charged Slash,27,5,93120,10269,73,,1
+plain,06-better20-final,Skewer,27,5,132229,25503,134,,1
+plain,06-better20-final,Tear Through Reality,28,5,—,35822,62,8.28,1
+p7,06,Charged Slash,27,5,93705,33275,73,,3.19
+p7,06,Skewer,27,5,133061,82660,134,,3.19
+p7,06,Tear Through Reality,28,5,—,173848,62,8.28,7.975
+p7,06-model13-final,Charged Slash,27,5,93705,33275,73,,3.19
+p7,06-model13-final,Skewer,27,5,133061,82660,134,,3.19
+p7,06-model13-final,Tear Through Reality,20,3,—,68564,41,8.28,7.975
+p7,06-model16-final,Charged Slash,27,5,93705,33275,73,,3.19
+p7,06-model16-final,Skewer,27,5,133061,82660,134,,3.19
+p7,06-model16-final,Tear Through Reality,23,4,—,107956,54,8.28,7.975
+p7,06-model19-final,Charged Slash,27,5,93705,33275,73,,3.19
+p7,06-model19-final,Skewer,27,5,133061,82660,134,,3.19
+p7,06-model19-final,Tear Through Reality,26,4,—,143691,59,8.28,7.975
+p7,06-better20-final,Charged Slash,27,5,93120,36867,73,,3.59
+p7,06-better20-final,Skewer,27,5,132229,91555,134,,3.59
+p7,06-better20-final,Tear Through Reality,28,5,—,193448,62,8.28,8.975
+p7,06-better13-final,Charged Slash,27,5,93120,36867,73,,3.59
+p7,06-better13-final,Skewer,27,5,132229,91555,134,,3.59
+p7,06-better13-final,Tear Through Reality,20,3,—,76294,41,8.28,8.975
+p7,06-better16-final,Charged Slash,27,5,93120,36867,73,,3.59
+p7,06-better16-final,Skewer,27,5,132229,91555,134,,3.59
+p7,06-better16-final,Tear Through Reality,23,4,—,120127,54,8.28,8.975
+p7,06-better19-final,Charged Slash,27,5,93120,36867,73,,3.59
+p7,06-better19-final,Skewer,27,5,132229,91555,134,,3.59
+p7,06-better19-final,Tear Through Reality,26,4,—,159892,59,8.28,8.975
+p9,06-far,Charged Slash,27,5,76178,28038,73,,3.19
+p9,06-far,Skewer,27,5,108980,69898,134,,3.19
+p9,06-far,Tear Through Reality,28,5,—,141233,62,8.28,7.975
+p9,06-swap,Charged Slash,27,5,93705,33275,73,,1
+p9,06-swap,Skewer,27,5,133061,82660,134,,1
+p9,06-swap,Tear Through Reality,28,5,—,173848,62,8.28,2.5
+p9,06-solo,Charged Slash,23,5,51390,30267,54,,3.19
+p9,06-solo,Skewer,23,5,39501,35049,101,,3.19
+p9,06-solo,Tear Through Reality,24,5,—,110010,55,8.28,7.975
+p10,06-c50,Charged Slash,27,5,54662,19410,73,,3.19
+p10,06-c50,Skewer,27,5,77619,48218,134,,3.19
+p10,06-c50,Tear Through Reality,28,5,—,101411,62,8.28,7.975
+p10,06-c50low,Charged Slash,27,5,54662,19410,73,,3.19
+p10,06-c50low,Skewer,27,5,77619,48218,134,,3.19
+p10,06-c50low,Tear Through Reality,20,3,—,39996,41,8.28,7.975

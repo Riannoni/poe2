@@ -1,0 +1,775 @@
+{
+  "name": "09-200 · Адская инферналистка · 90",
+  "author": "Riannoni",
+  "ascendancy": "Witch1",
+  "link": "https://xavoks-oura.jo3.org/poe2/compare/#b09",
+  "description": "90-й уровень · 110 очков и 8 восхождения. A — Адский шаг от Жертвы Оро. Y — проклятие. X — Потрошение. На втором наборе RB для зарядов. Включи гончую, Час нужды, Измор и Вестник пепла. Сначала собери 87% огня и восстановление щита. На полном пламени Шаг отнимает около 520 щита.",
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemEviscerate",
+      "additional_text": "Потрошение · 20/20 · X",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "additional_text": "Стихийное оружие II"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "additional_text": "Бой вплотную II"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemTwofold",
+          "additional_text": "Возвышенные заряды"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemFireInfusion",
+          "additional_text": "Власть огня"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemExecuteThree",
+          "additional_text": "Казнь III"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+      "additional_text": "Час нужды · 15/0",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+          "additional_text": "Живучесть II"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+          "additional_text": "Ясность ума II"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "additional_text": "Ускорение перезарядки II"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+      "additional_text": "Вестник пепла · 15/0",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemDireStrikeTwo",
+          "additional_text": "Отчаянный удар II"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "additional_text": "Уязвимость к стихиям · 15/0 · Y",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+          "additional_text": "Возвышенное проклятие"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+          "additional_text": "Эффективность II"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemAttrition",
+      "additional_text": "Измор · 15/0",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEngage",
+      "additional_text": "Наступление · 16/0 · RB · набор II",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "additional_text": "Быстрые атаки II"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "additional_text": "Эффективность I"
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "slot_x": 0,
+      "additional_text": "Жертва Оро · огонь 268–389, 22% скорости. «Адский шаг» встроен в меч. Уровень 18. Пятую поддержку ставь при наличии гнезда. Стихийное оружие II, Бой вплотную II, Власть огня, Быстрые атаки II, Казнь III."
+    },
+    {
+      "inventory_id": "Weapon2",
+      "slot_x": 0,
+      "additional_text": "Зелёный бивень · алтарный меч\nКачество 20%, 10–17 физического, 13% скорости атаки и 16 ловкости. Для «Наступления» во втором комплекте."
+    },
+    {
+      "inventory_id": "Offhand1",
+      "slot_x": 0,
+      "additional_text": "Возрождение Феникса · +5% к максимуму сопротивления огню, восстановление здоровья 3% в секунду и ещё 3% на малом здоровье."
+    },
+    {
+      "inventory_id": "Offhand2",
+      "slot_x": 0,
+      "additional_text": "Зелёный бивень · алтарный меч\nКачество 20%, 10–17 физического, 13% скорости атаки и 16 ловкости. Для «Наступления» во втором комплекте."
+    },
+    {
+      "inventory_id": "Helm1",
+      "slot_x": 0,
+      "additional_text": "Тиара волшебника\nЦель 403 щита с качеством 20% и большой руной железа. +163 здоровья, +68 щита, +100% щита. Сопротивления +29% огню, +35% молнии, +22% хаосу."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0,
+      "additional_text": "Нечестивое облачение\nЦель 694 щита с качеством 20%. +240 здоровья, +70 щита, +100% щита и +40% к броне, уклонению и щиту суммарно с рун. Сопротивления +37% огню, +35% молнии, +21% хаосу."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "slot_x": 0,
+      "additional_text": "Древохваты с +18 силы и гнездом дают «Кровь гиганта». Поставь ядро душ Пухварте. Проверь требования к ловкости."
+    },
+    {
+      "inventory_id": "Boots1",
+      "slot_x": 0,
+      "additional_text": "Сандалии · скорость 30%, +58 к щиту, +79% щита, огонь 40%, холод 36%, молния 34%. Нужна руна ловкости."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "slot_x": 0,
+      "additional_text": "Звёздный амулет · +3 к ближнему бою, +45 духа, +7 ко всем характеристикам и 36% щита. Помазание «Неестественная стойкость»."
+    },
+    {
+      "inventory_id": "Ring1",
+      "slot_x": 0,
+      "additional_text": "Кольцо с аметистом\n+120 здоровья, +98 маны, 1–32 молнии к атакам, +58% регенерации маны. Сопротивления +37% холоду и суммарно +27% хаосу."
+    },
+    {
+      "inventory_id": "Ring2",
+      "slot_x": 0,
+      "additional_text": "Радужное кольцо\n+131 здоровья, +88 маны, 3–56 молнии к атакам, +24 интеллекта, +52% регенерации маны. +10% ко всем сопротивлениям стихиям и ещё +43% холоду."
+    },
+    {
+      "inventory_id": "Belt1",
+      "slot_x": 0,
+      "additional_text": "Ремень из пластин\n2 ячейки оберегов, +175 здоровья, +106 маны, +30 силы, +171 брони. Сопротивления +32% молнии, по +17% огню и хаосу. +9% к скорости восстановления маны от флаконов."
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 2,
+      "additional_text": "Каменный оберег\nСрабатывает при оглушении."
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 3,
+      "additional_text": "Тающий оберег\nСрабатывает при заморозке."
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 4,
+      "additional_text": "Заземляющий оберег\nСрабатывает при наложении шока."
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 0,
+      "additional_text": "Совершенный флакон жизни"
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 1,
+      "additional_text": "Совершенный флакон маны"
+    }
+  ],
+  "passives": [
+    {
+      "id": "energy_shield15",
+      "weapon_set": 0,
+      "additional_text": "Шаг 1 · Энергетический щит"
+    },
+    {
+      "id": "energy_shield14",
+      "weapon_set": 0,
+      "additional_text": "Шаг 2 · Энергетический щит"
+    },
+    {
+      "id": "energy_shield_recovery19",
+      "weapon_set": 0,
+      "additional_text": "Шаг 3 · Задержка перезарядки щита"
+    },
+    {
+      "id": "energy_shield_recovery20",
+      "weapon_set": 0,
+      "additional_text": "Шаг 4 · Задержка перезарядки щита"
+    },
+    {
+      "id": "witch_sorceress_notable2",
+      "weapon_set": 0,
+      "additional_text": "Шаг 5 · Чистая энергия"
+    },
+    {
+      "id": "energy_shield10_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 6 · Порог оглушения и состояний от энергетического щита"
+    },
+    {
+      "id": "energy_shield37",
+      "weapon_set": 0,
+      "additional_text": "Шаг 7 · Подавляющий щит"
+    },
+    {
+      "id": "energy_shield11",
+      "weapon_set": 0,
+      "additional_text": "Шаг 8 · Порог оглушения и наложения состояний от энергетического щита"
+    },
+    {
+      "id": "intelligence17",
+      "weapon_set": 0,
+      "additional_text": "Шаг 9 · Ловкость"
+    },
+    {
+      "id": "intelligence16",
+      "weapon_set": 0,
+      "additional_text": "Шаг 10 · Интеллект"
+    },
+    {
+      "id": "intelligence15",
+      "weapon_set": 0,
+      "additional_text": "Шаг 11 · Интеллект"
+    },
+    {
+      "id": "elemental15",
+      "weapon_set": 0,
+      "additional_text": "Шаг 12 · Урон от чар и приспешников"
+    },
+    {
+      "id": "intelligence35_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 13 · Ловкость\nОт шага 11"
+    },
+    {
+      "id": "intelligence83",
+      "weapon_set": 0,
+      "additional_text": "Шаг 14 · Интеллект"
+    },
+    {
+      "id": "intelligence37",
+      "weapon_set": 0,
+      "additional_text": "Шаг 15 · Ловкость"
+    },
+    {
+      "id": "intelligence88",
+      "weapon_set": 0,
+      "additional_text": "Шаг 16 · Сила\nОт шага 13"
+    },
+    {
+      "id": "sorcerer_start2",
+      "weapon_set": 0,
+      "additional_text": "Шаг 17 · Урон от стихий\nОт шага 12"
+    },
+    {
+      "id": "cold34",
+      "weapon_set": 0,
+      "additional_text": "Шаг 18 · Сила стихий"
+    },
+    {
+      "id": "intelligence84",
+      "weapon_set": 0,
+      "additional_text": "Шаг 19 · Сила\nОт шага 9"
+    },
+    {
+      "id": "fire_penetration6",
+      "weapon_set": 0,
+      "additional_text": "Шаг 20 · Пробивание сопротивления огню\nОт шага 16"
+    },
+    {
+      "id": "fire_penetration8",
+      "weapon_set": 0,
+      "additional_text": "Шаг 21 · Пробивание сопротивления огню"
+    },
+    {
+      "id": "fire_penetration23_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 22 · Огненное дыхание"
+    },
+    {
+      "id": "intelligence85",
+      "weapon_set": 0,
+      "additional_text": "Шаг 23 · Ловкость\nОт шага 19"
+    },
+    {
+      "id": "intelligence79",
+      "weapon_set": 0,
+      "additional_text": "Шаг 24 · Сила"
+    },
+    {
+      "id": "attributes69",
+      "weapon_set": 0,
+      "additional_text": "Шаг 25 · Ловкость"
+    },
+    {
+      "id": "attributes68",
+      "weapon_set": 0,
+      "additional_text": "Шаг 26 · Ловкость"
+    },
+    {
+      "id": "intelligence62",
+      "weapon_set": 0,
+      "additional_text": "Шаг 27 · Сила"
+    },
+    {
+      "id": "attributes56",
+      "weapon_set": 0,
+      "additional_text": "Шаг 28 · Сила"
+    },
+    {
+      "id": "intelligence64",
+      "weapon_set": 0,
+      "additional_text": "Шаг 29 · Сила"
+    },
+    {
+      "id": "attack_speed26",
+      "weapon_set": 0,
+      "additional_text": "Шаг 30 · Скорость атаки"
+    },
+    {
+      "id": "attack_speed10",
+      "weapon_set": 0,
+      "additional_text": "Шаг 31 · Скорость атаки"
+    },
+    {
+      "id": "attack_speed36",
+      "weapon_set": 0,
+      "additional_text": "Шаг 32 · Глубокий транс"
+    },
+    {
+      "id": "attack_speed11",
+      "weapon_set": 0,
+      "additional_text": "Шаг 33 · Скорость атаки"
+    },
+    {
+      "id": "jewel_slot1996",
+      "weapon_set": 0,
+      "additional_text": "Шаг 34 · Рубин · +1% к максимуму сопротивления огню, 7% ускорения регенерации жизни, 10% урона огнём."
+    },
+    {
+      "id": "attributes23",
+      "weapon_set": 0,
+      "additional_text": "Шаг 35 · Сила\nОт шага 27"
+    },
+    {
+      "id": "remnant18",
+      "weapon_set": 0,
+      "additional_text": "Шаг 36 · Радиус сбора остатков"
+    },
+    {
+      "id": "energy_shield12",
+      "weapon_set": 0,
+      "additional_text": "Шаг 37 · Энергетический щит\nОт шага 19"
+    },
+    {
+      "id": "energy_shield7",
+      "weapon_set": 0,
+      "additional_text": "Шаг 38 · Энергетический щит и регенерация маны"
+    },
+    {
+      "id": "energy_shield13",
+      "weapon_set": 0,
+      "additional_text": "Шаг 39 · Энергетический щит и регенерация маны"
+    },
+    {
+      "id": "energy_shield34_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 40 · Вдохновение"
+    },
+    {
+      "id": "attributes38",
+      "weapon_set": 0,
+      "additional_text": "Шаг 41 · Ловкость\nОт шага 24"
+    },
+    {
+      "id": "intelligence81",
+      "weapon_set": 0,
+      "additional_text": "Шаг 42 · Сила"
+    },
+    {
+      "id": "attributes40",
+      "weapon_set": 0,
+      "additional_text": "Шаг 43 · Сила"
+    },
+    {
+      "id": "intelligence5",
+      "weapon_set": 0,
+      "additional_text": "Шаг 44 · Ловкость"
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "weapon_set": 0,
+      "additional_text": "Шаг 45 · Течь как вода"
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "weapon_set": 0,
+      "additional_text": "Шаг 46 · Уклонение и энергетический щит"
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 47 · Осознанность"
+    },
+    {
+      "id": "attack_speed46",
+      "weapon_set": 0,
+      "additional_text": "Шаг 48 · Скорость умений\nОт шага 45"
+    },
+    {
+      "id": "attack_speed37",
+      "weapon_set": 0,
+      "additional_text": "Шаг 49 · Состояние потока"
+    },
+    {
+      "id": "evasion_and_energy_shield27",
+      "weapon_set": 0,
+      "additional_text": "Шаг 50 · Уклонение и энергетический щит\nОт шага 47"
+    },
+    {
+      "id": "intelligence39",
+      "weapon_set": 0,
+      "additional_text": "Шаг 51 · Ловкость\nОт шага 15"
+    },
+    {
+      "id": "intelligence40",
+      "weapon_set": 0,
+      "additional_text": "Шаг 52 · Ловкость"
+    },
+    {
+      "id": "mana_regeneration13",
+      "weapon_set": 0,
+      "additional_text": "Шаг 53 · Регенерация маны"
+    },
+    {
+      "id": "energy_shield_and_armour20",
+      "weapon_set": 0,
+      "additional_text": "Шаг 54 · Броня и энергетический щит\nОт шага 52"
+    },
+    {
+      "id": "energy_shield_and_armour19",
+      "weapon_set": 0,
+      "additional_text": "Шаг 55 · Броня и энергетический щит"
+    },
+    {
+      "id": "energy_shield_and_armour18",
+      "weapon_set": 0,
+      "additional_text": "Шаг 56 · Броня и энергетический щит"
+    },
+    {
+      "id": "mana_regeneration2",
+      "weapon_set": 0,
+      "additional_text": "Шаг 57 · Регенерация маны\nОт шага 53"
+    },
+    {
+      "id": "mana_regeneration18",
+      "weapon_set": 0,
+      "additional_text": "Шаг 58 · Полное восстановление"
+    },
+    {
+      "id": "energy_shield_and_armour17",
+      "weapon_set": 0,
+      "additional_text": "Шаг 59 · Броня и энергетический щит\nОт шага 56"
+    },
+    {
+      "id": "energy_shield_and_armour14",
+      "weapon_set": 0,
+      "additional_text": "Шаг 60 · Впасть в депрессию"
+    },
+    {
+      "id": "intelligence33_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 61 · Ловкость\nОт шага 52"
+    },
+    {
+      "id": "intelligence34",
+      "weapon_set": 0,
+      "additional_text": "Шаг 62 · Сила"
+    },
+    {
+      "id": "attributes31",
+      "weapon_set": 0,
+      "additional_text": "Шаг 63 · Сила"
+    },
+    {
+      "id": "strength13",
+      "weapon_set": 0,
+      "additional_text": "Шаг 64 · Ловкость"
+    },
+    {
+      "id": "attributes49",
+      "weapon_set": 0,
+      "additional_text": "Шаг 65 · Сила"
+    },
+    {
+      "id": "intelligence74",
+      "weapon_set": 0,
+      "additional_text": "Шаг 66 · Сила"
+    },
+    {
+      "id": "attributes52",
+      "weapon_set": 0,
+      "additional_text": "Шаг 67 · Сила\nОт шага 65"
+    },
+    {
+      "id": "intelligence75_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 68 · Сила"
+    },
+    {
+      "id": "attributes79",
+      "weapon_set": 0,
+      "additional_text": "Шаг 69 · Ловкость"
+    },
+    {
+      "id": "intelligence76",
+      "weapon_set": 0,
+      "additional_text": "Шаг 70 · Ловкость"
+    },
+    {
+      "id": "attributes53",
+      "weapon_set": 0,
+      "additional_text": "Шаг 71 · Сила"
+    },
+    {
+      "id": "intelligence49",
+      "weapon_set": 0,
+      "additional_text": "Шаг 72 · Сила"
+    },
+    {
+      "id": "elemental12",
+      "weapon_set": 0,
+      "additional_text": "Шаг 73 · Урон от стихий"
+    },
+    {
+      "id": "elemental11_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 74 · Урон от стихий"
+    },
+    {
+      "id": "elemental39",
+      "weapon_set": 0,
+      "additional_text": "Шаг 75 · Естественная сила"
+    },
+    {
+      "id": "accuracy50",
+      "weapon_set": 0,
+      "additional_text": "Шаг 76 · Меткость\nОт шага 68"
+    },
+    {
+      "id": "accuracy51",
+      "weapon_set": 0,
+      "additional_text": "Шаг 77 · Меткость"
+    },
+    {
+      "id": "accuracy54_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 78 · Наставления Сакаваля"
+    },
+    {
+      "id": "energy_shield_and_armour21",
+      "weapon_set": 0,
+      "additional_text": "Шаг 79 · Броня от стихий и начало перезарядки щита\nОт шага 70"
+    },
+    {
+      "id": "energy_shield_and_armour22",
+      "weapon_set": 0,
+      "additional_text": "Шаг 80 · Начало перезарядки щита и броня от стихий"
+    },
+    {
+      "id": "energy_shield_and_armour23",
+      "weapon_set": 0,
+      "additional_text": "Шаг 81 · Начало перезарядки щита и броня от стихий"
+    },
+    {
+      "id": "energy_shield_and_armour24",
+      "weapon_set": 0,
+      "additional_text": "Шаг 82 · Моргана"
+    },
+    {
+      "id": "jewel_slot2012",
+      "weapon_set": 0,
+      "additional_text": "Шаг 83 · Рубин · +1% к максимуму сопротивления огню, 7% ускорения регенерации жизни, 10% урона огнём."
+    },
+    {
+      "id": "companions47",
+      "weapon_set": 0,
+      "additional_text": "Шаг 84 · Скорость регенерации здоровья и маны\nОт шага 69"
+    },
+    {
+      "id": "companions48",
+      "weapon_set": 0,
+      "additional_text": "Шаг 85 · Скорость регенерации здоровья и маны"
+    },
+    {
+      "id": "life_regeneration13_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 86 · Регенерация здоровья на месте\nОт шага 66"
+    },
+    {
+      "id": "strength44",
+      "weapon_set": 0,
+      "additional_text": "Шаг 87 · Ловкость\nОт шага 66"
+    },
+    {
+      "id": "passive_keystone_zealots_oath",
+      "weapon_set": 0,
+      "additional_text": "Шаг 88 · Обет фанатика"
+    },
+    {
+      "id": "life_regeneration9",
+      "weapon_set": 0,
+      "additional_text": "Шаг 89 · Регенерация здоровья на месте\nОт шага 86"
+    },
+    {
+      "id": "life_regeneration14",
+      "weapon_set": 0,
+      "additional_text": "Шаг 90 · Регенерация здоровья на месте"
+    },
+    {
+      "id": "life_regeneration16__",
+      "weapon_set": 0,
+      "additional_text": "Шаг 91 · Толстые артерии"
+    },
+    {
+      "id": "strength8",
+      "weapon_set": 0,
+      "additional_text": "Шаг 92 · Интеллект\nОт шага 62"
+    },
+    {
+      "id": "strength7",
+      "weapon_set": 0,
+      "additional_text": "Шаг 93 · Ловкость"
+    },
+    {
+      "id": "strength6",
+      "weapon_set": 0,
+      "additional_text": "Шаг 94 · Ловкость"
+    },
+    {
+      "id": "templar_druid_notable1",
+      "weapon_set": 0,
+      "additional_text": "Шаг 95 · Неустанный защитник"
+    },
+    {
+      "id": "strength12",
+      "weapon_set": 0,
+      "additional_text": "Шаг 96 · Сила\nОт шага 94"
+    },
+    {
+      "id": "life_regeneration12",
+      "weapon_set": 0,
+      "additional_text": "Шаг 97 · Регенерация здоровья и урон\nОт шага 95"
+    },
+    {
+      "id": "life_regeneration10",
+      "weapon_set": 0,
+      "additional_text": "Шаг 98 · Регенерация здоровья"
+    },
+    {
+      "id": "life_regeneration15_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 99 · Неподдающаяся душа"
+    },
+    {
+      "id": "strength89",
+      "weapon_set": 0,
+      "additional_text": "Шаг 100 · Ловкость\nОт шага 96"
+    },
+    {
+      "id": "strength16",
+      "weapon_set": 0,
+      "additional_text": "Шаг 101 · Сила"
+    },
+    {
+      "id": "fire27",
+      "weapon_set": 0,
+      "additional_text": "Шаг 102 · Урон от огня"
+    },
+    {
+      "id": "fire_penetration1",
+      "weapon_set": 0,
+      "additional_text": "Шаг 103 · Пробивание сопротивления огню"
+    },
+    {
+      "id": "fire33",
+      "weapon_set": 0,
+      "additional_text": "Шаг 104 · Обращение в пепел"
+    },
+    {
+      "id": "remnant16_",
+      "weapon_set": 0,
+      "additional_text": "Шаг 105 · Радиус сбора остатков\nОт шага 36"
+    },
+    {
+      "id": "remnant14",
+      "weapon_set": 0,
+      "additional_text": "Шаг 106 · Притяжение остатков"
+    },
+    {
+      "id": "jewel_slot2007",
+      "weapon_set": 0,
+      "additional_text": "Шаг 107 · Рубин · +1% к максимуму сопротивления огню, 7% ускорения регенерации жизни, 10% урона огнём."
+    },
+    {
+      "id": "energy_shield16",
+      "weapon_set": 0,
+      "additional_text": "Шаг 108 · Энергетический щит\nОт шага 37"
+    },
+    {
+      "id": "energy_shield35",
+      "weapon_set": 0,
+      "additional_text": "Шаг 109 · Слияние"
+    },
+    {
+      "id": "life_regeneration11",
+      "weapon_set": 0,
+      "additional_text": "Шаг 110 · Регенерация здоровья и урон\nОт шага 98"
+    },
+    {
+      "id": "AscendancyWitch1Small4",
+      "weapon_set": 0,
+      "additional_text": "В1 · Здоровье"
+    },
+    {
+      "id": "AscendancyWitch1Notable4",
+      "weapon_set": 0,
+      "additional_text": "В2 · Изменённая плоть"
+    },
+    {
+      "id": "AscendancyWitch1Small2",
+      "weapon_set": 0,
+      "additional_text": "В3 · Здоровье"
+    },
+    {
+      "id": "AscendancyWitch1Notable2",
+      "weapon_set": 0,
+      "additional_text": "В4 · Длань Беидата"
+    },
+    {
+      "id": "AscendancyWitch1Small3",
+      "weapon_set": 0,
+      "additional_text": "В5 · Здоровье"
+    },
+    {
+      "id": "AscendancyWitch1Notable3",
+      "weapon_set": 0,
+      "additional_text": "В6 · Воля Беидата"
+    },
+    {
+      "id": "AscendancyWitch1Small10",
+      "weapon_set": 0,
+      "additional_text": "В7 · Здоровье приспешников"
+    },
+    {
+      "id": "AscendancyWitch1Notable10",
+      "weapon_set": 0,
+      "additional_text": "В8 · Верная адская гончая"
+    }
+  ]
+}

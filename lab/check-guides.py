@@ -14,6 +14,50 @@ def digest(body):
     return hashlib.sha256(body).hexdigest()
 
 
+
+def validate_comparison(folder):
+    page = (folder/'compare/index.html').read_text(encoding='utf-8')
+    plans = {}
+    for key, asc in [('01J','Witch3'), ('06RJ','Witch3'), ('07','Witch3'), ('08','Witch2'), ('09','Witch1')]:
+        code = key[:2]
+        filename = f'{key}-200.build'
+        assert page.count(f'<article id="b{code}"') == 1
+        assert f'href="{code}.xml" download' in page
+        assert f'href="../plans/{filename}" download' in page
+        data = plans[code] = json.loads((folder/'plans'/filename).read_bytes())
+        assert data['ascendancy'] == asc
+        points = data['passives']
+        assert len(points) == len({p['id'] for p in points}) == 118
+        assert sum(p['id'].startswith('jewel_slot') for p in points[:110]) == 3
+        assert all(p['id'].startswith('Ascendancy' + asc) for p in points[-8:])
+        profile = folder/'compare'/(code+'.xml')
+        doc = ET.parse(profile)
+        assert doc.find('Build').get('level') == '90'
+        assert doc.find('Tree/Spec').get('ascendancyInternalId') == asc
+        skills = [s for s in doc.findall('Skills/SkillSet/Skill') if s.get('enabled')!='false' and not s.get('source')]
+        assert len(skills) == len(data['skills'])
+        by_id = {s['id'].split('/')[-1].lower(): s for s in data['skills']}
+        for group in skills:
+            gems = [g for g in group.findall('Gem') if g.get('enabled') != 'false']
+            meta = gems[0].get('nameSpec') == 'Blasphemy'
+            main = gems[1] if meta else gems[0]
+            key = 'SkillGem' + main.get('nameSpec').replace(' ', '')
+            skill = by_id.pop(key.lower())
+            if meta:
+                assert gems[1].get('nameSpec') in ('Despair', 'Vulnerability')
+                assert not skill['support_skills']
+                continue
+            assert len(skill['support_skills']) == len(gems)-1 <= 5
+            assert len({g['id'] for g in skill['support_skills']}) == len(skill['support_skills'])
+        assert not by_id
+        if code in ('06','07'):
+            assert profile.read_bytes() == (folder/'v2/budget'/f'{code}-budget.xml').read_bytes()
+    assert plans['06']['passives'] == plans['07']['passives']
+    for code in ('07', '08', '09'):
+        groups = {g['id'].split('/')[-1] for g in plans[code]['skills']}
+        assert {'SkillGemEviscerate','SkillGemEngage'} <= groups
+
+
 def validate_catalog(folder, files, data):
     """Check all public routes, stage assets, and the standalone level-90 and level-100 plans."""
     index = json.loads((folder/'v2/catalog.json').read_bytes())
@@ -371,6 +415,7 @@ def validate(folder):
     for name in ('guide','witch'):
         text=(folder/name/'index.html').read_text(encoding='utf-8')
         assert 'OLD_PATH' not in text and 'location.replace' in text
+    validate_comparison(folder)
     print('Local files verified:', len(files), flush=True)
     return files
 
@@ -379,6 +424,7 @@ def online(url, files):
     assert root.scheme=='https' and root.hostname and root.path.endswith('/')
     assert not root.query and not root.fragment and not root.username
     checks=list(files.items())+[('',files['index.html']), ('witch/',files['witch/index.html']), ('guide/',files['guide/index.html'])]
+    checks += [('compare/', files['compare/index.html'])]
     checks += [(k+'?'+files[k][:10], files[k]) for k in ('v2/guide.js','v2/guide.css','v2/catalog.json')]
     def worker(part):
         connection=http.client.HTTPSConnection(root.hostname, root.port, timeout=16)

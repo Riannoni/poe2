@@ -165,6 +165,7 @@ function header(){
     <div class="actions">
      <a class="download" href="./plans/${file}" download>${icon('download')}Скачать ${hero.peak?title:'.build'}</a>
      ${canShop()?jump('shopping','Покупки по уровням'):''}
+     <a class="compare-link" href="./compare/">Сравнить пять ведьм ↗</a>
      ${btn('install','Как установить план','help')}${btn('share','Скопировать ссылку с прогрессом','share')}
     </div>
   </div>`;
@@ -182,7 +183,7 @@ function shopping(){
  return `<details id="shopping"><summary>Что покупать по уровням · до 200 div</summary>
  <p>Один комплект для Хаоса и Потрошения. Купи его один раз. Цены в лиге Conquerors of Wraeclast на 21 декабря 2026 года. Ссылки открывают поиск аналогов. Сверяй уровень и требования конкретного лота.</p>
  <h3>64 · Сначала оружие и перчатки</h3>
- ${row('benehi','Благослонность','5 div','В левую руку I с 54-го. Нужно 44 силы и 62 ловкости. Ищи +14% к шансу крита и выше, ориентир по хаосу 152–341.')}
+ ${row('benehi','Благослонность','5 div','В левую руку I с 54-го. Нужно 44 силы и 62 ловкости. Ищи +14% к шансу крита и выше, в расчёте 126–344 хаосом, 282% силы поджога и «Прорыв» уровня 18. Проверь требования конкретного меча.')}
  <p>${ext(tradeUrl('bene'),'Все варианты меча')} · от 79 хаосов. Оставь два редких кольца.</p>
  ${row('howa','Длань мудрости и деяния','3 хаоса','Обычные витые обмотки. От 24 ловкости и интеллекта для экипировки. В расчёте сами перчатки дают +19 ловкости и +24 интеллекта.')}
  ${ev?row('tusk','Два «Зелёных бивня»','по 1 хаосу','Оба в комплект II. «Наступление» на RB привяжи только к нему. Для X на I подними качество «Потрошения» до 20%.'):''}
@@ -212,12 +213,12 @@ function shopping(){
 }
 function budgetOverview(){
  const ev=code==='07';
- return `<div class="stats"><div>${mark(ev?'X · удар одной рукой':'LB · урон/с')}<b>${ev?'26 938':'118 724'}</b></div><div>Щит<b>5 378</b></div><div>Мана/с на ${mark('LB')}<b>+166</b></div></div>
+ return `<div class="stats"><div>${mark(ev?'X · удар одной рукой':'LB · урон/с')}<b>${ev?'29 622':'130 554'}</b></div><div>Щит<b>4 962</b></div><div>Мана/с на ${mark('LB')}<b>+166</b></div></div>
  <div class="callout">На шагах 91–93 выбери ловкость. Вложи «Отчаяние» и «Возвышенное проклятие» в «Богохульство» вручную. Перед сбросом ${jump('transition','сравни деревья')} и проверь ${jump('links','профиль PoB')}.</div>
  <details><summary>Что проверено в Path of Building</summary>
  <p>90-й уровень, 2 412 здоровья, 1 169 маны, все четыре сопротивления по 75%. В комплекте I 114 силы, 103 ловкости и 200 интеллекта. Запас ловкости всего одно очко. При 145 духа остаётся ${budget.spirit}.</p>
  <p>Босс 82-го уровня в 2 м, 0% сопротивления хаосу до «Отчаяния», −20% после. Без шока и запаса свирепости. Конверсия «Благослонности» задана вручную в PoB 2 v0.26.0.</p>
- <p>${mark('A даёт 83 614 урона/с, непрерывное LB даёт 118 724. При исходных 50% сопротивления у цели LB даёт 69 256. В баланс маны включён «Проводящий клинок» по перезарядке.'+(ev?' Для X указан отдельный удар. Не все удары серии обязательно попадут в одну цель.':''))}</p>
+ <p>${mark('A даёт 91 941 урона/с, непрерывное LB даёт 130 554. При исходных 50% сопротивления у цели LB даёт 76 156. В баланс маны включён «Проводящий клинок» по перезарядке.'+(ev?' Для X указан отдельный удар. На X используй «Возвышенные заряды». При нехватке маны верни «Эффективность II». Не все удары серии обязательно попадут в одну цель.':''))}</p>
  </details>`;
 }
 function overview(){
@@ -513,7 +514,7 @@ const actions={
  share, install,
  close:()=>pane.close(),
  top:()=>navigate(route()),
- builds:()=>showDialog(pane,'Выбери билд','<div class="choices">'+Object.entries(index.builds).sort(([a],[b])=>index.order.indexOf(a)-index.order.indexOf(b)).map(([id,[name,style]])=>`
+ builds:()=>showDialog(pane,'Выбери билд','<a class="compare-link" href="./compare/">Маг крови, Инферналистка и Личи · 90 ур. ↗</a><div class="choices">'+Object.entries(index.builds).sort(([a],[b])=>index.order.indexOf(a)-index.order.indexOf(b)).map(([id,[name,style]])=>`
  <button data-hero="${id}"${active(code===id)}>${img(pic(id))}<span><b>${esc(name)}</b><small>${esc(style)}</small></span></button>`).join('')+'</div>'),
  stages:()=>showDialog(pane,'Этап развития','<div class="mobile-stages">'+stageNames().map((name,i)=>`<button data-stage="${i}"${active(chapter===i)}>${name}<small>ур. ${levelLabel(i)}</small></button>`).join('')+'</div>'),
  contents:()=>showDialog(pane,'Содержание','<nav class="mini-toc">'+tocRows()+'</nav>'),

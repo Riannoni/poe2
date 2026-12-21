@@ -8,17 +8,21 @@ import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-from endplans import GEAR, IDS, NAMES
+from endplans import GEAR, IDS as PLAN_IDS, NAMES as PLAN_NAMES
+
+IDS = copy.deepcopy(PLAN_IDS)
+IDS['gems']['Heightened Charges'] = 'Metadata/Items/Gem/SupportGemTwofold'
+NAMES = dict(PLAN_NAMES, **{'Heightened Charges':'Возвышенные заряды'})
 
 KIT = {
     'Cataclysm Bite': 'Оплавленный короткий меч\nКачество 20%. +4 к уровню умений ближнего боя, +23% скорости атаки, 19–31 физического урона, 69–127 огнём и 1–212 молнией. 37 здоровья за убийство. Руна агонии Фенумы даёт 13% дополнительного урона хаосом.',
-    'Benevolence': 'Благослонность · меч командира\nЛевая рука комплекта I. Качество 20%, +14,71% к шансу критического удара, 152–341 хаосом. «Воплощение хаоса» даёт конверсию. Безупречная руна шторма.',
+    'Benevolence': 'Благослонность · меч командира\nЛевая рука комплекта I. Качество 20%, +14,25% к шансу критического удара, 126–344 хаосом, 282% силы поджога. «Воплощение хаоса» даёт конверсию. Безупречная руна шторма.',
     'Grim Shroud': 'Нечестивое облачение\nЦель 694 щита с качеством 20%. +240 здоровья, +70 щита, +100% щита и +40% к броне, уклонению и щиту суммарно с рун. Сопротивления +37% огню, +35% молнии, +21% хаосу.',
     'Brood Peak': 'Тиара волшебника\nЦель 403 щита с качеством 20% и большой руной железа. +163 здоровья, +68 щита, +100% щита. Сопротивления +29% огню, +35% молнии, +22% хаосу.',
     'Hand of Wisdom and Action': 'Длань мудрости и деяния · витые обмотки\n+19 ловкости, +24 интеллекта. При 200 интеллекта перчатки добавляют 10–100 молнии к атакам. За каждые 20 ловкости ещё 1% скорости атаки.',
     'Grim Spark': 'Сандалии хранителя песков\nЦель 322 щита с качеством 20% и большой руной железа. +30% скорости передвижения, +58 щита, +79% щита. Сопротивления +40% огню, +36% холоду, +34% молнии.',
     'Invasion Locket': 'Ремень из пластин\n2 ячейки оберегов, +175 здоровья, +106 маны, +30 силы, +171 брони. Сопротивления +32% молнии, по +17% огню и хаосу. +9% к скорости восстановления маны от флаконов.',
-    'Spirit Braid': 'Звёздный амулет\n+3 к уровню умений ближнего боя, +45 духа, +36% максимума щита, +61% регенерации маны, +7 ко всем характеристикам. Помазание «Древняя эгида».',
+    'Spirit Braid': 'Звёздный амулет\n+3 к уровню умений ближнего боя, +45 духа, +36% максимума щита, +61% регенерации маны, +7 ко всем характеристикам. Помазание «Острый клинок» для редких врагов и боссов. С «Древней эгидой» на 416 щита больше.',
     'Horror Gyre': 'Кольцо с аметистом\n+120 здоровья, +98 маны, 1–32 молнии к атакам, +58% регенерации маны. Сопротивления +37% холоду и суммарно +27% хаосу.',
     'Glyph Whorl': 'Радужное кольцо\n+131 здоровья, +88 маны, 3–56 молнии к атакам, +24 интеллекта, +52% регенерации маны. +10% ко всем сопротивлениям стихиям и ещё +43% холоду.',
 }
@@ -32,11 +36,16 @@ ORDER = ['Charged Slash', 'Sand Scour', 'Eviscerate', 'Engage', 'Blade Conduit',
          'Skewer', 'Rending Dash', 'Blasphemy', 'Time of Need', 'Convalescence']
 
 
+TEAR = ('«Прорыв сквозь реальность» даёт сам меч. Удерживай X до готовности оружия и нажми LT+X возле босса. '
+        'Поставь «Обжигающее пламя III», «Поджог III», «Власть хаоса». Если есть ещё гнёзда, добавь «Бой вплотную II» и «Мастерство огня». '
+        'Профиль рассчитан на встроенное умение 18-го уровня и четыре поддержки. На базовом мече оно может быть ниже.')
+
+
 def skills(root, ev):
     tips = {
         'Charged Slash': ('A', 'С предметами уровень 27. Перед серией LB ударь A дважды для шанса шока от «Сияния Иш».'),
         'Sand Scour': ('X', 'Для вращения удерживай X и нажми A.'),
-        'Eviscerate': ('X', 'Только комплект I. Уровень 28 с мечом, амулетом и мастерством. Запускай серию после накопления зарядов ярости.'),
+        'Eviscerate': ('X', 'Только комплект I. Уровень 28 с мечом, амулетом и мастерством. Дождись зарядов. С «Возвышенными зарядами» расход 193 маны. Если её не хватает, верни «Эффективность II» в третье гнездо для расхода 101.'),
         'Engage': ('RB', 'Только комплект II, два «Зелёных бивня». Для трёх зарядов нужен камень 16. После попадания дождись зарядов и нажми X.'),
         'Blade Conduit': ('LT+RB' if ev else 'RB', 'Ставь рядом с боссом, когда он остановится.'),
         'Skewer': ('LB', 'С предметами уровень 27. Для непрерывной серии оставь «Эффективность II» пятой.'),
@@ -84,12 +93,16 @@ def build_plan(code, doc, hero, base):
     spec = doc.find('Tree/Spec')
     assert spec.get('ascendancyInternalId') == base['ascendancy']
     items = {i.get('id'): i.text.strip().splitlines() for i in doc.findall('Items/Item')}
+    if not ev:
+        assert 'Tear Through Reality' in [g[0].get('nameSpec') for g in doc.findall('Skills/SkillSet/Skill') if g.get('source')]
     inventory = []
     for slot in doc.findall('Items/ItemSet/Slot'):
         if slot.get('itemId')=='0': continue
         kind, x = IDS['slots'][slot.get('name')]
         item = items[slot.get('itemId')][1]
         tip = KIT[item] if item in KIT else GEAR[item]
+        if item == 'Benevolence' and not ev:
+            tip += '\n'+TEAR
         inventory.append(dict(inventory_id=kind,slot_x=x,additional_text=tip))
     assert len(inventory) == len({(i['inventory_id'],i['slot_x']) for i in inventory}) == (17 if ev else 15)
     jewels = {int(s.get('nodeId')):JEWELS[items[s.get('itemId')][1]] for s in spec.findall('Sockets/Socket') if s.get('itemId')!='0'}
@@ -134,7 +147,7 @@ def build_plan(code, doc, hero, base):
     return graph,out
 
 
-REPORT = Path(__file__).resolve().parents[2] / 'lab/results/v2.7'
+REPORT = Path(__file__).resolve().parents[2] / 'lab/results/v2.8'
 ICONS = ('MoltenShortsword', 'Benevolence', 'VileRobe', 'MagusTiara', 'HandOfWisdomAndAction',
          'SandswornSandals', 'PlateBelt', 'StellarAmulet', 'AmethystRing', 'PrismaticRing')
 LEVELS = (79,54,65,61,33,75,52,63,56,65)
@@ -144,7 +157,7 @@ def apply_budget(site, code, entry, groups):
     """Build the in-game plan and the level 90 guide from one verified PoB."""
     ev = code == '07'
     profile = code+'-budget'
-    xml = (REPORT/(profile+'.xml')).read_bytes()
+    xml = (REPORT/(code+'.xml')).read_bytes()
     doc = ET.fromstring(xml)
     base = json.loads((site/'plans'/entry['peak']['file']).read_bytes())
     graph, plan = build_plan(code, doc, entry, base)
@@ -160,10 +173,15 @@ def apply_budget(site, code, entry, groups):
                      'До этого продолжай план «Карты».')
     entry['stages'][6]['goal'] += (' С 78-го при 137 интеллекта подними оба камня проклятия до 18. '
                                    'С 84-го можно использовать камни 19-го уровня.')
+    if not ev:
+        stage['boss'] = ('На неподвижной цели удерживай X до готовности оружия. Вместо A нажми LT+X и вернись к LB. '
+                         'Если X перевёл в стойку песка, разрыв не откроется. На подвижной цели сразу используй A и LB.')
     stage['gear'] = []
     for i, (full,icon,level) in enumerate(zip(KIT.values(), ICONS, LEVELS, strict=True)):
         name, desc = full.split('\n')
         info = 'С '+str(level)+'-го уровня · '+desc
+        if i == 1 and not ev:
+            info += ' · ' + TEAR
         if ev and i < 2:
             info += ' · Набор II · «Зелёный бивень» для «Наступления». Используй два таких меча.'
         stage['gear'].append([name.split(' · ')[0], 'Item'+icon, info, i in (1,4)])
@@ -184,6 +202,8 @@ def apply_budget(site, code, entry, groups):
         assert all(g in groups for g in row['supports'])
         row['tip'] = 'Камень '+native['additional_text'].split(' · Камень ',1)[1]
         assert row['tip'].startswith('Камень '+first.get('level')+'/'+first.get('quality')+'.')
+        if name == 'Sand Scour':
+            row['tip'] += ' ' + TEAR
         stage['skills'].append(row)
     assert not rows
     align_campaign(site, entry, ev)
@@ -196,7 +216,7 @@ def align_campaign(site, entry, ev):
     maps['gear'] = copy.deepcopy(maps['gear'])
     for dest in (act, maps):
         dest['gear'][1][2] = ('С 54-го уровня · 44 силы и 62 ловкости · Воплощение хаоса · '
-                              'ориентир для покупки 152–341 хаосом и +14% к шансу крита или выше. '
+                              'ориентир 126–344 хаосом и +14% к шансу крита или выше. '
                               'Если меч уже есть, сначала проверь остальные слоты.')
         dest['gear'][4] = funded['gear'][4].copy()
     maps['gear'][2] = funded['gear'][2].copy()

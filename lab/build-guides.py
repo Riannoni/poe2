@@ -201,6 +201,14 @@ def main():
         (site/'v2'/name).write_bytes(b)
     assert '?rev' not in html
     (site/'index.html').write_text(html)
+    comparison = ROOT/'lab/results/v2.8'
+    from comparison import render_comparison
+    shutil.copytree(UI/'compare', site/'compare')
+    render_comparison(site, comparison)
+    for key in ('01', '06', '07', '08', '09'):
+        shutil.copyfile(comparison/(key+'.xml'), site/'compare'/(key+'.xml'))
+    for code in ('01J-200', '08-200', '09-200'):
+        shutil.copyfile(comparison/(code+'.build'), site/'plans'/(code+'.build'))
     for sub in ('guide','witch'):
         (site/sub/'index.html').write_text((UI/'legacy.html').read_text().replace('OLD_PATH',sub).replace('__GUIDE_ROOT__',args.prefix))
     print('7 guides, 59 stages,',len(assets),'images,',len(resources['catalog.json']),'bytes in catalog')
