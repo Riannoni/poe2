@@ -206,7 +206,8 @@ def main():
     shutil.copytree(UI/'compare', site/'compare')
     render_comparison(site, comparison)
     for key in ('01', '06', '07', '08', '09'):
-        shutil.copyfile(comparison/(key+'.xml'), site/'compare'/(key+'.xml'))
+        profile = site/'v2/budget'/(key+'-budget.xml') if key in ('06','07') else comparison/(key+'.xml')
+        shutil.copyfile(profile, site/'compare'/(key+'.xml'))
     for code in ('01J-200', '08-200', '09-200'):
         shutil.copyfile(comparison/(code+'.build'), site/'plans'/(code+'.build'))
     for sub in ('guide','witch'):

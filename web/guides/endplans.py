@@ -10,8 +10,22 @@ import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
+from single_pair import single_pair
+
 REPORT = Path(__file__).resolve().parents[2] / 'lab/results/v2.5'
 IDS = json.loads(Path(__file__).with_suffix('.json').read_text(encoding='utf-8'))
+IDS['gems']["Sniper's Mark"] = 'Metadata/Items/Gems/SkillGemSnipersMark'
+
+
+def planner_groups(root):
+    # The optional mark is disabled for baseline DPS but belongs in the guide.
+    for group in root.findall('Skills/SkillSet/Skill'):
+        if group.get('source'):
+            continue
+        if group.get('enabled') != 'false' or group.find('Gem').get('nameSpec') == "Sniper's Mark":
+            yield group
+
+
 # hero key -> profile, name, public route
 END_PROFILES = {
     '01': ('01J-100-mh-charge-storm', 'Грозовой лич', '01'),
@@ -22,7 +36,7 @@ NAMES = {
     'Charged Slash': 'Заряженный разрез', 'Skewer': 'Пронзание', 'Blade Conduit': 'Проводящий клинок',
     'Sand Scour': 'Песчаное очищение', 'Rending Dash': 'Разрывающий рывок',
     'Time of Need': 'Час нужды', 'Convalescence': 'Оздоровление', 'Herald of Thunder': 'Вестник грома',
-    'Eviscerate': 'Потрошение', 'Engage': 'Наступление', 'Despair': 'Отчаяние',
+    'Eviscerate': 'Потрошение', "Sniper's Mark": 'Метка снайпера', 'Despair': 'Отчаяние',
     'Blasphemy': 'Богохульство', 'Withering Presence': 'Истощающее присутствие',
     'Lightning Attunement': 'Власть молний', 'Chaos Attunement': 'Власть хаоса',
     'Rapid Attacks II': 'Быстрые атаки II', 'Magnified Area II': 'Увеличенная область II',
@@ -37,7 +51,7 @@ NAMES = {
 GEAR = {
     'Apex Blade': 'Мессер\nКачество 20%, уровень предмета от 82. +175% физического урона, ещё 36–62 физического и 10–225 молнии. +27% скорости атаки, 64% увеличения шанса критического удара, +4 к уровню умений ближнего боя.',
     'Benevolence': 'Благослонность · меч командира\nКачество 20%, +15% к шансу критического удара и 155–365 добавленного хаоса. Для полной конверсии оставь в левой руке первого комплекта.',
-    'Greentusk': 'Зелёный бивень · алтарный меч\nКачество 20%, 10–17 физического, 13% скорости атаки и 16 ловкости. Для «Наступления» во втором комплекте.',
+
     'Field Helmet': 'Тиара Камасы\nКачество 20%, +72 щита, +100% щита и +175 жизни. По 44% сопротивления огню и холоду, 26% хаосу.',
     'Field Body Armour': 'Одеяние причастия\nКачество 20%, +95 щита, +108% щита и +245 жизни. По 44% сопротивления огню и молнии, 26% хаосу.',
     'Hand of Wisdom and Action': 'Длань мудрости и деяния\nПо 20 ловкости и интеллекта. 1% скорости атаки за 20 ловкости и 1–10 урона молнией к атакам за 20 интеллекта.',
@@ -150,7 +164,7 @@ def _skills(root, key, row):
     evade = key == '07'
     storm = key == '01'
     buttons = {'Charged Slash':'A', 'Skewer':'LB', 'Rending Dash':'Y', 'Sand Scour':'X',
-               'Eviscerate':'X', 'Engage':'RB', 'Blade Conduit':'LT+RB' if evade else 'RB'}
+               'Eviscerate':'X', "Sniper's Mark":'LT+RB', 'Blade Conduit':'RB'}
     comments = {
         'Charged Slash': f"С предметами уровень {row['A уровень']}. " + (
             'На боссе бей без стойки.' if storm else 'Начни бой с A для шанса шока от «Сияния Иш».'),
@@ -161,17 +175,15 @@ def _skills(root, key, row):
         'Time of Need': 'Включи вместе с «Вестником грома».' if storm else 'Сохрани вместе с обеими аурами.',
         'Convalescence': 'Вторая панель. Восстанови щит при просадке.',
         'Herald of Thunder': 'Используй при зачистке.',
-        'Eviscerate': 'На комплекте I. С вещами, мастерством и «Призмой» уровень 31. Начинай X после получения зарядов.',
-        'Engage': 'Только комплект II, два «Зелёных бивня». После попадания дождись зарядов и нажми X.',
-        'Blade Conduit': ('Только комплект I. ' if evade else '') + 'Поставь заряженную землю в упор, когда цель остановится.',
+        'Eviscerate': 'С вещами, мастерством и «Призмой» уровень 31. X по готовности. Нужен хотя бы один заряд ярости.',
+        "Sniper's Mark": 'По желанию. Крит по отмеченной уникальной цели даёт 3 заряда. Бей A или LB и без метки.',
+        'Blade Conduit': 'Поставь заряженную землю в упор, когда цель остановится.',
         'Withering Presence': 'Оставайся рядом с целью. Пять интервалов в модели занимают около 7,1 с.',
     }
     active = {}
     file_rows = {}
     manual = ''
-    for group in root.findall('Skills/SkillSet/Skill'):
-        if group.get('source') or group.get('enabled') == 'false':
-            continue
+    for group in planner_groups(root):
         gems = [g for g in group.findall('Gem') if g.get('enabled') != 'false']
         name, *supports = [g.get('nameSpec') for g in gems]
         assert name not in active and len(supports) == len(set(supports)) <= 5
@@ -196,8 +208,8 @@ def _skills(root, key, row):
         assert all('/SupportGem' in g['id'] for g in linked)
         file_rows[name] = dict(id=IDS['gems'][skill], additional_text=title + ' · ' + tip,
                                support_skills=linked)
-    order = ['Charged Slash','Sand Scour','Eviscerate','Engage','Blade Conduit','Skewer','Rending Dash',
-             'Herald of Thunder','Blasphemy','Withering Presence','Time of Need','Convalescence']
+    order = ['Charged Slash','Sand Scour','Eviscerate','Blade Conduit','Skewer','Rending Dash',
+             'Herald of Thunder','Blasphemy','Withering Presence','Time of Need','Convalescence',"Sniper's Mark"]
     names = [name for name in order if name in active]
     assert set(names) == set(active)
     assert len(names) + bool(manual) == int(row['Мест умений']) <= 9
@@ -221,7 +233,8 @@ def make_endplans(site, heroes, *, report=REPORT):
         code = profile.split('-')[0] + '-max'
         row = summary[profile]
         assert [int(row[k]) for k in ('Уровень','Пассивки','Восхождение')] == [100,123,8]
-        root = ET.parse(report / 'PoB' / (profile+'.xml'))
+        xml = (report / 'PoB' / (profile+'.xml')).read_bytes()
+        root = ET.fromstring(single_pair(xml) if key == '07' else xml)
         assert root.find('Build').get('level') == '100'
         spec = root.find('Tree/Spec')
         assert spec.get('ascendancyInternalId') == 'Witch3'
@@ -233,7 +246,7 @@ def make_endplans(site, heroes, *, report=REPORT):
         rotation = {
             '01': 'Два мессера. На группах X → A. На боссе поставь RB, бей A без стойки. LB для сближения.',
             '06R': 'Мессер и «Благослонность». На группах X → A. На боссе RB, затем A и серия LB в упор. Сними «Оздоровление».',
-            '07': 'На II два «Зелёных бивня», только RB. На I мессер и «Благослонность», кнопки X, A, LB, Y и LT+RB. Попади RB, дождись зарядов и нажми X. Сними «Час нужды».',
+            '07': 'Мессер и «Благослонность». A и LB для основного урона. RB ставит клинок. После добивания через Y нажми X. На боссе метка на LT+RB по желанию. Сними «Час нужды».',
         }[key]
         if manual:
             rotation += ' ' + manual + ' Добавь «Истощающее присутствие» с «Продлением II» и «Ясностью ума II».'

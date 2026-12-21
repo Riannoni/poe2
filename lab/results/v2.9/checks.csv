@@ -1,0 +1,31 @@
+﻿Профиль;Умение;Уровень;Стоимость в мане;Один удар;Прямой урон/с;Баланс маны/с при повторении
+07-200;Charged Slash;27;73;12345.42;91940.57;185.47
+07-200;Skewer;27;134;31540.95;130553.93;179.97
+07-200;Rending Dash;25;93;13878.09;;424.14
+07-200;Blade Conduit;15;60;13553.85;;443.31
+07-200;Eviscerate;28;193;29621.76;;-255.2
+07-200;Sniper's Mark;7;25;0;;453.14
+07-100-ma-wither-event;Charged Slash;27;73;25698.83;223686.26;326.6
+07-100-ma-wither-event;Skewer;27;134;65657.79;321249.34;316.48
+07-100-ma-wither-event;Rending Dash;25;93;28543.28;;611.14
+07-100-ma-wither-event;Blade Conduit;15;60;27877.69;;630.31
+07-100-ma-wither-event;Eviscerate;31;124;77174.56;;94.83
+07-100-ma-wither-event;Sniper's Mark;7;25;0;;640.14
+07-100-ma-warm-event;Charged Slash;27;73;20559.06;178949.01;326.6
+07-100-ma-warm-event;Skewer;27;134;52526.23;256999.47;316.48
+07-100-ma-warm-event;Rending Dash;25;93;22834.62;;611.14
+07-100-ma-warm-event;Blade Conduit;15;60;22302.16;;630.31
+07-100-ma-warm-event;Eviscerate;31;124;61739.65;;94.83
+07-100-ma-warm-event;Sniper's Mark;7;25;0;;640.14
+07-100-ma-normal-r0;Charged Slash;27;73;20927.07;170422.74;369.46
+07-100-ma-normal-r0;Skewer;27;134;53609.31;243739.85;362.08
+07-100-ma-normal-r0;Rending Dash;25;93;23301.56;;633.54
+07-100-ma-normal-r0;Blade Conduit;15;60;22756.39;;652.71
+07-100-ma-normal-r0;Eviscerate;31;124;63046.95;;160.16
+07-100-ma-normal-r0;Sniper's Mark;7;25;0;;662.54
+07-90-ma-normal-r0;Charged Slash;27;73;17984.81;146461.97;262.96
+07-90-ma-normal-r0;Skewer;27;134;45948.75;208910.42;255.58
+07-90-ma-normal-r0;Rending Dash;25;93;19975.71;;527.04
+07-90-ma-normal-r0;Blade Conduit;15;60;19509.89;;546.21
+07-90-ma-normal-r0;Eviscerate;31;124;54008.46;;53.66
+07-90-ma-normal-r0;Sniper's Mark;7;25;0;;556.04

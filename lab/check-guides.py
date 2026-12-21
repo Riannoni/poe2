@@ -34,14 +34,15 @@ def validate_comparison(folder):
         doc = ET.parse(profile)
         assert doc.find('Build').get('level') == '90'
         assert doc.find('Tree/Spec').get('ascendancyInternalId') == asc
-        skills = [s for s in doc.findall('Skills/SkillSet/Skill') if s.get('enabled')!='false' and not s.get('source')]
+        skills = [s for s in doc.findall('Skills/SkillSet/Skill') if not s.get('source')
+                  and (s.get('enabled')!='false' or s.find('Gem').get('nameSpec')=="Sniper's Mark")]
         assert len(skills) == len(data['skills'])
         by_id = {s['id'].split('/')[-1].lower(): s for s in data['skills']}
         for group in skills:
             gems = [g for g in group.findall('Gem') if g.get('enabled') != 'false']
             meta = gems[0].get('nameSpec') == 'Blasphemy'
             main = gems[1] if meta else gems[0]
-            key = 'SkillGem' + main.get('nameSpec').replace(' ', '')
+            key = 'SkillGem' + main.get('nameSpec').replace(' ', '').replace("'", '')
             skill = by_id.pop(key.lower())
             if meta:
                 assert gems[1].get('nameSpec') in ('Despair', 'Vulnerability')
@@ -55,7 +56,17 @@ def validate_comparison(folder):
     assert plans['06']['passives'] == plans['07']['passives']
     for code in ('07', '08', '09'):
         groups = {g['id'].split('/')[-1] for g in plans[code]['skills']}
-        assert {'SkillGemEviscerate','SkillGemEngage'} <= groups
+        assert 'SkillGemEviscerate' in groups
+        assert ('SkillGemEngage' in groups) == (code != '07')
+        assert ('SkillGemSnipersMark' in groups) == (code == '07')
+    for profile in [folder/'compare/07.xml', *(folder/'v2/maximum').glob('07-*.xml')]:
+        root = ET.parse(profile)
+        assert not any('Greentusk' in i.text for i in root.findall('Items/Item'))
+        assert all(i.get('itemId')=='0' for i in root.findall('Items/ItemSet/Slot')
+                   if i.get('name') in ('Weapon 1 Swap','Weapon 2 Swap'))
+        assert not root.findall(".//Gem[@nameSpec='Engage']")
+        mark, = root.findall(".//Skill/Gem[@skillId='SnipersMarkPlayer']/..")
+        assert mark.get('enabled')=='false' and mark.find('Gem').get('level')=='7'
 
 
 def validate_catalog(folder, files, data):
@@ -163,7 +174,7 @@ def validate_catalog(folder, files, data):
             assert all(x in [g.get('nameSpec') for g in xml.findall('.//Skill/Gem')]
                        for x in ('Blasphemy','Despair','Heightened Curse','Clarity II'))
             hands = {s['inventory_id'] for s in funded['inventory_slots']} & {'Weapon2','Offhand2'}
-            assert hands == ({'Weapon2','Offhand2'} if code=='07' else set())
+            assert not hands
             for i, level in [(5,64),(6,75)]:
                 gear = entry['stages'][i]['gear']
                 byslot = {item['inventory_id']:item['additional_text'].splitlines()[0]
@@ -191,6 +202,10 @@ def validate_catalog(folder, files, data):
                 links = gem['supports']
                 assert len(links)==len(set(links))<=5 and all(s in index['groups'] for s in links)
                 shown[gem['id']] = links
+            if code=='07' and i>=2:
+                keys = {g['id']:g['key'] for g in stage['skills']}
+                assert keys['SkillGemBladeConduit']=='RB' and keys['SkillGemSnipersMark']=='LT+RB'
+                assert keys['SkillGemEviscerate']=='X' and 'SkillGemEngage' not in keys
             if code not in profiles:
                 assert shown == {g['id']:g['supports'] for g in source['stages'][i]['skills']}
                 continue
@@ -390,13 +405,13 @@ def validate(folder):
                     lo,hi=g.get('level_interval',[1,100])
                     return lo <= level <= hi
                 swap={i['inventory_id'] for i in plan['inventory_slots'] if available(i)} & {'Weapon2','Offhand2'}
-                assert swap==({'Weapon2','Offhand2'} if code=='07' and level>=41 else set())
+                assert not swap
                 rows=[g for g in plan['skills'] if available(g)]
                 active={g['id'].split('/')[-1]:[s for s in g.get('support_skills',[]) if available(s)] for g in rows}
                 assert len(active)==len(rows) and len(rows)+int(level>=66)<=9, (code,level,active)
                 for gem,has in [('Skewer',level>=22),('BladeConduit',level>=31),('SandScour',level<41),
-                                ('Eviscerate',level>=41),('Engage',level>=41 and code=='07'),
-                                ('SnipersMark',level>=41 and code=='07M'),('Convalescence',False)]:
+                                ('Eviscerate',level>=41),('Engage',False),
+                                ('SnipersMark',level>=41),('Convalescence',False)]:
                     assert ('SkillGem'+gem in active)==has, (code,level,gem)
                 for v in active.values():
                     assert len({g['id'] for g in v})==len(v)<=5
