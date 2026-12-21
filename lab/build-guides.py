@@ -14,6 +14,8 @@ UI = ROOT / 'web/guides'
 PLANS = ROOT / 'builds/witch'
 sys.path.insert(0, str(UI))
 from export_daggers import revise
+from export_chaos import revise_chaos
+from chaos_routes import extra_plans
 from jewel_endgame import variant
 
 NAMES = ['Грозовой лич', 'Лич теневых клинков', 'Хрономант с мечами',
@@ -83,7 +85,13 @@ def make_data(site, assets):
         assert len(plan['passives']) == len(path['steps'])+8
         for s,p in zip(path['steps'],plan['passives']):
             assert p['additional_text'].splitlines()[0]==f"Шаг {s['n']} · {s['name']}"
-        if key in ['02','05']:
+        if key in ('06','06R'):
+            storm = read(UI/'01j'/'01J.build')
+            plan = revise_chaos(key, plan, storm)
+            assert plan['passives'] == read(src)['passives']
+            for folder in ('plans','witch'):
+                (site/folder/src.name).write_text(json.dumps(plan,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+        elif key in ['02','05']:
             plan = revise(plan)
             for field in ('passives','ascendancy','name'):
                 assert plan[field]==read(src)[field]
@@ -103,6 +111,8 @@ def make_data(site, assets):
             g = trees['maps'][key]
             guide['maps'] = dict(nodes=[[s['name'],s['from'],*pos,s['id']] for s,pos in zip(steps,g['nodes'])],
                                  edges=g['edges'])
+        if key in ('06','06R'):
+            extra_plans(key, plan, path, guide, UI, site, storm)
         graph = trees[key]
         if isinstance(graph,str):
             graph=trees[graph]
@@ -170,7 +180,7 @@ def main():
     # Keep the migration guide and downloadable PoB profiles at their original URLs.
     shutil.copytree(UI/'01j',site/'01j')
     payload=make_data(site,assets)
-    resources={'guide.js':(UI/'guide.js').read_bytes(),'guide.css':(UI/'guide.css').read_bytes(),'heroes.json':payload}
+    resources={'guide.js':(UI/'guide.js').read_bytes()+b'\n'+(UI/'chaos.js').read_bytes(),'guide.css':(UI/'guide.css').read_bytes(),'heroes.json':payload}
     html=(UI/'index.html').read_text().replace('__GUIDE_ROOT__',args.prefix)
     for name,b in resources.items():
         html=html.replace(name+'?rev',name+'?'+hashlib.sha256(b).hexdigest()[:10])

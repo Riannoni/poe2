@@ -287,3 +287,51 @@ dialog:has(.fulltree){width:min(1060px,96vw)}
 #tree details{scroll-margin-top:calc(var(--nav) + 60px)}
 #tree details details{margin-bottom:5px}
 #tree .all{white-space:normal;height:auto;min-height:40px}
+
+/* Лич хаоса */
+.choice{margin-top:19px;border:1px solid var(--edge);background:var(--card);border-radius:13px;padding:16px 19px}
+.variant,.kit,.route-options{display:flex;gap:8px}
+.variant button,.kit button,.route-options button{flex:1;min-width:0;border-radius:8px;color:var(--muted);background:#10131a;border:1px solid var(--edge);padding:10px 12px;line-height:1.35;font-size:14px}
+.variant button{text-align:left}
+.variant b,.variant small{display:block}
+.variant b{font-size:16px}
+.variant small{margin-top:3px}
+.choice [aria-current],.route-options [aria-current]{background:rgba(var(--shine),.12);color:var(--glow);border-color:rgba(var(--shine),.47)}
+.choice button:hover,.route-options button:hover{border-color:var(--gold)}
+.choice p,.outfit p,.advice p,.loot p{font-size:14px;line-height:1.56;margin:7px 0;color:var(--text)}
+.outfit,.advice{padding:12px 15px;border-radius:9px;background:rgba(var(--shine),.062);margin:14px 0}
+.kit{margin:10px 0}
+.kit button{padding:8px;font-size:13px}
+.choice nav{border-top:1px solid var(--edge);margin-top:12px;display:flex;gap:6px 21px;flex-wrap:wrap;padding-top:9px}
+.choice a,.db{font-weight:550;font-size:14px;color:var(--glow)}
+.choice nav a{padding:5px 0}
+.db .icon{height:13px;width:13px;vertical-align:middle}
+.choice a:hover,.db:hover{text-decoration:underline}
+.advice b,.outfit b,.slot-head,.route-options+p b{color:var(--gold)}
+.route-options{margin:15px 0 9px;gap:5px}
+.route-options button{padding:9px 5px;font-size:13px}
+.route-options~.all+small{display:block;margin-top:8px}
+#jewels p,.uniques p{margin:10px 0;line-height:1.57}
+#jewels details:not([open])>summary:after{transform:rotate(45deg)}
+#jewels,#transition{scroll-margin-top:calc(var(--nav) + 10px)}
+.loot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;align-items:start;margin:12px 0}
+.loot details:last-child{margin:0}
+.loot summary{min-height:62px;padding:12px 0}
+.loot summary span{flex:0 0 106px;color:var(--muted);font-weight:450}
+.loot summary b{font-size:14px;font-weight:550}
+.loot details[open] p{margin:0}
+body[data-build="06"] #numbers{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:850px){.loot{grid-template-columns:1fr}}
+@media(max-width:550px){
+ .choice{padding:12px}
+ .variant button{padding:9px 7px}
+ .variant b{font-size:14px}
+ .variant small,.kit button{font-size:12px}
+ .choice nav{gap:4px 14px}
+ .choice nav a{font-size:13px}
+ .loot summary span{flex:0 0 30%}
+ .loot summary{gap:10px}
+ body[data-build="06"] #numbers{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .choice p{font-size:13px}
+ .outfit,.advice{padding:10px}
+}

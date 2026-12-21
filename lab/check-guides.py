@@ -118,6 +118,53 @@ def validate(folder):
             assert all(s[k] for k in ('clear','boss','goal','skills'))
             for gem in s['skills']:
                 assert gem['id']+'.webp' in art and len(gem['supports']) <= 5
+    # Match each chaos download to its tree and the skills shown for each checkpoint.
+    route = data['06']
+    for code in ('06','06R'):
+        hero = data[code]
+        base = json.loads((folder/'plans'/hero['file']).read_bytes())
+        for key,slots in [('file',[65]),('pairFile',[49,65]),('lateFile',[76]),('respec',[61,101,106])]:
+            alt = json.loads((folder/'plans'/hero[key]).read_bytes())
+            assert len(alt['passives']) == len({p['id'] for p in alt['passives']}) == 131
+            assert alt['passives'][-8:] == base['passives'][-8:]
+            assert [i for i,p in enumerate(alt['passives'],1) if p['id'].startswith('jewel_slot')] == slots
+            if key != 'lateFile':
+                assert alt['skills'] == base['skills']
+            if key == 'pairFile':
+                tree = route['pair']
+                assert len(tree['nodes']) == len({n[5] for n in tree['nodes']}) == 123
+                edges = {tuple(sorted(e)) for e in tree['edges']}
+                for i,(name,prev,x,y,major,node_id) in enumerate(tree['nodes'],1):
+                    assert (i == 1 and prev == 0) or (0 < prev < i and (prev,i) in edges)
+                    assert alt['passives'][i-1]['additional_text'].splitlines()[0] == f'Шаг {i} · {name}'
+            if key == 'lateFile':
+                assert [p['id'] for p in alt['passives'][:-8]] == [base['passives'][old-1]['id'] for old,_ in route['late']]
+            checkpoints = [15,31,45,53,60,65,75,90]
+            for level in range(1,101):
+                def available(g):
+                    lo,hi = g.get('level_interval',[1,100])
+                    return lo <= level <= hi
+                rows = [g for g in alt['skills'] if available(g)]
+                active = {g['id'].split('/')[-1]:[s for s in g.get('support_skills',[]) if available(s)] for g in rows}
+                assert len(active) == len(rows) and len(rows)+int(level>=66) <= 9
+                assert ('SkillGemSkewer' in active) == (level >= 22)
+                assert ('SkillGemBladeConduit' in active) == (level >= 31)
+                assert ('SkillGemElementalWeakness' in active) == (45 <= level <= 53)
+                assert 'SkillGemEarthrend' not in active
+                for name,supports in active.items():
+                    ids = {s['id'].split('/')[-1] for s in supports}
+                    assert len(ids) == len(supports) <= 5
+                    if name in ('SkillGemChargedSlash','SkillGemSkewer','SkillGemSandScour'):
+                        assert ('SupportGemChaosInfusion' in ids) == (level >= (66 if key=='lateFile' else 54))
+                if level in checkpoints:
+                    index = checkpoints.index(level)
+                    guide = data['01'] if key=='lateFile' and index in (4,5) else hero
+                    shown = {g['id']:g['supports'] for g in guide['stages'][index]['skills']}
+                    if level>=66:
+                        assert shown.pop('SkillGemBlasphemy')[0] == 'Отчаяние'
+                        shown['SkillGemDespair'] = []  # Manual insertion into Blasphemy in the client.
+                    links = {k:[g['additional_text'].split(' · ')[0] for g in v] for k,v in active.items()}
+                    assert links == shown, (code,key,level,links,shown)
     for f in folder.rglob('*.xml'):
         assert ET.parse(f).getroot().tag=='PathOfBuilding2', f
     for f in folder.rglob('*.zip'):
