@@ -471,6 +471,48 @@ def validate(folder):
                         shown['SkillGemDespair']=[]
                     links={k:[g['additional_text'].split(' · ')[0] for g in v] for k,v in active.items()}
                     assert links==shown,(code,key,level,links,shown)
+    # A granted action has its own supports but does not occupy a tenth gem slot.
+    lich = json.loads((folder/'v2/guide-07.json').read_bytes())
+    for i, stage in enumerate(lich['stages']):
+        assert ('granted' in stage)==(i>=4)
+        if i>=4:
+            grant=stage['granted']
+            assert grant['id']=='SkillGemTearThroughReality' and grant['key']=='LT+LB'
+            assert (folder/'v2/art'/f"{grant['id']}.webp").is_file()
+            assert grant['supports']==['Власть хаоса','Бой вплотную II','Ускорение перезарядки II']
+            assert all(skill['id']!=grant['id'] for skill in stage['skills'])
+    for i, xml in [(5,'budget/07-act6.xml'),(7,'budget/07-budget.xml'),(8,'maximum/07-100-ma-wither-event.xml')]:
+        doc=ET.parse(folder/'v2'/xml)
+        groups={s.find('Gem').get('nameSpec'):s for s in doc.findall('Skills/SkillSet/Skill') if s.get('enabled')!='false'}
+        tear=groups['Tear Through Reality']
+        assert tear.get('source').startswith('Item:') and tear.get('slot')=='Weapon 2'
+        assert (tear.get('set1'),tear.get('set2'))==('true','false')
+        assert [x.get('nameSpec') for x in tear.findall('Gem')[1:]]==['Chaos Attunement','Close Combat II','Cooldown Recovery II']
+        for gem,name,extra in [('Rending Dash','SkillGemRendingDash','Rapid Attacks II'),
+                               ('Engage','SkillGemEngage','Rage III'),
+                               ('Blade Conduit','SkillGemBladeConduit','Magnified Area II')]:
+            assert groups[gem].findall('Gem')[-1].get('nameSpec')==extra
+            row, = [v for v in lich['stages'][i]['skills'] if v['id']==name]
+            assert len(row['supports'])==len(groups[gem].findall('Gem'))-1
+    assert 'Oblivion Keep' in lich['stages'][5]['gear'][3][2]
+    base=json.loads((folder/'plans/07.build').read_bytes())
+    def applicable(g,level):
+        a,b=g.get('level_interval',[1,100])
+        return a<=level<=b
+    for level in (64,65):
+        links={g['id'].rsplit('/',1)[1]:[s['additional_text'].split(' · ')[0] for s in g.get('support_skills',[])
+               if applicable(s,level)] for g in base['skills'] if applicable(g,level)}
+        assert links=={g['id']:g['supports'] for g in lich['stages'][5]['skills']}
+        assert links['SkillGemWindDancer']==['Точность I','Каннибализм I']
+        assert links['SkillGemGhostDance']==['Ясность ума I','Живучесть I','Ускорение перезарядки II']
+        assert links['SkillGemTimeOfNeed']==['Ускорение перезарядки II']
+        slots=[v for v in base['inventory_slots'] if applicable(v,level)]
+        assert len(set(v['inventory_id'] for v in slots))==len(slots)==12
+        assert 'Oblivion Keep' in next(v['additional_text'] for v in slots if v['inventory_id']=='Helm1')
+    with zipfile.ZipFile(folder/'plans/liches.zip') as archive:
+        assert set(archive.namelist()) == {key+suffix+'.build' for key in ('07','06RJ') for suffix in ('','-200','-max')}
+        for filename in archive.namelist():
+            assert digest(archive.read(filename)) == files['plans/'+filename]
     campaign = ET.parse(folder/'v2/budget/07-act6.xml')
     assert campaign.find('Build').get('level')=='64'
     assert len(campaign.findall('Items/Item'))==14

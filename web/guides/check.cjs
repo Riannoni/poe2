@@ -127,7 +127,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
     const file=i===8?item.peak.file:budget?item.budget.file:item.file;
     await check(name,file,name);
     const stage=item.stages[i];
-    assert.equal(await count('.skill'),stage.skills.length,name);
+    assert.equal(await count('.skill'),stage.skills.length+Number(!!stage.granted),name);
     assert.equal(await count('.slot'),10);
     assert.equal(await page.$eval('#page',e=>e.hidden),false,name);
     assert.equal(await count('.quests'),6);

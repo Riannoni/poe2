@@ -151,6 +151,8 @@ def make_data(site, assets):
         heroes[key]['upgrade']={n:targets(n,key=='01') for n in (65,75,90)}
     add_hybrid(heroes,site,assets)
     refresh(site,heroes)
+    from lich_loadout import campaign
+    campaign(site,heroes['07'])
     return json.dumps(heroes,ensure_ascii=False,separators=(',',':')).encode()
 
 def current_pack(site):
@@ -172,6 +174,10 @@ def current_pack(site):
             item = zipfile.ZipInfo(name,(2026,12,21,0,0,0))
             item.compress_type = zipfile.ZIP_DEFLATED
             archive.writestr(item,(site/'plans'/name).read_bytes())
+    with zipfile.ZipFile(site/'plans/current.zip') as source, zipfile.ZipFile(site/'plans/liches.zip','w') as archive:
+        for item in source.infolist():
+            if item.filename.startswith(('06RJ','07')):
+                archive.writestr(item,source.read(item))
     print(len(names),'current plans')
     return len(catalog['order']),sum(len(read(site/'v2'/f'guide-{k}.json')['stages']) for k in catalog['order'])
 
@@ -238,7 +244,7 @@ def main():
             blood_profile(profile, site/'compare/08.xml')
         else:
             shutil.copyfile(profile, site/'compare'/(key+'.xml'))
-    shutil.copyfile(ROOT/'lab/results/v3.1/07-act6.xml', site/'v2/budget/07-act6.xml')
+    shutil.copyfile(ROOT/'lab/results/v3.2/07-act6.xml', site/'v2/budget/07-act6.xml')
     # Stable links to the official searches. Only fixed trade URLs are accepted.
     (site/'go').mkdir(exist_ok=True)
     for offer in read(UI/'market32.json'):

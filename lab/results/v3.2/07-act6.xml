@@ -1,0 +1,588 @@
+<PathOfBuilding2>
+  <Build ascendClassName="Lich" characterLevelAutoMode="false" className="Witch" level="64" mainSocketGroup="2" targetVersion="0_1" viewMode="TREE">
+    <TimelessData devotionVariant1="1" devotionVariant2="1" searchList="" searchListFallback="" socketFilterDistance="0" />
+    <PlayerStat stat="AverageDamage" value="10653.540475" />
+    <PlayerStat stat="AverageBurstDamage" value="12633.66345" />
+    <PlayerStat stat="Speed" value="3.2234656441718" />
+    <PlayerStat stat="PreEffectiveCritChance" value="12.335" />
+    <PlayerStat stat="CritChance" value="12.335" />
+    <PlayerStat stat="CritBifurcates" value="0" />
+    <PlayerStat stat="CritMultiplier" value="2.56" />
+    <PlayerStat stat="HitChance" value="100" />
+    <PlayerStat stat="AccuracyHitChanceUncapped" value="0" />
+    <PlayerStat stat="TotalDPS" value="34341.321709956" />
+    <PlayerStat stat="TotalDot" value="0" />
+    <PlayerStat stat="WithBleedDPS" value="34341.321709956" />
+    <PlayerStat stat="IgniteDPS" value="6669.9741669487" />
+    <PlayerStat stat="WithIgniteDPS" value="41011.295876905" />
+    <PlayerStat stat="WithPoisonDPS" value="34341.321709956" />
+    <PlayerStat stat="TotalDotDPS" value="6669.9741669487" />
+    <PlayerStat stat="CullingDPS" value="0" />
+    <PlayerStat stat="ReservationDPS" value="0" />
+    <PlayerStat stat="CombinedDPS" value="41011.295876905" />
+    <PlayerStat stat="ManaCost" value="78" />
+    <PlayerStat stat="ManaPercentCost" value="0" />
+    <PlayerStat stat="ManaPerSecondCost" value="251.4303202454" />
+    <PlayerStat stat="ManaPercentPerSecondCost" value="0" />
+    <PlayerStat stat="LifeCost" value="0" />
+    <PlayerStat stat="LifePercentCost" value="0" />
+    <PlayerStat stat="LifePerSecondCost" value="0" />
+    <PlayerStat stat="LifePercentPerSecondCost" value="0" />
+    <PlayerStat stat="ESCost" value="0" />
+    <PlayerStat stat="ESPercentCost" value="0" />
+    <PlayerStat stat="ESPerSecondCost" value="0" />
+    <PlayerStat stat="ESPercentPerSecondCost" value="0" />
+    <PlayerStat stat="WardCost" value="0" />
+    <PlayerStat stat="WardPercentCost" value="0" />
+    <PlayerStat stat="WardPerSecondCost" value="0" />
+    <PlayerStat stat="RageCost" value="0" />
+    <PlayerStat stat="SoulCost" value="0" />
+    <PlayerStat stat="Str" value="78" />
+    <PlayerStat stat="ReqStr" value="62" />
+    <PlayerStat stat="Dex" value="104" />
+    <PlayerStat stat="ReqDex" value="70" />
+    <PlayerStat stat="Int" value="189" />
+    <PlayerStat stat="ReqInt" value="86" />
+    <PlayerStat stat="Devotion" value="0" />
+    <PlayerStat stat="Tribute" value="0" />
+    <PlayerStat stat="TotalEHP" value="10831.560025747" />
+    <PlayerStat stat="PhysicalMaximumHitTaken" value="4947" />
+    <PlayerStat stat="LightningMaximumHitTaken" value="17589" />
+    <PlayerStat stat="FireMaximumHitTaken" value="17589" />
+    <PlayerStat stat="ColdMaximumHitTaken" value="17589" />
+    <PlayerStat stat="ChaosMaximumHitTaken" value="13770" />
+    <PlayerStat stat="MainHandAccuracy" value="1452" />
+    <PlayerStat stat="OffHandAccuracy" value="1452" />
+    <PlayerStat stat="Nightguard" value="0" />
+    <PlayerStat stat="ReservedNightguard" value="0" />
+    <PlayerStat stat="Spirit" value="148" />
+    <PlayerStat stat="SpiritUnreserved" value="3" />
+    <PlayerStat stat="SpiritUnreservedPercent" value="2.027027027027" />
+    <PlayerStat stat="Life" value="1960" />
+    <PlayerStat stat="Spec:LifeInc" value="8" />
+    <PlayerStat stat="LifeUnreserved" value="1960" />
+    <PlayerStat stat="LifeRecoverable" value="1960" />
+    <PlayerStat stat="LifeUnreservedPercent" value="100" />
+    <PlayerStat stat="LifeRegenRecovery" value="19.6" />
+    <PlayerStat stat="LifeLeechGainRate" value="0" />
+    <PlayerStat stat="LifeLeechAmountTotal" value="0" />
+    <PlayerStat stat="LifeLeechDuration" value="1" />
+    <PlayerStat stat="Mana" value="1039" />
+    <PlayerStat stat="Spec:ManaInc" value="3" />
+    <PlayerStat stat="ManaUnreserved" value="1039" />
+    <PlayerStat stat="ManaUnreservedPercent" value="100" />
+    <PlayerStat stat="ManaRegenRecovery" value="376.35" />
+    <PlayerStat stat="ManaLeechGainRate" value="0" />
+    <PlayerStat stat="ManaLeechAmountTotal" value="0" />
+    <PlayerStat stat="ManaLeechDuration" value="1" />
+    <PlayerStat stat="EnergyShield" value="2965" />
+    <PlayerStat stat="EnergyShieldRecoveryCap" value="2965" />
+    <PlayerStat stat="Spec:EnergyShieldInc" value="126" />
+    <PlayerStat stat="EnergyShieldRegenRecovery" value="0" />
+    <PlayerStat stat="EnergyShieldLeechGainRate" value="0" />
+    <PlayerStat stat="EnergyShieldLeechAmountTotal" value="0" />
+    <PlayerStat stat="EnergyShieldLeechDuration" value="1" />
+    <PlayerStat stat="Ward" value="0" />
+    <PlayerStat stat="WardRegenRecovery" value="0" />
+    <PlayerStat stat="Rage" value="0" />
+    <PlayerStat stat="RageRegenRecovery" value="0" />
+    <PlayerStat stat="Evasion" value="117" />
+    <PlayerStat stat="Spec:EvasionInc" value="68" />
+    <PlayerStat stat="EvadeChance" value="1" />
+    <PlayerStat stat="MeleeEvadeChance" value="1" />
+    <PlayerStat stat="ProjectileEvadeChance" value="1" />
+    <PlayerStat stat="SpellEvadeChance" value="1" />
+    <PlayerStat stat="SpellProjectileEvadeChance" value="1" />
+    <PlayerStat stat="DeflectionRating" value="0" />
+    <PlayerStat stat="DeflectChance" value="0" />
+    <PlayerStat stat="Armour" value="222" />
+    <PlayerStat stat="Spec:ArmourInc" value="20" />
+    <PlayerStat stat="PhysicalDamageReduction" value="2" />
+    <PlayerStat stat="EffectiveBlockChance" value="0" />
+    <PlayerStat stat="EffectiveSpellBlockChance" value="0" />
+    <PlayerStat stat="AttackDodgeChance" value="0" />
+    <PlayerStat stat="SpellDodgeChance" value="0" />
+    <PlayerStat stat="EffectiveSpellSuppressionChance" value="0" />
+    <PlayerStat stat="FireResist" value="75" />
+    <PlayerStat stat="FireResistOverCap" value="3" />
+    <PlayerStat stat="ColdResist" value="75" />
+    <PlayerStat stat="ColdResistOverCap" value="18" />
+    <PlayerStat stat="LightningResist" value="75" />
+    <PlayerStat stat="LightningResistOverCap" value="33" />
+    <PlayerStat stat="ChaosResist" value="75" />
+    <PlayerStat stat="ChaosResistOverCap" value="2" />
+    <PlayerStat stat="EffectiveMovementSpeedMod" value="1.3" />
+    <PlayerStat stat="PresenceRadiusMetres" value="4" />
+    <PlayerStat stat="FullDPS" value="0" />
+    <PlayerStat stat="FullDotDPS" value="0" />
+    <PlayerStat stat="PowerCharges" value="0" />
+    <PlayerStat stat="PowerChargesMax" value="3" />
+    <PlayerStat stat="FrenzyCharges" value="0" />
+    <PlayerStat stat="FrenzyChargesMax" value="3" />
+    <PlayerStat stat="EnduranceCharges" value="0" />
+    <PlayerStat stat="EnduranceChargesMax" value="3" />
+  </Build>
+  <Calcs>
+    <Input name="misc_buffMode" string="EFFECTIVE" />
+    <Input name="skill_number" number="2" />
+    <Section collapsed="false" id="SkillSelect" subsection="ViewSkillDetails" />
+    <Section collapsed="false" id="HitDamage" subsection="SkillHitDamage" />
+    <Section collapsed="false" id="Warcries" subsection="EmpoweredStats" />
+    <Section collapsed="false" id="Dot" subsection="SkillDamageoverTime" />
+    <Section collapsed="false" id="Speed" subsection="AttackCastRate" />
+    <Section collapsed="false" id="Crit" subsection="Crits" />
+    <Section collapsed="false" id="Impale" subsection="Impale" />
+    <Section collapsed="false" id="SkillTypeStats" subsection="SkilltypespecificStats" />
+    <Section collapsed="false" id="HitChance" subsection="Accuracy" />
+    <Section collapsed="false" id="Bleed" subsection="Bleed" />
+    <Section collapsed="false" id="Poison" subsection="Poison" />
+    <Section collapsed="false" id="Ignite" subsection="Ignite" />
+    <Section collapsed="false" id="Decay" subsection="Decay" />
+    <Section collapsed="false" id="DecayDebuff" subsection="DecayDebuff" />
+    <Section collapsed="false" id="LeechGain" subsection="LeechGainonHit" />
+    <Section collapsed="false" id="EleAilments" subsection="NonDamagingAilments" />
+    <Section collapsed="false" id="MiscEffects" subsection="OtherEffects" />
+    <Section collapsed="false" id="Attributes" subsection="Attributes" />
+    <Section collapsed="false" id="Life" subsection="Life" />
+    <Section collapsed="false" id="Mana" subsection="Mana" />
+    <Section collapsed="false" id="Spirit" subsection="Spirit" />
+    <Section collapsed="false" id="EnergyShield" subsection="EnergyShield" />
+    <Section collapsed="false" id="Ward" subsection="RunicWard" />
+    <Section collapsed="false" id="Resist" subsection="Resists" />
+    <Section collapsed="false" id="Armour" subsection="Armour" />
+    <Section collapsed="false" id="Evasion" subsection="Evasion" />
+    <Section collapsed="false" id="DamageAvoidance" subsection="DamageAvoidance" />
+    <Section collapsed="false" id="DamageAvoidance" subsection="Block" />
+    <Section collapsed="false" id="DamageAvoidance" subsection="Dodge" />
+    <Section collapsed="false" id="DamageAvoidance" subsection="Deflection" />
+    <Section collapsed="false" id="Flasks" subsection="Flasks" />
+    <Section collapsed="true" id="Flasks" subsection="UtilityFlasks" />
+    <Section collapsed="true" id="Flasks" subsection="LifeFlasks" />
+    <Section collapsed="true" id="Flasks" subsection="ManaFlasks" />
+    <Section collapsed="true" id="Flasks" subsection="Charms" />
+    <Section collapsed="true" id="Rage" subsection="Rage" />
+    <Section collapsed="true" id="Charges" subsection="Charges" />
+    <Section collapsed="true" id="Charges" subsection="Endurance" />
+    <Section collapsed="true" id="Charges" subsection="Frenzy" />
+    <Section collapsed="true" id="Charges" subsection="Power" />
+    <Section collapsed="false" id="MiscDefences" subsection="OtherDefences" />
+    <Section collapsed="false" id="MiscDefences" subsection="StunDuration" />
+    <Section collapsed="true" id="MiscDefences" subsection="OtherAvoidance" />
+    <Section collapsed="true" id="MiscDefences" subsection="OtherAilmentDefences" />
+    <Section collapsed="false" id="DamageTaken" subsection="DamageTaken" />
+    <Section collapsed="false" id="DamageTaken" subsection="DamagingHits" />
+    <Section collapsed="false" id="DamageTaken" subsection="EffectiveHealthPool" />
+    <Section collapsed="false" id="DamageTaken" subsection="MaximumHitTaken" />
+    <Section collapsed="true" id="DamageTaken" subsection="RecoupandHitTakenOverTime" />
+    <Section collapsed="false" id="DamageTaken" subsection="DotsandBuildDegens" />
+    <Section collapsed="true" id="DamageTaken" subsection="EnemyDegens" />
+  </Calcs>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="Default">
+      <Input name="questAct 2Valley of the TitansMedallion" string="30% increased Charm Charges Gained  +1 Charm Slot" />
+      <Input name="questAct 3Venom CryptsVenom Draught" string="25% increased Mana Regeneration Rate" />
+      <Input name="questAct 4Abandoned PrisonGoddess of Justice" string="30% increased Life Recovery from Flasks" />
+      <Input name="questAct 4Eye of HinekoraTribal Medicine" string="30% increased Global Armour, Evasion and Energy Shield" />
+      <Input name="questAct 4Halls Of The DeadNgamahu's Test" string="+5 to Strength" />
+      <Input name="questAct 4Halls Of The DeadTasalio's Test" string="+5 to Intelligence" />
+      <Input name="questAct 4Halls Of The DeadTawhoa's Test" string="+5 to Dexterity" />
+      <Placeholder name="ChillStacks" number="1" />
+      <Placeholder name="ScorchStacks" number="1" />
+      <Placeholder name="ShockStacks" number="1" />
+      <Placeholder name="conditionCorruptingCryStages" number="10" />
+      <Placeholder name="demonFormStacks" number="10" />
+      <Placeholder name="enemyArmour" number="8063" />
+      <Placeholder name="enemyChaosDamage" number="386" />
+      <Placeholder name="enemyChaosResist" number="0" />
+      <Placeholder name="enemyColdDamage" number="965" />
+      <Placeholder name="enemyColdPen" number="3" />
+      <Placeholder name="enemyColdResist" number="50" />
+      <Placeholder name="enemyCritChance" number="5" />
+      <Placeholder name="enemyCritDamage" number="30" />
+      <Placeholder name="enemyCriticalWeaknessStacks" number="10" />
+      <Placeholder name="enemyDamageRollRange" number="70" />
+      <Placeholder name="enemyDistance" number="20" />
+      <Placeholder name="enemyEvasion" number="1175" />
+      <Placeholder name="enemyFireDamage" number="965" />
+      <Placeholder name="enemyFirePen" number="3" />
+      <Placeholder name="enemyFireResist" number="50" />
+      <Placeholder name="enemyLevel" number="82" />
+      <Placeholder name="enemyLightningDamage" number="965" />
+      <Placeholder name="enemyLightningPen" number="3" />
+      <Placeholder name="enemyLightningResist" number="50" />
+      <Placeholder name="enemyPhysicalDamage" number="965" />
+      <Placeholder name="enemySpeed" number="700" />
+      <Placeholder name="monsterPower" number="20" />
+      <Placeholder name="multiplierCurrentEnergyShield" number="100" />
+      <Placeholder name="multiplierDifferentAmmoFired" number="1" />
+      <Placeholder name="multiplierDifferentGrenadeFired" number="1" />
+      <Placeholder name="multiplierStunnedRecently" number="1" />
+      <Placeholder name="multiplierWarcryUsedRecently" number="1" />
+      <Placeholder name="multiplierWitheredStackCountSelf" number="10" />
+      <Placeholder name="sigilOfPowerStages" number="1" />
+      <CustomModifierBlock enabled="true" title="Default">
+
+			</CustomModifierBlock>
+      <Input name="enemyLevel" number="82" />
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="enemyDistance" number="20" />
+      <Input name="multiplierRage" number="0" />
+      <Input name="conditionEnemyShocked" boolean="false" />
+      <Input name="enemyChaosResist" number="0" />
+    </ConfigSet>
+  </Config>
+  <Import exportParty="false" useGeneratedItemText="true" />
+  <Items activeItemSet="1" showStatDifferences="true" weaponSet="1">
+    <Item id="8">
+Rarity: UNIQUE
+Greentusk
+Sanctuary Sword
+Quality: 0
+Sockets: S
+Rune: Soul Core of Quipolatl
+LevelReq: 10
+Implicits: 3
+{enchant}{rune}5% increased Attack Speed
+Grants Skill: Parry
+Parried lasts for an additional +2 seconds
+Adds 8 to 17 Physical Damage
+14% increased Attack Speed
++11 to Dexterity
+Engage applies Parried on Hit while in Off-hand
+Hits do not remove the Parried Debuff while in your Main Hand
+All Hits count as Consuming the Parried Debuff while in your Main Hand
+</Item>
+    <Item id="7">
+Rarity: UNIQUE
+Greentusk
+Sanctuary Sword
+Quality: 0
+Sockets: S
+Rune: Soul Core of Vizoma
+LevelReq: 10
+Implicits: 3
+{enchant}{rune}+150 to Accuracy Rating
+Grants Skill: Parry
+Parried lasts for an additional +2 seconds
+Adds 9 to 17 Physical Damage
+15% increased Attack Speed
++18 to Dexterity
+Engage applies Parried on Hit while in Off-hand
+Hits do not remove the Parried Debuff while in your Main Hand
+All Hits count as Consuming the Parried Debuff while in your Main Hand
+</Item>
+    <Item id="712">
+Rarity: RARE
+Honour Creed
+Emerald
+Implicits: 0
+16% increased Critical Damage Bonus
+11% increased Attack Damage
+12% increased Damage with Hits against Rare and Unique Enemies
+3% increased Attack Speed
+</Item>
+    <Item id="711">
+Rarity: RARE
+Eagle Ruin
+Emerald
+Implicits: 0
+14% increased Critical Damage Bonus
+3% increased Attack Speed
+10% increased Attack Damage
+13% increased Damage with Hits against Rare and Unique Enemies
+</Item>
+    <Item id="3">
+Rarity: RARE
+Oblivion Keep
+Magus Tiara
+Energy Shield: 306
+Quality: 20
+Sockets: S
+Rune: Perfect Body Rune
+LevelReq: 61
+Implicits: 3
+{enchant}{rune}+90 to maximum Life
+{enchant}{rune}Bonded: +20 to maximum Life
+{enchant}{rune}Bonded: +20 to maximum Mana
++47 to maximum Energy Shield
+92% increased Energy Shield
++154 to maximum Life
++36% to Cold Resistance
++14% to Fire and Chaos Resistances
++33% to Fire Resistance
+</Item>
+    <Item id="5">
+Rarity: UNIQUE
+Hand of Wisdom and Action
+Spiral Wraps
+Evasion: 52
+Energy Shield: 18
+Quality: 20
+Sockets: S
+Rune: Boar Idol
+LevelReq: 33
+Implicits: 2
+{enchant}{rune}Bonded: 25% increased Warcry Cooldown Recovery Rate
+{enchant}{rune}Gain 1 Rage on Melee Hit
++22 to Dexterity
++24 to Intelligence
+1% increased Attack Speed per 20 Dexterity
+Adds 1 to 10 Lightning Damage to Attacks per 20 Intelligence
+</Item>
+    <Item id="6">
+Rarity: RARE
+Eagle Dash
+Elaborate Sandals
+Energy Shield: 149
+Quality: 20
+Sockets: S
+Rune: Farrul's Rune of the Chase
+LevelReq: 61
+Implicits: 2
+{enchant}{rune}5% increased Movement Speed
+{enchant}{rune}Bonded: 10% increased Cooldown Recovery Rate
+25% increased Movement Speed
++60 to maximum Energy Shield
++18 to maximum Life
++29 to Intelligence
++31% to Fire Resistance
++36% to Cold Resistance
++18% to Lightning Resistance
+</Item>
+    <Item id="1">
+Rarity: RARE
+Honour Stinger
+Commander Sword
+Quality: 20
+Sockets: S
+Rune: Fenumus' Rune of Agony
+LevelReq: 64
+Implicits: 4
+{enchant}{rune}Bonded: Gain 8% of Damage as Extra Physical Damage
+{enchant}{rune}Gain 13% of Damage as Extra Chaos Damage
+Grants Skill: Parry
+Rallies for 12% of Weapon Damage
+Adds 18 to 29 Physical Damage
+Adds 73 to 105 Fire Damage
+Adds 6 to 89 Lightning Damage
++4 to Level of all Melee Skills
++15% to Critical Damage Bonus
+25% increased Attack Speed
+</Item>
+    <Item id="2">
+Rarity: UNIQUE
+Benevolence
+Commander Sword
+Quality: 20
+Sockets: S
+Rune: Farrul's Rune of the Hunt
+LevelReq: 54
+Implicits: 5
+{enchant}{rune}Bonded: +1 to Level of all Attack Skills
+{enchant}{rune}50% increased Attack Damage against Rare or Unique Enemies
+Grants Skill: Level 13 Tear Through Reality
+Grants Skill: Parry
+Rallies for 12% of Weapon Damage
++14.67% to Critical Hit Chance
+Adds 138 to 332 Chaos damage
+270% increased Magnitude of Ignite inflicted with this weapon
+Ignite you inflict deals Chaos Damage instead of Fire Damage
+Your Chaos Damage can Ignite
+100% of Physical Damage Converted to Chaos Damage
+All Elemental Damage Converted to Chaos Damage
+</Item>
+    <Item id="4">
+Rarity: RARE
+Chimeric Suit
+Mystic Raiment
+Energy Shield: 479
+Quality: 20
+Sockets: S S
+Rune: Greater Iron Rune
+Rune: Greater Iron Rune
+LevelReq: 63
+Implicits: 3
+{enchant}{rune}36% increased Armour, Evasion and Energy Shield
+{enchant}{rune}Bonded: +40 to maximum Life
+{enchant}{rune}Bonded: +40 to maximum Mana
++118 to maximum Energy Shield
+39% increased Energy Shield
++219 to maximum Life
++36% to Fire Resistance
++36% to Lightning Resistance
++14% to Chaos Resistance
+</Item>
+    <Item id="83">
+Rarity: RARE
+Phoenix Whorl
+Amethyst Ring
+LevelReq: 63
+Implicits: 1
++10% to Chaos Resistance
+Adds 1 to 45 Lightning damage to Attacks
++110 to maximum Life
++91 to maximum Mana
++40% to Lightning Resistance
++23% to Chaos Resistance
+60% increased Mana Regeneration Rate
+</Item>
+    <Item id="84">
+Rarity: RARE
+Corruption Grip
+Prismatic Ring
+LevelReq: 59
+Implicits: 1
++9% to all Elemental Resistances
+Adds 1 to 25 Lightning damage to Attacks
++106 to maximum Life
++102 to maximum Mana
++31 to Intelligence
++38% to Cold Resistance
+42% increased Mana Regeneration Rate
+</Item>
+    <Item id="85">
+Rarity: RARE
+Spirit Charm
+Lunar Amulet
+LevelReq: 60
+Implicits: 2
+{enchant}Allocates Honed Blade
++23 to maximum Energy Shield
+31% increased Spell Damage
++48 to Spirit
++2 to Level of all Melee Skills
++19% to Cold Resistance
+56% increased Mana Regeneration Rate
+45% increased maximum Energy Shield
+</Item>
+    <Item id="87">
+Rarity: RARE
+Vortex Bind
+Long Belt
+LevelReq: 52
+Implicits: 2
+15% increased Charm Effect Duration
+Has 2 Charm Slots
++148 to Armour
++158 to maximum Life
++105 to maximum Mana
++26 to Strength
++34% to Lightning Resistance
++16% to Lightning and Chaos Resistances
+</Item>
+    <ItemSet id="1" title="07 · Лич потрошения · Акт VI · 64" weaponSet="1">
+      <Slot itemId="1" itemPbURL="" name="Weapon 1" />
+      <Slot itemId="7" itemPbURL="" name="Weapon 1 Swap" />
+      <Slot itemId="0" itemPbURL="" name="Weapon 1 Set 3" />
+      <Slot itemId="2" itemPbURL="" name="Weapon 2" />
+      <Slot itemId="8" itemPbURL="" name="Weapon 2 Swap" />
+      <Slot itemId="0" itemPbURL="" name="Weapon 2 Set 3" />
+      <Slot itemId="3" itemPbURL="" name="Helmet" />
+      <Slot itemId="4" itemPbURL="" name="Body Armour" />
+      <Slot itemId="5" itemPbURL="" name="Gloves" />
+      <Slot itemId="6" itemPbURL="" name="Boots" />
+      <Slot itemId="85" itemPbURL="" name="Amulet" />
+      <Slot itemId="83" itemPbURL="" name="Ring 1" />
+      <Slot itemId="84" itemPbURL="" name="Ring 2" />
+      <Slot itemId="0" itemPbURL="" name="Ring 3" />
+      <Slot itemId="87" itemPbURL="" name="Belt" />
+      <Slot itemId="0" itemPbURL="" name="Charm 1" />
+      <Slot itemId="0" itemPbURL="" name="Charm 2" />
+      <Slot itemId="0" itemPbURL="" name="Charm 3" />
+      <Slot itemId="0" itemPbURL="" name="Flask 1" />
+      <Slot itemId="0" itemPbURL="" name="Flask 2" />
+      <Slot itemId="0" itemPbURL="" name="Arm 1" />
+      <Slot itemId="0" itemPbURL="" name="Arm 2" />
+      <Slot itemId="0" itemPbURL="" name="Leg 1" />
+      <Slot itemId="0" itemPbURL="" name="Leg 2" />
+      <Slot itemId="0" itemPbURL="" name="Prospero's Coin 1" />
+      <Slot itemId="0" itemPbURL="" name="Prospero's Coin 2" />
+    </ItemSet>
+    <TradeSearchWeights />
+  </Items>
+  <Notes>
+07 · Лич потрошения · Акт VI · Уровень 64
+80 обычных очков, 4 очка восхождения. Шлем Oblivion Keep, амулет с +2 к уровню умений ближнего боя и 48 духа. Нужно 145 духа из 148. Если духа меньше, сначала уберите «Каннибализм I», затем «Живучесть I».
+
+Комплект I — Honour Stinger и «Благослонность». A — «Заряженный разрез», X — «Потрошение», Y — «Разрывающий рывок», LB — «Пронзание», LT+RB — «Проводящий клинок». Меч даёт «Прорыв сквозь реальность» на LT+LB. Из обычного положения это рывок. Для разрыва требуется стойка. «Песчаное очищение» в основные девять камней не входит.
+
+Комплект II — два «Зелёных бивня». Назначьте «Наступление» только на II, остальные атаки на I, а «Час нужды» и оба танца на оба комплекта. Попадите через RB и дождитесь зарядов ярости. Нажмите X и дайте серии завершиться. На боссе предварительно поставьте клинок через LT+RB. Y оставьте для отхода.
+
+Расчёт проверен на одиночной цели 82-го уровня с расстояния 2 м без шока и накопленной свирепости. Показатель удара «Потрошения» не равен урону всей серии.
+</Notes>
+  <Party ShowAdvanceTools="false" append="false" destination="All" />
+  <Skills activeSkillSet="1" defaultGemLevel="normalMaximum" defaultGemQuality="0" showLegacyGems="false" showSupportGemTypes="ALL" sortGemsByDPS="true" sortGemsByDPSField="CombinedDPS">
+    <SkillSet id="1" title="07 · Лич потрошения · Акт VI · 64">
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="true" set2="false" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="15" nameSpec="Charged Slash" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Chaos Attunement" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Rapid Attacks II" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Close Combat II" quality="0" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="true" set2="false" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="15" nameSpec="Eviscerate" quality="20" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Chaos Attunement" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Close Combat II" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Efficiency I" quality="0" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="true" set2="false" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="15" nameSpec="Skewer" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Chaos Attunement" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Rapid Attacks II" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Close Combat II" quality="0" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="true" set2="false" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="15" nameSpec="Rending Dash" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Efficiency I" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Cooldown Recovery II" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Rapid Attacks II" quality="0" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="true" set2="false" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="15" nameSpec="Blade Conduit" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Efficiency I" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Cooldown Recovery II" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Prolonged Duration II" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Magnified Area II" quality="0" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="true" set2="true" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="10" nameSpec="Time of Need" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Cooldown Recovery II" quality="0" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="true" set2="true" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="4" nameSpec="Wind Dancer" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Precision I" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Cannibalism I" quality="0" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="true" set2="true" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="10" nameSpec="Ghost Dance" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Clarity I" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Vitality I" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Cooldown Recovery II" quality="0" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" mainActiveSkill="1" set1="false" set2="true" set3="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="14" nameSpec="Engage" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Efficiency I" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Rapid Attacks II" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Rage III" quality="0" />
+      </Skill>
+      <Skill enabled="true" mainActiveSkill="1" set1="true" set2="false" set3="false" slot="Weapon 2" source="Item:2:Benevolence, Commander Sword" includeInFullDPS="false">
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="13" nameSpec="Tear Through Reality" quality="0" skillId="TearThroughRealityPlayer" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Chaos Attunement" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Close Combat II" quality="0" />
+        <Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" level="1" nameSpec="Cooldown Recovery II" quality="0" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Tree activeSpec="1">
+    <Spec ascendClassId="3" ascendancyInternalId="Witch3" classId="1" classInternalId="1" masteryEffects="" nodes="44871,56216,9485,60685,42736,4203,30555,53960,49220,33866,7576,4157,21336,62984,2254,14725,34233,42857,10364,1826,39037,57710,56935,60230,34058,59376,46358,30979,44733,1433,43893,55101,58016,8616,46819,14543,3025,38732,17672,35896,55668,25557,24165,4328,44628,20820,40166,32399,22613,15975,48198,517,9642,41437,57424,53266,13576,17024,37372,13738,36778,55909,64046,54425,36130,19240,3041,858,58387,52454,46604,2138,49512,15885,12367,36358,19112,3492,3463,26885,54447,23710,33141,33570,51142,26085" secondaryAscendClassId="nil" treeVersion="1_0" title="07 · Лич потрошения · Акт VI · 64">
+      <Sockets>
+        <Socket nodeId="22613" itemId="711" />
+        <Socket nodeId="36130" itemId="712" />
+      </Sockets>
+      <Overrides>
+        <AttributeOverride dexNodes="9485,60685,42736,4203,30555,53960,1826,56935,34058,30979,46819,38732" intNodes="57710,59376,1433,8616,3025,35896,55668,24165,19240,3041,49512,15885,3463" strNodes="56216,39037,46358,44733,14543,17672,25557,4328" />
+      </Overrides>
+    </Spec>
+  </Tree>
+  <TreeView searchStr="" showStatDifferences="true" zoomLevel="3" zoomX="0" zoomY="0" />
+</PathOfBuilding2>

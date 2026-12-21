@@ -674,5 +674,33 @@
   "SupportPinpointCritical.webp": [
     "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/pinpointcriticalsupport.webp",
     "c285cd141f9cb0be5dc111138d17d4bc59257e435fc48e39022a97d64de61163"
+  ],
+  "ItemMysticRaiment.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+    "8262ef502d75c4ffc0f9200c3af4bb521cd4cf1a2e5d504492a1aaf3db61e417"
+  ],
+  "ItemElaborateSandals.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt08.webp",
+    "b7b815c2a17dc41fcc3abaf9033b299681707905f271ea7b89253405ac368e78"
+  ],
+  "ItemLunarAmulet.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/LunarAmulet.webp",
+    "51c30ef1a1362e31e00a9da7c1639697049563f151846dc609b5caec8df9e088"
+  ],
+  "ItemLongBelt.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt04.webp",
+    "e94e3a720abe5a50afe130d2bce10365964fa7ecfb54ccdde1d8910586ce0c46"
+  ],
+  "SupportDexPrecision.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/precisionsupport.webp",
+    "c0cf5b6c953d8b33a28ec45e11f06923e7cc38d8331aadc965df2b9feacdd776"
+  ],
+  "SupportStrCannibalism.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/cannibalismsupport.webp",
+    "b26d962a2722723b433014a8f782b63285c27b83c421b186650d8a0efee8ae3a"
+  ],
+  "SkillGemTearThroughReality.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/keepersoblation.webp",
+    "ae470d5f649abe64f1358a070f92a7b3f1baf3195cc961216a8f1912a3d6887a"
   ]
 }

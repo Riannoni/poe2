@@ -84,7 +84,7 @@ def catalog(site, heroes, summary):
                 damage = fmt(opening[field]) + ' → ' + damage
             stats = [damage,label,fmt(row['Щит']),f"{int(row['мана/с '+cost]):+d}"]
             if code=='07':
-                stats[-1] = '+375'  # 388.73 on LB minus 13.99 for Blade Conduit
+                stats[-1] = '+371'  # 388.73 on LB minus 18.18 for Blade Conduit
             assert row['Жизнь'] == '2831' and all(row[x]=='75' for x in ('Огонь','Холод','Молния','Хаос'))
             entry['peak'] = {k:end[key][k] for k in ('nodes','edges')}
             entry['peak'].update(profile=profile,stats=stats,spirit='8' if code=='07' else row['Дух свободно'],file=entry['file'].replace('.build','-max.build'))
@@ -100,6 +100,10 @@ def catalog(site, heroes, summary):
             apply_storm(site, entry, groups)
         elif code in ('06','07'):
             apply_budget(site, code, entry, groups)
+        if code=='07':
+            from lich_loadout import finalize
+            finalize(site,entry)
+
         body = pack(entry)
         index['builds'][code] = [entry['name'],entry['style'],hashlib.sha256(body).hexdigest()[:10]]
         (site/'v2'/f'guide-{code}.json').write_bytes(body)

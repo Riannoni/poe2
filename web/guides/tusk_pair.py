@@ -1,5 +1,7 @@
 """Restore the two-set Lich from archived profiles and keep its active skills in sync."""
 from pathlib import Path
+from copy import deepcopy
+import re
 from xml.etree import ElementTree as ET
 
 
@@ -42,6 +44,22 @@ def tusk_pair(xml, recovery_xml=None):
                               set1='true', set2='true', set3='false')
     ET.SubElement(explosion, 'Gem', nameSpec='', skillId='EnemyExplode', enabled='true',
                   level='1', quality='0', count='1')
+    # Use the tested level-90 export as the template for the shared supports.
+    # Each weapon supplies its own base skill level. This group costs no gem slot.
+    tested = ET.parse(Path(__file__).resolve().parents[2]/'lab/results/v3.2/07-200.xml')
+    for name, support in [('Rending Dash','Rapid Attacks II'),('Blade Conduit','Magnified Area II'),('Engage','Rage III')]:
+        group, = skills.findall(f"Skill/Gem[@nameSpec='{name}']/..")
+        reference, = tested.findall(f"Skills/SkillSet/Skill/Gem[@nameSpec='{name}']/..")
+        assert reference[-1].get('nameSpec') == support
+        group.append(deepcopy(reference[-1]))
+    sword = items.find("ItemSet/Slot[@name='Weapon 2']").get('itemId')
+    text = items.find(f"Item[@id='{sword}']").text
+    assert 'Benevolence' in text
+    level = re.search(r'Grants Skill: Level (\d+) Tear Through Reality',text).group(1)
+    granted, = tested.findall("Skills/SkillSet/Skill/Gem[@nameSpec='Tear Through Reality']/..")
+    granted.set('source',f'Item:{sword}:Benevolence, Commander Sword')
+    granted.find('Gem').set('level',level)
+    skills.append(granted)
     notes = base.find('Notes')
     tip = ('Набор II, два «Зелёных бивня». На RB поставь «Наступление» 13-го уровня. '
            'С амулетом +3 получается 16. Попади по цели и проверь заряды. '
@@ -51,4 +69,7 @@ def tusk_pair(xml, recovery_xml=None):
     notes.text = notes.text.replace('Наступление на паре II, Потрошение на I.', tip).replace(
         'Комплект II для «Наступления», I для основных атак.', tip)
     assert tip in notes.text
+    notes.text += ('\nНа I доступен «Прорыв сквозь реальность» от левого меча. '
+                   'При необходимости нажми LT+LB перед RB. Не прерывай серию X. '
+                   'Основные атаки на I, только «Наступление» на II, ауры и «Оздоровление» на обеих парах.')
     return ET.tostring(base, encoding='utf-8')
