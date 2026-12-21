@@ -48,5 +48,6 @@
   "Власть огня": "SupportFireAttunement",
   "Концентрация стихий": "SupportElementalFocus",
   "Беззащитность": "SkillGemVulnerability",
-  "Живучесть I": "SupportVitality"
+  "Живучесть I": "SupportVitality",
+  "Точечные критические удары": "SupportPinpointCritical"
 }

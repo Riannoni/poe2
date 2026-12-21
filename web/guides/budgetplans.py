@@ -7,9 +7,9 @@ import copy
 import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
+from tusk_pair import tusk_pair
 
-from endplans import GEAR, IDS as PLAN_IDS, NAMES as PLAN_NAMES, planner_groups
-from single_pair import single_pair
+from endplans import GEAR, IDS as PLAN_IDS, NAMES as PLAN_NAMES
 
 IDS = copy.deepcopy(PLAN_IDS)
 IDS['gems']['Heightened Charges'] = 'Metadata/Items/Gem/SupportGemTwofold'
@@ -33,8 +33,8 @@ JEWELS = {
     'Maelström Stone': 'Изумруд · +11% урона атак, +3% скорости атак, +14% к бонусу критического урона и +16% урона ударами по редким и уникальным врагам.',
 }
 NEST = 'Вручную вложи «Отчаяние» 20/20 и «Возвышенное проклятие» в «Богохульство» 20/20 и включи ауру.'
-ORDER = ['Charged Slash', 'Sand Scour', 'Eviscerate', 'Blade Conduit',
-         'Skewer', 'Rending Dash', 'Blasphemy', 'Time of Need', 'Convalescence', "Sniper's Mark"]
+ORDER = ['Charged Slash', 'Sand Scour', 'Eviscerate', 'Engage', 'Blade Conduit',
+         'Skewer', 'Rending Dash', 'Blasphemy', 'Time of Need', 'Convalescence']
 
 
 TEAR = ('«Прорыв сквозь реальность» даёт сам меч. Удерживай X до готовности оружия и нажми LT+X возле босса. '
@@ -46,24 +46,26 @@ def skills(root, ev):
     tips = {
         'Charged Slash': ('A', 'С предметами уровень 27. Перед серией LB ударь A дважды для шанса шока от «Сияния Иш».'),
         'Sand Scour': ('X', 'Для вращения удерживай X и нажми A.'),
-        'Eviscerate': ('X', 'Уровень 28 с мечом, амулетом и мастерством. При наличии заряда нажми X один раз. С «Возвышенными зарядами» расход 193 маны. Если её не хватает, верни «Эффективность II» в третье гнездо для расхода 101.'),
-        "Sniper's Mark": ('LT+RB', 'По желанию. В этом комплекте стоит 25 маны. Крит A или LB по отмеченной уникальной цели даёт 3 заряда.'),
-        'Blade Conduit': ('RB', 'Ставь рядом с боссом, когда он остановится.'),
+        'Eviscerate': ('X', 'Только комплект I. Уровень 28 с мечом, амулетом и мастерством. Дождись зарядов. С «Возвышенными зарядами» расход 193 маны. Если её не хватает, верни «Эффективность II» в третье гнездо для расхода 101.'),
+        'Engage': ('RB', 'Два «Зелёных бивня» в комплекте II. Камень 13 и +3 от амулета дают уровень 16. Попади, проверь заряды и один раз нажми X.'),
+        'Blade Conduit': ('LT+RB' if ev else 'RB', 'Ставь рядом с боссом, когда он остановится.'),
         'Skewer': ('LB', 'С предметами уровень 27. Для непрерывной серии оставь «Эффективность II» пятой.'),
-        'Rending Dash': ('Y', 'Убийство рывком даёт заряд для X.' if ev else 'Сохрани для отхода.'),
+        'Rending Dash': ('Y', 'Сохрани для отхода.'),
         'Blasphemy': ('', NEST),
         'Time of Need': ('', 'Включи вместе с «Богохульством». «Ясность ума II» поддерживает расход маны при удержании LB.'),
-        'Convalescence': ('', 'Вторая панель. Верни щит, когда он почти иссяк.'),
+        'Convalescence': ('LT+Y' if ev else '', 'Вторая панель. Верни щит, когда он почти иссяк.'),
     }
     groups = {}
-    for skill in planner_groups(root):
+    for skill in root.findall('Skills/SkillSet/Skill'):
+        if skill.get('source') or skill.get('enabled') == 'false':
+            continue
         gems = [g for g in skill.findall('Gem') if g.get('enabled') != 'false']
         name, *links = [g.get('nameSpec') for g in gems]
         assert name in ORDER and name not in groups
         assert len(links) == len(set(links)) <= 5
         button, advice = tips[name]
         if ev:
-            expected = ('true','false') if button else ('true','true')
+            expected = ('false','true') if name=='Engage' else ('true','false') if button and name!='Convalescence' else ('true','true')
             assert (skill.get('set1'),skill.get('set2')) == expected
         if name == 'Blasphemy':
             # The planner cannot import a meta gem that contains another skill.
@@ -73,13 +75,15 @@ def skills(root, ev):
         else:
             actual = name
         tip = NAMES[actual] + (' · '+button if button else '')
+        if ev and button and name!='Convalescence':
+            tip += ' · набор '+('II' if name=='Engage' else 'I')
         tip += ' · Камень '+gems[0].get('level')+'/'+gems[0].get('quality')+'. '+advice
         supports = [dict(id=IDS['gems'][g], additional_text=NAMES[g]) for g in links]
         assert all('/SupportGem' in g['id'] for g in supports)
         groups[name] = dict(id=IDS['gems'][actual], additional_text=tip, support_skills=supports)
-    assert len(groups) == 8 and 'Blasphemy' in groups
-    assert ('Eviscerate' in groups) == ("Sniper's Mark" in groups) == ev
-    assert ('Sand Scour' in groups) == ('Convalescence' in groups) == (not ev)
+    assert len(groups) == (9 if ev else 8) and 'Blasphemy' in groups
+    assert ('Eviscerate' in groups) == ('Engage' in groups) == ev
+    assert ('Sand Scour' in groups) == (not ev) and 'Convalescence' in groups
     return [groups[g] for g in ORDER if g in groups]
 
 
@@ -101,7 +105,7 @@ def build_plan(code, doc, hero, base):
         if item == 'Benevolence' and not ev:
             tip += '\n'+TEAR
         inventory.append(dict(inventory_id=kind,slot_x=x,additional_text=tip))
-    assert len(inventory) == len({(i['inventory_id'],i['slot_x']) for i in inventory}) == 15
+    assert len(inventory) == len({(i['inventory_id'],i['slot_x']) for i in inventory}) == (17 if ev else 15)
     jewels = {int(s.get('nodeId')):JEWELS[items[s.get('itemId')][1]] for s in spec.findall('Sockets/Socket') if s.get('itemId')!='0'}
     assert len(jewels)==3
     nodes = copy.deepcopy(hero['peak']['nodes'][:110])
@@ -132,11 +136,11 @@ def build_plan(code, doc, hero, base):
     assert changes == [(i,'Ловкость') for i in (91,92,93)]
     assert [i for i,n in enumerate(nodes,1) if n[-1] in jewels]==[61,101,106]
     assert len({p['id'] for p in points+asc})==118
-    rotation = ('Одна пара. На боссе RB ставит клинок, два удара A и затем LB. На пачках Y даёт заряд за убийство. X по готовности. Метка на LT+RB по желанию.'
+    rotation = ('RB на II. После попадания и появления зарядов нажми X на I. A, LB, Y и LT+RB на I. Оздоровление на LT+Y в обоих наборах.'
                 if ev else 'На группах удерживай X и нажми A. На боссе два удара A и затем удерживай LB.')
     description = ('Уровень 90 · 110 очков дерева и 8 Восхождения. Шаги 91–93 — ловкость. '
                    '61 и 106 — изумруды, 101 — «Сердце Колодца». '+rotation+' '+NEST+
-                   ' С «Часом нужды» зарезервировано '+('115' if ev else '142')+' духа. Держи ману выше 35%.')
+                   ' С «Часом нужды» зарезервировано 142 духа. Держи ману выше 35%.')
     out = dict(name=title+' · '+hero['name']+' · 90', author=base['author'], ascendancy=base['ascendancy'],
                link=f'https://xavoks-oura.jo3.org/poe2/#{code}/8/tree', description=description,
                skills=skills(doc,ev),passives=points+asc,inventory_slots=inventory)
@@ -156,19 +160,21 @@ def apply_budget(site, code, entry, groups):
     profile = code+'-budget'
     xml = (REPORT/(code+'.xml')).read_bytes()
     if ev:
-        xml = single_pair(xml)
+        xml = tusk_pair(xml)
     doc = ET.fromstring(xml)
     base = json.loads((site/'plans'/entry['peak']['file']).read_bytes())
     graph, plan = build_plan(code, doc, entry, base)
     (site/'plans'/graph['file']).write_bytes(json.dumps(plan,ensure_ascii=False,separators=(',',':')).encode())
     (site/'v2/budget').mkdir(exist_ok=True)
     (site/'v2/budget'/(profile+'.xml')).write_bytes(xml)
-    graph.update(profile=profile, spirit=30 if ev else 3,
+    graph.update(profile=profile, spirit=3,
                  trade=json.loads(Path(__file__).with_name('trade27.json').read_text()))
+    graph['market'] = [r for r in json.loads(Path(__file__).with_name('market32.json').read_text())
+                       if ev or r['slot']!='tuskspeed']
     entry['budget'] = graph
     stage = entry['stages'][7]
     stage['goal'] = ('На 90-м переходи на '+graph['file'][:-6]+' с тремя самоцветами. '
-                     'Нужны 110 обычных очков, 8 очков Восхождения и '+('115' if ev else '142')+' духа. '
+                     'Нужны 110 обычных очков, 8 очков Восхождения и 142 духа. '
                      'До этого продолжай план «Карты».')
     entry['stages'][6]['goal'] += (' С 78-го при 137 интеллекта подними оба камня проклятия до 18. '
                                    'С 84-го можно использовать камни 19-го уровня.')
@@ -181,6 +187,8 @@ def apply_budget(site, code, entry, groups):
         info = 'С '+str(level)+'-го уровня · '+desc
         if i == 1 and not ev:
             info += ' · ' + TEAR
+        if ev and i < 2:
+            info += ' · Набор II · «Зелёный бивень» для «Наступления». Используй два таких меча.'
         stage['gear'].append([name.split(' · ')[0], 'Item'+icon, info, i in (1,4)])
     stage['gems'] = []
     for text, icon in zip(JEWELS.values(), ('Emerald','HeartOfTheWell','Emerald'), strict=True):
@@ -189,7 +197,10 @@ def apply_budget(site, code, entry, groups):
     # Link order, levels, quality, controls and notes come from the same
     # source as the planner. The planner stores Despair for the meta slot.
     rows = {r['name']:dict(r) for r in stage['skills']}
-    active = {g.find('Gem').get('nameSpec'):g for g in planner_groups(doc)}
+    if ev:
+        rows['Оздоровление'] = dict(id='SkillGemConvalescence',key='LT+Y',name='Оздоровление')
+    active = {g.find('Gem').get('nameSpec'):g for g in doc.findall('Skills/SkillSet/Skill')
+              if not g.get('source') and g.get('enabled')!='false'}
     stage['skills'] = []
     for name, native in zip([n for n in ORDER if n in active], plan['skills'], strict=True):
         row = rows.pop(NAMES[name])
@@ -203,6 +214,12 @@ def apply_budget(site, code, entry, groups):
         stage['skills'].append(row)
     assert not rows
     align_campaign(site, entry, ev)
+    if ev:
+        stage['goal'] += ' При 115–141 духа отложи «Оздоровление». Вложи «Отчаяние» внутрь «Богохульства», чтобы занять одно место из девяти.'
+        stage['boss'] = 'LT+RB под босса. Попади RB и дождись заряда. Один X за серию. Между сериями удерживай LB или бей A. При просадке щита нажми LT+Y. Пара RB и X стоит 220 маны.'
+        for act in entry['stages'][2:7]:
+            for item in act['gear'][:2]:
+                item[2] = item[2].split(' · Набор II · ')[0] + ' · Набор II · «Зелёный бивень» в каждой руке с 41-го. Закрепи только RB за II.'
 
 
 def align_campaign(site, entry, ev):
@@ -222,11 +239,18 @@ def align_campaign(site, entry, ev):
     maps['gear'][0][2] += ' · С 79-го при 82 силы и 102 ловкости переходи на оплавленный короткий меч с +4 к ближнему бою, если хватает маны.'
     for s in (act, maps):
         s['gear'][0][2] += ' · Для замены слабого меча ищи от 300 урона/с и 1,55 атаки/с.'
+    if ev:
+        act['goal'] += ' Для комплекта на 64-й уровень открой «Покупки по уровням». С амулетом +2 оставь «Наступление» 14 и «Потрошение» 15/20. На RB и X вместе уходит 107 маны.'
+        act['gear'][0][2] += ' · При запасе маны возможен меч командира +4 с 64-го, от 1,6 атаки/с. Бонус действует только на I.'
+        act['gear'][7][2] += ' · Для RB бери +2 к ближнему бою с 48 духа и камень 14. Проверь силу после снятия старого амулета.'
+        act['gear'][2][2] += ' · Дорогой нагрудник выбирай с 65-го по остаточным сопротивлениям и запасу духа.'
     # Reuse the campaign ID and every level interval for skills and passives.
     path = site/'plans'/entry['file']
     campaign = json.loads(path.read_bytes())
     campaign['description'] += ' На 90-м с 110 очками и 8 очками Восхождения смотри план '+entry['budget']['file'][:-6]+'.'
     campaign['link'] = 'https://xavoks-oura.jo3.org/poe2/#'+('07' if ev else '06')+'/6/shopping'
+    if ev:
+        campaign['description'] += ' На 64-м для RB нужен камень 14 с амулетом +2, для X — 15/20. В этой связке с мечом +4 расход RB и X составляет 107 маны.'
     slot_index = {'Weapon1':0, 'Offhand1':1, 'BodyArmour1':2, 'Helm1':3, 'Gloves1':4,
                   'Boots1':5, 'Belt1':6, 'Amulet1':7, 'Ring1':8, 'Ring2':9}
     for item in campaign['inventory_slots']:
@@ -242,7 +266,7 @@ def align_campaign(site, entry, ev):
             desc += ' С «Благослонностью» ставь «Власть хаоса» на A и LB.'
         if hi==65 and slot in (2,9):
             desc += ' С 65-го цель — '+maps['gear'][slot][0].lower()+'.'
-        item['additional_text'] = name+'\n'+desc.replace(' · ','\n')
+        item['additional_text'] = name+'\n'+desc.split(' · Набор II · ')[0].replace(' · ','\n')
     body = json.dumps(campaign,ensure_ascii=False,separators=(',',':')).encode()
     path.write_bytes(body)
     if ev:

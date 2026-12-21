@@ -28,12 +28,12 @@ ASC = {
     ],
 }
 TIPS = {
-    'SkillGemPerforate':'Разрушай броню. Оставь камень 12, иначе возрастёт расход здоровья.',
-    'SkillGemEviscerate':'Трать заряд на основной паре. Перед новой серией проверь здоровье.',
+    'SkillGemPerforate':'Оставь 12-й уровень. «Точечные критические удары» повышают шанс крита A с 5% до 8%. Для «Метки снайпера» нужен крит. На RB получай заряды попаданием без ожидания крита.',
+    'SkillGemEviscerate':'На паре I расходуй заряды после RB. На X уходит 551 здоровья. Новые заряды во время серии не набираются.',
     'SkillGemSkewer':'Оставь 12-й уровень. Для похищения здоровья нужно попадать по противнику.',
     'SkillGemRendingDash':'Оставь для выхода из опасной зоны. Убийство рывком даёт заряд для X.',
     'SkillGemTimeOfNeed':'Включи вместе с остальными постоянными умениями.',
-    'SkillGemEngage':'Привяжи только к паре II. После попадания возвращайся к основному оружию.',
+    'SkillGemEngage':'Только пара II с двумя «Зелёными бивнями». С амулетом +3 получается 16-й уровень. Попади по цели, проверь три заряда и вернись на пару I для X. Ручное парирование не требуется.',
     'SkillGemHeraldOfAsh':'Включи для зачистки групп.',
     'SkillGemElementalWeakness':'Используй вручную на редких врагах и боссах.',
     'SkillGemAttrition':'Оставь включённым для затяжных боёв.',
@@ -82,10 +82,52 @@ def equipment(plan, code):
     return gear
 
 
+def blood_plan(plan):
+    """Update the public plan without modifying the v2.8 research snapshot."""
+    plan['description'] = (
+        '90-й уровень · 110 очков и 8 восхождения. Попади RB с двумя «Зелёными бивнями» на II, '
+        'проверь заряды и используй X на I. На RB и X вместе уходит 609 здоровья. '
+        'A и LB оставь на 12. Установи «Беззащитность» и «Возвышенное проклятие» в «Богохульство». '
+        'Включи «Час нужды». Для атак нужно похищение на мече и перчатках.')
+    attack, = [g for g in plan['skills'] if g['id'].endswith('/SkillGemPerforate')]
+    support, = [s for s in attack['support_skills'] if s['id'].endswith('/SupportGemSplinterThree')]
+    support.update(id='Metadata/Items/Gems/SupportGemPinpointCritical', additional_text='Точечные критические удары')
+    socket, = [p for p in plan['passives'] if p['id']=='jewel_slot2012']
+    assert socket['additional_text'].startswith('Шаг 73 · Изумруд · ')
+    socket['additional_text'] = (
+        'Шаг 73 · Изумруд · +11% урона атак, +3% скорости атак, +14% к бонусу критического урона '
+        'и +16% урона ударами по редким и уникальным врагам.')
+
+
+def blood_profile(source, destination):
+    """Reuse the second Lich emerald and replace the retired support in the exported PoB."""
+    profile = ET.parse(source)
+    lich = ET.parse(REPORT/'07.xml')
+    def emerald(doc):
+        slot = doc.find('.//Socket[@nodeId="344"]')
+        item = doc.find(f'.//Item[@id="{slot.get("itemId")}"]')
+        assert 'Emerald' in item.text
+        return item
+    emerald(profile).text = emerald(lich).text
+    gem, = profile.findall('.//Gem[@nameSpec="Armour Break III"]')
+    gem.set('nameSpec', 'Pinpoint Critical')
+    notes = profile.find('Notes')
+    notes.text = notes.text.replace('B «Разрывающий рывок»','Y «Разрывающий рывок»').replace(
+        'Разрушай броню через A, затем RB и X в безопасное окно.',
+        'Между сериями бей A или LB. Используй RB и X в безопасное окно. На оба умения уходит 609 здоровья.')
+    notes.text += (
+        '\nИзумруд на шаге 73 взят у 07. Итоговый удар X одной руки в PoB — 28 284 без бонуса парирования '
+        'и без полного разрушения брони. «Беззащитность» снижает броню. Для A «Точечные критические удары» '
+        'повышают шанс крита с 5% до 8%. «Метка снайпера» в расчёт не входит.')
+    profile.write(destination, encoding='utf-8', xml_declaration=True)
+
+
 def witch_guide(site, code):
     blood = code=='08'
     filename = code+'-200.build'
     plan = json.loads((REPORT/filename).read_bytes())
+    if blood:
+        blood_plan(plan)
     spec = ET.parse(REPORT/(code+'.xml')).find('Tree/Spec')
     assert spec.get('ascendancyInternalId') == plan['ascendancy'] == ('Witch2' if blood else 'Witch1')
     tree = json.loads((UI/'witch90.json').read_bytes())[code]
@@ -110,9 +152,9 @@ def witch_guide(site, code):
     (site/'plans'/filename).write_bytes(json.dumps(plan,ensure_ascii=False,separators=(',',':')).encode())
     _,name,_,_,style,pool,hit,metric,reason,overview,clear,boss,note,price=next(b for b in BUILDS if b[0]==code)
     if blood:
-        intro='Снимай броню «Перфорацией», возвращай здоровье ударами и расходуй его на «Потрошение». Для зарядов через RB нужна вторая пара мечей.'
+        intro='Похищай здоровье ударами и трать его на «Потрошение». Набирай заряды через RB на второй паре мечей. «Беззащитность» снижает броню противника.'
         traits=['Физические атаки обходятся без конверсии урона в хаос.', 'Серия расходует жизнь. Промах «Наступлением» оставит без новых зарядов.']
-        defense='Проверь похищение на обеих руках. Не используй X в момент неуязвимости цели.'
+        defense='На мече и перчатках нужно похищение физического урона в здоровье. Сохрани запас на ответный удар сверх 609 здоровья для RB и X.'
     else:
         intro='Прыгай к противнику «Адским шагом». На максимуме пламени меч сам даёт заряды для «Потрошения».'
         traits=['На десяти накоплениях пламени можно играть с мечом и щитом без переключения оружия.', 'Серия прыжков расходует щит. При снижении максимума сопротивления огню урон по себе растёт.']

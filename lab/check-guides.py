@@ -1,6 +1,8 @@
 """Verify the assembled player guides, their plans and optionally the published HTTPS files."""
 from pathlib import Path
 import argparse
+import base64
+import gzip
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import http.client
@@ -35,7 +37,7 @@ def validate_comparison(folder):
         assert doc.find('Build').get('level') == '90'
         assert doc.find('Tree/Spec').get('ascendancyInternalId') == asc
         skills = [s for s in doc.findall('Skills/SkillSet/Skill') if not s.get('source')
-                  and (s.get('enabled')!='false' or s.find('Gem').get('nameSpec')=="Sniper's Mark")]
+                  and s.get('enabled')!='false']
         assert len(skills) == len(data['skills'])
         by_id = {s['id'].split('/')[-1].lower(): s for s in data['skills']}
         for group in skills:
@@ -57,16 +59,17 @@ def validate_comparison(folder):
     for code in ('07', '08', '09'):
         groups = {g['id'].split('/')[-1] for g in plans[code]['skills']}
         assert 'SkillGemEviscerate' in groups
-        assert ('SkillGemEngage' in groups) == (code != '07')
-        assert ('SkillGemSnipersMark' in groups) == (code == '07')
+        assert 'SkillGemEngage' in groups
+        assert 'SkillGemSnipersMark' not in groups or code != '07'
     for profile in [folder/'compare/07.xml', *(folder/'v2/maximum').glob('07-*.xml')]:
         root = ET.parse(profile)
-        assert not any('Greentusk' in i.text for i in root.findall('Items/Item'))
-        assert all(i.get('itemId')=='0' for i in root.findall('Items/ItemSet/Slot')
-                   if i.get('name') in ('Weapon 1 Swap','Weapon 2 Swap'))
-        assert not root.findall(".//Gem[@nameSpec='Engage']")
-        mark, = root.findall(".//Skill/Gem[@skillId='SnipersMarkPlayer']/..")
-        assert mark.get('enabled')=='false' and mark.find('Gem').get('level')=='7'
+        tusks = {i.get('id') for i in root.findall('Items/Item') if 'Greentusk' in i.text.splitlines()}
+        assert len(tusks)==2 and tusks=={i.get('itemId') for i in root.findall('Items/ItemSet/Slot')
+                   if i.get('name') in ('Weapon 1 Swap','Weapon 2 Swap')}
+        skills = {s.find('Gem').get('nameSpec'):s for s in root.findall('Skills/SkillSet/Skill') if not s.get('source') and s.get('enabled')!='false'}
+        assert len(skills)==9 and skills['Engage'].find('Gem').get('level')=='13' and not root.findall(".//Gem[@skillId='SnipersMarkPlayer']")
+        for n, hands in [('Engage',('false','true')), ('Eviscerate',('true','false')), ('Convalescence',('true','true'))]:
+            assert (skills[n].get('set1'),skills[n].get('set2')) == hands
 
 
 def validate_catalog(folder, files, data):
@@ -128,6 +131,7 @@ def validate_catalog(folder, files, data):
             assets.update(cards)
             assert all(n in index['groups'] for links in cards.values() for n in links)
             if code=='08':
+                assert cards['SkillGemPerforate'][3]=='Точечные критические удары'
                 assert cards.pop('SkillGemBlasphemy')==['Беззащитность','Возвышенное проклятие']
                 cards['SkillGemVulnerability']=[]
             else:
@@ -186,6 +190,17 @@ def validate_catalog(folder, files, data):
             assert sorted(budget['edges']) == sorted(e for e in peak['edges'] if max(e)<=110)
             slots = [i for i,n in enumerate(expected,1) if n[0]=='Гнездо для самоцвета']
             assert slots == ([76,80,110] if storm else [61,101,106])
+            if not storm:
+                offers = budget['market']
+                assert len(offers)==len({o['slot'] for o in offers})==(18 if code=='07' else 17)
+                for offer in offers:
+                    url = offer['url']
+                    assert url.startswith('https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/')
+                    raw = base64.urlsafe_b64decode(url.rsplit('/',1)[1]+'===')
+                    query = json.loads(gzip.decompress(raw))
+                    assert query['filters']['req_filters']['filters']['lvl']['max']==offer['level']
+                    assert query['status']['option']=='securable'
+                    assert url in (folder/'go'/(offer['slot']+'.html')).read_text()
             xml = ET.parse(folder/'v2/budget'/(budget['profile']+'.xml'))
             assert xml.find('Build').get('level')=='90' and xml.find('Build').get('ascendClassName')=='Lich'
             spec = xml.find('Tree/Spec')
@@ -202,7 +217,7 @@ def validate_catalog(folder, files, data):
             required = ('Herald of Thunder','Time of Need','Skewer','Clarity II') if storm else ('Blasphemy','Despair','Heightened Curse','Clarity II')
             assert set(required) <= {g.get('nameSpec') for g in xml.findall('.//Skill/Gem')}
             hands = {s['inventory_id'] for s in funded['inventory_slots']} & {'Weapon2','Offhand2'}
-            assert not hands
+            assert hands==({'Weapon2','Offhand2'} if code=='07' else set())
             for i, level in ([] if storm else [(5,64),(6,75)]):
                 gear = entry['stages'][i]['gear']
                 byslot = {item['inventory_id']:item['additional_text'].splitlines()[0]
@@ -232,8 +247,10 @@ def validate_catalog(folder, files, data):
                 shown[gem['id']] = links
             if code=='07' and i>=2:
                 keys = {g['id']:g['key'] for g in stage['skills']}
-                assert keys['SkillGemBladeConduit']=='RB' and keys['SkillGemSnipersMark']=='LT+RB'
-                assert keys['SkillGemEviscerate']=='X' and 'SkillGemEngage' not in keys
+                assert keys['SkillGemBladeConduit']=='LT+RB' and keys['SkillGemEngage']=='RB'
+                assert keys['SkillGemEviscerate']=='X' and 'SkillGemSnipersMark' not in keys
+                if i>=7:
+                    assert keys['SkillGemConvalescence']=='LT+Y'
             if code not in profiles:
                 assert shown == {g['id']:g['supports'] for g in source['stages'][i]['skills']}
                 continue
@@ -246,7 +263,8 @@ def validate_catalog(folder, files, data):
             available = [g for g in (final if i==8 else funded if budget_stage else normal)['skills'] if live(g)]
             native = {g['id'].split('/')[-1]:[s['additional_text'].split(' · ')[0]
                 for s in g.get('support_skills',[]) if live(s)] for g in available}
-            assert len(native)==len(available) and len(native)+int('SkillGemBlasphemy' in shown)<=9
+            # The plan represents Blasphemy by the nested curse. Together they take a single slot.
+            assert len(native)==len(available)==len(shown)<=9
             if budget_stage and code=='01':
                 assert 'SkillGemBlasphemy' not in shown and 'SkillGemHeraldOfThunder' in shown
                 assert shown['SkillGemSkewer'][-1]=='Концентрация стихий'
@@ -436,13 +454,13 @@ def validate(folder):
                     lo,hi=g.get('level_interval',[1,100])
                     return lo <= level <= hi
                 swap={i['inventory_id'] for i in plan['inventory_slots'] if available(i)} & {'Weapon2','Offhand2'}
-                assert not swap
+                assert swap==({'Weapon2','Offhand2'} if code=='07' and level>=41 else set())
                 rows=[g for g in plan['skills'] if available(g)]
                 active={g['id'].split('/')[-1]:[s for s in g.get('support_skills',[]) if available(s)] for g in rows}
                 assert len(active)==len(rows) and len(rows)+int(level>=66)<=9, (code,level,active)
                 for gem,has in [('Skewer',level>=22),('BladeConduit',level>=31),('SandScour',level<41),
-                                ('Eviscerate',level>=41),('Engage',False),
-                                ('SnipersMark',level>=41),('Convalescence',False)]:
+                                ('Eviscerate',level>=41),('Engage',level>=41 and code=='07'),
+                                ('SnipersMark',level>=41 and code=='07M'),('Convalescence',False)]:
                     assert ('SkillGem'+gem in active)==has, (code,level,gem)
                 for v in active.values():
                     assert len({g['id'] for g in v})==len(v)<=5
@@ -453,6 +471,14 @@ def validate(folder):
                         shown['SkillGemDespair']=[]
                     links={k:[g['additional_text'].split(' · ')[0] for g in v] for k,v in active.items()}
                     assert links==shown,(code,key,level,links,shown)
+    campaign = ET.parse(folder/'v2/budget/07-act6.xml')
+    assert campaign.find('Build').get('level')=='64'
+    assert len(campaign.findall('Items/Item'))==14
+    assert len(campaign.findall('Tree/Spec/Sockets/Socket'))==2
+    gems = {s.find('Gem').get('nameSpec'):s for s in campaign.findall('Skills/SkillSet/Skill') if not s.get('source')}
+    assert len(gems)==9 and gems['Engage'].find('Gem').get('level')=='14'
+    assert gems['Eviscerate'].find('Gem').get('quality')=='20'
+    assert gems['Engage'].get('set1')=='false' and gems['Eviscerate'].get('set2')=='false'
     for f in folder.rglob('*.xml'):
         assert ET.parse(f).getroot().tag=='PathOfBuilding2', f
     for f in folder.rglob('*.zip'):

@@ -233,7 +233,24 @@ def main():
     render_comparison(site, comparison)
     for key in ('01', '06', '07', '08', '09'):
         profile = site/'v2/budget'/(key+'-budget.xml') if key in ('06','07') else comparison/(key+'.xml')
-        shutil.copyfile(profile, site/'compare'/(key+'.xml'))
+        if key == '08':
+            from witch90 import blood_profile
+            blood_profile(profile, site/'compare/08.xml')
+        else:
+            shutil.copyfile(profile, site/'compare'/(key+'.xml'))
+    shutil.copyfile(ROOT/'lab/results/v3.1/07-act6.xml', site/'v2/budget/07-act6.xml')
+    # Stable links to the official searches. Only fixed trade URLs are accepted.
+    (site/'go').mkdir(exist_ok=True)
+    for offer in read(UI/'market32.json'):
+        key, url = offer['slot'], offer['url']
+        assert re.fullmatch(r'[a-z0-9_]+', key)
+        assert re.fullmatch(r'https://www\.pathofexile\.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/[a-zA-Z0-9_-]+', url)
+        (site/'go'/(key+'.html')).write_text(
+            '<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="referrer" content="no-referrer">'
+            '<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<meta http-equiv="refresh" content="0;url={url}"><title>Торговля · PoE 2</title>'
+            f'<body style="color-scheme:dark;background:#151526;padding:2rem;font:18px system-ui">'
+            f'<a style="color:#ffcb60" href="{url}">Открыть поиск на официальной торговой площадке PoE 2 ↗</a></body></html>')
     guides, stages = current_pack(site)
     for sub in ('guide','witch'):
         (site/sub/'index.html').write_text((UI/'legacy.html').read_text().replace('OLD_PATH',sub).replace('__GUIDE_ROOT__',args.prefix))

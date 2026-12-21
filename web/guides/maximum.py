@@ -1,10 +1,10 @@
 """Attach selected profiles and a deterministic download of the Lich comparison."""
 import csv
 from pathlib import Path
-from single_pair import single_pair
 import shutil
 import zipfile
 import xml.etree.ElementTree as ET
+from tusk_pair import tusk_pair
 
 ROOT = Path(__file__).resolve().parents[2]
 REPORT = ROOT / 'lab/results/v2.5'
@@ -45,8 +45,8 @@ def maximum(site, heroes):
     # Retain previously published downloads for external bookmarks.
     for names in (*PICKS.values(), AB):
         for name in names:
-            xml = (REPORT/'PoB'/(name+'.xml')).read_bytes()
-            (out/(name+'.xml')).write_bytes(single_pair(xml) if name.startswith('07-') else xml)
+            body = (REPORT/'PoB'/(name+'.xml')).read_bytes()
+            (out/(name+'.xml')).write_bytes(tusk_pair(body) if name.startswith('07-') else body)
     for filename in ('trees.csv','summary.csv'):
         shutil.copyfile(REPORT/filename, out/filename)
     with zipfile.ZipFile(out/'poe2-lich-max-2.5.zip','w') as archive:
