@@ -7,9 +7,11 @@ from endplans import END_PROFILES, make_endplans
 from gear import gear
 from budgetplans import apply_budget
 from gems import gems
+from storm90 import apply_storm
+from witch90 import witch_guide
 
 UI = Path(__file__).parent
-ORDER = ('01','06','07','02','03','04','05')
+ORDER = ('01','06','07','08','09','02','03','04','05')
 TRAITS = {
     '01': ('Начинай с двух редких мечей. Вращение зачищает пачки, обычный удар подходит для босса.',
            'Если через стойку крутиться у одиночной цели, сложнее поддерживать шок. Следи за маной.'),
@@ -46,6 +48,12 @@ def catalog(site, heroes, summary):
     groups = json.loads((UI/'groups.json').read_text())
     index = dict(order=ORDER, builds={}, rewards=json.loads((UI/'quests.json').read_text()), groups=groups)
     for code in ORDER:
+        if code in ('08','09'):
+            entry = witch_guide(site, code)
+            body = pack(entry)
+            index['builds'][code] = [entry['name'],entry['style'],hashlib.sha256(body).hexdigest()[:10]]
+            (site/'v2'/f'guide-{code}.json').write_bytes(body)
+            continue
         key = '06R' if code == '06' else code
         original = heroes[key].copy()
         if code == '06':
@@ -86,7 +94,9 @@ def catalog(site, heroes, summary):
             for skill in stage['skills']:
                 for name in skill['supports']:
                     assert name in groups, (code,i,name)
-        if code in ('06','07'):
+        if code == '01':
+            apply_storm(site, entry, groups)
+        elif code in ('06','07'):
             apply_budget(site, code, entry, groups)
         body = pack(entry)
         index['builds'][code] = [entry['name'],entry['style'],hashlib.sha256(body).hexdigest()[:10]]

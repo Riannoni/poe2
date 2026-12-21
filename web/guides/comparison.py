@@ -78,7 +78,7 @@ def panels(code, data):
     assert len(steps) == 118
     jewels = [p for p in steps if p['id'].startswith('jewel_slot')]
     assert len(jewels) == 3
-    sockets = ''.join(tile('Гнездо '+str(i), p['additional_text']) for i,p in enumerate(jewels,1))
+    sockets = ''.join(tile('Гнездо '+str(i), p['additional_text'].replace(' · Гнездо для самоцвета\n',' · ')) for i,p in enumerate(jewels,1))
     asc = ' → '.join(p['additional_text'].splitlines()[0] for p in steps[-7::2])
     route = ''.join(f'<li>{escape(t["additional_text"].replace(chr(10), " · "))}</li>' for t in steps[:-8])
     return (fold('Умения и порядок поддержек', ''.join(skills)) +
@@ -93,17 +93,17 @@ def render_comparison(site, source):
     for key, name, icon, tone, style, pools, value, metric, reason, overview, clear, boss, note, price in BUILDS:
         code = key[:2]
         filename = key+'-200.build'
-        plan = source/filename if (source/filename).is_file() else site/'plans'/filename
+        plan = site/'plans'/filename
         assert (site/'v2/art'/(icon+'.webp')).is_file()
         data = json.loads(plan.read_bytes())
         rows.append(f'''<a class="pick" href="#b{code}" style="--tone:{tone}">
           <span class="name"><img src="../v2/art/{icon}.webp" width="40" height="40" alt=""><strong>{key} · {name}</strong></span>
           <span class="style">{style}</span><span class="value">{pools}<small>Здоровье + щит</small></span>
           <span class="value">{value}<small>{metric}</small></span><em aria-hidden="true">›</em></a>''')
-        link = f'<a href="../#{code}/8/tree">Дерево в гайде →</a>' if code in ('06','07') else ''
+        link = f'<a href="../#{code}/8/tree">Дерево в гайде →</a>'
         cards.append(f'''<article id="b{code}" style="--tone:{tone}">
           <div class="title"><div><small>{reason}</small><h2>{key} · {name}</h2></div>
-          <div class="actions"><a class="main" href="../plans/{filename}" download>План для игры</a><a href="{code}.xml" download>Профиль PoB</a></div></div>
+          <div class="actions"><a href="../#{code}/8/play">Гайд</a><a class="main" href="../plans/{filename}" download>План для игры</a><a href="{code}.xml" download>Профиль PoB</a></div></div>
           <div class="content"><p>{overview}</p>
           <div class="row"><section><h3>Зачистка</h3><p>{clear}</p></section><section><h3>Босс</h3><p>{boss}</p></section></div>
           <p>{note}</p><p class="note">{price}</p>
@@ -112,7 +112,7 @@ def render_comparison(site, source):
     page = f'''<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Пять ведьм ближнего боя · PoE 2</title><link rel="stylesheet" href="style.css"><script defer src="pick.js"></script></head>
-<body><main><nav><a href="../">← К гайдам по актам</a><small>PoE 2 · 21 декабря 2026</small></nav>
+<body><main><nav><a href="../">← К гайдам</a><small>PoE 2 · 21 декабря 2026</small></nav>
 <header><span class="tag">90 уровень · 110 очков + 8 восхождения</span><h1>Пять ведьм ближнего боя</h1>
 <p>Для игры без зарядов начни с 06RJ. В 07 на том же дереве можно добавить «Потрошение» по готовности. Выбери строчку, чтобы посмотреть кнопки, экипировку и скачать план.</p></header>
 <div class="picker" id="list"><div class="columns"><span>Билд</span><span>Как играется</span><span>Защита</span><span>Урон умения</span><span></span></div>

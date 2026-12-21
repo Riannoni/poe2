@@ -50,7 +50,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  assert.equal(await page.$eval('#hero .download',e=>e.href),origin+'/plans/01J.build');
  assert.equal(await page.evaluate(()=>performance.getEntriesByType('resource').filter(e=>e.name.includes('heroes.json')).length),0);
  await click('#choose');
- assert.equal(await count('[data-hero]'),7);
+ assert.equal(await count('[data-hero]'),9);
  assert.deepEqual(await page.$$eval('[data-hero]',a=>a.map(e=>e.dataset.hero)),list.order);
  await click('[data-hero="06"]');
  await page.waitForFunction(()=>document.body.dataset.build==='06');
@@ -118,18 +118,19 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  for(const id of list.order){
    const item=JSON.parse(fs.readFileSync(path.join(root,'v2/guide-'+id+'.json')));
    for(let i=0;i<item.stages.length;i++){
-    const name='#'+id+'/'+(i+1);
+    const name='#'+id+'/'+(item.standalone?8:i+1);
     const budget=i===7&&!!item.budget;
     const file=i===8?item.peak.file:budget?item.budget.file:item.file;
     await check(name,file,name);
     const stage=item.stages[i];
     assert.equal(await count('.skill'),stage.skills.length,name);
     assert.equal(await count('.slot'),10);
+    assert.equal(await page.$eval('#page',e=>e.hidden),false,name);
     assert.equal(await count('.quests'),6);
     assert.equal(await count('.tabs [data-stage]'),item.stages.length);
     assert.equal(await count('.trial'),4);
     assert.equal(await count('#toc a'),await count('section'));
-    if(item.budget&&[5,6,7].includes(i)){
+    if(item.budget?.trade&&[5,6,7].includes(i)){
      assert.ok(await count('details#shopping a[href*="/trade2/"]'),name);
      await page.$eval('#shopping',e=>e.open=true);
     }
@@ -138,8 +139,16 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.equal(await count('.jewel'),3);
      assert.equal(await count('#links [href="./v2/budget/'+item.budget.profile+'.xml"]'),1);
     }
-    if(i===8||budget){
-     assert.equal(await count('#preview .socket'),3);
+    if(item.standalone){
+     assert.equal(await txt('.tabs [data-stage]'),'Эндгейм');
+     assert.equal(await count('.jewel'),3);
+     assert.equal(await count('#links [href="./compare/'+id+'.xml"]'),1);
+     assert.equal(await page.$eval('#points',e=>e.max),'110');
+     assert.match(await txt('#play'),/RB/);
+    }
+    assert.equal(await count('#links [href="./plans/current.zip"]'),1);
+    if(i===8||budget||item.standalone){
+     assert.equal(await count('#preview .socket'),3,name);
      assert.equal(await count('#links [href$=".xml"]'),1);
     }
     const assets=await page.evaluate(async()=>{
@@ -150,7 +159,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
     });
     assert.deepEqual(assets,[],name);
     assert.doesNotMatch(await txt('#sections'),/07M|06RL|06J\.build|undefined|NaN|Интерлюди/);
-    const widths=i===7||i===8?[320,360,390,580,600,740,768,980,1024,1191,1440]:[360,1440];
+    const widths=i===7||i===8||item.standalone?[320,360,390,580,600,740,768,980,1024,1191,1440]:[360,1440];
     for(const w of widths){await size(w,850);await width(name+' '+w);checked++}
    }
    console.log(id+' · '+item.stages.length+' stages OK');

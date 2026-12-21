@@ -9,6 +9,10 @@ body[data-build="03"]{--glow:#eda980;--shine:253,164,103}
 body[data-build="04"]{--glow:#86c4ff;--shine:128,190,255}
 body[data-build="05"]{--glow:#f0a3ce;--shine:236,140,196}
 body[data-build="06"]{--glow:#8cdabd;--shine:96,220,172}
+body[data-build="08"]{--glow:#ff9d9d;--shine:255,132,139}
+body[data-build="09"]{--glow:#ffba7d;--shine:255,160,79}
+.picker-tools{display:flex;flex-wrap:wrap;justify-content:space-between;border-bottom:1px solid var(--edge);margin:0 0 8px}
+.picker-tools .compare-link{margin-bottom:4px}
 body:has(dialog[open]){overflow:hidden}
 [hidden]{display:none!important}
 a,button,input,summary{font:inherit;touch-action:manipulation}

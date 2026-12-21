@@ -17,13 +17,13 @@ const shapes={
 };
 const icon=n=>'<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+shapes[n]+'"/></svg>';
 const sprite=n=>'./v2/art/'+n+'.webp';
-const pics=['ChargedSlash','BladeOfNight','TemporalRift','HeraldOfThunder','ShadowAssault','EssenceRupture','Eviscerate'];
+const pics=['ChargedSlash','BladeOfNight','TemporalRift','HeraldOfThunder','ShadowAssault','EssenceRupture','Eviscerate','Perforate','InfernalStep'];
 const names=['Акт I','Акт II','Акт III','Акт IV','Акт V','Акт VI','Карты','Эндгейм'];
 const levels=['1–15','16–31','32–45','46–53','54–60','61–64','65–75','76–100'];
 const starts=[0,18,38,56,68,79,88,98];
 const targets=[18,38,56,68,79,88,98,110];
 const slots=['Правая рука','Левая рука','Нагрудник','Шлем','Перчатки','Сапоги','Пояс','Амулет','Кольцо','Кольцо'];
-const heroes=['01','02','03','04','05','06','07'];
+const heroes=['01','02','03','04','05','06','07','08','09'];
 const read=k=>{try{return localStorage.getItem('riannoni.poe2.'+k)}catch{return null}};
 const save=(k,v)=>{try{localStorage.setItem('riannoni.poe2.'+k,v)}catch{}};
 const clamp=(n,max,min=0)=>Math.min(max,Math.max(min,Math.trunc(Number(n))||0));
@@ -49,13 +49,14 @@ let requestId=0,current='overview',zoom=1,slot=0,sections=[];
 const cache=new Map();
 const pointsKey=()=>code+(peak?'.max26':budget?'.budget27':maps?'.maps':code==='06'?'.pair':'')+'.points';
 const planFile=()=>peak?hero.peak.file:budget?budget.file:maps?hero.respec:hero.file;
-const route=(anchor='',n=chapter,id=code)=>'#'+id+'/'+(n+1)+(anchor?'/'+anchor:'')+(maps&&id===code&&n===7?'&route=maps':'');
+const solo=id=>id==='08'||id==='09';
+const route=(anchor='',n=chapter,id=code)=>'#'+id+'/'+(solo(id)?8:n+1)+(anchor?'/'+anchor:'')+(maps&&id===code&&n===7?'&route=maps':'');
 const img=(file,alt='')=>'<img loading="lazy" src="'+sprite(file)+'" alt="'+esc(alt)+'">';
 const ext=(url,title)=>'<a class="link" href="'+url+'" rel="noopener" target="_blank">'+esc(title)+' '+icon('external')+'</a>';
-const stageTarget=()=>hero.budget&&chapter===6?110:targets[chapter];
-const stageNames=()=>names.slice(0,hero.stages.length);
+const stageTarget=()=>hero.standalone?110:hero.budget&&chapter===6?110:targets[chapter];
+const stageNames=()=>hero.standalone?['Эндгейм']:names.slice(0,hero.stages.length);
 const pic=id=>'SkillGem'+pics[heroes.indexOf(id)];
-const art=()=>({'Лич':'lich','Хрономант':'chrono','Ткач бурь':'storm'})[hero.ascName];
+const art=()=>({'Лич':'lich','Хрономант':'chrono','Ткач бурь':'storm','Маг крови':'bloodmage','Инферналистка':'infernalist'})[hero.ascName];
 function ascFrom(index){
  const [name,from]=nodes[index-1];
  const previous=from?'От '+from+' · '+nodes[from-1][0]:'От старта класса';
@@ -110,7 +111,7 @@ function comparePaths(a,b,n,from,to){
 function openTree(){
  selected=Math.min(points+1,nodes.length);
  zoom=1;const target=chapter>=endgame?nodes.length:stageTarget();
- showDialog(pane,'Путь по дереву',`<p class="hint">${names[chapter]} · ориентир к концу этапа — ${target} обычных очков. У героя другого уровня число очков может отличаться. Иди с первого пропущенного шага. Очки Восхождения считаются отдельно.</p>
+ showDialog(pane,'Путь по дереву',`<p class="hint">${stageNames()[chapter]} · ориентир к концу этапа — ${target} обычных очков. У героя другого уровня число очков может отличаться. Иди с первого пропущенного шага. Очки Восхождения считаются отдельно.</p>
  <div class="fulltree"><div><div class="visual" id="map"></div><div class="zoom"><button data-op="out" aria-label="Отдалить">−</button><button data-op="reset">Вся ветка</button><button data-op="in" aria-label="Приблизить">+</button></div><div id="peek" class="step" aria-live="polite"></div><button class="download" data-op="set">Отметить до этого шага</button></div>
  <div id="routeList">${nodes.map((_,i)=>'<button data-idx="'+(i+1)+'" class="step">'+ascFrom(i+1)+'</button>').join('')}</div></div>`);
  showNode(selected,true);
@@ -138,7 +139,7 @@ function calculate(){
  byId('result').textContent=phys+sum+rawChaos>0?'Физический '+fmt(phys)+' · Стихии '+fmt(sum)+(kit?' · Хаос '+fmt(rawChaos):'')+' · Всего '+fmt(phys+sum+rawChaos)+' урона/с':'Укажи диапазон от меньшего к большему и скорость больше нуля.';
 }
 function install(){
- showDialog(pane,'Как установить билд',`<ol><li>Скачай план <b>${planFile()}</b> в формате .build.</li><li>Помести файл в папку <b>BuildPlanner</b> своей установки.<p>Windows</p><code>%USERPROFILE%\\Documents\\My Games\\Path of Exile 2\\BuildPlanner</code><p>SteamOS и Bazzite</p><code>steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/BuildPlanner</code></li><li>Открой в игре «План билда», выбери план ${esc(hero.name)} и назначь умения на кнопки вручную. ${kit&&chapter>=6?'Собери «Богохульство» вручную. Вложи «Отчаяние»'+(budget||(code==='07'&&peak)?' и «Возвышенное проклятие»':'')+'. Включи ауру.':''}</li></ol><a class="download" href="./plans/${planFile()}" download>${icon('download')}Скачать .build</a>`);
+ showDialog(pane,'Как установить билд',`<ol><li>Скачай план <b>${planFile()}</b> в формате .build.</li><li>Помести файл в папку <b>BuildPlanner</b> своей установки.<p>Windows</p><code>%USERPROFILE%\\Documents\\My Games\\Path of Exile 2\\BuildPlanner</code><p>SteamOS и Bazzite</p><code>steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/BuildPlanner</code></li><li>Открой в игре «План билда», выбери «${esc(hero.name)}» и назначь умения на кнопки вручную. ${kit&&chapter>=6?'Собери «Богохульство» вручную. Вложи «Отчаяние»'+(budget||(code==='07'&&peak)?' и «Возвышенное проклятие»':'')+'. Включи ауру.':''}</li></ol><p>В общем архиве 17 файлов. Распакуй их в BuildPlanner. ${code==='08'?'Вложи «Беззащитность» и «Возвышенное проклятие» в «Богохульство» вручную.':''}</p><a class="download" href="./plans/${planFile()}" download>${icon('download')}Скачать .build</a>`);
 }
 
 function calculator(){
@@ -154,26 +155,26 @@ function section(id,heading,content,right=''){
 }
 function header(){
  const file=planFile(), title=file.replace('.build','');
- document.title=hero.name+' · '+names[chapter]+' · PoE 2';
+ document.title=hero.name+' · '+stageNames()[chapter]+' · PoE 2';
  byId('choose').innerHTML=img(pic(code))+'<span>'+esc(hero.name)+'</span>'+icon('down');
  byId('hero').innerHTML=`
   <img class="hero-art ${art()}" fetchpriority="high" src="${sprite(art())}" alt="">
   <div class="hero-text">
-    <div class="kicker">${hero.origin} ${icon('next')} ${hero.ascName} <i></i> ${dagger?'Два кинжала':'Два меча'}</div>
+    <div class="kicker">${hero.origin} ${icon('next')} ${hero.ascName} <i></i> ${code==='09'?'Меч и щит':dagger?'Два кинжала':'Два меча'}</div>
     <h1>${hero.name}</h1>
     <p>${esc(hero.intro)}</p>
     <div class="actions">
-     <a class="download" href="./plans/${file}" download>${icon('download')}Скачать ${hero.peak?title:'.build'}</a>
+     <a class="download" href="./plans/${file}" download>${icon('download')}Скачать ${hero.peak||hero.standalone?title:'.build'}</a>
      ${canShop()?jump('shopping','Покупки по уровням'):''}
-     <a class="compare-link" href="./compare/">Сравнить пять ведьм ↗</a>
+     <a class="compare-link" href="./compare/${['01','06','07','08','09'].includes(code)?'#b'+code:''}">Сравнить пять ведьм ↗</a>
      ${btn('install','Как установить план','help')}${btn('share','Скопировать ссылку с прогрессом','share')}
     </div>
   </div>`;
  byId('chapters').innerHTML='<div class="tabs">'+stageNames().map((n,i)=>`<button data-stage="${i}"${active(i===chapter)}>${n}</button>`).join('')+
-  '</div><div class="dock"><button data-op="builds" aria-label="Выбрать билд">'+img(pic(code))+icon('down')+'</button><button data-op="stages">'+names[chapter]+icon('down')+'</button><button data-op="contents"><span id="part">Обзор</span>'+icon('down')+'</button></div>';
+  '</div><div class="dock"><button data-op="builds" aria-label="Выбрать билд">'+img(pic(code))+icon('down')+'</button><button data-op="stages">'+stageNames()[chapter]+icon('down')+'</button><button data-op="contents"><span id="part">Обзор</span>'+icon('down')+'</button></div>';
 }
-const levelLabel=i=>hero.budget&&i===7?'90–99':hero.budget&&i===6?'65–89':levels[i];
-const canShop=()=>hero.budget&&chapter>=5&&chapter<=7;
+const levelLabel=i=>hero.standalone?'90':hero.budget&&i===7?'90–99':hero.budget&&i===6?'65–89':levels[i];
+const canShop=()=>hero.budget?.trade&&chapter>=5&&chapter<=7;
 const tradeUrl=k=>'https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/'+hero.budget.trade[k];
 const tradeSlots=['bladePlus','benehi','chest90','helm90','howa','boots90','belt90','am3','rcha','ringtop'];
 function shopping(){
@@ -212,6 +213,10 @@ function shopping(){
  </details>`;
 }
 function budgetOverview(){
+ if(code==='01')return `<div class="stats"><div>A · урон/с<b>93 268</b></div><div>LB · урон/с<b>108 379</b></div><div>Щит<b>4 673</b></div></div>
+ <div class="callout">На шагах 58, 97 и 99 выбери интеллект. На шаге 76 поставь «Сердце Колодца», на 80 и 110 — изумруды. Сначала ${jump('transition','сравни деревья')}.</div>
+ <details><summary>Что проверено в Path of Building</summary><p>Босс 82-го уровня в 2 м без заранее наложенного шока. В профиле 2 412 здоровья, 1 201 маны, 114 силы, 103 ловкости и 200 интеллекта. Доступно 35 из 145 духа. При удержании LB и клинке по перезарядке остаётся около 86 маны/с. Сравнивай A и LB отдельно.</p></details>`;
+
  const ev=code==='07';
  return `<div class="stats"><div>${mark(ev?'X · удар одной рукой':'LB · урон/с')}<b>${ev?'29 622':'130 554'}</b></div><div>Щит<b>4 962</b></div><div>Мана/с на ${mark('LB')}<b>+166</b></div></div>
  <div class="callout">На шагах 91–93 выбери ловкость. Вложи «Отчаяние» и «Возвышенное проклятие» в «Богохульство» вручную. Перед сбросом ${jump('transition','сравни деревья')} и проверь ${jump('links','профиль PoB')}.</div>
@@ -224,6 +229,9 @@ function budgetOverview(){
 function overview(){
  let body=`<p class="goal">${mark(stage.goal)}</p>`;
  if(budget)body+=budgetOverview();
+ if(hero.standalone)body+=`<div class="stats"><div>Жизнь + щит<b>${esc(stage.pool)}</b></div><div>${esc(stage.metric)}<b>${esc(stage.hit)}</b></div><div>Дерево + восхождение<b>110 + 8</b></div></div>
+ <div class="callout">Готовый план на 90-й уровень. Для перехода с Лича потребуется другое восхождение. ${jump('tree','Открыть дерево')} · <a class="link" href="./compare/#b${code}">Сравнить урон</a></div>
+ <details><summary>Расчёты и стоимость</summary><p>${mark(stage.price)}</p><p>${mark(stage.note)}</p><p>Срез рынка от 21 декабря 2026 года. В PoB указан один удар, без суммы повторов за серию.</p></details>`;
  if(peak){
   const [amount,unit,shield,balance]=hero.peak.stats;
   body+=`<div class="stats"><div>${mark(unit)}<b>${amount}</b></div><div>Щит<b>${shield}</b></div><div>Мана/с на ${mark(kit?'LB':'A')}<b>${balance}</b></div></div>
@@ -236,7 +244,7 @@ function overview(){
  if(hero.budget&&chapter===6)body+='<p><a class="link" data-jump="gear" href="#'+code+'/8/gear">Какие вещи оставить для 90-го уровня</a></p>';
  body+=shopping();
  body+=`<div class="pros"><div><b>Сильная сторона</b>${mark(hero.traits[0])}</div><div><b>Слабое место</b>${mark(hero.traits[1])}</div></div>`;
- return section('overview','Обзор',body,`<span class="tag">${names[chapter]} · ур. ${levelLabel(chapter)}</span>`);
+ return section('overview','Обзор',body,`<span class="tag">${stageNames()[chapter]} · ур. ${levelLabel(chapter)}</span>`);
 }
 function play(){
  const note=code==='07'&&chapter>=2?`<div class="callout swap">${img('SkillGemEviscerate')}<span><b>С 41-го уровня</b> · ${mark('Оставь одну пару мечей. Для X нужен хотя бы один заряд ярости. Если их нет, продолжай A или LB.')} <a class="link" href="#06/${chapter+1}/play">Вращение без зарядов в 06RJ →</a></span></div>`:'';
@@ -255,7 +263,7 @@ function jewelSection(){
  (peak?'<p class="hint">Для четырёх изумрудов нужны «Голоса» с четырьмя гнёздами. Это один самоцвет в дереве.</p>':''));
 }
 function equipment(){
- const priority=budget?[1,4,8,6,3,2,9,7,5,0]:kit&&chapter>=4?[1,0,7,2,8,9,5,4,3,6]:chapter>=5?[0,1,4,2,7,8,9,5,3,6]:[0,1,5,2,8,9,7,6,3,4];
+ const priority=code==='09'?[0,1,4,7,2,5,3,6,8,9]:code==='08'?[0,1,3,4,2,7,5,6,8,9]:budget?[1,4,8,6,3,2,9,7,5,0]:kit&&chapter>=4?[1,0,7,2,8,9,5,4,3,6]:chapter>=5?[0,1,4,2,7,8,9,5,3,6]:[0,1,5,2,8,9,7,6,3,4];
  const buttons=stage.gear.map(([name,p,,unique],i)=>`
   <button type="button" class="slot s${i}${unique?' unique':''}" data-slot="${i}" title="${slots[i]} · ${esc(name)}" aria-label="${slots[i]} · ${esc(name)}">
    ${img(p)}<span>${priority.indexOf(i)+1}</span>
@@ -274,6 +282,7 @@ function equipment(){
   </div>
 
   <details><summary>Характеристики всех предметов</summary>${priority.map(i=>`<div class="allgear">${img(stage.gear[i][1])}<div><small>${slots[i]}</small><h3>${esc(stage.gear[i][0])}</h3><p>${esc(stage.gear[i][2])}</p></div></div>`).join('')}</details>
+  ${stage.flasks?`<details><summary>Флаконы и обереги</summary>${stage.flasks.map(t=>'<p>'+esc(t)+'</p>').join('')}</details>`:''}
   ${rings}${calculator()}`, '<span class="tag">Выбери предмет</span>');
 }
 function selectSlot(n){
@@ -282,11 +291,11 @@ function selectSlot(n){
  const [main,swap]=stats.split(' · Набор II · ');
  const parts=main.split(' · ');
  const extra=swap?'<details><summary>Комплект II</summary><p>'+esc(swap)+'</p></details>':'';
- byId('item').innerHTML=`<small>${slots[n]} · ${unique?'Уникальный предмет':'Редкий предмет'}</small><h3 class="${unique?'orange':''}">${esc(name)}</h3><ul>${parts.map(v=>'<li>'+esc(v)+'</li>').join('')}</ul>${extra}${budget?ext(tradeUrl(tradeSlots[n]),'Найти на торговле'):''}`;
+ byId('item').innerHTML=`<small>${slots[n]} · ${unique?'Уникальный предмет':'Редкий предмет'}</small><h3 class="${unique?'orange':''}">${esc(name)}</h3><ul>${parts.map(v=>'<li>'+esc(v)+'</li>').join('')}</ul>${extra}${budget?.trade?ext(tradeUrl(tradeSlots[n]),'Найти на торговле'):''}`;
  document.querySelectorAll('[data-slot]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.slot===n)));
 }
 function skills(){
- const late=hero.budget&&chapter===6?`<details><summary>Что добавить с 76-го уровня</summary>
+ const late=hero.budget?.trade&&chapter===6?`<details><summary>Что добавить с 76-го уровня</summary>
    <p>Поставь «Эффективность II» в «Проводящий клинок» и «Ускорение перезарядки II» в «Час нужды», если хватает духа.</p>
    <p>${code==='07'?'В «Потрошении» замени «Эффективность I» на «Эффективность II».':'На второй панели добавь «Оздоровление» с ускорением перезарядки II, продлением II и эффективностью II. В «Песчаном очищении» замени «Эффективность I» на «Эффективность II». В свободные гнёзда добавь «Свирепость II» и «Добивание II».'}</p>
    <p>С 78-го используй «Отчаяние» и «Богохульство» 18-го уровня при 137 интеллекта.</p>
@@ -296,17 +305,17 @@ function skills(){
    <ol>${s.supports.map(n=>`<li>${img(index.groups[n])}<span>${esc(n)}</span></li>`).join('')||'<li class="hint">Без поддержек</li>'}</ol>
    ${s.tip?`<details><summary>Как использовать</summary><p>${mark(s.tip)}</p></details>`:''}
   </article>`).join('');
- const spirit=peak||budget?('Свободно '+(budget||hero.peak).spirit+' духа'):'';
+ const spirit=peak||budget||hero.standalone?('Свободно '+(budget||hero.peak||hero).spirit+' духа'):'';
  const charge=code==='07'&&chapter>=2?'<details><summary>Как получить заряд для «Потрошения»</summary><p>'+mark('Для X нужен заряд ярости. Свирепость для этого не подходит. Y даёт заряд за убийство. На одиночной цели можно нажать LT+RB и продолжать A или LB. Крит по метке даст три заряда на уникальном враге и два на редком. Во время X новые заряды получить нельзя.')+'</p></details>':'';
  const extra=stage.skills.some(s=>s.id==='SkillGemSkewer')?'<details><summary>Что означают отметки «Пронзания»</summary><p>С двумя мечами ты отмечаешь два участка по 8% здоровья, при тяжёлом оглушении по 16%. Внутри отметки урон повышен на 20%. Новые отметки можно поставить после следующего тяжёлого оглушения.</p></details>':'';
  return section('skills','Умения и поддержки',`
-  <div class="line"><small>${(peak||budget)?'Связки из PoB.':'К концу этапа.'} Ставь поддержки сверху вниз по числу гнёзд.</small><button class="link" data-op="tips">Все подсказки</button></div>
+  <div class="line"><small>${(peak||budget||hero.standalone)?'Связки из PoB.':'К концу этапа.'} Ставь поддержки сверху вниз по числу гнёзд.</small><button class="link" data-op="tips">Все подсказки</button></div>
   <div class="cards">${cards}</div>${late}${charge}${extra}`,`<span class="tag">${spirit}</span>`);
 }
 
 
 function tree(){
- const hasDiff=!!hero.peak||maps;
+ const hasDiff=!!hero.peak||maps||hero.standalone;
  const swapLink=hero.maps&&chapter===7?'<p><a class="link" href="#'+code+'/8/tree'+(maps?'':'&route=maps')+'">'+(maps?'Вернуться к дереву прокачки':'Показать дерево с самоцветами для карт')+'</a></p>':'';
  const planned=chapter>=7?nodes.length:stageTarget();
  return section('tree','Дерево пассивок',`
@@ -343,7 +352,7 @@ function paintTree(){
 function setPoint(n,editing=false){
  points=clamp(n,nodes.length);save(pointsKey(),points);
  if(!editing||Number(byId('points').value)!==points)byId('points').value=points;
- if(!peak&&!budget&&!maps&&byId('compareCount')){byId('compareCount').value=points||1;differences()}
+ if(!peak&&!budget&&!maps&&!hero.standalone&&byId('compareCount')){byId('compareCount').value=points||1;differences()}
  paintTree();
  history.replaceState(null,'',route('tree'));
 }
@@ -362,7 +371,7 @@ function ascendancy(){
 }
 function rewards(){
  const items=index.rewards.map((rows,i)=>`
-  <details class="quests" ${chapter===i?'open':''}>
+  <details class="quests" ${!hero.standalone&&chapter===i?'open':''}>
    <summary>${names[i]}<small></small></summary>
    ${rows.map(([place,reward],j)=>{
      const k='quest26.'+i+'.'+j;
@@ -380,11 +389,14 @@ function counts(){
 function links(){
  return section('links','Файлы и обновления',`
  <div class="line files"><a class="link" href="./plans/${planFile()}" download>${icon('download')} ${planFile()}</a>
+ ${hero.standalone?`<a class="link" download href="./compare/${code}.xml">${icon('download')} Профиль PoB</a>`:''}
  ${peak?`<a class="link" download href="./v2/maximum/${hero.peak.profile}.xml">${icon('download')} Профиль PoB</a>`:''}
  ${budget?`<a class="link" download href="./v2/budget/${budget.profile}.xml">${icon('download')} Профиль PoB</a>`:''}
  <button class="link" data-op="install">Установка</button></div>
+ <p><a class="link" href="./plans/current.zip" download>${icon('download')} Все 17 планов для игры · ZIP</a></p>
  <details><summary>Что изменилось · 21 декабря 2026</summary>
- ${hero.budget?'<p>С 90-го уровня в «Эндгейме» есть комплект до 200 div с отдельным деревом, файлом для игры и профилем PoB. В шестом акте и на картах открыт список покупок по уровням.</p>':''}
+ ${hero.budget?'<p>С 90-го уровня в «Эндгейме» есть комплект до 200 div с отдельным деревом, файлом для игры и профилем PoB.</p>':''}
+ ${hero.standalone?'<p>Профиль на 90-й уровень включает дерево с тремя гнёздами, порядок восхождения и экипировку.</p>':''}
  <p>${hero.peak?'Для каждого направления оставлен один путь от первого акта до «Максимума». Последний этап открывает итоговое дерево и профиль PoB. ':''}Экипировку можно изучать по слотам. У каждого камня есть иконка, у наград за задания — отметки.</p>
  <p>${ext(repo,'История и расчёты на GitHub')} · ${ext('https://poe2db.tw/ru/Quest','Задания PoE 2')}</p></details>`);
 }
@@ -482,7 +494,7 @@ async function resolve(){
    ({nodes,edges}=peak?hero.peak:maps?hero.maps:budget||hero);
    if(params.has('points'))save(pointsKey(),clamp(params.get('points'),nodes.length));
    points=clamp(read(pointsKey())??(budget?0:starts[chapter]),nodes.length);
-   save('build',code);save('chapter',chapter+1);save('sixActs',1);
+   save('build',code);if(!hero.standalone)save('chapter',chapter+1);save('sixActs',1);
    document.body.dataset.build=code;
    byId('page').hidden=false;byId('loading').hidden=true;
    render();
@@ -513,8 +525,8 @@ const actions={
  share, install,
  close:()=>pane.close(),
  top:()=>navigate(route()),
- builds:()=>showDialog(pane,'Выбери билд','<a class="compare-link" href="./compare/">Маг крови, Инферналистка и Личи · 90 ур. ↗</a><div class="choices">'+Object.entries(index.builds).sort(([a],[b])=>index.order.indexOf(a)-index.order.indexOf(b)).map(([id,[name,style]])=>`
- <button data-hero="${id}"${active(code===id)}>${img(pic(id))}<span><b>${esc(name)}</b><small>${esc(style)}</small></span></button>`).join('')+'</div>'),
+ builds:()=>showDialog(pane,'Выбери билд','<div class="picker-tools"><a class="compare-link" href="./compare/">Сравнить пять ведьм ↗</a><a class="compare-link" href="./plans/current.zip" download>Все планы · ZIP</a></div><div class="choices">'+Object.entries(index.builds).sort(([a],[b])=>index.order.indexOf(a)-index.order.indexOf(b)).map(([id,[name,style]])=>`
+ <button data-hero="${id}"${active(code===id)}>${img(pic(id))}<span><b>${id} · ${esc(name)}</b><small>${esc(style)}</small></span></button>`).join('')+'</div>'),
  stages:()=>showDialog(pane,'Этап развития','<div class="mobile-stages">'+stageNames().map((name,i)=>`<button data-stage="${i}"${active(chapter===i)}>${name}<small>ур. ${levelLabel(i)}</small></button>`).join('')+'</div>'),
  contents:()=>showDialog(pane,'Содержание','<nav class="mini-toc">'+tocRows()+'</nav>'),
  tips:b=>{
@@ -541,7 +553,7 @@ document.addEventListener('click',e=>{
    e.preventDefault();
    if(pane.open)pane.close();
    if(d.jump)return navigate(b.hash);
-   if(d.hero)return navigate(route('',chapter,d.hero));
+   if(d.hero)return navigate(route('',hero.standalone?(Number(read('chapter'))||1)-1:chapter,d.hero));
    return changeStage(+d.stage);
  }
  if(d.op){e.preventDefault();actions[d.op]?.(b)}

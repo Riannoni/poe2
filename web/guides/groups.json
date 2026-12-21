@@ -38,5 +38,15 @@
   "Эффективность I": "SupportStrEfficiency",
   "Эффективность II": "SupportStrEfficiency",
   "Ясность ума I": "SupportIntClarity",
-  "Ясность ума II": "SupportIntClarity"
+  "Ясность ума II": "SupportIntClarity",
+  "Кровопускание Аталуи": "SupportAtaluisBloodletting",
+  "Живучесть II": "SupportVitality",
+  "Похищение здоровья III": "SupportLifeLeech",
+  "Разрушение брони III": "SupportArmourBreak",
+  "Казнь III": "SupportExecute",
+  "Отчаянный удар II": "SupportDirestrike",
+  "Власть огня": "SupportFireAttunement",
+  "Концентрация стихий": "SupportElementalFocus",
+  "Беззащитность": "SkillGemVulnerability",
+  "Живучесть I": "SupportVitality"
 }

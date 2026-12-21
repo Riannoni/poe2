@@ -582,5 +582,93 @@
   "ItemVileRobe.webp": [
     "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt03.webp",
     "e7b2a91b1b0938a22968be04709567e3f40c95d71770376f6bf79c1ec49469ab"
+  ],
+  "ItemBloodPrice.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/BloodPrice.webp",
+    "fb94c72b168eb4d29c49c940eda1e480fcac9e2bff7a032571925192ca194be8"
+  ],
+  "ItemBoundCuffs.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+    "00061ea5ca94917a523888a13503e85d625662d6775e1e755b7196c509e8a25b"
+  ],
+  "ItemCradleOfBlood.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/CradleOfBlood.webp",
+    "749defcde53b3f194af1778f5e83862d43986c25eae06893b56eb075445646fa"
+  ],
+  "ItemOrosSacrifice.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Unique/OrosSacrifice.webp",
+    "232c0113c6b91b6a9feecdcaf39aa2600777c5cf7ca9877c1ffb92f5e7ffac71"
+  ],
+  "ItemRiseOfThePhoenix.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+    "e69d2fe422529dc275e5e8b9aa20d951c1f6ac4fc412d2b787394bc2e0300674"
+  ],
+  "ItemTreefingers.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Treefingers.webp",
+    "edc28bace8748e341c2c3b08b8e4b770e37e82169ab16ae0e516596b962d7b6d"
+  ],
+  "SkillGemAttrition.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/attritionskill.webp",
+    "9eef73305ed30544b936f875475d12d5a20aa39ac864c0752f60220059de51ed"
+  ],
+  "SkillGemHeraldOfAsh.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp",
+    "e784dbede577d3468543086f781d521e5b8a1670ad527208371e1607838bd17a"
+  ],
+  "SkillGemInfernalStep.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/orossacrifice.webp",
+    "25409515efcf9cb4d1dc659c8b31d902e1afcab28208640f5d1ac6ebcebf20bf"
+  ],
+  "SkillGemPerforate.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistperforate.webp",
+    "3b835c501ac042b7e13188b3093dd702f23ec96c0291c8487c13c5efac074a26"
+  ],
+  "SkillGemSummonInfernalHound.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchsummoninfernalfamiliar.webp",
+    "b1130237a4c1787ab7211520ae5fcdfc67db6bb824206abe374baf1553ea9040"
+  ],
+  "SkillGemVulnerability.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/vulnerability.webp",
+    "8f52f1586603c6a0c6adff1c4cfd245baccb016951657822672155a201f2cbb4"
+  ],
+  "SupportArmourBreak.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/armourbreaksupport.webp",
+    "03cce81b9757900423b506d8b021e237931f9610c5cfa0bb11cf1defdb788369"
+  ],
+  "SupportAtaluisBloodletting.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/bloodmagicsupport.webp",
+    "d856d60e7fc25d3ee996f1d631125ed9937fd09487f9bd99b4cbffe22d7cd04d"
+  ],
+  "SupportDirestrike.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/direstrikesupport.webp",
+    "5d3ae114a0580ab1ccde73745e8565fec2fc48deb422e2307d6c3b065418ce33"
+  ],
+  "SupportElementalFocus.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/elementalfocussupport.webp",
+    "13ea36cf44b40c4420a7bcc96f8e94aeca06aa6f1b19bb1aaaef4e07a3871995"
+  ],
+  "SupportExecute.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/executesupport.webp",
+    "8be12614dac9c7fa54a498c3aed98220d5d9ac75915dc6212bcaa3f871cadb37"
+  ],
+  "SupportFireAttunement.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/addedfiredamagesupport.webp",
+    "e6db536458d956dffb23cad6d647941935c0aa4eaa91bcf7af80cb6ad2b06267"
+  ],
+  "SupportLifeLeech.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/lifeleechsupport.webp",
+    "8e67056850daf234e681248428faec1e93a6c21f90cfe332f75ce52ad8134d4f"
+  ],
+  "SupportVitality.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/vitalitysupport.webp",
+    "894d52c8693be4dacb3765e77a35b607a954afcf64579ae15d5f8059cdb98a34"
+  ],
+  "bloodmage.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/BloodMageAscendancy.webp",
+    "41d5d5e4e22d4aae775778bca44dcf572caa5cb4648a435a3c6594139de37978"
+  ],
+  "infernalist.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/InfernalistAscendancy.webp",
+    "8f641bc9ab3f16644cc6965f8e29a2ef1033eba59209d1c5e3d15f84496fcb6c"
   ]
 }

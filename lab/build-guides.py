@@ -1,5 +1,6 @@
 """Build the player guides. Legacy downloads are optional and kept at their original URLs."""
 import argparse
+import zipfile
 import concurrent.futures
 import hashlib
 import json
@@ -20,6 +21,7 @@ from eviscerate import add_hybrid
 from equipment24 import recommend, targets
 from maximum import maximum
 from handbook import catalog
+from campaign_refresh import refresh
 from jewel_endgame import variant
 
 NAMES = ['Грозовой лич', 'Лич теневых клинков', 'Хрономант с мечами',
@@ -148,7 +150,31 @@ def make_data(site, assets):
     for key in ('01','06'):
         heroes[key]['upgrade']={n:targets(n,key=='01') for n in (65,75,90)}
     add_hybrid(heroes,site,assets)
+    refresh(site,heroes)
     return json.dumps(heroes,ensure_ascii=False,separators=(',',':')).encode()
+
+def current_pack(site):
+    # Include the selectable progressions only. Keep the original URLs for old bookmarks.
+    catalog = read(site/'v2/catalog.json')
+    names = []
+    for code in catalog['order']:
+        guide = read(site/'v2'/f'guide-{code}.json')
+        names.append(guide['file'])
+        if 'respec' in guide:
+            names.append(guide['respec'])
+        for key in ('budget','peak'):
+            if key in guide:
+                names.append(guide[key]['file'])
+    assert len(names)==len(set(names))
+    with zipfile.ZipFile(site/'plans/current.zip','w') as archive:
+        for name in names:
+            assert Path(name).name==name and name.endswith('.build')
+            item = zipfile.ZipInfo(name,(2026,12,21,0,0,0))
+            item.compress_type = zipfile.ZIP_DEFLATED
+            archive.writestr(item,(site/'plans'/name).read_bytes())
+    print(len(names),'current plans')
+    return len(catalog['order']),sum(len(read(site/'v2'/f'guide-{k}.json')['stages']) for k in catalog['order'])
+
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -208,10 +234,9 @@ def main():
     for key in ('01', '06', '07', '08', '09'):
         profile = site/'v2/budget'/(key+'-budget.xml') if key in ('06','07') else comparison/(key+'.xml')
         shutil.copyfile(profile, site/'compare'/(key+'.xml'))
-    for code in ('01J-200', '08-200', '09-200'):
-        shutil.copyfile(comparison/(code+'.build'), site/'plans'/(code+'.build'))
+    guides, stages = current_pack(site)
     for sub in ('guide','witch'):
         (site/sub/'index.html').write_text((UI/'legacy.html').read_text().replace('OLD_PATH',sub).replace('__GUIDE_ROOT__',args.prefix))
-    print('7 guides, 59 stages,',len(assets),'images,',len(resources['catalog.json']),'bytes in catalog')
+    print(guides,'guides,',stages,'stages,',len(assets),'images,',len(resources['catalog.json']),'bytes in catalog')
 if __name__=='__main__':
     main()
