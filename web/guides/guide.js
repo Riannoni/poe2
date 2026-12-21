@@ -17,7 +17,7 @@ const shapes={
 };
 const icon=n=>'<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+shapes[n]+'"/></svg>';
 const sprite=n=>'./v2/art/'+n+'.webp';
-const pics=['ChargedSlash','BladeOfNight','TemporalRift','HeraldOfThunder','ShadowAssault','EssenceRupture'];
+const pics=['ChargedSlash','BladeOfNight','TemporalRift','HeraldOfThunder','ShadowAssault','EssenceRupture','Eviscerate'];
 const names=['Акт I','Акт II','Акт III','Акт IV','Акт V','Акт VI','Карты','Эндгейм'];
 const levels=['1–15','16–31','32–45','46–53','54–60','61–64','65–75','76–100'];
 const starts=[0,18,38,56,68,79,88,98];
@@ -35,7 +35,7 @@ function rewards(){
  return '';
 }
 const slots=['Правая рука','Левая рука','Нагрудник','Шлем','Перчатки','Сапоги','Пояс','Амулет','Кольцо','Кольцо'];
-const heroes=['01','02','03','04','05','06'];
+const heroes=['01','02','03','04','05','06','07'];
 const read=k=>{try{return localStorage.getItem('riannoni.poe2.'+k)}catch{return null}};
 const save=(k,v)=>{try{localStorage.setItem('riannoni.poe2.'+k,v)}catch{}};
 const clamp=(n,max,min=0)=>Math.min(max,Math.max(min,Math.trunc(Number(n))||0));
@@ -47,7 +47,7 @@ const active=flag=>flag?' aria-current="true"':'';
 const btn=(act,desc,symbol)=>'<button data-op="'+act+'" class="square" title="'+desc+'" aria-label="'+desc+'">'+icon(symbol)+'</button>';
 const heading=(symbol,title,extra='')=>'<div class="section-title"><h2>'+icon(symbol)+title+'</h2>'+extra+'</div>';
 function mark(text){
- return esc(text).replace(/(?<![A-Za-zА-Яа-яЁё])(?:RB|LB|A|X|Y|B)(?![A-Za-zА-Яа-яЁё])/g,key=>'<kbd class="k'+key+'">'+key+'</kbd>');
+ return esc(text).replace(/(?<![A-Za-zА-Яа-яЁё])(?:LT\+RB|RB|LB|A|X|Y|B)(?![A-Za-zА-Яа-яЁё])/g,key=>'<kbd class="k'+key+'">'+key+'</kbd>');
 }
 function toast(text){
  const msg=byId('message');msg.textContent=text;msg.classList.add('visible');
@@ -97,13 +97,13 @@ function initial(){
  if(!maps)setMode(chaosMenu()&&params.get('route')!=='maps'?(params.get('route')||(!path?read('timing'):'base')):'base');
  else {rare=false;pair=false;late=false}
  load(params.get('points'));
- if(!['gear','tree','skills','play','asc','calculator','jewels','transition','migration'].includes(anchor)||!byId(anchor))anchor='';
+ if(!['gear','tree','skills','play','asc','calculator','jewels','transition','migration','compare','upgrade'].includes(anchor)||!byId(anchor))anchor='';
  setHash(route(anchor),true);
- if(['calculator','jewels','transition','migration'].includes(anchor))byId(anchor).open=true;
+ if(['calculator','jewels','transition','migration','compare','upgrade'].includes(anchor))byId(anchor).open=true;
  if(anchor)requestAnimationFrame(()=>byId(anchor).scrollIntoView());
 }
 function adaptPath(){
- const h=rare?data['01']:code==='06R'?data['06']:hero;
+ const h=rare?data['01']:data[mainKey()];
  if(pair){nodes=h.pair.nodes;edges=h.pair.edges;return}
  if(maps){nodes=h.maps.nodes;edges=h.maps.edges;return}
  nodes=h.nodes;edges=h.edges;
@@ -138,15 +138,15 @@ function load(manual=null){
   <p>${esc(rare?'До смены оружия играй молниями по 01J. Выбранная ветка хаоса сохранена.':hero.intro)}</p>
   <div class="actions"><a class="download" href="./plans/${planFile()}" download>${icon('download')}${maps?'Скачать план':chaosMenu()?'Скачать '+routeCode():campaign?'Скачать '+campaign:'Скачать билд'}</a>${btn('help','Как установить билд','help')}${btn('share','Скопировать ссылку на этап','share')}</div></div>`;
  byId('chapters').innerHTML=names.map((n,i)=>'<button data-stage="'+i+'"'+active(chapter===i)+'>'+n+'</button>').join('');
- byId('focus').innerHTML=(chaosMenu()?strategy():'')+
-  `<div class="aim"><strong>${[4,5].includes(chapter)?'Зоны':'Ур.'} ${levels[chapter]}</strong><span>${mark(stage.goal)}</span></div>`+rewards();
+ byId('focus').innerHTML=(chaosMenu()?strategy():hybrid()?chargePanel():'')+
+  `<div class="aim"><strong>${[4,5].includes(chapter)?'Зоны':'Ур.'} ${levels[chapter]}</strong><span>${mark(stage.goal)}</span></div>`+rewards()+lichCompare();
  byId('play').innerHTML=heading('sword','Как играть')+`<div class="fight"><div><h3>Зачистка</h3><p>${mark(stage.clear)}</p></div><div><h3>Босс</h3><p>${mark(stage.boss)}</p></div></div>`;
  skillList();buildTree();ascendancy();equipment();
 }
 function navigate(id,phase){
  if(byId('picker').open)byId('picker').close();
  const change=code!==id;
- const sameFamily=chaosMenu()&&id.startsWith('06');
+ const sameFamily=(chaosMenu()||hybrid())&&id.slice(0,2)===mainKey();
  const previousMaps=maps;
  code=id;chapter=clamp(phase,endgame);
  maps=maps&&chapter===endgame&&!!data[code].respec&&(!change||sameFamily);
@@ -165,8 +165,8 @@ function skillList(){
  let note='';
  if(code==='04'&&chapter===endgame)note='<details><summary>Тройной залп на боссе</summary><p>При 200 духа и стабильном шоке выключи «Богохульство» и «Вестник грома». В «Сотворение чар при стихийном состоянии» 14-го уровня вложи «Проводник молнии» 13, «Морозную бомбу» 18, «Эффективность II», «Уязвимость к стихиям» 20 и «Возвышенное проклятие». При нехватке маны верни ауру.</p></details>';
  if(stage.skills.some(g=>g.id==='SkillGemSkewer'))note='<details><summary>Как «Пронзание» меняет полоску здоровья?</summary><p>«Пронзание» с двумя мечами отмечает два участка по 8% здоровья, при тяжёлом оглушении — по 16%. Пока здоровье в отмеченном участке, твой урон повышен на 20%. Новые участки можно создать после следующего тяжёлого оглушения.</p></details>';
- const when=late&&chapter===6?'С 66-го. На 65-м сохрани связки акта VI и два редких меча.':chaos&&chapter===1?'До 31-го на LB ставь «Власть молний» и «Эффективность I».':chapter===endgame?'Ориентир на 90-й уровень.':'К концу этапа.';
- byId('skills').innerHTML=heading('gem','Умения и поддержки')+'<p class="hint">'+when+' Ставь поддержки слева направо по числу гнёзд.</p>'+rows+(chaos?chaosNotes():'')+note;
+ const when=hybrid()&&chapter===2?'С 41-го. До этого используй X → A по схеме акта II и с 32-го добавь третий камень.':late&&chapter===6?'С 66-го. На 65-м сохрани связки акта VI и два редких меча.':chaos&&chapter===1?'До 31-го на LB ставь «Власть молний» и «Эффективность I».':chapter===endgame?'Ориентир на 90-й уровень.':'К концу этапа.';
+ byId('skills').innerHTML=heading('gem','Умения и поддержки')+'<p class="hint">'+when+' Ставь поддержки слева направо по числу гнёзд.</p>'+rows+(hybrid()?chargeNotes():chaos?chaosNotes():'')+note;
 }
 function ascendancy(){
  const html=hero.asc.map((desc,i)=>`<details class="trial" ${[1,2,6,7][i]===chapter?'open':''}><summary><span>${i+1}</span>${esc(hero.trials[i*2+1])}</summary><small>${esc(hero.trials[i*2])} → ${esc(hero.trials[i*2+1])}</small><p>${esc(desc)}</p></details>`).join('');
@@ -223,6 +223,7 @@ function comparePaths(a,b,n,from,to){
  return msg+lines('Взять по плану «'+to+'» · '+take.length,take);
 }
 function transition(){
+ if(hybrid())return hybridTransfer();
  if(!chaosMenu()&&code!=='01')return '';
  if(maps)return '';
  const name=chaos?'Переход с 01J на этот путь':'Переход на Лича хаоса';
@@ -241,6 +242,7 @@ function migration(){
   '<div id="priorDelta"></div></details>';
 }
 function jewelRoutes(){
+ if(hybrid())return hybridBar();
  if(chaos)return chaosBar();
  if(rare)return '<p class="hint">Маршрут 01J. Счётчик общий с Грозовым личом. До меча сохрани обе ветки молнии.</p>';
  if(!hero.respec||chapter!==endgame)return '';
@@ -248,6 +250,7 @@ function jewelRoutes(){
   (maps?'<p class="hint">Перестройка на 110 очках. У этого плана отдельная отметка прогресса. Скачать его можно и вверху страницы.</p>':'');
 }
 function stormJewels([first,second]){
+ if(chapter===7&&!maps)return 'Для босса на 90-м «Мания величия» с «Острым клинком» и «Громоотводом» вместо первого изумруда повышает урон обычной A с 25 132 до 29 088 в секунду. Урон вращения падает с 14 975 до 14 770. Для зачистки сохрани два изумруда.';
  const before='На шагах '+first+' и '+second+' откроются гнёзда для самоцветов. Считай обычные очки отдельно от восхождения.';
  const act3='Первое гнездо на шаге '+first+' доступно от узла 47 рядом с «Чистой мощью». Начни с изумруда на урон от атак и скорость атаки. Затем возьми «Предел разрушения» и укрепи щит на шагах 52–55.';
  const act4='Второе гнездо на шаге '+second+' идёт после «Глубокого транса». Если второго камня нет, после шага 59 пройди 69–73 к «Молниеносному», затем вернись к 60–68.';
@@ -257,6 +260,7 @@ function stormJewels([first,second]){
  return 'Проверь гнёзда на шагах '+first+' и '+second+'. Поставь два изумруда или замени один сапфиром на щит и урон от стихий. К 75-му уровню для комплекта из примера нужно 94 ловкости.';
 }
 function jewels(){
+ if(hybrid())return hybridJewels();
  if(chaos)return chaosJewels();
  if(rare)return '<details id="jewels"><summary>Самоцветы · шаги 49, 68</summary><p>Два обычных изумруда на 8–12% урона от атак и 2–4% скорости атак. Для боссов ищи бонус против редких и уникальных целей. Если щит слаб, во второе гнездо поставь сапфир на щит и урон от стихий.</p></details>';
  const id=mainKey();
@@ -305,6 +309,8 @@ function buildTree(){
 function paintTree(){
  const done=points===nodes.length;
  if(byId('priorDelta'))byId('priorDelta').innerHTML=comparePaths(hero.previous,nodes,points,'01','01J');
+ if(byId('hybridDelta'))byId('hybridDelta').innerHTML=comparePaths(data['01'].nodes,nodes,points,'01J',code);
+ if(byId('hybridMaps'))byId('hybridMaps').innerHTML=comparePaths(data['07'].nodes,data['07'].maps.nodes,points,code,'3 гнезда');
  if(byId('delta'))byId('delta').innerHTML=comparePaths(data['01'].nodes,chaos?nodes:data['06'].nodes,points,'01J',chaos?routeCode():'06 / 06R');
  if(byId('oldDelta'))byId('oldDelta').innerHTML=comparePaths(data['06'].oldMaps,nodes,points,'3 гнезда · прежний','3 гнезда · новый');
  if(byId('pairDelta')){
@@ -342,7 +348,7 @@ function showNode(n,center){
 }
 function equipment(){
  const item=stage.items;
- const kit=chaosMenu();
+ const kit=chaosMenu()||hybrid();
 
  const life=['20–35','30–50','40–70','60–80','65–90','65–90','70–100','80–120'][chapter];
  const res=['Закрывай холод перед финальным боссом.','Подними сопротивление молнии перед Джаманрой.','Набери 50–60% каждой стихии, затем доведи до 75%.','К концу четвёртого акта постарайся довести сопротивления стихиям до 75%.','После прибытия в Ориат проверь сопротивления всем трём стихиям. Цель — 75%.','Перед Зверем проверь сопротивления стихиям и подними сопротивление хаосу.','Цель — 75% каждой стихии и положительное сопротивление хаосу.','Сохраняй 75% каждой стихии и поднимай сопротивление хаосу.'][chapter];
@@ -353,12 +359,12 @@ function equipment(){
  if(chaos&&chapter<4)tips[2]=data['01'].priority[2];
  const rows=tips.map((t,i)=>'<div class="gear-row"><h3>'+labels[i]+'</h3><p>'+esc(t)+'</p></div>').join('');
  const examples=item.map((n,i)=>'<div><span>'+slots[i]+'</span><b>'+esc(n)+'</b></div>').join('');
- byId('gear').innerHTML=heading('shield','Снаряжение')+(kit?kitInfo():`<div class="gear-tips">${rows}</div>
+ byId('gear').innerHTML=heading('shield','Снаряжение')+upgradePanel()+(kit?kitInfo():`<div class="gear-tips">${rows}</div>
  <p class="targets">${res} Ищи на броне +${life} здоровья, на сапогах — ${[10,15,20,25,25,25,30,30][chapter]}% скорости передвижения.</p><p class="hint">${esc(hero.defense)}</p>`)+`
  <details><summary>Примеры вещей ${chapter===endgame?'на 90-м уровне':'к концу этапа'}</summary><div class="slots">${examples}</div></details>
  <details id="calculator"><summary>Калькулятор урона ${dagger?'кинжала':'меча'}</summary>
  <p>Введи числа из верхних строк одного оружия. Качество уже учтено. Если стихии нет, оставь её поле пустым.</p>
- <div id="numbers">${['Физический','Молния','Огонь','Холод',...(kit?['Хаос']:[]),'Атак в сек.'].map((l,i)=>'<label>'+l+'<input maxlength="20" value="'+(kit?(chaos&&chapter>=(late?6:4)?['40–54','','','','115–319','1,45']:['45–75','1–20','','','','1,60']):['45–75','1–20','','','1,60'])[i]+'" placeholder="—"></label>').join('')}</div>
+ <div id="numbers">${['Физический','Молния','Огонь','Холод',...(kit?['Хаос']:[]),'Атак в сек.'].map((l,i)=>'<label>'+l+'<input maxlength="20" value="'+(kit?((chaos||hybrid())&&chapter>=(late?6:4)?['40–54','','','','115–319','1,45']:['45–75','1–20','','','','1,60']):['45–75','1–20','','','1,60'])[i]+'" placeholder="—"></label>').join('')}</div>
  <output id="result"></output><small>Сумма до применения навыка, критов и общих бонусов. ${kit?'Учитывается добавленный хаос. Впиши характеристики одной руки без повторного добавления свойств.':'Урон хаосом сюда не входит.'}</small></details>`;
  byId('numbers').addEventListener('input',calculate);calculate();
 }
@@ -371,12 +377,12 @@ function calculate(){
    const m=s.match(/^(\d{1,5})\s*[-–—]\s*(\d{1,5})$/);
    return m&&+m[1]<=+m[2]?((+m[1]+ +m[2])/2)*speed:NaN;
  });
- const rawChaos=chaosMenu()?ele.pop():0;
+ const rawChaos=chaosMenu()||hybrid()?ele.pop():0;
  const sum=ele.reduce((a,b)=>a+b,0),fmt=n=>n.toLocaleString('ru-RU',{maximumFractionDigits:2});
- byId('result').textContent=phys+sum+rawChaos>0?'Физический '+fmt(phys)+' · Стихии '+fmt(sum)+(chaosMenu()?' · Хаос '+fmt(rawChaos):'')+' · Всего '+fmt(phys+sum+rawChaos)+' урона/с':'Укажи диапазон от меньшего к большему и скорость больше нуля.';
+ byId('result').textContent=phys+sum+rawChaos>0?'Физический '+fmt(phys)+' · Стихии '+fmt(sum)+(chaosMenu()||hybrid()?' · Хаос '+fmt(rawChaos):'')+' · Всего '+fmt(phys+sum+rawChaos)+' урона/с':'Укажи диапазон от меньшего к большему и скорость больше нуля.';
 }
 function install(){
- showDialog(pane,'Как установить билд',`<ol><li>Скачай план <b>${chaosMenu()?routeCode()+' · ':!maps&&hero.campaign?hero.campaign+' · ':''}${hero.name}${code==='06R'&&!rare?' · Разрыв души':''}${maps?' · 3 гнезда':''}</b> в формате .build.</li><li>Помести файл в папку <b>BuildPlanner</b> своей установки.<p>Windows</p><code>%USERPROFILE%\\Documents\\My Games\\Path of Exile 2\\BuildPlanner</code><p>SteamOS и Bazzite</p><code>steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/BuildPlanner</code></li><li>Открой в игре «План билда», выбери ${code}${maps?' с пометкой о гнёздах':''} и назначь умения на кнопки вручную.</li></ol><a class="download" href="./plans/${planFile()}" download>${icon('download')}Скачать .build</a>`);
+ showDialog(pane,'Как установить билд',`<ol><li>Скачай план <b>${chaosMenu()?routeCode()+' · ':!maps&&hero.campaign?hero.campaign+' · ':''}${hero.name}${code==='06R'&&!rare?' · Разрыв души':''}${maps?' · 3 гнезда':''}</b> в формате .build.</li><li>Помести файл в папку <b>BuildPlanner</b> своей установки.<p>Windows</p><code>%USERPROFILE%\\Documents\\My Games\\Path of Exile 2\\BuildPlanner</code><p>SteamOS и Bazzite</p><code>steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/BuildPlanner</code></li><li>Открой в игре «План билда», выбери ${chaosMenu()?routeCode():hero.campaign||code}${maps?' с пометкой о гнёздах':''} и назначь умения на кнопки вручную.</li></ol><a class="download" href="./plans/${planFile()}" download>${icon('download')}Скачать .build</a>`);
 }
 async function share(){
  const url=location.href.split('#')[0]+route(location.hash.split('&')[0].split('/')[2]);
@@ -390,6 +396,7 @@ document.addEventListener('click',e=>{
  const d=hit.dataset;
  if(d.hero)return navigate(d.hero==='06'&&read('chaos')==='06R'?'06R':d.hero,chapter);
  if(d.branch)return navigate(d.branch,chapter);
+ if(d.charge)return navigate(d.charge,chapter);
  if(d.kit){
   if((d.kit==='rare')===rare)return;
   if(!rare)save('lastSwordRoute',maps?'maps':pair?'pair':late?'late':'base');

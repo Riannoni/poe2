@@ -16,6 +16,8 @@ sys.path.insert(0, str(UI))
 from export_daggers import revise
 from export_chaos import revise_chaos
 from chaos_routes import extra_plans
+from eviscerate import add_hybrid
+from equipment24 import recommend, targets
 from jewel_endgame import variant
 
 NAMES = ['Грозовой лич', 'Лич теневых клинков', 'Хрономант с мечами',
@@ -35,11 +37,14 @@ def use_storm_campaign(guide, original, site):
     prior = guide['nodes']
     assert main['ascendancy'] == original['ascendancy'] == 'Witch3'
     assert main['passives'][-8:] == original['passives'][-8:]
-    assert main['inventory_slots'] == original['inventory_slots']
+    # Gear advice changes independently from historical item examples.
+    def layout(plan):
+        return [(s['inventory_id'],s['level_interval']) for s in plan['inventory_slots']]
+    assert layout(main)==layout(original)
     # The archived 01 has a shorter LB window and a different action bar hint.
     def other_skills(build):
         return [{k:v for k,v in s.items() if k!='additional_text'} for s in build['skills']
-                if not s['id'].endswith('/SkillGemSkewer')]
+                if not s['id'].endswith(('/SkillGemSkewer','/SkillGemChargedSlash'))]
     assert other_skills(main) == other_skills(original)
     ids = {p['id']:n for n,p in enumerate(original['passives'][:-8],1)}
     ordinary = main['passives'][:-8]
@@ -88,6 +93,7 @@ def make_data(site, assets):
         if key in ('06','06R'):
             storm = read(UI/'01j'/'01J.build')
             plan = revise_chaos(key, plan, storm)
+            recommend(plan, key)
             assert plan['passives'] == read(src)['passives']
             for folder in ('plans','witch'):
                 (site/folder/src.name).write_text(json.dumps(plan,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
@@ -137,6 +143,9 @@ def make_data(site, assets):
             for skill in stage['skills']:
                 assert skill['id']+'.webp' in assets and skill['name']
         heroes[key]=guide
+    for key in ('01','06'):
+        heroes[key]['upgrade']={n:targets(n,key=='01') for n in (65,75,90)}
+    add_hybrid(heroes,site,assets)
     return json.dumps(heroes,ensure_ascii=False,separators=(',',':')).encode()
 
 def main():
@@ -180,7 +189,7 @@ def main():
     # Keep the migration guide and downloadable PoB profiles at their original URLs.
     shutil.copytree(UI/'01j',site/'01j')
     payload=make_data(site,assets)
-    resources={'guide.js':(UI/'guide.js').read_bytes()+b'\n'+(UI/'chaos.js').read_bytes(),'guide.css':(UI/'guide.css').read_bytes(),'heroes.json':payload}
+    resources={'guide.js':(UI/'guide.js').read_bytes()+b'\n'+(UI/'chaos.js').read_bytes()+b'\n'+(UI/'lich.js').read_bytes(),'guide.css':(UI/'guide.css').read_bytes(),'heroes.json':payload}
     html=(UI/'index.html').read_text().replace('__GUIDE_ROOT__',args.prefix)
     for name,b in resources.items():
         html=html.replace(name+'?rev',name+'?'+hashlib.sha256(b).hexdigest()[:10])
@@ -189,6 +198,6 @@ def main():
     (site/'index.html').write_text(html)
     for sub in ('guide','witch'):
         (site/sub/'index.html').write_text((UI/'legacy.html').read_text().replace('OLD_PATH',sub).replace('__GUIDE_ROOT__',args.prefix))
-    print('6 builds, 7 paths, 56 stages,',len(assets),'images,',len(payload),'bytes of guide data')
+    print('7 builds, 9 paths, 72 stages,',len(assets),'images,',len(payload),'bytes of guide data')
 if __name__=='__main__':
     main()

@@ -31,9 +31,17 @@
     "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/elementalweakness.webp",
     "3b35e5818a3e9227b2bc7eeabd6e52aaf8fcff81cc738b5b0a8aa776b25dda3f"
   ],
+  "SkillGemEngage.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistengage.webp",
+    "6e4cb336e2c5e3df85633da198a006aca6acf8e94a79d97262fdf139b36e6bd4"
+  ],
   "SkillGemEssenceRupture.webp": [
     "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/Lich/LichCursedEnemiesExplodeChaos.webp",
     "9bb75e26689e789dd2abee1c18f1ba7fec50e8e072a690eeef6ac7283b407b21"
+  ],
+  "SkillGemEviscerate.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistkillzone.webp",
+    "092a0b91fc8fef4faf83db6ac4bae4c094b91e49f232af5b3f510602a6dd34f0"
   ],
   "SkillGemGhostDance.webp": [
     "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkghostdance.webp",
@@ -70,6 +78,10 @@
   "SkillGemSkewer.webp": [
     "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistopenwound.webp",
     "ebf99e28cedfd7bfe418ecc7c26477ae54bf6143900d7b6a2a0d22f26c9a80ea"
+  ],
+  "SkillGemSnipersMark.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/projectileweakness.webp",
+    "6069f6591ba48467569835aca5bf1858986042ad4f5585583c0056446f9fec61"
   ],
   "SkillGemTemporalRift.webp": [
     "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceresstemporalisttemporalrift.webp",

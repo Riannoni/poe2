@@ -320,7 +320,7 @@ dialog:has(.fulltree){width:min(1060px,96vw)}
 .loot summary span{flex:0 0 106px;color:var(--muted);font-weight:450}
 .loot summary b{font-size:14px;font-weight:550}
 .loot details[open] p{margin:0}
-body[data-build="06"] #numbers{grid-template-columns:repeat(3,minmax(0,1fr))}
+body:is([data-build="06"],[data-build="07"]) #numbers{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:850px){.loot{grid-template-columns:1fr}}
 @media(max-width:550px){
  .choice{padding:12px}
@@ -331,7 +331,27 @@ body[data-build="06"] #numbers{grid-template-columns:repeat(3,minmax(0,1fr))}
  .choice nav a{font-size:13px}
  .loot summary span{flex:0 0 30%}
  .loot summary{gap:10px}
- body[data-build="06"] #numbers{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body:is([data-build="06"],[data-build="07"]) #numbers{grid-template-columns:repeat(2,minmax(0,1fr))}
  .choice p{font-size:13px}
  .outfit,.advice{padding:10px}
 }
+
+body[data-build="07"]{--glow:#ffac88;--shine:243,134,92}
+body[data-build="07"] .hero-art{filter:hue-rotate(133deg) saturate(.72)}
+.lich-report{margin:12px 0 0;padding:0 15px;border:1px solid rgba(var(--shine),.29);border-radius:11px;background:linear-gradient(110deg,rgba(var(--shine),.066),transparent 90%);min-width:0;scroll-margin-top:135px}
+.lich-report>summary{color:var(--glow);font-weight:620;padding:13px 0;font-size:15px;line-height:1.42}
+.lich-report p,.lich-report small{display:block;font-size:14px;line-height:1.55;margin:5px 0 13px}
+.lich-report small{color:var(--muted);font-size:13px}
+.lich-report .icon{width:15px;height:15px;vertical-align:middle}
+.lich-report a{color:var(--glow);font-weight:600}
+.duels{display:grid;grid-template-columns:1.12fr 1.1fr 1fr;gap:0;max-width:680px;background:#11141c;border-radius:9px;padding:8px 14px;margin:12px 0;text-align:right;font-size:15px;font-variant-numeric:tabular-nums}
+.duels>*{padding:7px 0;white-space:nowrap}
+.duels>:nth-child(3n+1){text-align:left}
+.duels>span{font-size:13px;color:var(--muted)}
+.duels>a,.duels>b{border-top:1px solid var(--edge)}
+.compare-links{display:flex;flex-flow:row wrap;gap:12px 20px;font-size:14px;padding:2px 0 14px}
+.lich-report .improved{margin:10px 0 15px}
+.lich-report .loot summary b{overflow-wrap:anywhere}
+.lich-report .loot summary span{flex-basis:88px}
+.lich-report .loot summary{font-size:14px}
+@media(max-width:540px){.lich-report{padding:0 11px}.duels{font-size:14px;padding:6px 10px}.lich-report .loot summary span{flex-basis:78px}.lich-report .loot summary{font-size:13px}.lich-report>summary{font-size:14px}.duels>span{font-size:12px}}

@@ -44,9 +44,10 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
   const problems=await page.evaluate(()=>{
   const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],bad=[];
   const ids=all('#builds button').map(b=>b.dataset.hero);
-  if(ids.length!==6)throw Error('wrong build count');ids.push('06R');
+  if(ids.length!==7)throw Error('wrong build count');ids.push('07M','06R');
   for(const id of ids){
-    $(id==='06R'?'button[data-branch="06R"]':'#builds [data-hero="'+id+'"]').click();
+    if(id==='06R')$('#builds [data-hero="06"]').click();
+    $(id==='07M'?'[data-charge="07M"]':id==='06R'?'button[data-branch="06R"]':'#builds [data-hero="'+id+'"]').click();
     if(id==='06')$('button[data-branch="06"]').click();
     for(let i=0;i<8;i++){
       $('#chapters [data-stage="'+i+'"]').click();
@@ -76,7 +77,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
   return bad;
   });
   if(problems.length){console.log(width,problems.length,problems.slice(0,5));errors.push('overflow or data '+width)}
-  total+=56;
+  total+=72;
  }
  console.log('Guides tested:',total);
  await click('#timing');assert.match(page.url(),/route=late/);
@@ -136,7 +137,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  assert.equal(await page.$eval('#points',e=>e.value),'39');
  for(const w of [320,390,1440]){
    await size(w,900);
-   for(const id of ['01','03','04','06','06R']){
+   for(const id of ['01','03','04','06','06R','07','07M']){
      await go('#'+id+'/8/tree&route=maps');
      await page.waitForFunction(id=>location.hash.startsWith('#'+id+'/8/')&&document.querySelector('[data-path="maps"]')?.hasAttribute('aria-current')&&document.querySelector('#hero .download')?.href===document.querySelector('#jewels .download')?.href,{timeout:4000},id);
      const file=await page.$eval('#hero .download',e=>e.href);
@@ -172,7 +173,8 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  await checkPlan('06RJ.build');
  assert.match(await page.$eval('#delta .diffstat',e=>e.textContent),/57 из 82/);
  assert.equal(await page.$eval('#transition',e=>e.open),true);
- assert.equal(await page.$$eval('#gear .loot details',e=>e.length),11);
+ assert.equal(await page.$$eval('#gear .loot:not(.improved) details',e=>e.length),11);
+ assert.equal(await page.$$eval('#upgrade .improved details',e=>e.length),10);
  assert.equal(await page.$$eval('#numbers input',e=>e.length),6);
  assert.match(await page.$eval('#jewels summary',e=>e.textContent),/49, 65/);
  await click('[data-branch="06"]');
@@ -206,7 +208,20 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  await page.evaluate(()=>document.querySelectorAll('#gear details,#jewels,#jewels details').forEach(e=>e.open=true));
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  console.log('06 and 06R branches, gear, jewels, route changes and all chaos downloads OK');
- console.log('Acts V and VI, Skewer, progress, legacy URLs, 15 alternate trees and game downloads OK');
+ console.log('Acts V and VI, Skewer, progress, legacy URLs, 21 alternate trees and game downloads OK');
+ await page.goto('about:blank');
+ await go('#07/6/compare&points=82');
+ await checkPlan('07.build');
+ assert.ok(await page.$eval('#compare',d=>d.open));
+ assert.match(await page.$eval('#upgrade',d=>d.textContent),/65-му/);
+ assert.match(await page.$eval('#skills',d=>d.textContent),/Потрошение/);
+ await click('[data-charge="07M"]');
+ await checkPlan('07M.build');
+ assert.match(await page.$eval('#skills',d=>d.textContent),/Метка снайпера/);
+ assert.equal(await page.$eval('#points',e=>e.value),'82');
+ await page.evaluate(()=>document.querySelectorAll('details').forEach(e=>e.open=true));
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ console.log('07 and 07M, comparison and gear OK');
  assert.deepEqual(errors,[]);
  console.log('QA OK');
  } finally {

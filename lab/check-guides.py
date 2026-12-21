@@ -21,8 +21,8 @@ def validate(folder):
     data = json.loads((folder/'v2/heroes.json').read_bytes())
     for name in ('v2/guide.js', 'v2/guide.css', 'v2/heroes.json'):
         assert name+'?'+files[name][:10] in html
-    assert list(data) == ['01','02','03','04','05','06','06R']
-    assert len({hero['file'] for hero in data.values()}) == 7
+    assert list(data) == ['01','02','03','04','05','06','06R','07','07M']
+    assert len({hero['file'] for hero in data.values()}) == 9
     art = json.loads((Path(__file__).resolve().parents[1]/'web/guides/assets.json').read_bytes())
     for name, (_, sha) in art.items():
         assert files['v2/art/'+name] == sha, name
@@ -84,7 +84,7 @@ def validate(folder):
                 assert alt['passives'][i-1]['additional_text'].splitlines()[0]==f'Шаг {i} · {name}'
                 assert (i==1 and prev==0) or (0<prev<i and [prev,i] in maps['edges'])
         route = data[code[:2]]
-        length = 123 if code.startswith('06') else 110
+        length = 123 if code.startswith(('06','07')) else 110
         assert len(route['nodes']) == length
         assert len(plan['passives']) == len({p['id'] for p in plan['passives']}) == length+8
         edges = {tuple(sorted(e)) for e in route['edges']}
@@ -165,6 +165,35 @@ def validate(folder):
                         shown['SkillGemDespair'] = []  # Manual insertion into Blasphemy in the client.
                     links = {k:[g['additional_text'].split(' · ')[0] for g in v] for k,v in active.items()}
                     assert links == shown, (code,key,level,links,shown)
+    for code in ('07','07M'):
+        hero=data[code]
+        assert files['plans/'+hero['file']]==files['witch/'+hero['file']]
+        for key,source in (('file','pairFile'),('respec','respec')):
+            plan=json.loads((folder/'plans'/hero[key]).read_bytes())
+            original=json.loads((folder/'plans'/data['06R'][source]).read_bytes())
+            assert plan['passives']==original['passives']
+            for level in range(1,101):
+                def available(g):
+                    lo,hi=g.get('level_interval',[1,100])
+                    return lo <= level <= hi
+                swap={i['inventory_id'] for i in plan['inventory_slots'] if available(i)} & {'Weapon2','Offhand2'}
+                assert swap==({'Weapon2','Offhand2'} if code=='07' and level>=41 else set())
+                rows=[g for g in plan['skills'] if available(g)]
+                active={g['id'].split('/')[-1]:[s for s in g.get('support_skills',[]) if available(s)] for g in rows}
+                assert len(active)==len(rows) and len(rows)+int(level>=66)<=9, (code,level,active)
+                for gem,has in [('Skewer',level>=22),('BladeConduit',level>=31),('SandScour',level<41),
+                                ('Eviscerate',level>=41),('Engage',level>=41 and code=='07'),
+                                ('SnipersMark',level>=41 and code=='07M'),('Convalescence',False)]:
+                    assert ('SkillGem'+gem in active)==has, (code,level,gem)
+                for v in active.values():
+                    assert len({g['id'] for g in v})==len(v)<=5
+                if level in checkpoints:
+                    shown={g['id']:g['supports'] for g in hero['stages'][checkpoints.index(level)]['skills']}
+                    if level>=66:
+                        assert shown.pop('SkillGemBlasphemy')[0]=='Отчаяние'
+                        shown['SkillGemDespair']=[]
+                    links={k:[g['additional_text'].split(' · ')[0] for g in v] for k,v in active.items()}
+                    assert links==shown,(code,key,level,links,shown)
     for f in folder.rglob('*.xml'):
         assert ET.parse(f).getroot().tag=='PathOfBuilding2', f
     for f in folder.rglob('*.zip'):

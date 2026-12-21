@@ -1,0 +1,24 @@
+variant,level,points,asc,A_boss,A_spin,A_cost,net_mana_s,life,ES,fire,cold,lightning,chaos,free_spirit,slots,str,dex,int,reqStr,reqDex,reqInt,supports
+63-ref-old,63,82,4,3947,2359,20,172,1566,581,75,75,75,26,0,8,124,87,110,57,72,62,Lightning Attunement + Elemental Armament II + Rage III
+63-ref-close,63,82,4,4396,2612,23,166,1566,581,75,75,75,26,0,8,124,87,110,57,72,62,Lightning Attunement + Elemental Armament II + Close Combat II
+63-rare-close,63,82,4,7328,3856,23,161,1566,581,75,75,75,26,0,8,124,87,110,57,72,62,Lightning Attunement + Elemental Armament II + Close Combat II
+63-howa-close,63,82,4,8397,4428,23,142,1477,559,75,75,75,26,0,8,124,107,130,57,72,62,Lightning Attunement + Elemental Armament II + Close Combat II
+63-plus-close,63,82,4,10534,6252,23,170,1607,630,75,75,75,26,0,8,124,107,130,57,72,62,Lightning Attunement + Elemental Armament II + Close Combat II
+65-ref-old,65,86,4,4199,2516,22,170,1592,654,75,75,75,26,0,8,124,87,115,62,72,62,Lightning Attunement + Elemental Armament II + Rage III
+65-rare-close,65,86,4,7867,4140,26,157,1592,654,75,75,75,26,0,8,124,87,115,62,72,62,Lightning Attunement + Elemental Armament II + Close Combat II
+65-howa-close,65,86,4,8997,4744,26,138,1503,630,75,75,75,26,0,8,124,107,135,62,72,62,Lightning Attunement + Elemental Armament II + Close Combat II
+65-plus-old,65,86,4,10000,6012,22,171,1633,702,75,75,75,26,0,8,124,107,135,62,72,62,Lightning Attunement + Elemental Armament II + Rage III
+65-plus-close,65,86,4,11245,6680,26,163,1633,702,75,75,75,26,0,8,124,107,135,62,72,62,Lightning Attunement + Elemental Armament II + Close Combat II
+75-ref-old,75,96,6,8576,5097,31,202,1855,790,75,75,75,32,0,8,140,97,129,74,94,67,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II
+75-rare-old,75,96,6,13518,7227,31,195,1855,790,75,75,75,32,0,8,140,97,129,74,94,67,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II
+75-howa-old,75,96,6,15197,8143,31,173,1754,758,75,75,75,32,0,8,140,117,149,74,94,67,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II
+90-ref-old,90,110,8,11690,7002,33,312,2428,2107,75,75,75,75,34,8,154,202,145,106,113,121,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II + Rapid Attacks II
+90-ref-anc,90,110,8,11152,6666,40,293,2428,2107,75,75,75,75,34,8,154,202,145,106,113,121,Lightning Attunement + Elemental Armament II + Ancestral Call II + Rapid Attacks II + Close Combat II
+90-ref-rak,90,110,8,11152,6666,40,293,2428,2107,75,75,75,75,34,8,154,202,145,106,113,121,Lightning Attunement + Elemental Armament II + Rakiata's Flow + Rapid Attacks II + Close Combat II
+90-ref-fac,90,110,8,11217,4706,44,280,2428,2107,75,75,75,75,34,8,154,202,145,106,113,121,Execute III + Rakiata's Flow + Rapid Attacks II + Elemental Armament II + Ancestral Call II
+90-rare-old,90,110,8,20506,11054,33,290,2428,2107,75,75,75,75,34,8,154,176,145,106,113,121,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II + Rapid Attacks II
+90-howa-old,90,110,8,25715,13783,33,131,2307,1913,75,75,75,75,34,8,154,196,165,106,113,121,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II + Rapid Attacks II
+90-plus-old,90,110,8,25132,14975,33,283,2428,3011,75,75,75,75,34,8,154,222,165,106,113,121,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II + Rapid Attacks II
+90-balanced,90,110,8,25132,14975,33,283,2428,4481,75,75,75,75,34,8,154,222,165,106,113,121,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II + Rapid Attacks II
+90-fac,90,110,8,24586,10240,44,245,2428,4481,75,75,75,75,34,8,154,222,165,106,113,121,Execute III + Rakiata's Flow + Rapid Attacks II + Elemental Armament II + Ancestral Call II
+90-mega,90,110,8,29088,14770,33,286,2428,4481,75,75,75,75,34,8,154,222,165,106,113,121,Lightning Attunement + Elemental Armament II + Rage III + Close Combat II + Rapid Attacks II

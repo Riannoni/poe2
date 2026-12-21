@@ -1,4 +1,4 @@
-# PoE 2 · Шесть мили-магов
+# PoE 2 · Семь мили-магов
 
 **[Открыть гайды по актам](https://xavoks-oura.jo3.org/poe2/)**
 
@@ -12,6 +12,7 @@
 | [04 · Ткач бурь с мечами](https://xavoks-oura.jo3.org/poe2/#04/1) | Двойной шок и разряды по соседним врагам |
 | [05 · Призрачный хрономант](https://xavoks-oura.jo3.org/poe2/#05/1) | Кинжалы, тени и отложенный урон |
 | [06 · Лич хаоса](https://xavoks-oura.jo3.org/poe2/#06/1) | Переход на хаос с Benevolence. Для взрывов выбери [Разрыв души](https://xavoks-oura.jo3.org/poe2/#06R/5) |
+| [07 · Лич потрошения](https://xavoks-oura.jo3.org/poe2/#07/6/skills) | Заряды через «Наступление» или [метку](https://xavoks-oura.jo3.org/poe2/#07M/6/skills), атака серией за X |
 
 [Исходники и сборка сайта](web/README.md) · [Модели и расчёты](lab/results/) · [Сравнение парного оружия](docs/DUAL-v1.10.md)
 
@@ -30,6 +31,14 @@
 [Боссы](https://xavoks-oura.jo3.org/poe2/#06/6/skills&route=pair) · [Взрывы](https://xavoks-oura.jo3.org/poe2/#06R/6/skills&route=pair) · [Сравнить с 01J](https://xavoks-oura.jo3.org/poe2/#06R/6/transition&route=pair) · [Снаряжение](https://xavoks-oura.jo3.org/poe2/#06R/6/gear&route=pair) · [Проверки в PoB](lab/results/v2.3/)
 
 До смены меча на «Благослонность» оставь молнию. Для одного самоцвета в 06 и 06R есть гнездо на шаге 65, для двух в 06J и 06RJ на шагах 49 и 65. Если меч появится только к 66-му уровню, можно сразу идти по 06L или 06RL с гнездом на шаге 76. На 110 очках доступна [перестройка на три гнезда](https://xavoks-oura.jo3.org/poe2/#06R/8/tree&route=maps). Путь и план для скачивания переключаются вместе.
+
+## Лич потрошения и общие комплекты · 2.4
+
+[Сравнение в шестом акте](https://xavoks-oura.jo3.org/poe2/#07/6/compare) · [На боссах](https://xavoks-oura.jo3.org/poe2/#07/8/compare) · [Переход с 01J](https://xavoks-oura.jo3.org/poe2/#07/6/transition) · [Все измерения и профили PoB](lab/results/v2.4/)
+
+- В [01J](https://xavoks-oura.jo3.org/poe2/#01/6/upgrade) с 60-го по 65-й с генерацией свирепости на мечах поставь «Бой вплотную II». С 66-го используй обе поддержки.
+- У [06RJ](https://xavoks-oura.jo3.org/poe2/#06R/6/upgrade&route=pair), 07 и 07M совпадают дерево и основная пара мечей. На 75–89-м в «Пронзании» на четвёртом месте стоит «Эффективность II».
+- [07](https://xavoks-oura.jo3.org/poe2/plans/07.build) использует «Наступление» со вторым набором оружия. В [07M](https://xavoks-oura.jo3.org/poe2/plans/07M.build) нажми «Метку снайпера», попади критом и только потом используй X. С 41-го «Потрошение» на X заменяет стойку и вращение. «Проводящий клинок» перенеси на LT+RB.
 
 ## Архив исследований
 

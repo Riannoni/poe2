@@ -1,0 +1,157 @@
+level,slot,base,base_level,item_level,type,affix_key,affix_level,group,roll
+63,Weapon 1,Dark Blade,63,65,Prefix,LocalIncreasedPhysicalDamagePercent4,33,LocalPhysicalDamagePercent,95% increased Physical Damage
+63,Weapon 1,Dark Blade,63,65,Suffix,LocalIncreasedAttackSpeed3,22,LocalIncreasedAttackSpeed,12% increased Attack Speed
+63,Weapon 1,Dark Blade,63,65,Prefix,LocalAddedPhysicalDamage4,33,LocalPhysicalDamage,Adds 10 to 18 Physical Damage
+63,Weapon 1,Dark Blade,63,65,Prefix,LocalAddedLightningDamage6,54,LocalLightningDamage,Adds 2 to 72 Lightning Damage
+63,Helmet,Death Mask,61,65,Prefix,IncreasedLife6,38,IncreasedLife,+82 to maximum Life
+63,Helmet,Death Mask,61,65,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+63,Helmet,Death Mask,61,65,Suffix,ChaosResist3,44,ChaosResistance,+13% to Chaos Resistance
+63,Helmet,Death Mask,61,65,Prefix,LocalIncreasedEvasionAndEnergyShield3,33,LocalEvasionAndEnergyShield,48% increased Evasion and Energy Shield
+63,Helmet,Death Mask,61,65,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+63,Body Armour,Reckoner Jacket,61,65,Prefix,IncreasedLife6,38,IncreasedLife,+82 to maximum Life
+63,Body Armour,Reckoner Jacket,61,65,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+63,Body Armour,Reckoner Jacket,61,65,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+63,Body Armour,Reckoner Jacket,61,65,Prefix,LocalIncreasedEvasionAndEnergyShield3,33,LocalEvasionAndEnergyShield,48% increased Evasion and Energy Shield
+63,Body Armour,Reckoner Jacket,61,65,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+63,Boots,Bladed Shoes,61,65,Prefix,MovementVelocity3,33,MovementVelocity,20% increased Movement Speed
+63,Boots,Bladed Shoes,61,65,Prefix,IncreasedLife6,38,IncreasedLife,+82 to maximum Life
+63,Boots,Bladed Shoes,61,65,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+63,Boots,Bladed Shoes,61,65,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+63,Amulet,Amber Amulet,8,65,Prefix,IncreasedMana7,46,IncreasedMana,+85 to maximum Mana
+63,Amulet,Amber Amulet,8,65,Suffix,ManaRegeneration4,42,ManaRegeneration,40% increased Mana Regeneration Rate
+63,Amulet,Amber Amulet,8,65,Suffix,Strength6,55,Strength,+25 to Strength
+63,Amulet,Amber Amulet,8,65,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+63,Amulet,Amber Amulet,8,65,Prefix,IncreasedEnergyShieldPercent4,46,GlobalEnergyShieldPercent,30% increased maximum Energy Shield
+63,Ring 1,Ruby Ring,8,65,Prefix,IncreasedMana7,46,IncreasedMana,+85 to maximum Mana
+63,Ring 1,Ruby Ring,8,65,Suffix,ManaRegeneration4,42,ManaRegeneration,40% increased Mana Regeneration Rate
+63,Ring 1,Ruby Ring,8,65,Suffix,Intelligence6,55,Intelligence,+25 to Intelligence
+63,Ring 1,Ruby Ring,8,65,Prefix,IncreasedLife5,33,IncreasedLife,+60 to maximum Life
+63,Ring 1,Ruby Ring,8,65,Prefix,AddedLightningDamage6,54,LightningDamage,Adds 2 to 36 Lightning Damage to Attacks
+63,Ring 2,Sapphire Ring,12,65,Prefix,IncreasedMana7,46,IncreasedMana,+85 to maximum Mana
+63,Ring 2,Sapphire Ring,12,65,Suffix,ManaRegeneration4,42,ManaRegeneration,40% increased Mana Regeneration Rate
+63,Ring 2,Sapphire Ring,12,65,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+63,Ring 2,Sapphire Ring,12,65,Prefix,IncreasedLife5,33,IncreasedLife,+60 to maximum Life
+63,Ring 2,Sapphire Ring,12,65,Prefix,AddedLightningDamage6,54,LightningDamage,Adds 2 to 36 Lightning Damage to Attacks
+63,Belt,Linen Belt,0,65,Prefix,IncreasedLife6,38,IncreasedLife,+82 to maximum Life
+63,Belt,Linen Belt,0,65,Suffix,Strength6,55,Strength,+25 to Strength
+63,Belt,Linen Belt,0,65,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+63,Belt,Linen Belt,0,65,Suffix,ChaosResist3,44,ChaosResistance,+13% to Chaos Resistance
+65,Weapon 1,Dark Blade,63,65,Prefix,LocalIncreasedPhysicalDamagePercent4,33,LocalPhysicalDamagePercent,95% increased Physical Damage
+65,Weapon 1,Dark Blade,63,65,Suffix,LocalIncreasedAttackSpeed3,22,LocalIncreasedAttackSpeed,12% increased Attack Speed
+65,Weapon 1,Dark Blade,63,65,Prefix,LocalAddedPhysicalDamage4,33,LocalPhysicalDamage,Adds 10 to 18 Physical Damage
+65,Weapon 1,Dark Blade,63,65,Prefix,LocalAddedLightningDamage6,54,LocalLightningDamage,Adds 2 to 72 Lightning Damage
+65,Helmet,Death Mask,61,65,Prefix,IncreasedLife6,38,IncreasedLife,+82 to maximum Life
+65,Helmet,Death Mask,61,65,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+65,Helmet,Death Mask,61,65,Suffix,ChaosResist3,44,ChaosResistance,+13% to Chaos Resistance
+65,Helmet,Death Mask,61,65,Prefix,LocalIncreasedEvasionAndEnergyShield3,33,LocalEvasionAndEnergyShield,48% increased Evasion and Energy Shield
+65,Helmet,Death Mask,61,65,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+65,Body Armour,Reckoner Jacket,61,65,Prefix,IncreasedLife6,38,IncreasedLife,+82 to maximum Life
+65,Body Armour,Reckoner Jacket,61,65,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+65,Body Armour,Reckoner Jacket,61,65,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+65,Body Armour,Reckoner Jacket,61,65,Prefix,LocalIncreasedEvasionAndEnergyShield3,33,LocalEvasionAndEnergyShield,48% increased Evasion and Energy Shield
+65,Body Armour,Reckoner Jacket,61,65,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+65,Boots,Bladed Shoes,61,65,Prefix,MovementVelocity3,33,MovementVelocity,20% increased Movement Speed
+65,Boots,Bladed Shoes,61,65,Prefix,IncreasedLife6,38,IncreasedLife,+82 to maximum Life
+65,Boots,Bladed Shoes,61,65,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+65,Boots,Bladed Shoes,61,65,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+65,Amulet,Amber Amulet,8,65,Prefix,IncreasedMana7,46,IncreasedMana,+85 to maximum Mana
+65,Amulet,Amber Amulet,8,65,Suffix,ManaRegeneration4,42,ManaRegeneration,40% increased Mana Regeneration Rate
+65,Amulet,Amber Amulet,8,65,Suffix,Strength6,55,Strength,+25 to Strength
+65,Amulet,Amber Amulet,8,65,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+65,Amulet,Amber Amulet,8,65,Prefix,IncreasedEnergyShieldPercent4,46,GlobalEnergyShieldPercent,30% increased maximum Energy Shield
+65,Ring 1,Ruby Ring,8,65,Prefix,IncreasedMana7,46,IncreasedMana,+85 to maximum Mana
+65,Ring 1,Ruby Ring,8,65,Suffix,ManaRegeneration4,42,ManaRegeneration,40% increased Mana Regeneration Rate
+65,Ring 1,Ruby Ring,8,65,Suffix,Intelligence6,55,Intelligence,+25 to Intelligence
+65,Ring 1,Ruby Ring,8,65,Prefix,IncreasedLife5,33,IncreasedLife,+60 to maximum Life
+65,Ring 1,Ruby Ring,8,65,Prefix,AddedLightningDamage6,54,LightningDamage,Adds 2 to 36 Lightning Damage to Attacks
+65,Ring 2,Sapphire Ring,12,65,Prefix,IncreasedMana7,46,IncreasedMana,+85 to maximum Mana
+65,Ring 2,Sapphire Ring,12,65,Suffix,ManaRegeneration4,42,ManaRegeneration,40% increased Mana Regeneration Rate
+65,Ring 2,Sapphire Ring,12,65,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+65,Ring 2,Sapphire Ring,12,65,Prefix,IncreasedLife5,33,IncreasedLife,+60 to maximum Life
+65,Ring 2,Sapphire Ring,12,65,Prefix,AddedLightningDamage6,54,LightningDamage,Adds 2 to 36 Lightning Damage to Attacks
+65,Belt,Linen Belt,0,65,Prefix,IncreasedLife6,38,IncreasedLife,+82 to maximum Life
+65,Belt,Linen Belt,0,65,Suffix,Strength6,55,Strength,+25 to Strength
+65,Belt,Linen Belt,0,65,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+65,Belt,Linen Belt,0,65,Suffix,ChaosResist3,44,ChaosResistance,+13% to Chaos Resistance
+75,Weapon 1,Machete,75,75,Prefix,LocalIncreasedPhysicalDamagePercent4,33,LocalPhysicalDamagePercent,105% increased Physical Damage
+75,Weapon 1,Machete,75,75,Suffix,LocalIncreasedAttackSpeed4,30,LocalIncreasedAttackSpeed,15% increased Attack Speed
+75,Weapon 1,Machete,75,75,Prefix,LocalAddedPhysicalDamage5,46,LocalPhysicalDamage,Adds 13 to 23 Physical Damage
+75,Weapon 1,Machete,75,75,Prefix,LocalAddedLightningDamage6,54,LocalLightningDamage,Adds 2 to 72 Lightning Damage
+75,Helmet,Soaring Mask,75,75,Prefix,IncreasedLife6,38,IncreasedLife,+91 to maximum Life
+75,Helmet,Soaring Mask,75,75,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+75,Helmet,Soaring Mask,75,75,Suffix,ChaosResist4,56,ChaosResistance,+16% to Chaos Resistance
+75,Helmet,Soaring Mask,75,75,Prefix,LocalIncreasedEvasionAndEnergyShield3,33,LocalEvasionAndEnergyShield,54% increased Evasion and Energy Shield
+75,Helmet,Soaring Mask,75,75,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+75,Boots,Quickslip Shoes,75,75,Prefix,MovementVelocity3,33,MovementVelocity,20% increased Movement Speed
+75,Boots,Quickslip Shoes,75,75,Prefix,IncreasedLife6,38,IncreasedLife,+91 to maximum Life
+75,Boots,Quickslip Shoes,75,75,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+75,Boots,Quickslip Shoes,75,75,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+75,Boots,Quickslip Shoes,75,75,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+75,Amulet,Amber Amulet,8,75,Prefix,IncreasedMana8,54,IncreasedMana,+91 to maximum Mana
+75,Amulet,Amber Amulet,8,75,Suffix,ManaRegeneration4,42,ManaRegeneration,43% increased Mana Regeneration Rate
+75,Amulet,Amber Amulet,8,75,Suffix,Strength7,66,Strength,+28 to Strength
+75,Amulet,Amber Amulet,8,75,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+75,Amulet,Amber Amulet,8,75,Prefix,IncreasedEnergyShieldPercent4,46,GlobalEnergyShieldPercent,30% increased maximum Energy Shield
+75,Ring 1,Ruby Ring,8,75,Prefix,IncreasedMana8,54,IncreasedMana,+91 to maximum Mana
+75,Ring 1,Ruby Ring,8,75,Suffix,ManaRegeneration4,42,ManaRegeneration,43% increased Mana Regeneration Rate
+75,Ring 1,Ruby Ring,8,75,Suffix,Intelligence7,66,Intelligence,+29 to Intelligence
+75,Ring 1,Ruby Ring,8,75,Prefix,IncreasedLife5,33,IncreasedLife,+60 to maximum Life
+75,Ring 1,Ruby Ring,8,75,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+75,Ring 1,Ruby Ring,8,75,Prefix,AddedLightningDamage6,54,LightningDamage,Adds 2 to 36 Lightning Damage to Attacks
+75,Ring 2,Sapphire Ring,12,75,Prefix,IncreasedMana8,54,IncreasedMana,+91 to maximum Mana
+75,Ring 2,Sapphire Ring,12,75,Suffix,ManaRegeneration4,42,ManaRegeneration,43% increased Mana Regeneration Rate
+75,Ring 2,Sapphire Ring,12,75,Suffix,ColdResist6,60,ColdResistance,+34% to Cold Resistance
+75,Ring 2,Sapphire Ring,12,75,Prefix,IncreasedLife5,33,IncreasedLife,+60 to maximum Life
+75,Ring 2,Sapphire Ring,12,75,Suffix,LightningResist6,60,LightningResistance,+32% to Lightning Resistance
+75,Ring 2,Sapphire Ring,12,75,Prefix,AddedLightningDamage6,54,LightningDamage,Adds 2 to 36 Lightning Damage to Attacks
+75,Belt,Linen Belt,0,75,Prefix,IncreasedLife6,38,IncreasedLife,+91 to maximum Life
+75,Belt,Linen Belt,0,75,Suffix,Strength7,66,Strength,+28 to Strength
+75,Belt,Linen Belt,0,75,Suffix,FireResist6,60,FireResistance,+34% to Fire Resistance
+75,Belt,Linen Belt,0,75,Suffix,ChaosResist4,56,ChaosResistance,+16% to Chaos Resistance
+90,Weapon 1,Messer,77,78,Prefix,LocalIncreasedPhysicalDamagePercent4,33,LocalPhysicalDamagePercent,90% increased Physical Damage
+90,Weapon 1,Messer,77,78,Prefix,LocalAddedPhysicalDamage5,46,LocalPhysicalDamage,Adds 13 to 24 Physical Damage
+90,Weapon 1,Messer,77,78,Prefix,LocalAddedFireDamage6,54,LocalFireDamage,Adds 25 to 43 Fire Damage
+90,Weapon 1,Messer,77,78,Suffix,Dexterity6,55,Dexterity,+26 to Dexterity
+90,Weapon 1,Messer,77,78,Suffix,LocalIncreasedAttackSpeed4,30,LocalIncreasedAttackSpeed,14% increased Attack Speed
+90,Weapon 1,Messer,77,78,Suffix,LocalIncreasedCriticalStrikeChance3,30,LocalCriticalStrikeChance,34% increased Critical Hit Chance
+90,Helmet,Kamasan Tiara,75,80,Prefix,IncreasedLife7,46,IncreasedLife,+109 to maximum Life
+90,Helmet,Kamasan Tiara,75,80,Prefix,LocalIncreasedEnergyShieldPercent5,54,LocalEnergyShieldPercent,73% increased Energy Shield
+90,Helmet,Kamasan Tiara,75,80,Suffix,FireResist6,60,FireResistance,+33% to Fire Resistance
+90,Helmet,Kamasan Tiara,75,80,Suffix,ColdResist6,60,ColdResistance,+33% to Cold Resistance
+90,Helmet,Kamasan Tiara,75,80,Suffix,ChaosResist5,68,ChaosResistance,+21% to Chaos Resistance
+90,Helmet,Kamasan Tiara,75,80,Prefix,LocalIncreasedEnergyShield8,60,LocalEnergyShield,+67 to maximum Energy Shield
+90,Body Armour,Sacramental Robe,75,80,Prefix,IncreasedLife9,60,IncreasedLife,+149 to maximum Life
+90,Body Armour,Sacramental Robe,75,80,Prefix,LocalIncreasedEnergyShieldPercent5,54,LocalEnergyShieldPercent,73% increased Energy Shield
+90,Body Armour,Sacramental Robe,75,80,Prefix,LocalIncreasedEnergyShield8,60,LocalEnergyShield,+67 to maximum Energy Shield
+90,Body Armour,Sacramental Robe,75,80,Suffix,FireResist6,60,FireResistance,+33% to Fire Resistance
+90,Body Armour,Sacramental Robe,75,80,Suffix,LightningResist7,71,LightningResistance,+38% to Lightning Resistance
+90,Body Armour,Sacramental Robe,75,80,Suffix,ChaosResist5,68,ChaosResistance,+21% to Chaos Resistance
+90,Boots,Sandsworn Sandals,75,80,Prefix,MovementVelocity4,46,MovementVelocity,25% increased Movement Speed
+90,Boots,Sandsworn Sandals,75,80,Prefix,LocalIncreasedEnergyShieldPercent5,54,LocalEnergyShieldPercent,73% increased Energy Shield
+90,Boots,Sandsworn Sandals,75,80,Suffix,FireResist6,60,FireResistance,+33% to Fire Resistance
+90,Boots,Sandsworn Sandals,75,80,Suffix,ColdResist6,60,ColdResistance,+33% to Cold Resistance
+90,Boots,Sandsworn Sandals,75,80,Suffix,LightningResist7,71,LightningResistance,+38% to Lightning Resistance
+90,Boots,Sandsworn Sandals,75,80,Prefix,IncreasedLife7,46,IncreasedLife,+109 to maximum Life
+90,Amulet,Jade Amulet,8,80,Prefix,IncreasedLife6,38,IncreasedLife,+89 to maximum Life
+90,Amulet,Jade Amulet,8,80,Prefix,IncreasedSpirit4,46,BaseSpirit,+44 to Spirit
+90,Amulet,Jade Amulet,8,80,Suffix,AllAttributes5,44,AllAttributes,+15 to all Attributes
+90,Amulet,Jade Amulet,8,80,Suffix,Strength6,55,Strength,+26 to Strength
+90,Amulet,Jade Amulet,8,80,Suffix,ManaRegeneration4,42,ManaRegeneration,44% increased Mana Regeneration Rate
+90,Amulet,Jade Amulet,8,80,Prefix,IncreasedEnergyShieldPercent5,54,GlobalEnergyShieldPercent,36% increased maximum Energy Shield
+90,Ring 1,Ruby Ring,8,80,Prefix,IncreasedLife6,38,IncreasedLife,+89 to maximum Life
+90,Ring 1,Ruby Ring,8,80,Prefix,IncreasedMana8,54,IncreasedMana,+97 to maximum Mana
+90,Ring 1,Ruby Ring,8,80,Suffix,ChaosResist5,68,ChaosResistance,+21% to Chaos Resistance
+90,Ring 1,Ruby Ring,8,80,Suffix,ManaRegeneration4,42,ManaRegeneration,44% increased Mana Regeneration Rate
+90,Ring 1,Ruby Ring,8,80,Suffix,ColdResist6,60,ColdResistance,+33% to Cold Resistance
+90,Ring 1,Ruby Ring,8,80,Prefix,AddedLightningDamage6,54,LightningDamage,Adds 2 to 36 Lightning Damage to Attacks
+90,Ring 2,Sapphire Ring,12,80,Prefix,IncreasedLife6,38,IncreasedLife,+89 to maximum Life
+90,Ring 2,Sapphire Ring,12,80,Prefix,IncreasedMana8,54,IncreasedMana,+97 to maximum Mana
+90,Ring 2,Sapphire Ring,12,80,Suffix,Dexterity6,55,Dexterity,+26 to Dexterity
+90,Ring 2,Sapphire Ring,12,80,Suffix,ManaRegeneration4,42,ManaRegeneration,44% increased Mana Regeneration Rate
+90,Ring 2,Sapphire Ring,12,80,Suffix,AllResistances4,54,AllResistances,+13% to all Elemental Resistances
+90,Ring 2,Sapphire Ring,12,80,Prefix,AddedLightningDamage6,54,LightningDamage,Adds 2 to 36 Lightning Damage to Attacks
+90,Belt,Linen Belt,0,80,Prefix,IncreasedLife8,54,IncreasedLife,+129 to maximum Life
+90,Belt,Linen Belt,0,80,Prefix,IncreasedMana7,46,IncreasedMana,+84 to maximum Mana
+90,Belt,Linen Belt,0,80,Suffix,Strength6,55,Strength,+26 to Strength
+90,Belt,Linen Belt,0,80,Suffix,LightningResist7,71,LightningResistance,+38% to Lightning Resistance
+90,Belt,Linen Belt,0,80,Suffix,ChaosResist5,68,ChaosResistance,+21% to Chaos Resistance
