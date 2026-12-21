@@ -1,6 +1,5 @@
 """Attach selected profiles and a deterministic download of the Lich comparison."""
 import csv
-import json
 from pathlib import Path
 import shutil
 import zipfile
@@ -20,11 +19,6 @@ PICKS = {
 }
 AB = ('06J-AB-100-mh-normal-r0', '06J-AB-100-mh-normal-r50', '06J-AB-100-mh-both-r50',
       '06J-100-mh-normal-r50-pale', '06J-AB-100-mh-sin-r50')
-COLUMNS = dict(a='A DPS', lb='LB DPS', x='X за руку', es='Щит', life='Жизнь', mana='Мана',
-               regenA='мана/с A', regenLB='мана/с LB', spirit='Дух свободно',
-               costA='A маны', costLB='LB маны', str='Сила', dex='Ловкость', intelligence='Интеллект')
-
-
 def read_csv(name):
     with (REPORT/name).open(encoding='utf-8-sig', newline='') as f:
         return list(csv.DictReader(f, delimiter=';'))
@@ -47,16 +41,10 @@ def maximum(site, heroes):
         assert len(chosen) == len(route)+10
         assert len(set(i for _,i in route) & chosen) == len(route)
         assert [i for _,i in route[:110]] == [n[-1] for n in heroes['01' if name.startswith('01') else '06']['maps']['nodes'][:110]]
-    data = {'plans':{},'paths':{}, 'rings':[]}
-    def profile(name):
-        row = summary[name]
-        shutil.copyfile(REPORT/'PoB'/(name+'.xml'),out/(name+'.xml'))
-        path = row['Порядок дерева']
-        data['paths'][path] = trees[path][110:]
-        return dict(file=name,path=path,**{k:int(row[v] or 0) for k,v in COLUMNS.items()})
-    for key,names in PICKS.items():
-        data['plans'][key] = [profile(s) for s in names]
-    data['rings'] = [profile(s) for s in AB]
+    # Retain previously published downloads for external bookmarks.
+    for names in (*PICKS.values(), AB):
+        for name in names:
+            shutil.copyfile(REPORT/'PoB'/(name+'.xml'),out/(name+'.xml'))
     for filename in ('trees.csv','summary.csv'):
         shutil.copyfile(REPORT/filename, out/filename)
     with zipfile.ZipFile(out/'poe2-lich-max-2.5.zip','w') as archive:
@@ -66,4 +54,5 @@ def maximum(site, heroes):
                 member = zipfile.ZipInfo(path.relative_to(REPORT).as_posix(), (2026,12,21,0,0,0))
                 member.compress_type = zipfile.ZIP_DEFLATED
                 archive.writestr(member,path.read_bytes())
-    return b'\nconst maxData = '+json.dumps(data,ensure_ascii=False,separators=(',',':')).encode()+b';\n'+Path(__file__).with_suffix('.js').read_bytes()
+
+    return summary

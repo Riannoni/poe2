@@ -14,12 +14,132 @@ def digest(body):
     return hashlib.sha256(body).hexdigest()
 
 
+def validate_catalog(folder, files, data):
+    """Check all public routes, stage assets, and the standalone level-100 plans."""
+    index = json.loads((folder/'v2/catalog.json').read_bytes())
+    order = ['01','06','07','02','03','04','05']
+    assert list(index['builds']) == order
+    assert {p for p in files if p.startswith('v2/guide-') and p.endswith('.json')} == {
+        f'v2/guide-{code}.json' for code in order}
+    assert len(index['rewards']) == 6 and all(index['rewards'])
+    assert all(place and reward for act in index['rewards'] for place,reward in act)
+    assets = set(index['groups'].values()) | {'lich','chrono','storm'}
+    profiles = {'01':'01J-100-mh-charge-storm', '06':'06RJ-100-mh-wither-event', '07':'07-100-ma-wither-event'}
+    ids = json.loads((Path(__file__).resolve().parents[1]/'web/guides/endplans.json').read_bytes())
+    passives = {int(k):v for k,v in ids['passive'].items()}
+
+    def check_tree(tree, filename, length, trials):
+        path = 'plans/' + filename
+        assert path in files and Path(filename).name == filename and filename.endswith('.build')
+        plan = json.loads((folder/path).read_bytes())
+        points = plan['passives']
+        assert len(points) == len({p['id'] for p in points}) == length+8, path
+        assert len(trials) == 8
+        for i,(p,name) in enumerate(zip(points[length:],trials),1):
+            assert p['id'].startswith('Ascendancy' + plan['ascendancy'])
+            assert p['additional_text'].splitlines()[0] == f'В{i} · {name}', (path,i)
+        nodes = tree['nodes']
+        edges = {tuple(e) for e in tree['edges']}
+        assert len(edges) == len(tree['edges']) and all(1<=a<b<=length for a,b in edges)
+        assert len(nodes) == len({n[5] for n in nodes}) == len({tuple(n[2:4]) for n in nodes}) == length
+        for i,(name,prev,x,y,major,node) in enumerate(nodes,1):
+            assert (i==1 and prev==0) or (0<prev<i and (prev,i) in edges), (path,i)
+            point = points[i-1]
+            assert point['additional_text'].splitlines()[0] == f'Шаг {i} · {name}', (path,i)
+            assert passives.setdefault(node,point['id']) == point['id'], (path,i,node)
+            assert point['id'].startswith('jewel_slot') == (name=='Гнездо для самоцвета'), (path,i)
+        return plan
+
+    for code,(name,style,revision) in index['builds'].items():
+        path = f'v2/guide-{code}.json'
+        assert files[path][:10] == revision, path
+        entry = json.loads((folder/path).read_bytes())
+        source = data['06R' if code=='06' else code]
+        base = data['06']['pair'] if code=='06' else source
+        assert entry['file'] == source['pairFile' if code=='06' else 'file']
+        assert (name,style) == (entry['name'],entry['style']) == (source['name'],source['style'])
+        assert len(entry['traits']) == 2 and all(entry['traits'])
+        assert entry['trials'] == source['trials']
+        assert entry['nodes'] == base['nodes'] and entry['edges'] == base['edges']
+        normal = check_tree(entry,entry['file'],len(base['nodes']),entry['trials'])
+        assert ('maps' in entry) == ('respec' in entry) == (code in ('03','04'))
+        if 'maps' in entry:
+            assert entry['maps'] == source['maps'] and entry['respec'] == source['respec']
+            alt = check_tree(entry['maps'],entry['respec'],110,entry['trials'])
+            assert alt['skills'] == normal['skills']
+        assert ('peak' in entry) == (code in profiles)
+        assert len(entry['stages']) == (9 if code in profiles else 8)
+        if code in profiles:
+            peak = entry['peak']
+            assert peak['profile'] == profiles[code] and len(peak['stats']) == 4 and all(peak['stats'])
+            assert peak['file'] == entry['file'].replace('.build','-max.build')
+            final = check_tree(peak,peak['file'],123,entry['trials'])
+            assert final['passives'][-8:] == normal['passives'][-8:]
+            assert final['link'].endswith(f'#{code}/9/tree')
+            # Extra edges and positions use the same PoB snapshot as the downloadable plan.
+            maps = data[code]['maps']
+            assert peak['nodes'][:110] == maps['nodes'][:110]
+            pos = {n[5]:i for i,n in enumerate(peak['nodes'],1)}
+            expected = [e for e in maps['edges'] if max(e)<=110]
+            expected += [sorted((pos[a],pos[b])) for a,b in ids['edges'] if a in pos and b in pos and max(pos[a],pos[b])>110]
+            assert sorted(expected) == sorted(peak['edges']), code
+            assert all(n[2:5]==ids['position'][str(n[5])] for n in peak['nodes'][110:])
+            sockets = [p for p in final['passives'] if p['id'].startswith('jewel_slot')]
+            gems = entry['stages'][8]['gems']
+            assert len(gems) == len(sockets) == 3
+            assert all(g[0] in p['additional_text'] for g,p in zip(gems,sockets)), code
+
+        for i,stage in enumerate(entry['stages']):
+            assert all(stage[k] for k in ('clear','boss','goal','skills'))
+            assert len(stage['gear'])==10, (code,i)
+            for title,icon,text,unique in stage['gear']:
+                assert title and icon and text and unique in (0,1), (code,i,title)
+                assets.add(icon)
+            for title,icon,text in stage['gems']:
+                assert title and icon and text, (code,i)
+                assets.add(icon)
+            shown = {}
+            for gem in stage['skills']:
+                assert gem['name'] and gem['id'] not in shown and 'tip' in gem and 'key' in gem
+                assets.add(gem['id'])
+                links = gem['supports']
+                assert len(links)==len(set(links))<=5 and all(s in index['groups'] for s in links)
+                shown[gem['id']] = links
+            if code not in profiles:
+                assert shown == {g['id']:g['supports'] for g in source['stages'][i]['skills']}
+                continue
+            assert len(stage['gems']) == (0,0,1,2,2,2,2,2,3)[i], (code,i)
+            level = (15,31,45,53,60,65,75,90,100)[i]
+            def live(g):
+                lo,hi = g.get('level_interval',[1,100])
+                return lo<=level<=hi
+            available = [g for g in (final if i==8 else normal)['skills'] if live(g)]
+            native = {g['id'].split('/')[-1]:[s['additional_text'].split(' · ')[0]
+                for s in g.get('support_skills',[]) if live(s)] for g in available}
+            assert len(native)==len(available) and len(native)+int('SkillGemBlasphemy' in shown)<=9
+            if 'SkillGemBlasphemy' in shown:
+                nested = shown.pop('SkillGemBlasphemy')
+                assert nested[0] == 'Отчаяние'
+                if i==8:
+                    assert nested == (['Отчаяние','Возвышенное проклятие'] if code=='07' else ['Отчаяние'])
+                shown['SkillGemDespair'] = []
+            assert shown == native, (code,level,shown,native)
+    for icon in sorted(assets):
+        path = f'v2/art/{icon}.webp'
+        assert icon.isascii() and icon.isalnum() and path in files, path
+        with (folder/path).open('rb') as image:
+            header = image.read(12)
+        assert header[:4] == b'RIFF' and header[8:12] == b'WEBP', path
+
+
+
 def validate(folder):
     assert not any(p.is_symlink() for p in folder.rglob('*'))
     files = {f.relative_to(folder).as_posix():digest(f.read_bytes()) for f in folder.rglob('*') if f.is_file()}
     html = (folder/'index.html').read_text(encoding='utf-8')
     data = json.loads((folder/'v2/heroes.json').read_bytes())
-    for name in ('v2/guide.js', 'v2/guide.css', 'v2/heroes.json'):
+    validate_catalog(folder, files, data)
+    for name in ('v2/guide.js', 'v2/guide.css', 'v2/catalog.json'):
         assert name+'?'+files[name][:10] in html
     assert list(data) == ['01','02','03','04','05','06','06R','07','07M']
     assert len({hero['file'] for hero in data.values()}) == 9
@@ -210,7 +330,7 @@ def online(url, files):
     assert root.scheme=='https' and root.hostname and root.path.endswith('/')
     assert not root.query and not root.fragment and not root.username
     checks=list(files.items())+[('',files['index.html']), ('witch/',files['witch/index.html']), ('guide/',files['guide/index.html'])]
-    checks += [(k+'?'+files[k][:10], files[k]) for k in ('v2/guide.js','v2/guide.css','v2/heroes.json')]
+    checks += [(k+'?'+files[k][:10], files[k]) for k in ('v2/guide.js','v2/guide.css','v2/catalog.json')]
     def worker(part):
         connection=http.client.HTTPSConnection(root.hostname, root.port, timeout=16)
         try:

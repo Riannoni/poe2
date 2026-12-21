@@ -19,6 +19,7 @@ from chaos_routes import extra_plans
 from eviscerate import add_hybrid
 from equipment24 import recommend, targets
 from maximum import maximum
+from handbook import catalog
 from jewel_endgame import variant
 
 NAMES = ['Грозовой лич', 'Лич теневых клинков', 'Хрономант с мечами',
@@ -190,9 +191,10 @@ def main():
     # Keep the migration guide and downloadable PoB profiles at their original URLs.
     shutil.copytree(UI/'01j',site/'01j')
     payload=make_data(site,assets)
-    resources={'guide.js':(UI/'guide.js').read_bytes()+b'\n'+(UI/'chaos.js').read_bytes()+b'\n'+(UI/'lich.js').read_bytes(),'guide.css':(UI/'guide.css').read_bytes(),'heroes.json':payload}
-    resources['guide.js'] += maximum(site, json.loads(payload))
-    resources['guide.css'] += b'\n' + (UI/'maximum.css').read_bytes()
+    heroes=json.loads(payload)
+    summary=maximum(site, heroes)
+    resources={'guide.js':(UI/'guide.js').read_bytes(), 'guide.css':(UI/'guide.css').read_bytes(),
+               'heroes.json':payload, 'catalog.json':catalog(site, heroes, summary)}
     html=(UI/'index.html').read_text().replace('__GUIDE_ROOT__',args.prefix)
     for name,b in resources.items():
         html=html.replace(name+'?rev',name+'?'+hashlib.sha256(b).hexdigest()[:10])
@@ -201,6 +203,6 @@ def main():
     (site/'index.html').write_text(html)
     for sub in ('guide','witch'):
         (site/sub/'index.html').write_text((UI/'legacy.html').read_text().replace('OLD_PATH',sub).replace('__GUIDE_ROOT__',args.prefix))
-    print('7 builds, 9 paths, 72 stages,',len(assets),'images,',len(payload),'bytes of guide data')
+    print('7 guides, 59 stages,',len(assets),'images,',len(resources['catalog.json']),'bytes in catalog')
 if __name__=='__main__':
     main()

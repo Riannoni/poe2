@@ -110,5 +110,449 @@
   "storm.webp": [
     "https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/StormcallerAscendancy.webp",
     "7cba6cb5e280eb9bc0b733bfc51ff7419274f508857578656011eecde707d0c0"
+  ],
+  "SkillGemDespair.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/Despair.webp",
+    "ba7fe54afb6f53c77e47aa42d6f8bb39d6bf629144c825dadc8ad0c1ffba1cdd"
+  ],
+  "SkillGemEnfeeble.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/enfeeble.webp",
+    "3abbafa6bb7679ca0c573cee235d76c3a946af6036742c7f0d1af22f893782ce"
+  ],
+  "SkillGemWitheringPresence.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchwitheringpresence.webp",
+    "f04807e933d5d52a6b7863ddbd3a748abaa335d6a05647b5f35866d5b15d5fd9"
+  ],
+  "SupportDex.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/blankgreensupport.webp",
+    "3d0f6e94cc4767ebbf327363ad395fe162e6a561d53d4cfe0678bfddd35ba114"
+  ],
+  "SupportDexCleavingStance.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/readyforareasupport.webp",
+    "95694b7df5e8d7be90497809c60609ddb7b9931b666ab3f41715f93b3967cd49"
+  ],
+  "SupportDexCloseCombat.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/closecombatsupport.webp",
+    "08f3dc775fce1545adea595f7579a3b0fec9eba5a3dac341212d4d5a1a110dba"
+  ],
+  "SupportDexConceal.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/gaindarknessstealthsupport.webp",
+    "82fb16fd5cd5ed795edfe0c252845ed12508d60388fc1b2f4d4154336ea22743"
+  ],
+  "SupportDexCooldownRecovery.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/cooldownreductionsupport.webp",
+    "a4efb749e86edfe1be9115306247d01abd77efa87d9d43b68cfcbbc7f01b283e"
+  ],
+  "SupportDexCullingStrike.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/cullingstrikesupport.webp",
+    "dff08f1b823033367fb930a0a62f429e0a6fda412c5f7eadaa2686a54b59070e"
+  ],
+  "SupportDexElectrocute.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/electrocutesupport.webp",
+    "9b9a74b73de666fc924849ac534dc9e89fa5275c925d34acceccbc96276be07e"
+  ],
+  "SupportDexLastingShock.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/lastingshocksupport.webp",
+    "d244097095f744b18bc23f5f289db97c51d442deb91efda8f73d502d2695a4eb"
+  ],
+  "SupportDexLightningAttunement.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/addedlightningdamagesupport.webp",
+    "82cc88db015420b27ac57adc09cfcfb808d41a2725be25b4c9b4ecfd6282227e"
+  ],
+  "SupportDexMobility.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/mobilitysupport.webp",
+    "96cb7f2835ac60d931c9f0b94ef0cee751643b152cc6c72a967b2947b3518fde"
+  ],
+  "SupportDexRapidAttacks.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/fasterattack.webp",
+    "698c4d61ca73a72ac9647e3f771bff4944100d12d2ff64b289e3947e9be007d5"
+  ],
+  "SupportDexShock.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/conductionsupport.webp",
+    "5183830cf21f5d3822bcc838f7663cbbf1a0e7fbaafebaf5545f07bb0357ab9d"
+  ],
+  "SupportInt.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/blankbluesupport.webp",
+    "fc8dd63311270b2a107c98c679c5be603ec5e5f36d8e6780f14e2ace6808b6bb"
+  ],
+  "SupportIntChaosAttunement.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/addedchaosdamagesupport.webp",
+    "161e94b5fa2fbd6d2c1694f89d7706e2dc98323f4f0fe86ec7585508153c2d62"
+  ],
+  "SupportIntClarity.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/claritysupport.webp",
+    "f200ddc7db3afe503b134d74961aa9fed6317415df13733e45e1b94229067194"
+  ],
+  "SupportIntEsh.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageEsh.webp",
+    "eaf926b716a3df2c6085dbec8b18e94f38743d294aa18e29cabbcf683aeef20e"
+  ],
+  "SupportIntHeightenedCurse.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/curseeffectsupport.webp",
+    "f9110a04517ab6f9d41b2aaa306fab942f98b603a43673de5ca352a41efd8b4c"
+  ],
+  "SupportIntLightningMastery.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/lightningmasterysupport.webp",
+    "82fd168ee2378e99996418eba1e57e43f8e4a1ff0667de8e9961de3b6bb68f00"
+  ],
+  "SupportIntLivingLightning.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/livinglightningsupport.webp",
+    "fac224d20bd1b900b54ed479d441eb67104bab2e2a34b75400753059c4d29aa4"
+  ],
+  "SupportIntMagnifiedArea.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/increasedareaofeffectsupport.webp",
+    "f030ba1f902846be4a6784d3ec8a4cc33b7351258a91914b48dc01d962ef3565"
+  ],
+  "SupportIntPhysicalMastery.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/physicalmasterysupport.webp",
+    "a2eec499f2cc0c5074eb07c4b351380645d8df68c84487aacbd531dadb55ffda"
+  ],
+  "SupportIntRapidCasting.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/fastercastsupport.webp",
+    "45f39b2dea2e425ab7fb7dc890e0733a1ff575de3b2b246353f4e3b7bdbefac6"
+  ],
+  "SupportStr.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/blankredsupport.webp",
+    "8847b9410df94f78a7f9cbf5df25682e2a7f13508d4a270837a2df1291c9bad5"
+  ],
+  "SupportStrBrutality.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/brutalitysupport.webp",
+    "bb8f504ec90fd47480c51ac9a79d7a0d466ca6e60f29cf7582821b8896850afd"
+  ],
+  "SupportStrDefensiveStance.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/guardonreadystancesupport.webp",
+    "ca9f1f23c9aeb787d6cc156f3ffcd1411f1f69668406251f2d92e3fe99a8d958"
+  ],
+  "SupportStrEfficiency.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/inspiration.webp",
+    "d1765b4d763da1aba0d4f5cbd22b490e84279d0c44ab821c382f41164c558a3d"
+  ],
+  "SupportStrElementalArmament.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/weaponelementaldamagesupport.webp",
+    "01367bb4dc597474774ec7eadee0b83e9b61b8f75dc685129a4c93d47b0ef9a3"
+  ],
+  "SupportStrHeft.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/heftsupport.webp",
+    "9a762e28d8451ef25b1f0d60d156af1a6d662b5104d03f457c2cbba1ff8145cc"
+  ],
+  "SupportStrPersistentGround.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/domainsupport.webp",
+    "151715696a387b18fc936f5621664d30e101da0f2cf0ca172dcaaf90a49ba569"
+  ],
+  "SupportStrProlongedDuration.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/moredurationsupport.webp",
+    "2ae22d5d8c2a9b7e3c3ccadf10014b9447ab5557a933b42239ada171bfcdac7d"
+  ],
+  "SupportStrRage.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/ragesupport.webp",
+    "5e5cf71c6ef42fa638b623c6507f22403ec43a188a0bb47b8679696c3d397dec"
+  ],
+  "SupportStrUul.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUulNetol.webp",
+    "892564c7101ca58ec816ef960215850b778b768a8afe2064975d93f9f0354fd8"
+  ],
+  "ItemAgainstTheDarkness.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SanctumJewel.webp",
+    "35da808ab95635ef67559b15ec96a914e0eec4f7d5ad97b10997ca7132bb0850"
+  ],
+  "ItemAmberAmulet.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/AmberAmulet.webp",
+    "38508e51577b17702aa692862d5cfcb4c69dec997c11ba8d7cd3949b6b567325"
+  ],
+  "ItemAsceticGarb.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt01.webp",
+    "eeb838fec7860116dc0c1c02267daa8730990af464d7fda65229c4b240df9196"
+  ],
+  "ItemAssassinGarb.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt13.webp",
+    "c38668651ee07f023fef431b5474be8eeba9f8d75b228ae3af021ec18e9430c4"
+  ],
+  "ItemBenevolence.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/ChayulasSword.webp",
+    "518c7e9e2d3cb00146e130e0c87d72aa31768d7d1092631059f4e950d4f63c0e"
+  ],
+  "ItemBlackheart.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Blackheart.webp",
+    "e4e3817557c1bdc28827b158925a3472ec13ab1e72ff822e15b2433eed5d59a6"
+  ],
+  "ItemBladedShoes.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt06.webp",
+    "379173869e5af96dbc024f74acece49cf70dd712788ce1860664ccf950a8757a"
+  ],
+  "ItemBloodlettingDagger.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08.webp",
+    "5f5de82000632488c14d36b35c24f0f1f636c2ee4c3dd5c692e6719869603608"
+  ],
+  "ItemBuckledWraps.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+    "31a11fab5524969db45a45b7b689d251a6c0ce84cac37f4b1a7507d12b67022e"
+  ],
+  "ItemChargedDirk.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger12.webp",
+    "3f7f16b2623bcb0b78d5d457189d9fb40ad05b265f3308bfd8b20ef517aae5a4"
+  ],
+  "ItemCinquedea.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13.webp",
+    "32969fd31c2d31b9ddb5c0beaabaa947e23372c9a8fc9de9e81a4cc39ab591f5"
+  ],
+  "ItemCommanderSword.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12.webp",
+    "b447eb50ffb36c9743653ea59a43db0d7b74ba0d93d67cd6a8e55685125eb1f1"
+  ],
+  "ItemDarkBlade.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword15.webp",
+    "5f1423a1dfbcbe199a19747b58660039630fd199c16b3eaeccb56cec7e33fe91"
+  ],
+  "ItemDeathMask.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt08.webp",
+    "60fa1ca16d201893a00c99ae8f5b9d59862bc06a2971ed82fa921407b2930d53"
+  ],
+  "ItemDiamond.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/DiamondJewel.webp",
+    "59bdae4987e9a5bb1c5d0a7b740ca59fafef514c56462684cf2684808d62a5c0"
+  ],
+  "ItemEmerald.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/EmeraldJewel.webp",
+    "13da5bded0f9bb8b9e012077063c7a9a949e6344e5db3e2f5ade1c3967016c48"
+  ],
+  "ItemEngravedKnife.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06.webp",
+    "d8bbec5090339fbe6a840f3b143f337f9315df88107bc4fa7b6cf2c03a4ba143"
+  ],
+  "ItemFaceMask.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt02.webp",
+    "71217911fcd475bb8b1cc02bfe3bfd5f42bb5963935f41dcd32b9722632fe114"
+  ],
+  "ItemFalchion.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword13.webp",
+    "0f151bcbeb993eb5ff49d1fde372886bb5515de18c0a8fba113192a4b133e93e"
+  ],
+  "ItemFrayedShoes.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+    "066610e772ccc115829abdb3773ed7226b4640b6a36e3ea875c1282975f291ef"
+  ],
+  "ItemFurtiveWraps.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt05.webp",
+    "18d01bdbd54299d0435f055e72309b5df364876d77eb65ec8842e61c03b7f194"
+  ],
+  "ItemGauzeWraps.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+    "a4b322a21b44d86be3effbd21b09ca0e1bf4e73b46e0a2f252533f377e8e203f"
+  ],
+  "ItemGreaterIronRune.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/EnhanceRuneTier2.webp",
+    "abc883171ee48eb3b5e457202a579b157fa1719af1ab2ee14accd0f88927ea69"
+  ],
+  "ItemGreentusk.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Uniques/Greentusk.webp",
+    "d60c0543e148c192e72a77417c9f9cd500dae3d3c950b581e88de05321d16f2c"
+  ],
+  "ItemHandOfWisdomAndAction.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/HandOfWisdomAndAction.webp",
+    "295ad2cb28e18bdadcf33df00c6200c8402742584220ded012c4ce52ce6d07a2"
+  ],
+  "ItemHeartOfTheWell.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/ApostatesHeart.webp",
+    "4440609a6416e681b40e6376211c95accff64677cb06679728513541092ceed3"
+  ],
+  "ItemHonedDagger.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger03.webp",
+    "29bc2f1551e9ecb803169dc86678cbcfb72796bd9a70c5920e79a9ff58218825"
+  ],
+  "ItemHorrorsFlight.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/ChokingMists.webp",
+    "f7b780c5ac6a0502ff906a2ee0d428d27feda1f8bdc5ca3bab7e928b0ac7fe41"
+  ],
+  "ItemHuntingShoes.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+    "8574fb724d844c04719c82f954c3eefe1a01c26046cb60d1a885ec792537cbf4"
+  ],
+  "ItemJadeAmulet.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/JadeAmulet.webp",
+    "47b0e2ecbe0905d161dfea4fafed174150288daf969cd1ef24f2991617e28da8"
+  ],
+  "ItemKamasanTiara.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+    "b813c3c19de0a5b06484487f22f49c9acf20ffe2c0553aa0ea413e772b3cb8ad"
+  ],
+  "ItemKopis.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword11.webp",
+    "475879b59470521dd1bb7219a0b0ca75e60b0b6822d02e9c4373b2c81822407e"
+  ],
+  "ItemLinenBelt.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt02.webp",
+    "bda6069aab353664ab9eb209128082a590503775cb603681e0bcb2c79b6ba1e2"
+  ],
+  "ItemLinenWraps.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+    "1dca05b74d71695b38ff01bc79e19f8b615b9009af8a6ac6b16909b6ac4db741"
+  ],
+  "ItemMachete.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword07.webp",
+    "e03f878c8d174233ec6ed34ef2082d14a4385bce0772e6e6ac5ba1285e42c15b"
+  ],
+  "ItemMegalomaniac.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/DeliriumJewel.webp",
+    "08cd1a97e2d7b093ccc0bd51d18866c537b29cfdf71f57b52325670dc2075332"
+  ],
+  "ItemMesser.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword09.webp",
+    "8da6b3c7d691e6a2516a11ead27f098ccfa8dea68426f9c8ac8a35add5acbe64"
+  ],
+  "ItemMindOfTheCouncil.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/MindOfTheCouncil.webp",
+    "b5c3ead2296c6fad59bdd98559572b72529dc190b67bf388137e7a8db23a4aaa"
+  ],
+  "ItemMonasticGarb.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+    "678723eb52b68f0120e5bd51c7d9cc5601260867ebe3f469087261f9c8a9187d"
+  ],
+  "ItemOriginalSin.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/OriginalSin.webp",
+    "40346998004e0e01798ec3da3f472fa1951b2d97f63e164f0c97dd979f5b16eb"
+  ],
+  "ItemPaleSovereignsDemand.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/ConquerorsDemand.webp",
+    "d48cb1bca0ae834aada66b3d46b825865f75d056225716cef819fa09928fbbb7"
+  ],
+  "ItemPerfectStormRune.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneLightning.webp",
+    "f3702b24f100c231adf21b92d6d718828ff8ef42fce232b6625103ab1b2923fd"
+  ],
+  "ItemPhantomKris.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10.webp",
+    "42474fd14768c00b1833e0ef1cedc889407d1369b494e8bf754c302b01b356a6"
+  ],
+  "ItemPrismOfBelief.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SacredFlameJewel.webp",
+    "dad3159324377c87274b382d2cf3a32183ef5390208fa531d2fd29964d4beda1"
+  ],
+  "ItemQuickslipShoes.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+    "8574fb724d844c04719c82f954c3eefe1a01c26046cb60d1a885ec792537cbf4"
+  ],
+  "ItemReckonerJacket.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt11.webp",
+    "d0d2ea67cca2c0fc57d0afbb70864f3f8e359a95ecd517b70e97301cc63e57f6"
+  ],
+  "ItemRuby.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/RubyJewel.webp",
+    "a8c2dbe37724fd0bc8d4025a93694874eea40f94be7e45dbe4559896f41e9f77"
+  ],
+  "ItemRubyRing.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/RubyRing.webp",
+    "8ca56ac9cf1036f934d24085cbaedf28d3150ce4d3a0b0152b1728690c2c970b"
+  ],
+  "ItemSacramentalRobe.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt08.webp",
+    "d86319d82218e330561bb70cb5fc8b447fe2db1a371fc9b0d1b2209a987d342e"
+  ],
+  "ItemSanctuarySword.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword03.webp",
+    "3ed45e2d8870373b9850284452612454927fd1483ee1299b4c3fd72b020b01f4"
+  ],
+  "ItemSandswornSandals.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+    "de0b8ea306e1d084f410049ddd72abbaa9a844d8b843ad84acd0fd235acdb126"
+  ],
+  "ItemSapphire.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SapphireJewel.webp",
+    "f7ed391074015d456f2bb3615c72d235ac4e809405b4ee98b30d2f3bf3d6f18f"
+  ],
+  "ItemSapphireRing.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/SapphireRing.webp",
+    "cf1ffd86e75fe2b1586675abb9011d0da968d4f9d688064bc75883e8917afa52"
+  ],
+  "ItemScalpersJacket.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt06.webp",
+    "1d34242ac9f6555d6a78da14e2270ab0d0276976789d8e27b76dec986746d07e"
+  ],
+  "ItemShadedMask.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt07.webp",
+    "a58456c8ee4b9a9bffe36c8e24e527947ede47a56795d682352912a0a99475bd"
+  ],
+  "ItemSickleSword.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06.webp",
+    "4f6a7d51e0daf1efaa6b86476bce48ff4fa37ae658c0116b514d8521d3b9c060"
+  ],
+  "ItemSilksOfVeneration.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/SilksOfVeneration.webp",
+    "1f05670b553a30ef315eb69c9691e35d3bfc0b7cb7ed058ab656da74d2775df0"
+  ],
+  "ItemSimpleDagger.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger03.webp",
+    "29bc2f1551e9ecb803169dc86678cbcfb72796bd9a70c5920e79a9ff58218825"
+  ],
+  "ItemSoaringMask.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+    "9a806eb320386aeebb3a26a96192578f49bee1c52d457e17b023cebca17f67f5"
+  ],
+  "ItemSolidMask.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt06.webp",
+    "60320cb65605b3bec1598e9c72b844397810d75fc492277f11bc1bbf9cf254e1"
+  ],
+  "ItemSpectralKris.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10.webp",
+    "42474fd14768c00b1833e0ef1cedc889407d1369b494e8bf754c302b01b356a6"
+  ],
+  "ItemSpiralWraps.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+    "5f033f3cd2d8db84b1cd650bfbc5880d7781c0f2b3650d4bd7cbbd2d05a3c981"
+  ],
+  "ItemSteelpointShoes.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+    "6b897270e42000cbfae00b4be94bbffc3844d892c72971545d99d3fa5835f0c3"
+  ],
+  "ItemStoneCharm.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Basetypes/StoneCharm.webp",
+    "be07ab6002d707bce8ba5f84d0e36c85d0a16751088e7662eeb1d43d132ec468"
+  ],
+  "ItemThreadedShoes.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+    "bd7a64a3fcad49f7130148383f3cc291f6877cd74afe09bd8e965301fcc68180"
+  ],
+  "ItemTreasuredBlade.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08.webp",
+    "ef2b3fa32535acc4dfa5f361ab60ae748dc13cbcb5bea6207910358efc316e97"
+  ],
+  "ItemTribalMask.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+    "9a806eb320386aeebb3a26a96192578f49bee1c52d457e17b023cebca17f67f5"
+  ],
+  "ItemUtilityWraps.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt06.webp",
+    "25edf68be09c3e942cf8e9a47327ad3fb5bcb87ab708736850417dafd9f723b7"
+  ],
+  "ItemVaalGloves.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.webp",
+    "e929611d9dd61e93bb36aefcf27876244667df086640d0fafbe0a105f5a6cc00"
+  ],
+  "ItemVaalWraps.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+    "5f033f3cd2d8db84b1cd650bfbc5880d7781c0f2b3650d4bd7cbbd2d05a3c981"
+  ],
+  "ItemVeiledMask.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+    "471ed05232452162011ed346f5ebcdbd1f9fb51d1f799495c97fe3c1dc45d99f"
+  ],
+  "ItemVeilpiercer.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Veilpiercer.webp",
+    "8b238ce27eb6385d595328cfcee299d857927cea463a96638c6e97e20af4529a"
+  ],
+  "ItemVelourShoes.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt05.webp",
+    "70876eec404c8d99879166e3937f80c445cdebe72d17b2142167f7fb9576c811"
+  ],
+  "ItemVoices.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/Voices.webp",
+    "10847ad550dc0964602e3c6001ef3498c230dbb4e40a8d40553afca712db94ef"
+  ],
+  "ItemWaxedJacket.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+    "7480c1516f2912cd91d202bb55ae06d55fb2bc25d3ed67403ad2bcf894ee87d7"
+  ],
+  "ItemWayfarerJacket.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+    "491c5b130c69eeabc011909088612deba95e159a2b19c8643aed71865a04e247"
   ]
 }
