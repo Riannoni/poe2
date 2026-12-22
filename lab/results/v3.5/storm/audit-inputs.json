@@ -1,0 +1,170 @@
+[
+  {
+    "id": "07-Control-90",
+    "path": "/out/07-Control-90.xml",
+    "expected": {
+      "className": "Witch",
+      "level": 90,
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyLevel": 82,
+        "enemyChaosResist": 0,
+        "enemyIsBoss": "Pinnacle"
+      },
+      "points": {
+        "ordinary": 110,
+        "ascendancy": 8
+      },
+      "metrics": {
+        "Life": 2412,
+        "EnergyShield": 4962,
+        "Mana": 1169,
+        "Spirit": 145,
+        "SpiritUnreserved": 3,
+        "ManaCost": 131,
+        "HitChance": 100
+      }
+    }
+  },
+  {
+    "id": "Storm-90",
+    "path": "/out/Storm-90.xml",
+    "expected": {
+      "className": "Witch",
+      "level": 90,
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyLevel": 82,
+        "enemyChaosResist": 0,
+        "enemyIsBoss": "Pinnacle"
+      },
+      "points": {
+        "ordinary": 110,
+        "ascendancy": 8
+      },
+      "metrics": {
+        "Life": 2412,
+        "EnergyShield": 4673,
+        "Mana": 1241,
+        "Spirit": 145,
+        "SpiritUnreserved": 5,
+        "ManaCost": 125,
+        "HitChance": 100
+      }
+    }
+  },
+  {
+    "id": "Storm-90-Target",
+    "path": "/out/Storm-90-Target.xml",
+    "expected": {
+      "className": "Witch",
+      "level": 90,
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyLevel": 82,
+        "enemyChaosResist": 0,
+        "enemyIsBoss": "Pinnacle"
+      },
+      "points": {
+        "ordinary": 110,
+        "ascendancy": 8
+      },
+      "metrics": {
+        "Life": 2412,
+        "EnergyShield": 4708,
+        "Mana": 1241,
+        "Spirit": 145,
+        "SpiritUnreserved": 5,
+        "ManaCost": 132,
+        "HitChance": 100
+      }
+    }
+  },
+  {
+    "id": "Storm-90-Messer",
+    "path": "/out/Storm-90-Messer.xml",
+    "expected": {
+      "className": "Witch",
+      "level": 90,
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyLevel": 82,
+        "enemyChaosResist": 0,
+        "enemyIsBoss": "Pinnacle"
+      },
+      "points": {
+        "ordinary": 110,
+        "ascendancy": 8
+      },
+      "metrics": {
+        "Life": 2412,
+        "EnergyShield": 4708,
+        "Mana": 1241,
+        "Spirit": 145,
+        "SpiritUnreserved": 5,
+        "ManaCost": 132,
+        "HitChance": 100
+      }
+    }
+  },
+  {
+    "id": "07-Prism-90",
+    "path": "/out/07-Prism-90.xml",
+    "expected": {
+      "className": "Witch",
+      "level": 90,
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyLevel": 82,
+        "enemyChaosResist": 0,
+        "enemyIsBoss": "Pinnacle"
+      },
+      "points": {
+        "ordinary": 110,
+        "ascendancy": 8
+      },
+      "metrics": {
+        "Life": 2412,
+        "EnergyShield": 4962,
+        "Mana": 1207,
+        "Spirit": 145,
+        "SpiritUnreserved": 3,
+        "ManaCost": 159,
+        "HitChance": 100
+      }
+    }
+  },
+  {
+    "id": "Storm-90-Prism",
+    "path": "/out/Storm-90-Prism.xml",
+    "expected": {
+      "className": "Witch",
+      "level": 90,
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyLevel": 82,
+        "enemyChaosResist": 0,
+        "enemyIsBoss": "Pinnacle"
+      },
+      "points": {
+        "ordinary": 110,
+        "ascendancy": 8
+      },
+      "metrics": {
+        "Life": 2412,
+        "EnergyShield": 4673,
+        "Mana": 1241,
+        "Spirit": 145,
+        "SpiritUnreserved": 5,
+        "ManaCost": 142,
+        "HitChance": 100
+      }
+    }
+  }
+]

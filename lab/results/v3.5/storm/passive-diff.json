@@ -1,0 +1,2010 @@
+{
+  "Storm-90": {
+    "remove": [
+      {
+        "id": 344,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 858,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 2138,
+        "mode": 0,
+        "name": "Spiral into Insanity",
+        "type": "Notable"
+      },
+      {
+        "id": 3041,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 3463,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 3492,
+        "mode": 0,
+        "name": "Void",
+        "type": "Notable"
+      },
+      {
+        "id": 4157,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 7554,
+        "mode": 0,
+        "name": "Energy Shield Delay and Armour Applies to Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 8631,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12367,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 13576,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 13738,
+        "mode": 0,
+        "name": "Lightning Quick",
+        "type": "Notable"
+      },
+      {
+        "id": 15885,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 17024,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 19112,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 19240,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 20782,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 23039,
+        "mode": 0,
+        "name": "Energy Shield Delay and Armour Applies to Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 23352,
+        "mode": 0,
+        "name": "Rupture the Soul",
+        "type": "Notable"
+      },
+      {
+        "id": 24483,
+        "mode": 0,
+        "name": "Direct Approach",
+        "type": "Notable"
+      },
+      {
+        "id": 26885,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 32660,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 36130,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 36358,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 37372,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 40377,
+        "mode": 0,
+        "name": "Armour Applies to Elemental Damage and Energy Shield Delay",
+        "type": "Normal"
+      },
+      {
+        "id": 41437,
+        "mode": 0,
+        "name": "Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 45522,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 46604,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 52454,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 52971,
+        "mode": 0,
+        "name": "The Soul Meridian",
+        "type": "Notable"
+      },
+      {
+        "id": 53266,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 54425,
+        "mode": 0,
+        "name": "Celestial Concoction",
+        "type": "Notable"
+      },
+      {
+        "id": 55909,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 57424,
+        "mode": 0,
+        "name": "Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 58362,
+        "mode": 0,
+        "name": "Physical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 58387,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 59775,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 60230,
+        "mode": 0,
+        "name": "Spell and Minion Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 62797,
+        "mode": 0,
+        "name": "Curse Area",
+        "type": "Normal"
+      },
+      {
+        "id": 64046,
+        "mode": 0,
+        "name": "Entropy",
+        "type": "Notable"
+      },
+      {
+        "id": 64770,
+        "mode": 0,
+        "name": "Morgana, the Storm Seer",
+        "type": "Notable"
+      }
+    ],
+    "allocate": [
+      {
+        "id": 144,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 2877,
+        "mode": 0,
+        "name": "Blackened Heart",
+        "type": "Notable"
+      },
+      {
+        "id": 5314,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 7777,
+        "mode": 0,
+        "name": "Breaking Point",
+        "type": "Notable"
+      },
+      {
+        "id": 8821,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 11736,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 11873,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 12471,
+        "mode": 0,
+        "name": "Attack Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12611,
+        "mode": 0,
+        "name": "Harness the Elements",
+        "type": "Notable"
+      },
+      {
+        "id": 18651,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 19942,
+        "mode": 0,
+        "name": "Attack Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 20772,
+        "mode": 0,
+        "name": "Mana",
+        "type": "Normal"
+      },
+      {
+        "id": 21560,
+        "mode": 0,
+        "name": "Cold and Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 22873,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 26739,
+        "mode": 0,
+        "name": "Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 26905,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 27785,
+        "mode": 0,
+        "name": "Lightning Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 27875,
+        "mode": 0,
+        "name": "General Electric",
+        "type": "Notable"
+      },
+      {
+        "id": 28975,
+        "mode": 0,
+        "name": "Pure Power",
+        "type": "Notable"
+      },
+      {
+        "id": 29009,
+        "mode": 0,
+        "name": "Strength",
+        "type": "Normal"
+      },
+      {
+        "id": 31683,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 32123,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 36293,
+        "mode": 0,
+        "name": "Lightning Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 36479,
+        "mode": 0,
+        "name": "Essence of the Storm",
+        "type": "Notable"
+      },
+      {
+        "id": 36778,
+        "mode": 0,
+        "name": "Shock Chance",
+        "type": "Normal"
+      },
+      {
+        "id": 37279,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 38535,
+        "mode": 0,
+        "name": "Stormcharged",
+        "type": "Notable"
+      },
+      {
+        "id": 44405,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 50150,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 54176,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 54678,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 55463,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 55708,
+        "mode": 0,
+        "name": "Electric Amplification",
+        "type": "Notable"
+      },
+      {
+        "id": 59362,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 60878,
+        "mode": 0,
+        "name": "Lightning Storm",
+        "type": "Notable"
+      },
+      {
+        "id": 61063,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 61246,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "id": 61419,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 62677,
+        "mode": 0,
+        "name": "Strength",
+        "type": "Normal"
+      },
+      {
+        "id": 63863,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 64213,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "id": 64318,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      }
+    ]
+  },
+  "Storm-90-Target": {
+    "remove": [
+      {
+        "id": 344,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 858,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 2138,
+        "mode": 0,
+        "name": "Spiral into Insanity",
+        "type": "Notable"
+      },
+      {
+        "id": 3041,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 3463,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 3492,
+        "mode": 0,
+        "name": "Void",
+        "type": "Notable"
+      },
+      {
+        "id": 4157,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 7554,
+        "mode": 0,
+        "name": "Energy Shield Delay and Armour Applies to Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 8631,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12367,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 13576,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 13738,
+        "mode": 0,
+        "name": "Lightning Quick",
+        "type": "Notable"
+      },
+      {
+        "id": 15885,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 17024,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 19112,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 19240,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 20782,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 23039,
+        "mode": 0,
+        "name": "Energy Shield Delay and Armour Applies to Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 23352,
+        "mode": 0,
+        "name": "Rupture the Soul",
+        "type": "Notable"
+      },
+      {
+        "id": 24483,
+        "mode": 0,
+        "name": "Direct Approach",
+        "type": "Notable"
+      },
+      {
+        "id": 26885,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 32660,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 36358,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 37372,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 40377,
+        "mode": 0,
+        "name": "Armour Applies to Elemental Damage and Energy Shield Delay",
+        "type": "Normal"
+      },
+      {
+        "id": 45522,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 46604,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 52454,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 52971,
+        "mode": 0,
+        "name": "The Soul Meridian",
+        "type": "Notable"
+      },
+      {
+        "id": 53266,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 55909,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 58362,
+        "mode": 0,
+        "name": "Physical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 58387,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 59775,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 60230,
+        "mode": 0,
+        "name": "Spell and Minion Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 62797,
+        "mode": 0,
+        "name": "Curse Area",
+        "type": "Normal"
+      },
+      {
+        "id": 64046,
+        "mode": 0,
+        "name": "Entropy",
+        "type": "Notable"
+      },
+      {
+        "id": 64770,
+        "mode": 0,
+        "name": "Morgana, the Storm Seer",
+        "type": "Notable"
+      }
+    ],
+    "allocate": [
+      {
+        "id": 144,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 2877,
+        "mode": 0,
+        "name": "Blackened Heart",
+        "type": "Notable"
+      },
+      {
+        "id": 5314,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 7777,
+        "mode": 0,
+        "name": "Breaking Point",
+        "type": "Notable"
+      },
+      {
+        "id": 8821,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 11736,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12471,
+        "mode": 0,
+        "name": "Attack Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12611,
+        "mode": 0,
+        "name": "Harness the Elements",
+        "type": "Notable"
+      },
+      {
+        "id": 18651,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 19942,
+        "mode": 0,
+        "name": "Attack Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 20772,
+        "mode": 0,
+        "name": "Mana",
+        "type": "Normal"
+      },
+      {
+        "id": 21560,
+        "mode": 0,
+        "name": "Cold and Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 22873,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 26739,
+        "mode": 0,
+        "name": "Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 26905,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 27785,
+        "mode": 0,
+        "name": "Lightning Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 27875,
+        "mode": 0,
+        "name": "General Electric",
+        "type": "Notable"
+      },
+      {
+        "id": 28975,
+        "mode": 0,
+        "name": "Pure Power",
+        "type": "Notable"
+      },
+      {
+        "id": 29009,
+        "mode": 0,
+        "name": "Strength",
+        "type": "Normal"
+      },
+      {
+        "id": 31683,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 32123,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 36293,
+        "mode": 0,
+        "name": "Lightning Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 36479,
+        "mode": 0,
+        "name": "Essence of the Storm",
+        "type": "Notable"
+      },
+      {
+        "id": 36778,
+        "mode": 0,
+        "name": "Shock Chance",
+        "type": "Normal"
+      },
+      {
+        "id": 38535,
+        "mode": 0,
+        "name": "Stormcharged",
+        "type": "Notable"
+      },
+      {
+        "id": 44405,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 54176,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 55463,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 55708,
+        "mode": 0,
+        "name": "Electric Amplification",
+        "type": "Notable"
+      },
+      {
+        "id": 59362,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 60878,
+        "mode": 0,
+        "name": "Lightning Storm",
+        "type": "Notable"
+      },
+      {
+        "id": 61063,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 61246,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "id": 61419,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 62677,
+        "mode": 0,
+        "name": "Strength",
+        "type": "Normal"
+      },
+      {
+        "id": 63863,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 64213,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "id": 64318,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      }
+    ]
+  },
+  "Storm-90-Messer": {
+    "remove": [
+      {
+        "id": 344,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 858,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 2138,
+        "mode": 0,
+        "name": "Spiral into Insanity",
+        "type": "Notable"
+      },
+      {
+        "id": 3041,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 3463,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 3492,
+        "mode": 0,
+        "name": "Void",
+        "type": "Notable"
+      },
+      {
+        "id": 4157,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 7554,
+        "mode": 0,
+        "name": "Energy Shield Delay and Armour Applies to Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 8631,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12367,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 13576,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 13738,
+        "mode": 0,
+        "name": "Lightning Quick",
+        "type": "Notable"
+      },
+      {
+        "id": 15885,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 17024,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 19112,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 19240,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 20782,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 23039,
+        "mode": 0,
+        "name": "Energy Shield Delay and Armour Applies to Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 23352,
+        "mode": 0,
+        "name": "Rupture the Soul",
+        "type": "Notable"
+      },
+      {
+        "id": 24483,
+        "mode": 0,
+        "name": "Direct Approach",
+        "type": "Notable"
+      },
+      {
+        "id": 26885,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 32660,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 36130,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 36358,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 37372,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 40377,
+        "mode": 0,
+        "name": "Armour Applies to Elemental Damage and Energy Shield Delay",
+        "type": "Normal"
+      },
+      {
+        "id": 41437,
+        "mode": 0,
+        "name": "Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 45522,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 46604,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 52454,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 52971,
+        "mode": 0,
+        "name": "The Soul Meridian",
+        "type": "Notable"
+      },
+      {
+        "id": 53266,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 54425,
+        "mode": 0,
+        "name": "Celestial Concoction",
+        "type": "Notable"
+      },
+      {
+        "id": 55909,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 57424,
+        "mode": 0,
+        "name": "Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 58362,
+        "mode": 0,
+        "name": "Physical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 58387,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 59775,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 60230,
+        "mode": 0,
+        "name": "Spell and Minion Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 62797,
+        "mode": 0,
+        "name": "Curse Area",
+        "type": "Normal"
+      },
+      {
+        "id": 64046,
+        "mode": 0,
+        "name": "Entropy",
+        "type": "Notable"
+      },
+      {
+        "id": 64770,
+        "mode": 0,
+        "name": "Morgana, the Storm Seer",
+        "type": "Notable"
+      }
+    ],
+    "allocate": [
+      {
+        "id": 144,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 2877,
+        "mode": 0,
+        "name": "Blackened Heart",
+        "type": "Notable"
+      },
+      {
+        "id": 5314,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 7777,
+        "mode": 0,
+        "name": "Breaking Point",
+        "type": "Notable"
+      },
+      {
+        "id": 8821,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 11736,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 11873,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 12471,
+        "mode": 0,
+        "name": "Attack Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12611,
+        "mode": 0,
+        "name": "Harness the Elements",
+        "type": "Notable"
+      },
+      {
+        "id": 18651,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 19942,
+        "mode": 0,
+        "name": "Attack Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 20772,
+        "mode": 0,
+        "name": "Mana",
+        "type": "Normal"
+      },
+      {
+        "id": 21560,
+        "mode": 0,
+        "name": "Cold and Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 22873,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 26739,
+        "mode": 0,
+        "name": "Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 26905,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 27785,
+        "mode": 0,
+        "name": "Lightning Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 27875,
+        "mode": 0,
+        "name": "General Electric",
+        "type": "Notable"
+      },
+      {
+        "id": 28975,
+        "mode": 0,
+        "name": "Pure Power",
+        "type": "Notable"
+      },
+      {
+        "id": 29009,
+        "mode": 0,
+        "name": "Strength",
+        "type": "Normal"
+      },
+      {
+        "id": 31683,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 32123,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 36293,
+        "mode": 0,
+        "name": "Lightning Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 36479,
+        "mode": 0,
+        "name": "Essence of the Storm",
+        "type": "Notable"
+      },
+      {
+        "id": 36778,
+        "mode": 0,
+        "name": "Shock Chance",
+        "type": "Normal"
+      },
+      {
+        "id": 37279,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 38535,
+        "mode": 0,
+        "name": "Stormcharged",
+        "type": "Notable"
+      },
+      {
+        "id": 44405,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 50150,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 54176,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 54678,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 55463,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 55708,
+        "mode": 0,
+        "name": "Electric Amplification",
+        "type": "Notable"
+      },
+      {
+        "id": 59362,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 60878,
+        "mode": 0,
+        "name": "Lightning Storm",
+        "type": "Notable"
+      },
+      {
+        "id": 61063,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 61246,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "id": 61419,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 62677,
+        "mode": 0,
+        "name": "Strength",
+        "type": "Normal"
+      },
+      {
+        "id": 63863,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 64213,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "id": 64318,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      }
+    ]
+  },
+  "Storm-90-Prism": {
+    "remove": [
+      {
+        "id": 344,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 858,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 2138,
+        "mode": 0,
+        "name": "Spiral into Insanity",
+        "type": "Notable"
+      },
+      {
+        "id": 3041,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 3463,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 3492,
+        "mode": 0,
+        "name": "Void",
+        "type": "Notable"
+      },
+      {
+        "id": 4157,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 7554,
+        "mode": 0,
+        "name": "Energy Shield Delay and Armour Applies to Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 8631,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12367,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 13576,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 13738,
+        "mode": 0,
+        "name": "Lightning Quick",
+        "type": "Notable"
+      },
+      {
+        "id": 15885,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 17024,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 19112,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 19240,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 20782,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 23039,
+        "mode": 0,
+        "name": "Energy Shield Delay and Armour Applies to Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 23352,
+        "mode": 0,
+        "name": "Rupture the Soul",
+        "type": "Notable"
+      },
+      {
+        "id": 24483,
+        "mode": 0,
+        "name": "Direct Approach",
+        "type": "Notable"
+      },
+      {
+        "id": 26885,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 32660,
+        "mode": 0,
+        "name": "Critical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 36130,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 36358,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 37372,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 40377,
+        "mode": 0,
+        "name": "Armour Applies to Elemental Damage and Energy Shield Delay",
+        "type": "Normal"
+      },
+      {
+        "id": 41437,
+        "mode": 0,
+        "name": "Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 45522,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 46604,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 52454,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 52971,
+        "mode": 0,
+        "name": "The Soul Meridian",
+        "type": "Notable"
+      },
+      {
+        "id": 53266,
+        "mode": 0,
+        "name": "Lightning Skill Speed",
+        "type": "Normal"
+      },
+      {
+        "id": 54425,
+        "mode": 0,
+        "name": "Celestial Concoction",
+        "type": "Notable"
+      },
+      {
+        "id": 55909,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 57424,
+        "mode": 0,
+        "name": "Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 58362,
+        "mode": 0,
+        "name": "Physical Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 58387,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 59775,
+        "mode": 0,
+        "name": "Chaos Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 60230,
+        "mode": 0,
+        "name": "Spell and Minion Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 62797,
+        "mode": 0,
+        "name": "Curse Area",
+        "type": "Normal"
+      },
+      {
+        "id": 64046,
+        "mode": 0,
+        "name": "Entropy",
+        "type": "Notable"
+      },
+      {
+        "id": 64770,
+        "mode": 0,
+        "name": "Morgana, the Storm Seer",
+        "type": "Notable"
+      }
+    ],
+    "allocate": [
+      {
+        "id": 144,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 2877,
+        "mode": 0,
+        "name": "Blackened Heart",
+        "type": "Notable"
+      },
+      {
+        "id": 5314,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 7777,
+        "mode": 0,
+        "name": "Breaking Point",
+        "type": "Notable"
+      },
+      {
+        "id": 8821,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 11736,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 11873,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 12471,
+        "mode": 0,
+        "name": "Attack Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 12611,
+        "mode": 0,
+        "name": "Harness the Elements",
+        "type": "Notable"
+      },
+      {
+        "id": 18651,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 19942,
+        "mode": 0,
+        "name": "Attack Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "ascendancy": "Lich",
+        "id": 20772,
+        "mode": 0,
+        "name": "Mana",
+        "type": "Normal"
+      },
+      {
+        "id": 21560,
+        "mode": 0,
+        "name": "Cold and Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 22873,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 26739,
+        "mode": 0,
+        "name": "Elemental Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 26905,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 27785,
+        "mode": 0,
+        "name": "Lightning Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 27875,
+        "mode": 0,
+        "name": "General Electric",
+        "type": "Notable"
+      },
+      {
+        "id": 28975,
+        "mode": 0,
+        "name": "Pure Power",
+        "type": "Notable"
+      },
+      {
+        "id": 29009,
+        "mode": 0,
+        "name": "Strength",
+        "type": "Normal"
+      },
+      {
+        "id": 31683,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 32123,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 36293,
+        "mode": 0,
+        "name": "Lightning Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 36479,
+        "mode": 0,
+        "name": "Essence of the Storm",
+        "type": "Notable"
+      },
+      {
+        "id": 36778,
+        "mode": 0,
+        "name": "Shock Chance",
+        "type": "Normal"
+      },
+      {
+        "id": 37279,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 38535,
+        "mode": 0,
+        "name": "Stormcharged",
+        "type": "Notable"
+      },
+      {
+        "id": 44405,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 50150,
+        "mode": 0,
+        "name": "Elemental Damage and Mana Regeneration",
+        "type": "Normal"
+      },
+      {
+        "id": 54176,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 54678,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 55463,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 55708,
+        "mode": 0,
+        "name": "Electric Amplification",
+        "type": "Notable"
+      },
+      {
+        "id": 59362,
+        "mode": 0,
+        "name": "Intelligence",
+        "type": "Normal"
+      },
+      {
+        "id": 60878,
+        "mode": 0,
+        "name": "Lightning Storm",
+        "type": "Notable"
+      },
+      {
+        "id": 61063,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      },
+      {
+        "id": 61246,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "id": 61419,
+        "mode": 0,
+        "name": "Jewel Socket",
+        "type": "Socket"
+      },
+      {
+        "id": 62677,
+        "mode": 0,
+        "name": "Strength",
+        "type": "Normal"
+      },
+      {
+        "id": 63863,
+        "mode": 0,
+        "name": "Lightning Damage",
+        "type": "Normal"
+      },
+      {
+        "id": 64213,
+        "mode": 0,
+        "name": "Elemental Damage and Freeze Buildup",
+        "type": "Normal"
+      },
+      {
+        "id": 64318,
+        "mode": 0,
+        "name": "Elemental Penetration",
+        "type": "Normal"
+      }
+    ]
+  }
+}
