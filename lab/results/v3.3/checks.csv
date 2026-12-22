@@ -1,0 +1,7 @@
+profile,status,checks,failures,warnings,Life,EnergyShield,Spirit,SpiritUnreserved,AverageDamage,ManaCost,netNoLeech
+07-act6,pass,59,0,0,1960,2965,148,3,12038.501,78,89.52
+07-200,pass,59,0,0,2412,4962,145,3,29621.759,135,47.574
+07-100-ma-normal-r0,pass,59,0,0,2831,6540,150,8,63046.951,124,229.708
+07-100-ma-warm-event,pass,59,0,0,2831,6068,150,8,61739.648,124,167.081
+07-100-ma-wither-event,pass,59,0,0,2831,6068,150,8,77174.56,124,167.081
+07-90-ma-normal-r0,pass,59,0,0,2697,6006,150,8,54008.465,124,121.058

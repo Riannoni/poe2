@@ -51,5 +51,7 @@
   "Живучесть I": "SupportVitality",
   "Точечные критические удары": "SupportPinpointCritical",
   "Точность I": "SupportDexPrecision",
-  "Каннибализм I": "SupportStrCannibalism"
+  "Каннибализм I": "SupportStrCannibalism",
+  "Астральная проекция": "SupportIntAstralProjection",
+  "Поиск уязвимости": "SupportIntFindWeakness"
 }

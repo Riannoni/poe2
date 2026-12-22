@@ -702,5 +702,13 @@
   "SkillGemTearThroughReality.webp": [
     "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/keepersoblation.webp",
     "ae470d5f649abe64f1358a070f92a7b3f1baf3195cc961216a8f1912a3d6887a"
+  ],
+  "SupportIntAstralProjection.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/astralprojectionsupport.webp",
+    "2adbfd5c2ecadc98862a7905eca1f710bc9332716bb6e2f25368010434f165fc"
+  ],
+  "SupportIntFindWeakness.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/ambushsupport.webp",
+    "933ecedc87b558fd6621ab22195f63443708b2b9c6912091b3a37df05221a986"
   ]
 }

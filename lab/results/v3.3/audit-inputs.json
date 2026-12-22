@@ -1,0 +1,161 @@
+[
+  {
+    "id": "07-act6",
+    "path": "/out/07-act6.xml",
+    "expected": {
+      "level": 64,
+      "points": {
+        "ordinary": 80,
+        "ascendancy": 4
+      },
+      "className": "Witch",
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyChaosResist": 0,
+        "enemyLevel": 64,
+        "enemyIsBoss": "Boss"
+      },
+      "metrics": {
+        "Life": 1960,
+        "EnergyShield": 2965,
+        "Mana": 1039,
+        "Spirit": 148,
+        "SpiritUnreserved": 3,
+        "ManaCost": 78,
+        "HitChance": 100
+      }
+    }
+  },
+  {
+    "id": "07-200",
+    "path": "/out/07-200.xml",
+    "expected": {
+      "level": 90,
+      "points": {
+        "ordinary": 110,
+        "ascendancy": 8
+      },
+      "className": "Witch",
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyChaosResist": 0
+      },
+      "metrics": {
+        "Life": 2412,
+        "EnergyShield": 4962,
+        "Mana": 1169,
+        "Spirit": 145,
+        "SpiritUnreserved": 3,
+        "ManaCost": 135,
+        "HitChance": 100
+      }
+    }
+  },
+  {
+    "id": "07-100-ma-normal-r0",
+    "path": "/out/07-100-ma-normal-r0.xml",
+    "expected": {
+      "level": 100,
+      "points": {
+        "ordinary": 123,
+        "ascendancy": 8
+      },
+      "className": "Witch",
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyChaosResist": 0
+      },
+      "metrics": {
+        "HitChance": 100.0,
+        "ManaCost": 124.0,
+        "Spirit": 150.0,
+        "SpiritUnreserved": 8.0,
+        "Life": 2831.0,
+        "Mana": 1391.0,
+        "EnergyShield": 6540.0
+      }
+    }
+  },
+  {
+    "id": "07-100-ma-warm-event",
+    "path": "/out/07-100-ma-warm-event.xml",
+    "expected": {
+      "level": 100,
+      "points": {
+        "ordinary": 123,
+        "ascendancy": 8
+      },
+      "className": "Witch",
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyChaosResist": 0
+      },
+      "metrics": {
+        "HitChance": 100.0,
+        "ManaCost": 124.0,
+        "Spirit": 150.0,
+        "SpiritUnreserved": 8.0,
+        "Life": 2831.0,
+        "Mana": 1445.0,
+        "EnergyShield": 6068.0
+      }
+    }
+  },
+  {
+    "id": "07-100-ma-wither-event",
+    "path": "/out/07-100-ma-wither-event.xml",
+    "expected": {
+      "level": 100,
+      "points": {
+        "ordinary": 123,
+        "ascendancy": 8
+      },
+      "className": "Witch",
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyChaosResist": 0,
+        "multiplierWitheredStackCount": 5
+      },
+      "metrics": {
+        "HitChance": 100.0,
+        "ManaCost": 124.0,
+        "Spirit": 150.0,
+        "SpiritUnreserved": 8.0,
+        "Life": 2831.0,
+        "Mana": 1445.0,
+        "EnergyShield": 6068.0
+      }
+    }
+  },
+  {
+    "id": "07-90-ma-normal-r0",
+    "path": "/out/07-90-ma-normal-r0.xml",
+    "expected": {
+      "level": 90,
+      "points": {
+        "ordinary": 110,
+        "ascendancy": 8
+      },
+      "className": "Witch",
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyChaosResist": 0
+      },
+      "metrics": {
+        "HitChance": 100.0,
+        "ManaCost": 124.0,
+        "Spirit": 150.0,
+        "SpiritUnreserved": 8.0,
+        "Life": 2697.0,
+        "Mana": 1348.0,
+        "EnergyShield": 6006.0
+      }
+    }
+  }
+]

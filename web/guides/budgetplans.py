@@ -196,9 +196,15 @@ def apply_budget(site, code, entry, groups):
         stage['gems'].append([name, 'Item'+icon, effect])
     # Link order, levels, quality, controls and notes come from the same
     # source as the planner. The planner stores Despair for the meta slot.
-    rows = {r['name']:dict(r) for r in stage['skills']}
     if ev:
-        rows['Оздоровление'] = dict(id='SkillGemConvalescence',key='LT+Y',name='Оздоровление')
+        from lich_loadout import rotation
+        rotation(stage,90)
+        align_campaign(site,entry,ev)
+        for act in entry['stages'][2:7]:
+            for item in act['gear'][:2]:
+                item[2] = item[2].split(' · Набор II · ')[0] + ' · Набор II · «Зелёный бивень» в каждой руке с 41-го. Закрепи только RB за II.'
+        return
+    rows = {r['name']:dict(r) for r in stage['skills']}
     active = {g.find('Gem').get('nameSpec'):g for g in doc.findall('Skills/SkillSet/Skill')
               if not g.get('source') and g.get('enabled')!='false'}
     stage['skills'] = []
@@ -214,12 +220,6 @@ def apply_budget(site, code, entry, groups):
         stage['skills'].append(row)
     assert not rows
     align_campaign(site, entry, ev)
-    if ev:
-        stage['goal'] += ' При 115–141 духа отложи «Оздоровление». Вложи «Отчаяние» внутрь «Богохульства», чтобы занять одно место из девяти.'
-        stage['boss'] = 'LT+RB под босса. Попади RB и дождись заряда. Один X за серию. Между сериями удерживай LB или бей A. При просадке щита нажми LT+Y. Пара RB и X стоит 220 маны.'
-        for act in entry['stages'][2:7]:
-            for item in act['gear'][:2]:
-                item[2] = item[2].split(' · Набор II · ')[0] + ' · Набор II · «Зелёный бивень» в каждой руке с 41-го. Закрепи только RB за II.'
 
 
 def align_campaign(site, entry, ev):
@@ -263,7 +263,7 @@ def align_campaign(site, entry, ev):
         if slot==1:
             desc = 'Меч командира. Нужны 44 силы и 62 ловкости. Без него сохрани связку молнии. '+desc
         if slot==0:
-            desc += ' С «Благослонностью» ставь «Власть хаоса» на A и LB.'
+            desc += ' С «Благослонностью» ставь «Власть хаоса» на X.' if ev else ' С «Благослонностью» ставь «Власть хаоса» на A и LB.'
         if hi==65 and slot in (2,9):
             desc += ' С 65-го цель — '+maps['gear'][slot][0].lower()+'.'
         item['additional_text'] = name+'\n'+desc.split(' · Набор II · ')[0].replace(' · ','\n')
