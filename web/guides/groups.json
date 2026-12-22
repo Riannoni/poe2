@@ -53,5 +53,6 @@
   "Точность I": "SupportDexPrecision",
   "Каннибализм I": "SupportStrCannibalism",
   "Астральная проекция": "SupportIntAstralProjection",
-  "Поиск уязвимости": "SupportIntFindWeakness"
+  "Поиск уязвимости": "SupportIntFindWeakness",
+  "Славная резня": "SupportGloriousCarnage"
 }

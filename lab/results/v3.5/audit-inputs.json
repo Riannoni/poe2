@@ -1,0 +1,30 @@
+[
+  {
+    "id": "07-66",
+    "path": "/out/07-66.xml",
+    "expected": {
+      "level": 66,
+      "points": {
+        "ordinary": 80,
+        "ascendancy": 4
+      },
+      "className": "Witch",
+      "ascendClassName": "Lich",
+      "mainSkill": "Eviscerate",
+      "config": {
+        "enemyChaosResist": 0,
+        "enemyLevel": 66,
+        "enemyIsBoss": "Boss"
+      },
+      "metrics": {
+        "Life": 1986,
+        "EnergyShield": 2965,
+        "Mana": 1048,
+        "Spirit": 148,
+        "SpiritUnreserved": 3,
+        "ManaCost": 93,
+        "HitChance": 100
+      }
+    }
+  }
+]

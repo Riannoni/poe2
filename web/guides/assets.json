@@ -710,5 +710,13 @@
   "SupportIntFindWeakness.webp": [
     "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/ambushsupport.webp",
     "933ecedc87b558fd6621ab22195f63443708b2b9c6912091b3a37df05221a986"
+  ],
+  "SkillGemShockAndAwe.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistlightninggloryskill.webp",
+    "7d9effe6acdb3b80d229c9d3a21f7b789e31a51f2ca06a649b9c4f039508215a"
+  ],
+  "SupportGloriousCarnage.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/gloryonkillsupport.webp",
+    "4c59383dc3efda63dd7a8d4adbdc957cfd5576d62666f5f6e5544ab937c18877"
   ]
 }

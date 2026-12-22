@@ -250,16 +250,21 @@ def validate_catalog(folder, files, data):
                 assert keys['SkillGemBladeConduit']=='LT+RB' and keys['SkillGemEngage']=='RB'
                 assert keys['SkillGemEviscerate']=='X' and 'SkillGemSnipersMark' not in keys
                 if i>=4:
-                    assert {v for v in keys.values() if v}=={'RB','X','LT+RB'}
+                    assert {v for v in keys.values() if v}==({'RB','X','LT+RB'} | ({'LB'} if i in (5,6) else set()))
                     assert not {'SkillGemChargedSlash','SkillGemRendingDash','SkillGemSkewer','SkillGemConvalescence'} & set(keys)
-                if i>=5:
+                if i in (5,6):
+                    assert keys['SkillGemShockAndAwe']=='LB' and not keys['SkillGemHeraldOfThunder']
+                    assert shown['SkillGemShockAndAwe']==['Продление II','Славная резня']
+                    assert shown['SkillGemHeraldOfThunder']==['Власть молний','Живая молния II']
+                    assert 'SkillGemAttrition' not in keys
+                elif i>=7:
                     assert 'SkillGemAttrition' in keys and not keys['SkillGemAttrition']
             if code not in profiles:
                 assert shown == {g['id']:g['supports'] for g in source['stages'][i]['skills']}
                 continue
             budget_stage = i==7 and 'budget' in entry
             assert len(stage['gems']) == (3 if budget_stage else (0,0,1,2,2,2,2,2,3)[i]), (code,i)
-            level = (15,31,45,53,60,65,75,90,100)[i]
+            level = 66 if code=='07' and i==5 else (15,31,45,53,60,65,75,90,100)[i]
             def live(g):
                 lo,hi = g.get('level_interval',[1,100])
                 return lo<=level<=hi
@@ -449,6 +454,7 @@ def validate(folder):
                     links = {k:[g['additional_text'].split(' · ')[0] for g in v] for k,v in active.items()}
                     assert links == shown, (code,key,level,links,shown)
     for code in ('07','07M'):
+        checkpoints=[15,31,45,53,60,66 if code=='07' else 65,75,90]
         hero=data[code]
         assert files['plans/'+hero['file']]==files['witch/'+hero['file']]
         for key,source in (('file','pairFile'),('respec','respec')):
@@ -501,10 +507,13 @@ def validate(folder):
             lo,hi = g.get('level_interval',[1,100])
             return lo<=level<=hi
         active = {g['id']:[s['id'] for s in g.get('support_skills',[]) if live(s)] for g in plan['skills'] if live(g)}
-        assert len(active)==6
+        assert len(active)==(7 if level==66 else 6)
+        if level==66:
+            for name in ('Shock and Awe','Herald of Thunder'):
+                assert tuple(groups[name].get(k) for k in ('set1','set2'))==('true','true')
         assert [g.get('nameSpec') for g in groups['Blade Conduit'][1:]] == ['Astral Projection','Find Weakness','Prolonged Duration II','Magnified Area II']
         assert [g.get('nameSpec') for g in groups['Blasphemy'][1:]]==['Despair']+(['Heightened Curse'] if i>=7 else [])+['Magnified Area II']
-        assert len(lich['stages'][i]['skills'])==6
+        assert len(lich['stages'][i]['skills'])==(7 if i in (5,6) else 6)
         for group in groups.values():
             if group.get('source'):
                 continue
@@ -523,12 +532,18 @@ def validate(folder):
                if applicable(s,level)] for g in base['skills'] if applicable(g,level)}
         cards={g['id']:g['supports'] for g in lich['stages'][6 if level==66 else 5]['skills']}
         assert cards['SkillGemEviscerate'][3:]==['Сияние Иш']
+        if level<66:
+            assert cards.pop('SkillGemShockAndAwe') and cards.pop('SkillGemHeraldOfThunder')
+            cards['SkillGemAttrition']=[]
         if level==64:
             cards['SkillGemEviscerate']=cards['SkillGemEviscerate'][:3]
         assert cards.pop('SkillGemBlasphemy')==['Отчаяние','Увеличенная область II']
         assert links==dict(cards,SkillGemDespair=[])
         assert links['SkillGemTimeOfNeed']==['Ускорение перезарядки II','Точность I','Каннибализм I']
-        assert links['SkillGemAttrition']==[]
+        if level<66:
+            assert links['SkillGemAttrition']==[]
+        else:
+            assert 'SkillGemAttrition' not in links and 'SkillGemShockAndAwe' in links
         slots=[v for v in base['inventory_slots'] if applicable(v,level)]
         assert len(set(v['inventory_id'] for v in slots))==len(slots)==12
         assert 'Oblivion Keep' in next(v['additional_text'] for v in slots if v['inventory_id']=='Helm1')

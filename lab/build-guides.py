@@ -250,7 +250,8 @@ def main():
         else:
             shutil.copyfile(profile, site/'compare'/(key+'.xml'))
     for file in ('07-act6.xml','07-65.xml','07-66.xml','07-66-thunder.xml','07-66-chain.xml'):
-        shutil.copyfile(current/file,site/'v2/budget'/file)
+        origin = current.parent/'v3.5' if file=='07-66.xml' else current
+        shutil.copyfile(origin/file,site/'v2/budget'/file)
     # Stable links to the official searches. Only fixed trade URLs are accepted.
     (site/'go').mkdir(exist_ok=True)
     for offer in read(UI/'market32.json'):

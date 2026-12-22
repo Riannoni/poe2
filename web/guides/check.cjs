@@ -144,7 +144,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.equal(await count('#links [href="./v2/budget/'+item.budget.profile+'.xml"]'),1);
     }
     if(id==='07' && i>=5){
-     assert.equal(await count('#skills .skill'),7,name);
+     assert.equal(await count('#skills .skill'),i<7?8:7,name);
      const cards=await page.$$eval('#skills .skill h3',nodes=>nodes.map(el=>el.textContent));
      assert.match(cards[0],/Наступление.*RB/,name);
      assert.match(cards[1],/Потрошение.*X/,name);
@@ -152,7 +152,11 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.equal(await count('#skills a[href*="07-66-"]'),2,name);
      assert.match(cards[2],/Прорыв сквозь реальность.*Y/,name);
      assert.match(cards[3],/Проводящий клинок.*LT.*RB/,name);
-     assert.match(cards.join(' '),/Измор/,name);
+     if(i<7){
+      assert.match(cards.join(' '),/Шок и трепет.*LB/,name);
+      assert.match(cards.join(' '),/Вестник грома/,name);
+      assert.doesNotMatch(cards.join(' '),/Измор/,name);
+     }else assert.match(cards.join(' '),/Измор/,name);
      assert.doesNotMatch(cards.join(' '),/Оздоровление|Пронзание|Разрывающий рывок|Заряженный разрез/,name);
      assert.doesNotMatch(await txt('#sections'),/LT\s*\+\s*LB|LT\s*\+\s*Y/,name);
      assert.match(await page.$eval('#skills',e=>e.textContent),/Как двигаться быстрее/,name);
