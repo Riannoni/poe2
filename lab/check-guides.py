@@ -274,7 +274,7 @@ def validate_catalog(folder, files, data):
             elif budget_stage:
                 assert 'SkillGemBlasphemy' in shown
                 if code=='07':
-                    assert shown['SkillGemEviscerate'][2:4]==['Возвышенные заряды','Эффективность I']
+                    assert shown['SkillGemEviscerate'][2:]==['Эффективность II','Сияние Иш','Возвышенные заряды']
                 else:
                     assert shown['SkillGemSkewer'][-1]=='Эффективность II'
                 assert 'Ясность ума II' in shown['SkillGemTimeOfNeed']
@@ -487,15 +487,15 @@ def validate(folder):
             assert (folder/'v2/art'/f"{grant['id']}.webp").is_file()
             assert grant['supports']==['Быстрые атаки II','Ускорение перезарядки II']+(['Добивание II'] if i>=5 else [])
             assert all(skill['id']!=grant['id'] for skill in stage['skills'])
-    for i, xml in [(5,'budget/07-act6.xml'),(7,'budget/07-budget.xml'),(8,'maximum/07-100-ma-wither-event.xml')]:
+    for i,level,xml in [(5,64,'budget/07-act6.xml'),(5,65,'budget/07-65.xml'),(6,66,'budget/07-66.xml'),
+                        (7,90,'budget/07-budget.xml'),(8,100,'maximum/07-100-ma-wither-event.xml')]:
         doc=ET.parse(folder/'v2'/xml)
         groups={s.find('Gem').get('nameSpec'):s for s in doc.findall('Skills/SkillSet/Skill') if s.get('enabled')!='false'}
         tear=groups['Tear Through Reality']
         assert tear.get('source').startswith('Item:') and tear.get('slot')=='Weapon 2'
         assert (tear.get('set1'),tear.get('set2'))==('true','false')
         assert [x.get('nameSpec') for x in tear.findall('Gem')[1:]]==['Rapid Attacks II','Cooldown Recovery II','Culling Strike II']
-        plan_name = {5:'07',7:'07-200',8:'07-max'}[i]
-        level = {5:64,7:90,8:100}[i]
+        plan_name = {5:'07',6:'07',7:'07-200',8:'07-max'}[i]
         plan = json.loads((folder/'plans'/(plan_name+'.build')).read_bytes())
         def live(g):
             lo,hi = g.get('level_interval',[1,100])
@@ -518,10 +518,13 @@ def validate(folder):
     def applicable(g,level):
         a,b=g.get('level_interval',[1,100])
         return a<=level<=b
-    for level in (64,65):
+    for level in (64,65,66,75,76,79):
         links={g['id'].rsplit('/',1)[1]:[s['additional_text'].split(' · ')[0] for s in g.get('support_skills',[])
                if applicable(s,level)] for g in base['skills'] if applicable(g,level)}
-        cards={g['id']:g['supports'] for g in lich['stages'][5]['skills']}
+        cards={g['id']:g['supports'] for g in lich['stages'][6 if level==66 else 5]['skills']}
+        assert cards['SkillGemEviscerate'][3:]==['Сияние Иш']
+        if level==64:
+            cards['SkillGemEviscerate']=cards['SkillGemEviscerate'][:3]
         assert cards.pop('SkillGemBlasphemy')==['Отчаяние','Увеличенная область II']
         assert links==dict(cards,SkillGemDespair=[])
         assert links['SkillGemTimeOfNeed']==['Ускорение перезарядки II','Точность I','Каннибализм I']
@@ -533,6 +536,14 @@ def validate(folder):
         assert set(archive.namelist()) == {key+suffix+'.build' for key in ('07','06RJ') for suffix in ('','-200','-max')}
         for filename in archive.namelist():
             assert digest(archive.read(filename)) == files['plans/'+filename]
+    for variant,skill in [('chain','Eviscerate'),('thunder','Herald of Thunder')]:
+        tree=ET.parse(folder/'v2/budget'/f'07-66-{variant}.xml')
+        groups={s[0].get('nameSpec'):[g.get('nameSpec') for g in s[1:]]
+                for s in tree.findall('Skills/SkillSet/Skill') if s.get('enabled')!='false'}
+        assert ('Attrition' in groups)==(variant=='chain')
+        assert groups['Eviscerate'][3]=="Esh's Radiance"
+        assert groups[skill][-1]=='Living Lightning II'
+        assert groups[skill][0]=='Lightning Attunement'
     campaign = ET.parse(folder/'v2/budget/07-act6.xml')
     assert campaign.find('Build').get('level')=='64'
     assert len(campaign.findall('Items/Item'))==14

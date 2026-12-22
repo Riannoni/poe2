@@ -234,7 +234,7 @@ def main():
     assert '?rev' not in html
     (site/'index.html').write_text(html)
     # Use the same native exports as the guide. Keep the v2.5 research archive intact.
-    current = ROOT/'lab/results/v3.3'
+    current = ROOT/'lab/results/v3.4'
     shutil.copyfile(current/'07-200.xml',site/'v2/budget/07-budget.xml')
     for path in current.glob('07-*-ma-*.xml'):
         shutil.copyfile(path,site/'v2/maximum'/path.name)
@@ -249,7 +249,8 @@ def main():
             blood_profile(profile, site/'compare/08.xml')
         else:
             shutil.copyfile(profile, site/'compare'/(key+'.xml'))
-    shutil.copyfile(current/'07-act6.xml', site/'v2/budget/07-act6.xml')
+    for file in ('07-act6.xml','07-65.xml','07-66.xml','07-66-thunder.xml','07-66-chain.xml'):
+        shutil.copyfile(current/file,site/'v2/budget'/file)
     # Stable links to the official searches. Only fixed trade URLs are accepted.
     (site/'go').mkdir(exist_ok=True)
     for offer in read(UI/'market32.json'):

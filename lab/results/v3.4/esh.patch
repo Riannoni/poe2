@@ -1,0 +1,28 @@
+--- a/src/Modules/CalcOffence.lua
++++ b/src/Modules/CalcOffence.lua
+@@ -2619 +2619,12 @@
+-	-- Second step: Process global conversion and gains
++	local preEshLight = {}
++    local eshOn = false
++    for _,g in ipairs(activeSkill.effectList or {}) do
++        if g.grantedEffect.name == "Esh's Radiance" then eshOn = true end
++    end
++    if eshOn then
++        for _,dtype in ipairs(dmgTypeList) do
++            local row = activeSkill.conversionTable[dtype]
++            preEshLight[dtype] = (dtype == "Lightning" and row.mult or 0) + (row.Lightning or 0)
++        end
++    end
++    -- Second step: Process global conversion and gains
+@@ -4354 +4365,10 @@
+-			local summedMin = baseMin * convMult + convertedMin + gainedMin
++			if eshOn and damageType == "Chaos" then
++                for _,srcType in ipairs(dmgTypeList) do
++                    local portion = preEshLight[srcType] * 0.40
++                    gainedMin = gainedMin + output[srcType.."MinBase"] * portion
++                    gainedMax = gainedMax + output[srcType.."MaxBase"] * portion
++                end
++                output.DebugEshPhys = preEshLight.Physical
++                output.DebugEshLight = preEshLight.Lightning
++            end
++            local summedMin = baseMin * convMult + convertedMin + gainedMin

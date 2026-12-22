@@ -148,6 +148,8 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      const cards=await page.$$eval('#skills .skill h3',nodes=>nodes.map(el=>el.textContent));
      assert.match(cards[0],/Наступление.*RB/,name);
      assert.match(cards[1],/Потрошение.*X/,name);
+     assert.match(await page.$$eval('#skills .skill',nodes=>nodes[1].textContent),/Сияние Иш/,name);
+     assert.equal(await count('#skills a[href*="07-66-"]'),2,name);
      assert.match(cards[2],/Прорыв сквозь реальность.*Y/,name);
      assert.match(cards[3],/Проводящий клинок.*LT.*RB/,name);
      assert.match(cards.join(' '),/Измор/,name);
