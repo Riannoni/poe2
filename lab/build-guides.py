@@ -239,13 +239,16 @@ def main():
     current = ROOT/'lab/results/v3.4'
     storm = current.parent/'v3.5/storm'
     edition = current.parent/'v3.6'
-    shutil.copyfile(storm/'07-Control-90.xml',site/'v2/budget/07-budget.xml')
-    for path in [*edition.glob('Storm-*.xml'),edition/'07-Atlas-66.xml',storm/'07-Prism-90.xml']:
+    hybrid = current.parent/'v3.7'
+    for name in ('07-budget','07-Prism-90','07-act6','07-65','07-66'):
+        shutil.copyfile(hybrid/(name+'.xml'),site/'v2/budget'/(name+'.xml'))
+    shutil.copyfile(hybrid/'07-66.xml',site/'v2/budget/07-Atlas-66.xml')
+    for path in edition.glob('Storm-*.xml'):
         shutil.copyfile(path,site/'v2/budget'/path.name)
     for path in storm.glob('Storm-*.xml'):
         content=path.read_text().replace('07 · Расчёт на 90-м','10 · Расчёт на 90-м')
         (site/'v2/budget'/path.name).write_text(content)
-    for path in edition.glob('07-*-ma-*.xml'):
+    for path in hybrid.glob('07-*-ma-*.xml'):
         shutil.copyfile(path,site/'v2/maximum'/path.name)
     comparison = ROOT/'lab/results/v2.8'
     from comparison import render_comparison
@@ -259,9 +262,8 @@ def main():
             blood_profile(profile, site/'compare/08.xml')
         else:
             shutil.copyfile(profile, site/'compare'/(key+'.xml'))
-    for file in ('07-act6.xml','07-65.xml','07-66.xml','07-66-thunder.xml','07-66-chain.xml'):
-        origin = current.parent/'v3.5' if file=='07-66.xml' else current
-        shutil.copyfile(origin/file,site/'v2/budget'/file)
+    for file in ('07-66-thunder.xml','07-66-chain.xml'):
+        shutil.copyfile(current/file,site/'v2/budget'/file)
     # Stable links to the official searches. Only fixed trade URLs are accepted.
     (site/'go').mkdir(exist_ok=True)
     for offer in read(UI/'market32.json'):

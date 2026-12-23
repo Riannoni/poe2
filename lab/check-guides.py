@@ -59,7 +59,9 @@ def validate_comparison(folder):
             assert {'Rending Dash','Elemental Conflux'} <= {s[0].get('nameSpec') for s in skills}
         if code in ('01','06','07'):
             assert profile.read_bytes() == (folder/'v2/budget'/f'{code}-budget.xml').read_bytes()
-    assert plans['06']['passives'] == plans['07']['passives']
+    assert plans['06']['passives'][-8:] == plans['07']['passives'][-8:]
+    path = json.loads((folder/'plans/07.build').read_bytes())['passives']
+    assert [p['id'] for p in plans['07']['passives']] == [p['id'] for p in path[:110]+path[-8:]]
     for code in ('07', '10', '08', '09'):
         groups = {g['id'].split('/')[-1] for g in plans[code]['skills']}
         assert 'SkillGemEviscerate' in groups
@@ -249,13 +251,19 @@ def validate_catalog(folder, files, data):
             assert final['passives'][-8:] == normal['passives'][-8:]
             assert final['link'].endswith(f'#{code}/9/tree')
             # Extra edges and positions use the same PoB snapshot as the downloadable plan.
-            maps = data[code]['maps']
-            assert peak['nodes'][:110] == maps['nodes'][:110]
-            pos = {n[5]:i for i,n in enumerate(peak['nodes'],1)}
-            expected = [e for e in maps['edges'] if max(e)<=110]
-            expected += [sorted((pos[a],pos[b])) for a,b in ids['edges'] if a in pos and b in pos and max(pos[a],pos[b])>110]
-            assert sorted(expected) == sorted(peak['edges']), code
-            assert all(n[2:5]==ids['position'][str(n[5])] for n in peak['nodes'][110:])
+            if code=='07':
+                target=json.loads((Path(__file__).resolve().parents[1]/'web/guides/hybrid-peak.json').read_bytes())
+                for key in ('nodes','edges'):
+                    assert peak[key]==target[key]
+                assert [p['id'] for p in final['passives']]==[p['id'] for p in target['passives']]
+            else:
+                maps = data[code]['maps']
+                assert peak['nodes'][:110] == maps['nodes'][:110]
+                pos = {n[5]:i for i,n in enumerate(peak['nodes'],1)}
+                expected = [e for e in maps['edges'] if max(e)<=110]
+                expected += [sorted((pos[a],pos[b])) for a,b in ids['edges'] if a in pos and b in pos and max(pos[a],pos[b])>110]
+                assert sorted(expected) == sorted(peak['edges']), code
+                assert all(n[2:5]==ids['position'][str(n[5])] for n in peak['nodes'][110:])
             sockets = [p for p in final['passives'] if p['id'].startswith('jewel_slot')]
             gems = entry['stages'][8]['gems']
             assert len(gems) == len(sockets) == 3
@@ -273,10 +281,13 @@ def validate_catalog(folder, files, data):
             storm = code=='01'
             for step in ((58,97,99) if storm else (91,92,93)):
                 expected[step-1][0] = 'Интеллект' if storm else 'Ловкость'
+            parent = entry if code=='07' else peak
+            if code=='07':
+                expected=entry['nodes'][:110]
             assert budget['nodes'] == expected
-            assert sorted(budget['edges']) == sorted(e for e in peak['edges'] if max(e)<=110)
+            assert sorted(budget['edges']) == sorted(e for e in parent['edges'] if max(e)<=110)
             slots = [i for i,n in enumerate(expected,1) if n[0]=='Гнездо для самоцвета']
-            assert slots == ([76,80,110] if storm else [61,101,106])
+            assert slots == ([76,80,110] if storm else [49,65,110] if code=='07' else [61,101,106])
             if not storm:
                 offers = budget['market']
                 assert len(offers)==len({o['slot'] for o in offers})==(18 if code=='07' else 17)
@@ -342,8 +353,8 @@ def validate_catalog(folder, files, data):
                 if i>=5:
                     assert len(keys)==7
                     assert keys['SkillGemShockAndAwe']=='LB' and not keys['SkillGemHeraldOfThunder']
-                    assert shown['SkillGemShockAndAwe']==['Продление II','Славная резня']
-                    assert shown['SkillGemHeraldOfThunder']==['Власть молний','Живая молния II']
+                    assert shown['SkillGemShockAndAwe']==['Продление II','Славная резня','Тяжёлые снаряды II']
+                    assert shown['SkillGemHeraldOfThunder']==['Власть молний','Живая молния II','Увеличенная область II']
                     assert 'SkillGemAttrition' not in keys
             if code not in profiles:
                 assert shown == {g['id']:g['supports'] for g in source['stages'][i]['skills']}
@@ -457,7 +468,7 @@ def validate(folder):
             for i,(name,prev,x,y,major,node_id) in enumerate(maps['nodes'],1):
                 assert alt['passives'][i-1]['additional_text'].splitlines()[0]==f'Шаг {i} · {name}'
                 assert (i==1 and prev==0) or (0<prev<i and [prev,i] in maps['edges'])
-        route = data[code[:2]]
+        route = data['06']['pair'] if code=='07M' else data[code[:2]]
         length = 123 if code.startswith(('06','07')) else 110
         assert len(route['nodes']) == length
         assert len(plan['passives']) == len({p['id'] for p in plan['passives']}) == length+8
@@ -546,7 +557,11 @@ def validate(folder):
         for key,source in (('file','pairFile'),('respec','respec')):
             plan=json.loads((folder/'plans'/hero[key]).read_bytes())
             original=json.loads((folder/'plans'/data['06R'][source]).read_bytes())
-            assert plan['passives']==original['passives']
+            if code=='07' and key=='file':
+                src=Path(__file__).resolve().parents[1]/'web/guides/hybrid-path.json'
+                assert plan['passives']==json.loads(src.read_bytes())['passives']
+            else:
+                assert plan['passives']==original['passives']
             for level in range(1,101):
                 def available(g):
                     lo,hi=g.get('level_interval',[1,100])
@@ -583,9 +598,9 @@ def validate(folder):
                         (7,90,'budget/07-budget.xml'),(8,100,'maximum/07-100-ma-wither-event.xml')]:
         doc=ET.parse(folder/'v2'/xml)
         assert doc.find('Build').get('level')==str(level)
-        if i==8:
+        if i in (5,6,8):
             spec = doc.find('Tree/Spec')
-            route = lich['peak']['nodes']
+            route = lich['peak']['nodes'] if i==8 else lich['nodes'][:80]
             assert {n[5] for n in route} <= set(map(int,spec.get('nodes').split(',')))
             attr = spec.find('Overrides/AttributeOverride')
             for label,key in [('Сила','strNodes'),('Ловкость','dexNodes'),('Интеллект','intNodes')]:
@@ -604,6 +619,9 @@ def validate(folder):
         assert len(active)==(7 if level>=66 else 6)
         if level>=66:
             assert 'Attrition' not in groups
+            assert groups['Eviscerate'][3].get('nameSpec')=='Efficiency II'
+            assert groups['Shock and Awe'][3].get('nameSpec')=='Heavy Projectiles II'
+            assert groups['Herald of Thunder'][3].get('nameSpec')=='Magnified Area II'
             for name in ('Shock and Awe','Herald of Thunder'):
                 assert tuple(groups[name].get(k) for k in ('set1','set2'))==('true','true')
         assert [g.get('nameSpec') for g in groups['Blade Conduit'][1:]] == ['Astral Projection','Find Weakness','Prolonged Duration II','Magnified Area II']
@@ -625,9 +643,10 @@ def validate(folder):
     for level in (64,65,66,75,76,79):
         links={g['id'].rsplit('/',1)[1]:[s['additional_text'].split(' · ')[0] for s in g.get('support_skills',[])
                if applicable(s,level)] for g in base['skills'] if applicable(g,level)}
-        cards={g['id']:g['supports'] for g in lich['stages'][6 if level==66 else 5]['skills']}
+        cards={g['id']:g['supports'][:] for g in lich['stages'][6 if level==66 else 5]['skills']}
         assert cards['SkillGemEviscerate'][3:]==['Сияние Иш']
         if level<66:
+            cards['SkillGemEviscerate'][2]='Эффективность I'
             assert cards.pop('SkillGemShockAndAwe') and cards.pop('SkillGemHeraldOfThunder')
             cards['SkillGemAttrition']=[]
         if level==64:

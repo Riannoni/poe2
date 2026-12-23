@@ -54,5 +54,6 @@
   "Каннибализм I": "SupportStrCannibalism",
   "Астральная проекция": "SupportIntAstralProjection",
   "Поиск уязвимости": "SupportIntFindWeakness",
-  "Славная резня": "SupportGloriousCarnage"
+  "Славная резня": "SupportGloriousCarnage",
+  "Тяжёлые снаряды II": "SupportHeavyProjectiles"
 }

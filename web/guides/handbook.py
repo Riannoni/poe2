@@ -70,9 +70,6 @@ def catalog(site, heroes, summary):
             entry['stages'][3]['goal'] += ' Второй изумруд ставь на шаге 65.'
         if code == '07':
             entry['stages'][7]['goal'] = 'Возьми «Разрыв души» и держи проклятых врагов рядом. Подними качество «Потрошения» до 20%.'
-            for skill in entry['stages'][6]['skills']:
-                if skill['key']=='LB':
-                    skill['tip']='С 75-го ставь «Эффективность II». До четвёртого гнезда при нехватке маны замени «Бой вплотную».'
         if key in end:
             goal, clear, boss, (field, label, cost) = PEAK[code]
             profile = END_PROFILES[key][0]
