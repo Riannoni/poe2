@@ -1,0 +1,264 @@
+{
+  "engineCommit": "3d6df1a6600976d50131baa5698e606f31e51db5",
+  "status": "fail",
+  "profiles": [
+    {
+      "file": "v2/budget/07-76.xml",
+      "sha256": "9c6c443cd84db556a970a6bbe4fa9946e78851738bc0cae01fbe8009ec1bd34e",
+      "level": 76,
+      "status": "fail",
+      "checks": 52,
+      "failed": 1,
+      "warnings": 0,
+      "metrics": {
+        "Life": 2239,
+        "EnergyShield": 4104,
+        "Str": 106,
+        "Dex": 127,
+        "Int": 238,
+        "Spirit": 148,
+        "SpiritUnreserved": 1,
+        "Mana": 1086,
+        "ManaCost": 97,
+        "AverageDamage": 22527.812946175
+      },
+      "failures": [
+        {
+          "detail": {
+            "chaos": 73,
+            "cold": 75,
+            "fire": 75,
+            "lightning": 75
+          },
+          "name": "capped_resistances",
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "file": "v2/budget/07-budget.xml",
+      "sha256": "44e11ea1a3abb133d21dd3411f3de3e7f2b7d38671c8ffd635125bfebcbc8a6b",
+      "level": 90,
+      "status": "pass",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "Life": 2441,
+        "EnergyShield": 4962,
+        "Str": 127,
+        "Dex": 131,
+        "Int": 213,
+        "Spirit": 145,
+        "SpiritUnreserved": 3,
+        "Mana": 1197,
+        "ManaCost": 131,
+        "AverageDamage": 34115.74825625
+      }
+    },
+    {
+      "file": "v2/maximum/07-100-ma-warm-event.xml",
+      "sha256": "f1a9625fd6f854802507f9b1e7fcc03c3a90480478aa3bb1e15d36045238078b",
+      "level": 100,
+      "status": "pass",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "Life": 2859,
+        "EnergyShield": 6068,
+        "Str": 160,
+        "Dex": 164,
+        "Int": 232,
+        "Spirit": 150,
+        "SpiritUnreserved": 8,
+        "Mana": 1473,
+        "ManaCost": 138,
+        "AverageDamage": 65517.703410811
+      }
+    },
+    {
+      "file": "v2/maximum/07-100-ma-wither-event.xml",
+      "sha256": "fa8b1c8bc6228d023cb4c3b890e114858bf77bd9472ca01aedfe56842bea1334",
+      "level": 100,
+      "status": "pass",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "Life": 2859,
+        "EnergyShield": 6068,
+        "Str": 160,
+        "Dex": 164,
+        "Int": 232,
+        "Spirit": 150,
+        "SpiritUnreserved": 8,
+        "Mana": 1473,
+        "ManaCost": 138,
+        "AverageDamage": 81671.634948811
+      }
+    },
+    {
+      "file": "v2/budget/07-66.xml",
+      "sha256": "e2b9fe667c631bada82022ec92ff4ee150bd06ff04b4d9371679efc974eccac6",
+      "level": 66,
+      "status": "fail",
+      "checks": 52,
+      "failed": 1,
+      "warnings": 0,
+      "metrics": {
+        "Life": 1997,
+        "EnergyShield": 2965,
+        "Str": 83,
+        "Dex": 104,
+        "Int": 199,
+        "Spirit": 148,
+        "SpiritUnreserved": 3,
+        "Mana": 1069,
+        "ManaCost": 79,
+        "AverageDamage": 13308.8491092
+      },
+      "failures": [
+        {
+          "detail": {
+            "chaos": 75,
+            "cold": 75,
+            "fire": 73,
+            "lightning": 75
+          },
+          "name": "capped_resistances",
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "file": "v2/budget/07-65.xml",
+      "sha256": "696ba6c453894de389f47866c8bcf693e8adb5324a985bab4da80bc93712fb29",
+      "level": 65,
+      "status": "fail",
+      "checks": 52,
+      "failed": 1,
+      "warnings": 0,
+      "metrics": {
+        "Life": 1984,
+        "EnergyShield": 2965,
+        "Str": 83,
+        "Dex": 104,
+        "Int": 199,
+        "Spirit": 148,
+        "SpiritUnreserved": 3,
+        "Mana": 1065,
+        "ManaCost": 93,
+        "AverageDamage": 13308.8491092
+      },
+      "failures": [
+        {
+          "detail": {
+            "chaos": 75,
+            "cold": 75,
+            "fire": 73,
+            "lightning": 75
+          },
+          "name": "capped_resistances",
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "file": "v2/budget/07-act6.xml",
+      "sha256": "58e4dcacc95af0426b901d65bd2e481e85b941f505c8d84dd7e9d32242fe77c5",
+      "level": 64,
+      "status": "fail",
+      "checks": 52,
+      "failed": 1,
+      "warnings": 0,
+      "metrics": {
+        "Life": 1971,
+        "EnergyShield": 2965,
+        "Str": 83,
+        "Dex": 104,
+        "Int": 199,
+        "Spirit": 148,
+        "SpiritUnreserved": 3,
+        "Mana": 1061,
+        "ManaCost": 78,
+        "AverageDamage": 13308.8491092
+      },
+      "failures": [
+        {
+          "detail": {
+            "chaos": 75,
+            "cold": 75,
+            "fire": 73,
+            "lightning": 75
+          },
+          "name": "capped_resistances",
+          "status": "fail"
+        }
+      ]
+    },
+    {
+      "file": "v2/budget/07-Prism-90.xml",
+      "sha256": "20df5fad61805e00d65d175a06a879e9a0bbd9fb97686d40f4332cad9d86d0ae",
+      "level": 90,
+      "status": "pass",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "Life": 2441,
+        "EnergyShield": 4962,
+        "Str": 127,
+        "Dex": 111,
+        "Int": 213,
+        "Spirit": 145,
+        "SpiritUnreserved": 3,
+        "Mana": 1236,
+        "ManaCost": 159,
+        "AverageDamage": 43463.6907975
+      }
+    },
+    {
+      "file": "v2/maximum/07-90-ma-normal-r0.xml",
+      "sha256": "ceec9f13e75f05ab11f65cd402a8592b9198c28f6eb1dca308b176ab926c1c87",
+      "level": 90,
+      "status": "pass",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "Life": 2715,
+        "EnergyShield": 6006,
+        "Str": 155,
+        "Dex": 164,
+        "Int": 207,
+        "Spirit": 150,
+        "SpiritUnreserved": 8,
+        "Mana": 1376,
+        "ManaCost": 138,
+        "AverageDamage": 60906.94575
+      }
+    },
+    {
+      "file": "v2/maximum/07-100-ma-normal-r0.xml",
+      "sha256": "cddfb4cc9fdd1cb07e4c0b81f4c0071cf38e5bf752894bd9bb1cb09e7b8e0068",
+      "level": 100,
+      "status": "pass",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "Life": 2859,
+        "EnergyShield": 6540,
+        "Str": 160,
+        "Dex": 164,
+        "Int": 207,
+        "Spirit": 150,
+        "SpiritUnreserved": 8,
+        "Mana": 1419,
+        "ManaCost": 138,
+        "AverageDamage": 64512.571567625
+      }
+    }
+  ]
+}

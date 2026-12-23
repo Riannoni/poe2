@@ -226,6 +226,12 @@ def main():
     shutil.copytree(UI/'01j',site/'01j')
     payload=make_data(site,assets)
     heroes=json.loads(payload)
+    # Keep the older graph while reconstructing the archived endgame profiles.
+    # The published jewel alias now follows the same progression as 07.build.
+    published = json.loads(payload)
+    published['07M']['maps'] = published['07']['maps']
+    published['07']['maps'] = {k:published['07'][k] for k in ('nodes','edges')}
+    payload = json.dumps(published,ensure_ascii=False,separators=(',',':')).encode()
     summary=maximum(site, heroes)
     resources={'guide.js':(UI/'guide.js').read_bytes(), 'guide.css':(UI/'guide.css').read_bytes(),
                'heroes.json':payload, 'catalog.json':catalog(site, heroes, summary)}
@@ -239,8 +245,8 @@ def main():
     current = ROOT/'lab/results/v3.4'
     storm = current.parent/'v3.5/storm'
     edition = current.parent/'v3.6'
-    hybrid = current.parent/'v3.7'
-    for name in ('07-budget','07-Prism-90','07-act6','07-65','07-66'):
+    hybrid = current.parent/'v3.8'
+    for name in ('07-budget','07-Prism-90','07-act6','07-65','07-66','07-76'):
         shutil.copyfile(hybrid/(name+'.xml'),site/'v2/budget'/(name+'.xml'))
     shutil.copyfile(hybrid/'07-66.xml',site/'v2/budget/07-Atlas-66.xml')
     for path in edition.glob('Storm-*.xml'):

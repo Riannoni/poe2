@@ -102,6 +102,9 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  await page.reload({waitUntil:'load'});await entry();
  assert.equal(await txt('#counter'),'1 / 25');
  await size(390,844);
+ // Reflow changes which card is visible. Switch stages from the skills section.
+ await page.$eval('#skills',e=>e.scrollIntoView({block:'start'}));
+ await page.waitForFunction(()=>document.querySelector('#skills').getBoundingClientRect().top<=112);
  await click('[data-op=stages]');await click('dialog [data-stage="8"]');
  await page.waitForFunction(()=>location.hash.startsWith('#07/9/skills'));
  await click('[data-op=contents]');await click('dialog [data-jump="gear"]');
@@ -144,7 +147,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.equal(await count('#links [href="./v2/budget/'+item.budget.profile+'.xml"]'),1);
     }
     if(id==='07' && i>=5){
-     assert.equal(await count('#skills .skill'),8,name);
+     assert.equal(await count('#skills .skill'),i>=6?9:8,name);
      const cards=await page.$$eval('#skills .skill h3',nodes=>nodes.map(el=>el.textContent));
      assert.match(cards[0],/Наступление.*RB/,name);
      assert.match(cards[1],/Потрошение.*X/,name);
@@ -153,9 +156,20 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.match(allLinks[1],/Эффективность II/,name);
      assert.match(allLinks.find(t=>t.includes('Шок и трепет')),/Тяжёлые снаряды II/,name);
      assert.match(allLinks.find(t=>t.includes('Вестник грома')),/Увеличенная область II/,name);
-     if(i===6)assert.equal(await count('#atlas a[href$="07-Atlas-66.xml"]'),1,name);
+     if(i>=6){
+      assert.match(cards.join(' '),/Шёпот проклятых.*LT.*X/,name);
+      assert.match(allLinks.find(t=>t.includes('Шёпот проклятых')),/Свирепый клич/,name);
+      assert.match(allLinks[0],/Поиск уязвимости/,name);
+      assert.match(allLinks.find(t=>t.includes('Богохульство')),/Возвышенное проклятие/,name);
+     }else assert.doesNotMatch(cards.join(' '),/Шёпот проклятых/,name);
+     if(i===6){
+      assert.equal(await count('#atlas a[href$="07-Atlas-66.xml"]'),1,name);
+      assert.ok(await count('a[href$="07-76.xml"]'),name);
+      assert.match(await page.$eval('#atlas',e=>e.textContent),/Спагеттификация/,name);
+      assert.match(allLinks[1],/Возвышенные заряды/,name);
+     }
      assert.match(cards[2],/Прорыв сквозь реальность.*Y/,name);
-     assert.match(cards[3],/Проводящий клинок.*LT.*RB/,name);
+     assert.match(cards.find(t=>t.includes('Проводящий клинок')),/Проводящий клинок.*LT.*RB/,name);
      {
       assert.match(cards.join(' '),/Шок и трепет.*LB/,name);
       assert.match(cards.join(' '),/Вестник грома/,name);

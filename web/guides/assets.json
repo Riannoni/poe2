@@ -726,5 +726,17 @@
   "SupportHeavyProjectiles.webp": [
     "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/slowerprojectilessupport.webp",
     "618f77b6ca0b9406e7a676d3e6e5ca80f3e1fe8199d4fa4d3c18af6b518ec81c"
+  ],
+  "SkillGemWhispersOfTheDamned.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowdarkwhispers.webp",
+    "256b1b0d0d454d6b61f26066b29dbf98bbf5a437dfdeacd8c613c1770c929990"
+  ],
+  "SupportRagingCry.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/ragingcrysupport.webp",
+    "a852ea36a2d1e6f5a61bfa8b2138220ce26890ff6850e189dee39d065319defe"
+  ],
+  "ItemLuxuriousSlippers.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+    "419ad8cb499dc69723a560e28927a41a6b2af635994e0e2dce8281fa6014f8d8"
   ]
 }

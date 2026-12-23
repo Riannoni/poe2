@@ -55,5 +55,6 @@
   "Астральная проекция": "SupportIntAstralProjection",
   "Поиск уязвимости": "SupportIntFindWeakness",
   "Славная резня": "SupportGloriousCarnage",
-  "Тяжёлые снаряды II": "SupportHeavyProjectiles"
+  "Тяжёлые снаряды II": "SupportHeavyProjectiles",
+  "Свирепый клич": "SupportRagingCry"
 }

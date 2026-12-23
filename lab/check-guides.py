@@ -73,8 +73,9 @@ def validate_comparison(folder):
         assert len(tusks)==2 and tusks=={i.get('itemId') for i in root.findall('Items/ItemSet/Slot')
                    if i.get('name') in ('Weapon 1 Swap','Weapon 2 Swap')}
         skills = {s.find('Gem').get('nameSpec'):s for s in root.findall('Skills/SkillSet/Skill') if not s.get('source') and s.get('enabled')!='false'}
-        assert len(skills)==7 and 'Attrition' not in skills and skills['Engage'].find('Gem').get('level')=='13' and not root.findall(".//Gem[@skillId='SnipersMarkPlayer']")
-        for n, hands in [('Engage',('false','true')), ('Eviscerate',('true','false')), ('Shock and Awe',('true','true')), ('Herald of Thunder',('true','true'))]:
+        assert len(skills)==8 and 'Attrition' not in skills and skills['Engage'].find('Gem').get('level')=='13' and not root.findall(".//Gem[@skillId='SnipersMarkPlayer']")
+        for n, hands in [('Engage',('false','true')), ('Eviscerate',('true','false')), ('Shock and Awe',('true','true')),
+                         ('Herald of Thunder',('true','true')), ('Whispers of the Damned',('true','true'))]:
             assert (skills[n].get('set1'),skills[n].get('set2')) == hands
 
 
@@ -316,7 +317,7 @@ def validate_catalog(folder, files, data):
             assert set(required) <= {g.get('nameSpec') for g in xml.findall('.//Skill/Gem')}
             hands = {s['inventory_id'] for s in funded['inventory_slots']} & {'Weapon2','Offhand2'}
             assert hands==({'Weapon2','Offhand2'} if code=='07' else set())
-            for i, level in ([] if storm else [(5,64),(6,75)]):
+            for i, level in ([] if storm else [(5,64),(6,76 if code=='07' else 75)]):
                 gear = entry['stages'][i]['gear']
                 byslot = {item['inventory_id']:item['additional_text'].splitlines()[0]
                           for item in normal['inventory_slots']
@@ -348,10 +349,19 @@ def validate_catalog(folder, files, data):
                 assert keys['SkillGemBladeConduit']=='LT+RB' and keys['SkillGemEngage']=='RB'
                 assert keys['SkillGemEviscerate']=='X' and 'SkillGemSnipersMark' not in keys
                 if i>=4:
-                    assert {v for v in keys.values() if v}==({'RB','X','LT+RB'} | ({'LB'} if i>=5 else set()))
+                    assert {v for v in keys.values() if v}==({'RB','X','LT+RB'} | ({'LB'} if i>=5 else set()) | ({'LT+X'} if i>=6 else set()))
                     assert not {'SkillGemChargedSlash','SkillGemRendingDash','SkillGemSkewer','SkillGemConvalescence'} & set(keys)
                 if i>=5:
-                    assert len(keys)==7
+                    assert len(keys)==(8 if i>=6 else 7)
+                    assert ('SkillGemWhispersOfTheDamned' in keys)==(i>=6)
+                    if i>=6:
+                        assert keys['SkillGemWhispersOfTheDamned']=='LT+X'
+                        assert shown['SkillGemWhispersOfTheDamned']==['Свирепый клич']
+                        assert len(shown['SkillGemEngage'])==4 and shown['SkillGemEngage'][-1]=='Поиск уязвимости'
+                        assert all(g['tip'] for g in stage['skills'])
+                    if i==6:
+                        assert shown['SkillGemBlasphemy']==['Отчаяние','Увеличенная область II','Возвышенное проклятие']
+                        assert shown['SkillGemEviscerate'][2:]==['Эффективность II','Сияние Иш','Возвышенные заряды']
                     assert keys['SkillGemShockAndAwe']=='LB' and not keys['SkillGemHeraldOfThunder']
                     assert shown['SkillGemShockAndAwe']==['Продление II','Славная резня','Тяжёлые снаряды II']
                     assert shown['SkillGemHeraldOfThunder']==['Власть молний','Живая молния II','Увеличенная область II']
@@ -361,7 +371,7 @@ def validate_catalog(folder, files, data):
                 continue
             budget_stage = i==7 and 'budget' in entry
             assert len(stage['gems']) == (3 if budget_stage else (0,0,1,2,2,2,2,2,3)[i]), (code,i)
-            level = 66 if code=='07' and i==5 else (15,31,45,53,60,65,75,90,100)[i]
+            level = (15,31,45,53,60,66,76,90,100)[i] if code=='07' else (15,31,45,53,60,65,75,90,100)[i]
             def live(g):
                 lo,hi = g.get('level_interval',[1,100])
                 return lo<=level<=hi
@@ -462,7 +472,7 @@ def validate(folder):
             assert alt['skills']==plan['skills'] and alt['passives'][-8:]==plan['passives'][-8:]
             assert len(alt['passives'])==len(plan['passives'])==len({p['id'] for p in alt['passives']})
             assert sum(p['id'].startswith('jewel_slot') for p in alt['passives'][:110])==(2 if code in ('03','04') else 3)
-            maps=data[code[:2]]['maps']
+            maps=data[code if code=='07M' else code[:2]]['maps']
             assert len(maps['nodes'])==len(alt['passives'])-8
             assert len({n[5] for n in maps['nodes']})==len(maps['nodes'])
             for i,(name,prev,x,y,major,node_id) in enumerate(maps['nodes'],1):
@@ -551,15 +561,16 @@ def validate(folder):
                     links = {k:[g['additional_text'].split(' · ')[0] for g in v] for k,v in active.items()}
                     assert links == shown, (code,key,level,links,shown)
     for code in ('07','07M'):
-        checkpoints=[15,31,45,53,60,66 if code=='07' else 65,75,90]
+        checkpoints=[15,31,45,53,60,66,76,90] if code=='07' else [15,31,45,53,60,65,75,90]
         hero=data[code]
         assert files['plans/'+hero['file']]==files['witch/'+hero['file']]
         for key,source in (('file','pairFile'),('respec','respec')):
             plan=json.loads((folder/'plans'/hero[key]).read_bytes())
             original=json.loads((folder/'plans'/data['06R'][source]).read_bytes())
-            if code=='07' and key=='file':
+            if code=='07':
                 src=Path(__file__).resolve().parents[1]/'web/guides/hybrid-path.json'
                 assert plan['passives']==json.loads(src.read_bytes())['passives']
+                assert files['plans/'+hero['file']]==files['plans/'+hero['respec']]
             else:
                 assert plan['passives']==original['passives']
             for level in range(1,101):
@@ -573,6 +584,7 @@ def validate(folder):
                 assert len(active)==len(rows) and len(rows)+int(level>=(64 if code=='07' else 66))<=9, (code,level,active)
                 for gem,has in [('Skewer',level>=22 and (code!='07' or level<54)),('BladeConduit',level>=31),('SandScour',level<41),
                                 ('Eviscerate',level>=41),('Engage',level>=41 and code=='07'),
+                                ('WhispersOfTheDamned',level>=76 and code=='07'),
                                 ('SnipersMark',level>=41 and code=='07M'),('Convalescence',False)]:
                     assert ('SkillGem'+gem in active)==has, (code,level,gem)
                 for v in active.values():
@@ -586,6 +598,11 @@ def validate(folder):
                     assert links==shown,(code,key,level,links,shown)
     # A granted action has its own supports but does not occupy a tenth gem slot.
     lich = json.loads((folder/'v2/guide-07.json').read_bytes())
+    route=lich['nodes']
+    assert [(route[i-1][1],route[i-1][5]) for i in (86,87,88,98)]==[(80,52191),(86,57724),(87,54883),(88,34473)]
+    assert not {58016,55101,43893,26598} & {n[5] for n in route[:99]}
+    assert route[97][0]=='Спагеттификация'
+    assert [i for i,n in enumerate(route,1) if n[0]=='Гнездо для самоцвета']==[49,65,110]
     for i, stage in enumerate(lich['stages']):
         assert ('granted' in stage)==(i>=4)
         if i>=4:
@@ -594,17 +611,23 @@ def validate(folder):
             assert (folder/'v2/art'/f"{grant['id']}.webp").is_file()
             assert grant['supports']==['Быстрые атаки II','Ускорение перезарядки II']+(['Добивание II'] if i>=5 else [])
             assert all(skill['id']!=grant['id'] for skill in stage['skills'])
-    for i,level,xml in [(5,64,'budget/07-act6.xml'),(5,65,'budget/07-65.xml'),(6,66,'budget/07-66.xml'),
+    for i,level,xml in [(5,64,'budget/07-act6.xml'),(5,65,'budget/07-65.xml'),(5,66,'budget/07-66.xml'),
+                        (6,76,'budget/07-76.xml'),
                         (7,90,'budget/07-budget.xml'),(8,100,'maximum/07-100-ma-wither-event.xml')]:
         doc=ET.parse(folder/'v2'/xml)
         assert doc.find('Build').get('level')==str(level)
-        if i in (5,6,8):
-            spec = doc.find('Tree/Spec')
-            route = lich['peak']['nodes'] if i==8 else lich['nodes'][:80]
-            assert {n[5] for n in route} <= set(map(int,spec.get('nodes').split(',')))
-            attr = spec.find('Overrides/AttributeOverride')
-            for label,key in [('Сила','strNodes'),('Ловкость','dexNodes'),('Интеллект','intNodes')]:
-                assert {n[5] for n in route if n[0]==label} == set(map(int,attr.get(key).split(',')))
+        spec = doc.find('Tree/Spec')
+        route = lich['peak']['nodes'] if i==8 else lich['nodes'][:{5:80,6:99,7:110}[i]]
+        roots = {54447,23710}
+        asc = {26085,33141,33570,51142}
+        if level>=76:
+            asc.update([28431,36696])
+        if level>=90:
+            asc.update([62797,23352])
+        assert {n[5] for n in route}|roots|asc == set(map(int,spec.get('nodes').split(','))), xml
+        attr = spec.find('Overrides/AttributeOverride')
+        for label,key in [('Сила','strNodes'),('Ловкость','dexNodes'),('Интеллект','intNodes')]:
+            assert {n[5] for n in route if n[0]==label} == set(map(int,attr.get(key).split(','))), (xml,key)
         groups={s.find('Gem').get('nameSpec'):s for s in doc.findall('Skills/SkillSet/Skill') if s.get('enabled')!='false'}
         tear=groups['Tear Through Reality']
         assert tear.get('source').startswith('Item:') and tear.get('slot')=='Weapon 2'
@@ -616,7 +639,21 @@ def validate(folder):
             lo,hi = g.get('level_interval',[1,100])
             return lo<=level<=hi
         active = {g['id']:[s['id'] for s in g.get('support_skills',[]) if live(s)] for g in plan['skills'] if live(g)}
-        assert len(active)==(7 if level>=66 else 6)
+        assert len(active)==(8 if level>=76 else 7 if level>=66 else 6)
+        if level>=76:
+            cry=groups['Whispers of the Damned']
+            assert (cry.get('set1'),cry.get('set2'))==('true','true')
+            assert (cry[0].get('level'),cry[0].get('quality'))==('17','20')
+            assert [g.get('nameSpec') for g in cry[1:]]==['Raging Cry']
+            assert len(groups['Engage'])==5 and groups['Engage'][4].get('nameSpec')=='Find Weakness'
+            curse=next(g for g in plan['skills'] if live(g) and g['id'].endswith('/SkillGemDespair'))
+            assert 'Возвышенное проклятие' in curse['additional_text'] and 'Увеличенная область II' in curse['additional_text']
+            if level==76:
+                for gem in [groups['Eviscerate'][0],groups['Blasphemy'][0],groups['Blasphemy'][1]]:
+                    assert (gem.get('level'),gem.get('quality'))==('17','20')
+                assert groups['Eviscerate'][5].get('nameSpec')=='Heightened Charges'
+                assert (groups['Engage'].get('set1'),groups['Engage'].get('set2'))==('false','true')
+                assert (groups['Eviscerate'].get('set1'),groups['Eviscerate'].get('set2'))==('true','false')
         if level>=66:
             assert 'Attrition' not in groups
             assert groups['Eviscerate'][3].get('nameSpec')=='Efficiency II'
@@ -625,8 +662,11 @@ def validate(folder):
             for name in ('Shock and Awe','Herald of Thunder'):
                 assert tuple(groups[name].get(k) for k in ('set1','set2'))==('true','true')
         assert [g.get('nameSpec') for g in groups['Blade Conduit'][1:]] == ['Astral Projection','Find Weakness','Prolonged Duration II','Magnified Area II']
-        assert [g.get('nameSpec') for g in groups['Blasphemy'][1:]]==['Despair']+(['Heightened Curse'] if i>=7 else [])+['Magnified Area II']
-        assert len(lich['stages'][i]['skills'])==7
+        nested=['Despair','Magnified Area II']
+        if level>=76:
+            nested.insert(2 if level==76 else 1,'Heightened Curse')
+        assert [g.get('nameSpec') for g in groups['Blasphemy'][1:]]==nested
+        assert len(lich['stages'][i]['skills'])==(8 if i>=6 else 7)
         for group in groups.values():
             if group.get('source'):
                 continue
@@ -643,15 +683,17 @@ def validate(folder):
     for level in (64,65,66,75,76,79):
         links={g['id'].rsplit('/',1)[1]:[s['additional_text'].split(' · ')[0] for s in g.get('support_skills',[])
                if applicable(s,level)] for g in base['skills'] if applicable(g,level)}
-        cards={g['id']:g['supports'][:] for g in lich['stages'][6 if level==66 else 5]['skills']}
-        assert cards['SkillGemEviscerate'][3:]==['Сияние Иш']
+        cards={g['id']:g['supports'][:] for g in lich['stages'][6 if level>=76 else 5]['skills']}
+        assert cards['SkillGemEviscerate'][3:]==['Сияние Иш']+(['Возвышенные заряды'] if level>=76 else [])
+        assert ('SkillGemWhispersOfTheDamned' in links)==(level>=76)
+        assert len(links['SkillGemEngage'])==(4 if level>=76 else 3)
         if level<66:
             cards['SkillGemEviscerate'][2]='Эффективность I'
             assert cards.pop('SkillGemShockAndAwe') and cards.pop('SkillGemHeraldOfThunder')
             cards['SkillGemAttrition']=[]
         if level==64:
             cards['SkillGemEviscerate']=cards['SkillGemEviscerate'][:3]
-        assert cards.pop('SkillGemBlasphemy')==['Отчаяние','Увеличенная область II']
+        assert cards.pop('SkillGemBlasphemy')==['Отчаяние','Увеличенная область II']+(['Возвышенное проклятие'] if level>=76 else [])
         assert links==dict(cards,SkillGemDespair=[])
         assert links['SkillGemTimeOfNeed']==['Ускорение перезарядки II','Точность I','Каннибализм I']
         if level<66:
