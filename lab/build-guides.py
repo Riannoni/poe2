@@ -162,6 +162,8 @@ def current_pack(site):
     for code in catalog['order']:
         guide = read(site/'v2'/f'guide-{code}.json')
         names.append(guide['file'])
+        if guide['file']=='10.build':
+            names.extend(s['file'] for s in guide['stages'][1:])
         if 'respec' in guide:
             names.append(guide['respec'])
         for key in ('budget','peak'):
@@ -176,7 +178,7 @@ def current_pack(site):
             archive.writestr(item,(site/'plans'/name).read_bytes())
     with zipfile.ZipFile(site/'plans/current.zip') as source, zipfile.ZipFile(site/'plans/liches.zip','w') as archive:
         for item in source.infolist():
-            if item.filename.startswith(('06RJ','07')):
+            if item.filename.startswith(('06RJ','07','10')):
                 archive.writestr(item,source.read(item))
     print(len(names),'current plans')
     return len(catalog['order']),sum(len(read(site/'v2'/f'guide-{k}.json')['stages']) for k in catalog['order'])
@@ -235,12 +237,20 @@ def main():
     (site/'index.html').write_text(html)
     # Use the same native exports as the guide. Keep the v2.5 research archive intact.
     current = ROOT/'lab/results/v3.4'
-    shutil.copyfile(current/'07-200.xml',site/'v2/budget/07-budget.xml')
-    for path in current.glob('07-*-ma-*.xml'):
+    storm = current.parent/'v3.5/storm'
+    edition = current.parent/'v3.6'
+    shutil.copyfile(storm/'07-Control-90.xml',site/'v2/budget/07-budget.xml')
+    for path in [*edition.glob('Storm-*.xml'),edition/'07-Atlas-66.xml',storm/'07-Prism-90.xml']:
+        shutil.copyfile(path,site/'v2/budget'/path.name)
+    for path in storm.glob('Storm-*.xml'):
+        content=path.read_text().replace('07 · Расчёт на 90-м','10 · Расчёт на 90-м')
+        (site/'v2/budget'/path.name).write_text(content)
+    for path in edition.glob('07-*-ma-*.xml'):
         shutil.copyfile(path,site/'v2/maximum'/path.name)
     comparison = ROOT/'lab/results/v2.8'
     from comparison import render_comparison
     shutil.copytree(UI/'compare', site/'compare')
+    shutil.copyfile(site/'v2/budget/Storm-90.xml',site/'compare/10.xml')
     render_comparison(site, comparison)
     for key in ('01', '06', '07', '08', '09'):
         profile = site/'v2/budget'/(key+'-budget.xml') if key in ('06','07') else comparison/(key+'.xml')

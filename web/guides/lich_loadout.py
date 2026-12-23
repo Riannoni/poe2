@@ -32,7 +32,7 @@ SWAP = {
 }
 
 REPORT = Path(__file__).resolve().parents[2] / 'lab/results/v3.4'
-PROFILES = {64:'07-act6', 65:'07-65', 66:'07-66', 90:'07-200', 100:'07-100-ma-wither-event'}
+PROFILES = {64:'07-act6', 65:'07-65', 66:'07-66', 90:'storm/07-Control-90', 100:'07-100-ma-wither-event'}
 KEY = {'Engage':'RB','Eviscerate':'X','Tear Through Reality':'Y','Blade Conduit':'LT+RB','Shock and Awe':'LB'}
 NAMES = {
     'Shock and Awe':'Шок и трепет', 'Glorious Carnage':'Славная резня', 'Herald of Thunder':'Вестник грома',
@@ -65,7 +65,7 @@ def pack(plan):
 
 def setup(level):
     """Both the guide and the game's gem IDs come from the same PoB export."""
-    folder = REPORT.parent/'v3.5' if level==66 else REPORT
+    folder = REPORT.parent/'v3.6' if level==100 else REPORT.parent/'v3.5' if level in (66,90) else REPORT
     root = ET.parse(folder/(PROFILES[level]+'.xml'))
     slots = {s[0].get('nameSpec'):s for s in root.findall('Skills/SkillSet/Skill')
              if s.get('enabled')!='false' and (not s.get('source') or s.get('source').startswith('Item:'))}
@@ -93,7 +93,9 @@ def setup(level):
     }
     order = ['Engage','Eviscerate','Blade Conduit','Tear Through Reality','Blasphemy','Attrition',
              'Withering Presence' if level==100 else 'Time of Need']
-    if level==66:
+    if level>=66:
+        if level>=90:
+            tips['Shock and Awe']='Обе пары. При 50 Славы нажми LB между сериями. Усиление длится около 20,7 с, расход 48 маны. Пока оно действует, новая Слава для него не копится.'
         order[5:6]=['Shock and Awe','Herald of Thunder']
     assert set(order)==set(slots)
     cards, plan = [], []
@@ -122,9 +124,18 @@ def rotation(stage, level):
     stage['skills'], stage['granted'], _ = setup(level)
     rb,x,_,_=COST[level]
     stage.update(clear=CLEAR,boss=BOSS+f' На связку RB → X оставь {rb+x} маны.')
+    if level>=90:
+        stage['clear']='Оставь «Вестник грома» на обеих парах. '+CLEAR+' При 50 Славы нажми LB между сериями.'
+        stage['boss']=('На одиночном боссе замени «Вестник грома» на «Измор» за те же 30 духа. Оставь «Шок и трепет» на LB. '
+                       f'По желанию открой бой с LT+RB. На RB → X нужно {rb+x} маны, вместе с LB — {rb+x+48}.')
+        sustain='«Час нужды»' if level==90 else '«Истощающее присутствие»'
+        stage['spiritOrder']=('На обеих парах включи «Богохульство» с «Отчаянием», '+sustain+' с «Ясностью ума II» и «Вестник грома». '
+                              'С поддержками требуется 142 духа. «Шок и трепет» тратит ману при активации.')
 
 
 def campaign(site, hero):
+    hero['name']='Гибридный потрошитель'
+    hero['style']='Потрошение хаосом и разряды молний'
     hero['intro']=INTRO+' С 66-го добавь «Шок и трепет» на LB и «Вестник грома» для зачистки.'
     hero['defense']='Начинай с полным щитом. Рывок на Y оставь для выхода из опасной зоны. Дай щиту восстановиться перед следующей группой.'
     for i,stage in enumerate(hero['stages']):
@@ -227,14 +238,17 @@ def finalize(site, entry):
         stage=entry['stages'][i]
         rotation(stage,level)
         if level==90:
-            stage['goal']='07-200 · 110 очков, 8 Восхождения, три самоцвета и 142 духа. В 07-200 верни «Измор» вместо вестника и сними LB. Сохрани Иш, замени «Эффективность I» на II и добавь пятыми «Возвышенные заряды». Для «Часа нужды» 19 нужно 114 силы.'
+            stage['goal']='07-200 · 110 очков, 8 Восхождения, три самоцвета и 142 духа. Оставь «Вестник грома» и «Шок и трепет» на обеих парах. Сохрани Иш, замени «Эффективность I» на II и добавь пятыми «Возвышенные заряды». Для «Часа нужды» 19 нужно 114 силы.'
+        else:
+            stage['goal']=('07-max · 123 очка, 8 Восхождения и 142 духа. Оставь «Вестник грома» и LB. Замени «Час нужды» на «Истощающее присутствие», '
+                           'а «Возвышенные заряды» на «Свирепость III» в X. На амулете нужна «Чакра мысли», в дереве — «Призма убеждений» с +3 к «Потрошению».')
     for stage in entry['stages'][4:]:
         stage['gear'][1][2]+=' · '+SWORD
     for file,level in [('07.build',64),('07-jewels.build',64),('07-200.build',90),('07-max.build',100)]:
         path=site/'plans'/file
         doc=json.loads(path.read_bytes())
         basic=level==64
-        doc['name']={64:'07 · Лич потрошения · Гроза 3.5',90:'07-200 · Лич потрошения · 90 · Иш',100:'07-max · Лич потрошения · 100 · Иш'}[level]
+        doc['name']={64:'07 · Лич потрошения · Гроза 3.5',90:'07-200 · Гибридный потрошитель · 90',100:'07-max · Гибридный потрошитель · 100'}[level]
         if basic:
             progression(doc)
             doc['link']='https://xavoks-oura.jo3.org/poe2/#07/6/skills'
@@ -243,7 +257,7 @@ def finalize(site, entry):
                     'На 90-м с 110 очками и 8 очками Восхождения выбери 07-200. ')
         else:
             doc['skills']=setup(level)[2]
-            prefix=f'{level}-й уровень · '+('110 очков, 8 Восхождения. ' if level==90 else '123 очка, 8 Восхождения. ')+'Нужно 142 духа. На X оставь Иш четвёртой, возьми «Эффективность II». '
+            prefix=f'{level}-й уровень · '+('110 очков, 8 Восхождения. ' if level==90 else '123 очка, 8 Восхождения. ')+'Нужно 142 духа. На обеих парах включи «Вестник грома». При 50 Славы нажми LB между сериями за 48 маны. На одиночной цели можно заменить вестника на «Измор». На X оставь Иш четвёртой, возьми «Эффективность II». '
         pair=sum(COST[level][:2])
         doc['description']=(prefix+'Только II — RB. Только I — X, Y, LT+RB. Попади RB, дождись зарядов, нажми X и дай серии закончиться. '
                             f'На {level}-м в примере нужно {pair} маны на RB и X. LT+RB по желанию один раз перед боем с боссом. '+SWORD+
@@ -270,7 +284,8 @@ def finalize(site, entry):
             if basic and slot in SWAP:
                 item['additional_text']+='\nНа 64-м. '+SWAP[slot]
             if slot=='Weapon1' and hi>=65:
-                item['additional_text']+='\nПотрошение · С 65-го «Сияние Иш» в четвёртое гнездо на X. Урон хаосом от X может наложить шок.'
+                item['additional_text']+=('\nПотрошение · С 65-го «Сияние Иш» в четвёртое гнездо на X. Урон хаосом от X может наложить шок.' if basic else
+                                          '\nПотрошение · «Сияние Иш» в четвёртом гнезде позволяет наложить шок уроном хаосом. После убийства атакой врага под шоком следующие удары запускают Вестника грома.')
         path.write_bytes(pack(doc))
         if file=='07.build':
             (site/'witch'/file).write_bytes(path.read_bytes())

@@ -1,0 +1,188 @@
+{
+  "engineCommit": "3d6df1a6600976d50131baa5698e606f31e51db5",
+  "status": "pass",
+  "profiles": [
+    {
+      "file": "v2/budget/07-budget.xml",
+      "sha256": "e516138addf239cebac2142dfaea68d88e4e91ec1da5dbded5818f9e6844ea9e",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 27528.0595875,
+        "Life": 2412,
+        "EnergyShield": 4962,
+        "SpiritUnreserved": 3,
+        "ManaCost": 131
+      }
+    },
+    {
+      "file": "v2/budget/Storm-90.xml",
+      "sha256": "91bc4ab9d70b74febf0990b39af1f17387270c94b84911dc316205acf56fa2b2",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 37768.385221937,
+        "Life": 2412,
+        "EnergyShield": 4673,
+        "SpiritUnreserved": 5,
+        "ManaCost": 125
+      }
+    },
+    {
+      "file": "v2/budget/Storm-90-Target.xml",
+      "sha256": "706784db6d4af36345389a8781c6514a7d13509fe1f47a1006f5da985dbbe878",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 45705.438340715,
+        "Life": 2412,
+        "EnergyShield": 4708,
+        "SpiritUnreserved": 5,
+        "ManaCost": 132
+      }
+    },
+    {
+      "file": "v2/budget/Storm-90-Messer.xml",
+      "sha256": "01c4fefa102044d9d36f58c98ac8d10945231de2643d3767113aafa270affb72",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 51718.192403358,
+        "Life": 2412,
+        "EnergyShield": 4708,
+        "SpiritUnreserved": 5,
+        "ManaCost": 132
+      }
+    },
+    {
+      "file": "v2/budget/07-Prism-90.xml",
+      "sha256": "77e90aecd9e2e08b2851e00bc87cc61ea24fae872b02df8203122d62f73c1ec4",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 35626.5966375,
+        "Life": 2412,
+        "EnergyShield": 4962,
+        "SpiritUnreserved": 3,
+        "ManaCost": 159
+      }
+    },
+    {
+      "file": "v2/budget/Storm-90-Prism.xml",
+      "sha256": "b80953071044b10b521631b10c02258a24da09fdee389869f08f9ba45b99c47c",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 41582.244033447,
+        "Life": 2412,
+        "EnergyShield": 4673,
+        "SpiritUnreserved": 5,
+        "ManaCost": 142
+      }
+    },
+    {
+      "file": "v2/budget/Storm-66.xml",
+      "sha256": "f81a8cbf075f1be77e51ba5883b3d7b3f65d8aacda9b0bcd3bc12400f6a90706",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 10380.222783672,
+        "Life": 1986,
+        "EnergyShield": 2768,
+        "SpiritUnreserved": 3,
+        "ManaCost": 86
+      }
+    },
+    {
+      "file": "v2/budget/Storm-66-five.xml",
+      "sha256": "e546c57fcab56ab84fc817203d89ff2aa25a335a29b681b61d6898b456101426",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 12273.996533672,
+        "Life": 1986,
+        "EnergyShield": 2768,
+        "SpiritUnreserved": 3,
+        "ManaCost": 89
+      }
+    },
+    {
+      "file": "v2/budget/07-Atlas-66.xml",
+      "sha256": "871ea4ab84fec0a5304aa282d479cc263472b98dd1de7b22ca97ae179a2c02e0",
+      "checks": 52,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 13333.2810972,
+        "Life": 1986,
+        "EnergyShield": 2965,
+        "SpiritUnreserved": 3,
+        "ManaCost": 79
+      }
+    },
+    {
+      "file": "v2/maximum/07-100-ma-warm-event.xml",
+      "sha256": "320154b6b87c18ddfff4c38daeeef6babd776067a35ecb3680ecb619cfe3edef",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 57329.328732,
+        "Life": 2831,
+        "EnergyShield": 6068,
+        "SpiritUnreserved": 8,
+        "ManaCost": 138
+      }
+    },
+    {
+      "file": "v2/maximum/07-100-ma-wither-event.xml",
+      "sha256": "0bb039e184fa5a4ba98c967a3df87dc1cc680c7d059e41f8d5eea8263732f2ac",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 71661.660915,
+        "Life": 2831,
+        "EnergyShield": 6068,
+        "SpiritUnreserved": 8,
+        "ManaCost": 138
+      }
+    },
+    {
+      "file": "v2/maximum/07-100-ma-normal-r0.xml",
+      "sha256": "902a6cf2120264dfee4f1ba5406e10605ca23a553b8185534dad649f38566a3f",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 58529.167119643,
+        "Life": 2831,
+        "EnergyShield": 6540,
+        "SpiritUnreserved": 8,
+        "ManaCost": 138
+      }
+    },
+    {
+      "file": "v2/maximum/07-90-ma-normal-r0.xml",
+      "sha256": "a16e3af5d1504eb701147e43c999fd54b1c911e03b179559150ad1f5465cda7e",
+      "checks": 59,
+      "failed": 0,
+      "warnings": 0,
+      "metrics": {
+        "AverageDamage": 50150.89872,
+        "Life": 2697,
+        "EnergyShield": 6006,
+        "SpiritUnreserved": 8,
+        "ManaCost": 138
+      }
+    }
+  ]
+}

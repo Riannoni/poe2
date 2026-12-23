@@ -20,9 +20,9 @@ def digest(body):
 def validate_comparison(folder):
     page = (folder/'compare/index.html').read_text(encoding='utf-8')
     plans = {}
-    for key, asc in [('01J','Witch3'), ('06RJ','Witch3'), ('07','Witch3'), ('08','Witch2'), ('09','Witch1')]:
+    for key, asc in [('01J','Witch3'), ('06RJ','Witch3'), ('07','Witch3'), ('10','Witch3'), ('08','Witch2'), ('09','Witch1')]:
         code = key[:2]
-        filename = f'{key}-200.build'
+        filename = '10-90.build' if code == '10' else f'{key}-200.build'
         assert page.count(f'<article id="b{code}"') == 1
         assert f'href="{code}.xml" download' in page
         assert f'href="../plans/{filename}" download' in page
@@ -53,10 +53,14 @@ def validate_comparison(folder):
             assert len(skill['support_skills']) == len(gems)-1 <= 5
             assert len({g['id'] for g in skill['support_skills']}) == len(skill['support_skills'])
         assert not by_id
+        if code == '10':
+            assert profile.read_bytes() == (folder/'v2/budget/Storm-90.xml').read_bytes()
+            assert len(skills) == 8
+            assert {'Rending Dash','Elemental Conflux'} <= {s[0].get('nameSpec') for s in skills}
         if code in ('01','06','07'):
             assert profile.read_bytes() == (folder/'v2/budget'/f'{code}-budget.xml').read_bytes()
     assert plans['06']['passives'] == plans['07']['passives']
-    for code in ('07', '08', '09'):
+    for code in ('07', '10', '08', '09'):
         groups = {g['id'].split('/')[-1] for g in plans[code]['skills']}
         assert 'SkillGemEviscerate' in groups
         assert 'SkillGemEngage' in groups
@@ -67,15 +71,91 @@ def validate_comparison(folder):
         assert len(tusks)==2 and tusks=={i.get('itemId') for i in root.findall('Items/ItemSet/Slot')
                    if i.get('name') in ('Weapon 1 Swap','Weapon 2 Swap')}
         skills = {s.find('Gem').get('nameSpec'):s for s in root.findall('Skills/SkillSet/Skill') if not s.get('source') and s.get('enabled')!='false'}
-        assert len(skills)==6 and skills['Engage'].find('Gem').get('level')=='13' and not root.findall(".//Gem[@skillId='SnipersMarkPlayer']")
-        for n, hands in [('Engage',('false','true')), ('Eviscerate',('true','false')), ('Attrition',('true','true'))]:
+        assert len(skills)==7 and 'Attrition' not in skills and skills['Engage'].find('Gem').get('level')=='13' and not root.findall(".//Gem[@skillId='SnipersMarkPlayer']")
+        for n, hands in [('Engage',('false','true')), ('Eviscerate',('true','false')), ('Shock and Awe',('true','true')), ('Herald of Thunder',('true','true'))]:
             assert (skills[n].get('set1'),skills[n].get('set2')) == hands
+
+
+def validate_storm(folder, entry, groups, assets, check_tree):
+    routes = json.loads((Path(__file__).resolve().parents[1]/'web/guides/storm-paths.json').read_bytes())
+    assert entry['file'] == '10.build' and len(entry['stages']) == 3
+    assert len(entry['asc']) == 4 and entry['trials'] == routes['main']['trials']
+    stages = [
+        ('10.build', 'Storm-66.xml', 66, 80, 4, [47,65]),
+        ('10-90.build', 'Storm-90.xml', 90, 110, 8, [47,65,96]),
+        ('10-target.build', 'Storm-90-Target.xml', 90, 110, 8, [47,65,69,97]),
+    ]
+    starts = {54447,23710}  # Witch and Lich start nodes are included in PoB.
+    first_four = {26085,33141,33570,51142}
+    last_four = {2877,20772,28431,36696}
+    hands = {'Engage':('false','true'), 'Eviscerate':('true','false'),
+             'Rending Dash':('true','false'), 'Blade Conduit':('true','false'),
+             'Time of Need':('true','true'), 'Herald of Thunder':('true','true'),
+             'Shock and Awe':('true','true'), 'Elemental Conflux':('true','true')}
+    for i, (filename, profile, level, length, count, slots) in enumerate(stages):
+        stage = entry['stages'][i]
+        assert (stage['file'],stage['profile'],stage['level']) == (filename,profile,'66–89' if level==66 else '90+')
+        assert all(stage[key] for key in ('label','clear','boss','goal'))
+        route = routes['target' if i==2 else 'main']
+        suffix = '66' if level==66 else ''
+        assert stage['nodes'] == route['nodes'+suffix] and sorted(stage['edges']) == sorted(route['edges'+suffix])
+        plan = check_tree(stage, filename, length, entry['trials'][:count])
+        assert [p['id'] for p in plan['passives']] == [p['id'] for p in route['passives'+suffix]]
+        assert plan['link'].endswith(f'#10/{i+1}/tree')
+        assert len(stage['gear'])==10 and len(stage['gems'])==len(slots)
+        inventory = {g['inventory_id']:g['additional_text'] for g in plan['inventory_slots']}
+        equipment = ('Weapon1','Offhand1','BodyArmour1','Helm1','Gloves1','Boots1','Belt1','Amulet1','Ring1','Ring2')
+        for slot, (title, icon, text, unique) in zip(equipment, stage['gear']):
+            assert inventory[slot] == title + '\n' + text.split(' · Набор II · ')[0], (filename,slot)
+        assert all('бивень' in inventory[k].lower() for k in ('Weapon2','Offhand2'))
+        assets.update(g[1] for g in stage['gear'] + stage['gems'])
+        xml = ET.parse(folder/'v2/budget'/profile)
+        assert xml.find('Build').get('level') == str(level)
+        spec = xml.find('Tree/Spec')
+        assert spec.get('ascendancyInternalId') == plan['ascendancy'] == 'Witch3'
+        allocated = list(map(int,spec.get('nodes').split(',')))
+        ascendancy = first_four | (last_four if count==8 else set())
+        assert len(allocated) == length + count + 2
+        assert set(allocated) == {n[5] for n in stage['nodes']} | starts | ascendancy
+        attr = spec.find('Overrides/AttributeOverride')
+        for label,key in [('Сила','strNodes'),('Ловкость','dexNodes'),('Интеллект','intNodes')]:
+            assert {n[5] for n in stage['nodes'] if n[0]==label} == set(map(int,attr.get(key).split(',')))
+        assert [j for j,n in enumerate(stage['nodes'],1) if n[0]=='Гнездо для самоцвета'] == slots
+        items = {x.get('id'):x.text for x in xml.findall('Items/Item')}
+        jewels = {int(x.get('nodeId')):x.get('itemId') for x in spec.findall('Sockets/Socket')}
+        assert set(jewels) == {stage['nodes'][j-1][5] for j in slots}
+        kinds = {'ItemEmerald':'Emerald','ItemHeartOfTheWell':'Heart of the Well',
+                 'ItemPrismOfBelief':'Prism of Belief','ItemMegalomaniac':'Megalomaniac'}
+        for j, (name, icon, text) in zip(slots, stage['gems']):
+            item = items[jewels[stage['nodes'][j-1][5]]]
+            assert kinds[icon] in item.splitlines(), (filename,j,name)
+        tusks = {key for key,text in items.items() if 'Greentusk' in text.splitlines()}
+        assert len(tusks)==2 and tusks=={x.get('itemId') for x in xml.findall('Items/ItemSet/Slot')
+                                       if x.get('name') in ('Weapon 1 Swap','Weapon 2 Swap')}
+        cards = {g['id']:g['supports'] for g in stage['skills']}
+        keys = {g['id']:g['key'] for g in stage['skills'] if g['key']}
+        assert keys == {'SkillGemEngage':'RB','SkillGemEviscerate':'X','SkillGemRendingDash':'Y',
+                        'SkillGemBladeConduit':'LT+RB','SkillGemShockAndAwe':'LB'}
+        assets.update(cards)
+        assert all(n in groups for links in cards.values() for n in links)
+        skills = [s for s in xml.findall('Skills/SkillSet/Skill') if not s.get('source') and s.get('enabled')!='false']
+        native = {s['id']:s for s in plan['skills']}
+        assert len(cards)==len(stage['skills'])==len(native)==len(plan['skills'])==len(skills)==8
+        assert {s[0].get('nameSpec') for s in skills} == hands.keys()
+        for skill in skills:
+            gem,*links = [g for g in skill.findall('Gem') if g.get('enabled')!='false']
+            assert (skill.get('set1'),skill.get('set2')) == hands[gem.get('nameSpec')]
+            key = gem.get('gemId')
+            supports = native.pop(key)['support_skills']
+            assert [g['id'] for g in supports] == [g.get('gemId') for g in links], (filename,key)
+            assert cards.pop(key.rsplit('/',1)[1]) == [g['additional_text'].split(' · ')[0] for g in supports], (filename,key)
+        assert not cards and not native
 
 
 def validate_catalog(folder, files, data):
     """Check all public routes, stage assets, and the standalone level-90 and level-100 plans."""
     index = json.loads((folder/'v2/catalog.json').read_bytes())
-    order = ['01','06','07','08','09','02','03','04','05']
+    order = ['01','06','07','10','08','09','02','03','04','05']
     assert list(index['builds']) == order
     assert {p for p in files if p.startswith('v2/guide-') and p.endswith('.json')} == {
         f'v2/guide-{code}.json' for code in order}
@@ -91,8 +171,8 @@ def validate_catalog(folder, files, data):
         assert path in files and Path(filename).name == filename and filename.endswith('.build')
         plan = json.loads((folder/path).read_bytes())
         points = plan['passives']
-        assert len(points) == len({p['id'] for p in points}) == length+8, path
-        assert len(trials) == 8
+        assert len(points) == len({p['id'] for p in points}) == length+len(trials), path
+        assert len(trials) == (4 if filename == '10.build' else 8)
         for i,(p,name) in enumerate(zip(points[length:],trials),1):
             assert p['id'].startswith('Ascendancy' + plan['ascendancy'])
             assert p['additional_text'].splitlines()[0] == f'В{i} · {name}', (path,i)
@@ -112,6 +192,13 @@ def validate_catalog(folder, files, data):
         path = f'v2/guide-{code}.json'
         assert files[path][:10] == revision, path
         entry = json.loads((folder/path).read_bytes())
+        if code=='07':
+            assert name == entry['name'] == 'Гибридный потрошитель'
+        if code=='10':
+            assert name == 'Грозовой потрошитель'
+            assert name == entry['name'] and style == entry['style']
+            validate_storm(folder, entry, index['groups'], assets, check_tree)
+            continue
         if code in ('08','09'):
             assert entry['standalone'] and len(entry['stages'])==1
             assert entry['name']==name and entry['style']==style and len(entry['asc'])==4
@@ -250,15 +337,14 @@ def validate_catalog(folder, files, data):
                 assert keys['SkillGemBladeConduit']=='LT+RB' and keys['SkillGemEngage']=='RB'
                 assert keys['SkillGemEviscerate']=='X' and 'SkillGemSnipersMark' not in keys
                 if i>=4:
-                    assert {v for v in keys.values() if v}==({'RB','X','LT+RB'} | ({'LB'} if i in (5,6) else set()))
+                    assert {v for v in keys.values() if v}==({'RB','X','LT+RB'} | ({'LB'} if i>=5 else set()))
                     assert not {'SkillGemChargedSlash','SkillGemRendingDash','SkillGemSkewer','SkillGemConvalescence'} & set(keys)
-                if i in (5,6):
+                if i>=5:
+                    assert len(keys)==7
                     assert keys['SkillGemShockAndAwe']=='LB' and not keys['SkillGemHeraldOfThunder']
                     assert shown['SkillGemShockAndAwe']==['Продление II','Славная резня']
                     assert shown['SkillGemHeraldOfThunder']==['Власть молний','Живая молния II']
                     assert 'SkillGemAttrition' not in keys
-                elif i>=7:
-                    assert 'SkillGemAttrition' in keys and not keys['SkillGemAttrition']
             if code not in profiles:
                 assert shown == {g['id']:g['supports'] for g in source['stages'][i]['skills']}
                 continue
@@ -496,6 +582,14 @@ def validate(folder):
     for i,level,xml in [(5,64,'budget/07-act6.xml'),(5,65,'budget/07-65.xml'),(6,66,'budget/07-66.xml'),
                         (7,90,'budget/07-budget.xml'),(8,100,'maximum/07-100-ma-wither-event.xml')]:
         doc=ET.parse(folder/'v2'/xml)
+        assert doc.find('Build').get('level')==str(level)
+        if i==8:
+            spec = doc.find('Tree/Spec')
+            route = lich['peak']['nodes']
+            assert {n[5] for n in route} <= set(map(int,spec.get('nodes').split(',')))
+            attr = spec.find('Overrides/AttributeOverride')
+            for label,key in [('Сила','strNodes'),('Ловкость','dexNodes'),('Интеллект','intNodes')]:
+                assert {n[5] for n in route if n[0]==label} == set(map(int,attr.get(key).split(',')))
         groups={s.find('Gem').get('nameSpec'):s for s in doc.findall('Skills/SkillSet/Skill') if s.get('enabled')!='false'}
         tear=groups['Tear Through Reality']
         assert tear.get('source').startswith('Item:') and tear.get('slot')=='Weapon 2'
@@ -507,13 +601,14 @@ def validate(folder):
             lo,hi = g.get('level_interval',[1,100])
             return lo<=level<=hi
         active = {g['id']:[s['id'] for s in g.get('support_skills',[]) if live(s)] for g in plan['skills'] if live(g)}
-        assert len(active)==(7 if level==66 else 6)
-        if level==66:
+        assert len(active)==(7 if level>=66 else 6)
+        if level>=66:
+            assert 'Attrition' not in groups
             for name in ('Shock and Awe','Herald of Thunder'):
                 assert tuple(groups[name].get(k) for k in ('set1','set2'))==('true','true')
         assert [g.get('nameSpec') for g in groups['Blade Conduit'][1:]] == ['Astral Projection','Find Weakness','Prolonged Duration II','Magnified Area II']
         assert [g.get('nameSpec') for g in groups['Blasphemy'][1:]]==['Despair']+(['Heightened Curse'] if i>=7 else [])+['Magnified Area II']
-        assert len(lich['stages'][i]['skills'])==(7 if i in (5,6) else 6)
+        assert len(lich['stages'][i]['skills'])==7
         for group in groups.values():
             if group.get('source'):
                 continue
@@ -547,8 +642,9 @@ def validate(folder):
         slots=[v for v in base['inventory_slots'] if applicable(v,level)]
         assert len(set(v['inventory_id'] for v in slots))==len(slots)==12
         assert 'Oblivion Keep' in next(v['additional_text'] for v in slots if v['inventory_id']=='Helm1')
+    storm_plans = {'10.build','10-90.build','10-target.build'}
     with zipfile.ZipFile(folder/'plans/liches.zip') as archive:
-        assert set(archive.namelist()) == {key+suffix+'.build' for key in ('07','06RJ') for suffix in ('','-200','-max')}
+        assert set(archive.namelist()) == storm_plans | {key+suffix+'.build' for key in ('07','06RJ') for suffix in ('','-200','-max')}
         for filename in archive.namelist():
             assert digest(archive.read(filename)) == files['plans/'+filename]
     for variant,skill in [('chain','Eviscerate'),('thunder','Herald of Thunder')]:
@@ -579,7 +675,7 @@ def validate(folder):
     required = {'01J','06RJ','07','MM-01B','MM-02A','MM-03B','MM-06B','MM-03B-jewels','MM-06B-jewels',
                 '01J-200','06RJ-200','07-200','08-200','09-200','01J-max','06RJ-max','07-max'}
     with zipfile.ZipFile(folder/'plans/current.zip') as archive:
-        assert set(archive.namelist()) == {f+'.build' for f in required}
+        assert set(archive.namelist()) == storm_plans | {f+'.build' for f in required}
         for filename in archive.namelist():
             assert digest(archive.read(filename)) == files['plans/'+filename]
             doc = json.loads(archive.read(filename))

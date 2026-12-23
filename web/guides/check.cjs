@@ -50,7 +50,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  assert.equal(await page.$eval('#hero .download',e=>e.href),origin+'/plans/01J.build');
  assert.equal(await page.evaluate(()=>performance.getEntriesByType('resource').filter(e=>e.name.includes('heroes.json')).length),0);
  await click('#choose');
- assert.equal(await count('[data-hero]'),9);
+ assert.equal(await count('[data-hero]'),10);
  assert.deepEqual(await page.$$eval('[data-hero]',a=>a.map(e=>e.dataset.hero)),list.order);
  await click('[data-hero="06"]');
  await page.waitForFunction(()=>document.body.dataset.build==='06');
@@ -124,7 +124,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
    for(let i=0;i<item.stages.length;i++){
     const name='#'+id+'/'+(item.standalone?8:i+1);
     const budget=i===7&&!!item.budget;
-    const file=i===8?item.peak.file:budget?item.budget.file:item.file;
+    const file=id==='10'?item.stages[i].file:i===8?item.peak.file:budget?item.budget.file:item.file;
     await check(name,file,name);
     const stage=item.stages[i];
     assert.equal(await count('.skill'),stage.skills.length+Number(!!stage.granted),name);
@@ -144,22 +144,31 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.equal(await count('#links [href="./v2/budget/'+item.budget.profile+'.xml"]'),1);
     }
     if(id==='07' && i>=5){
-     assert.equal(await count('#skills .skill'),i<7?8:7,name);
+     assert.equal(await count('#skills .skill'),8,name);
      const cards=await page.$$eval('#skills .skill h3',nodes=>nodes.map(el=>el.textContent));
      assert.match(cards[0],/Наступление.*RB/,name);
      assert.match(cards[1],/Потрошение.*X/,name);
      assert.match(await page.$$eval('#skills .skill',nodes=>nodes[1].textContent),/Сияние Иш/,name);
-     assert.equal(await count('#skills a[href*="07-66-"]'),2,name);
+     if(i===6)assert.equal(await count('#atlas a[href$="07-Atlas-66.xml"]'),1,name);
      assert.match(cards[2],/Прорыв сквозь реальность.*Y/,name);
      assert.match(cards[3],/Проводящий клинок.*LT.*RB/,name);
-     if(i<7){
+     {
       assert.match(cards.join(' '),/Шок и трепет.*LB/,name);
       assert.match(cards.join(' '),/Вестник грома/,name);
       assert.doesNotMatch(cards.join(' '),/Измор/,name);
-     }else assert.match(cards.join(' '),/Измор/,name);
+     }
      assert.doesNotMatch(cards.join(' '),/Оздоровление|Пронзание|Разрывающий рывок|Заряженный разрез/,name);
      assert.doesNotMatch(await txt('#sections'),/LT\s*\+\s*LB|LT\s*\+\s*Y/,name);
      assert.match(await page.$eval('#skills',e=>e.textContent),/Как двигаться быстрее/,name);
+    }
+    if(id==='10'){
+     assert.equal(await count('.jewel'),[2,3,4][i]);
+     assert.equal(await count('#links [href="./v2/budget/'+stage.profile+'"]'),1);
+     assert.equal(await page.$eval('#points',e=>e.max),i?'110':'80');
+     assert.match(await txt('#skills'),/Разрывающий рывок/);
+     assert.match(await txt('#skills'),/Живая молния II/);
+     await page.$eval('#transition',e=>e.open=true);
+     await page.waitForFunction(()=>document.querySelector('#transition .delta'));
     }
     if(item.standalone){
      assert.equal(await txt('.tabs [data-stage]'),'Эндгейм');
@@ -181,7 +190,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
     });
     assert.deepEqual(assets,[],name);
     assert.doesNotMatch(await txt('#sections'),/07M|06RL|06J\.build|undefined|NaN|Интерлюди/);
-    const widths=i===7||i===8||item.standalone?[320,360,390,580,600,740,768,980,1024,1191,1440]:[360,1440];
+    const widths=id==='10'||i===7||i===8||item.standalone?[320,360,390,580,600,740,768,980,1024,1191,1440]:[360,1440];
     for(const w of widths){await size(w,850);await width(name+' '+w);checked++}
    }
    console.log(id+' · '+item.stages.length+' stages OK');

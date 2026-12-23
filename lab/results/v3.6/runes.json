@@ -1,0 +1,89 @@
+{
+  "profile": "07-66",
+  "bossLevel": 66,
+  "rage": 0,
+  "tests": [
+    {
+      "change": {},
+      "averageHitWithEsh": 12956.67,
+      "manaBalance": 47.42
+    },
+    {
+      "change": {
+        "Gloves": "The Greatwolf's Rune of Claws"
+      },
+      "averageHitWithEsh": 13253.1,
+      "manaBalance": 47.42
+    },
+    {
+      "change": {
+        "Weapon 1": "Saqawal's Rune of the Sky"
+      },
+      "averageHitWithEsh": 12483.61,
+      "manaBalance": 47.42
+    },
+    {
+      "change": {
+        "Weapon 2": "Saqawal's Rune of the Sky"
+      },
+      "averageHitWithEsh": 12004.82,
+      "manaBalance": 47.42
+    },
+    {
+      "change": {
+        "Weapon 1": "Perfect Storm Rune"
+      },
+      "averageHitWithEsh": 12377.88,
+      "manaBalance": 47.42
+    },
+    {
+      "change": {
+        "Weapon 2": "Perfect Storm Rune"
+      },
+      "averageHitWithEsh": 12022.24,
+      "manaBalance": 47.42
+    },
+    {
+      "change": {
+        "Weapon 1": "Greater Rune of Alacrity"
+      },
+      "averageHitWithEsh": 11996.49,
+      "manaBalance": 30.65
+    },
+    {
+      "change": {
+        "Weapon 2": "Greater Rune of Alacrity"
+      },
+      "averageHitWithEsh": 11589.82,
+      "manaBalance": 30.65
+    },
+    {
+      "change": {
+        "Weapon 1": "Perfect Iron Rune"
+      },
+      "averageHitWithEsh": 12246.26,
+      "manaBalance": 47.42
+    },
+    {
+      "change": {
+        "Weapon 2": "Perfect Iron Rune"
+      },
+      "averageHitWithEsh": 11784.43,
+      "manaBalance": 47.42
+    },
+    {
+      "change": {
+        "Weapon 1": "Perfect Resolve Rune"
+      },
+      "averageHitWithEsh": 12220.35,
+      "manaBalance": 45.82
+    },
+    {
+      "change": {
+        "Weapon 2": "Perfect Resolve Rune"
+      },
+      "averageHitWithEsh": 11803.95,
+      "manaBalance": 45.82
+    }
+  ]
+}
