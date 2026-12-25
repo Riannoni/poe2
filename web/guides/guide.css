@@ -379,3 +379,11 @@ footer button{white-space:nowrap;color:var(--gold)}
  .actions .link{flex-basis:100%;padding:5px 0 0}
  .actions .link:after{content:' ↓'}
 }
+
+.map-choice{display:flex;flex-wrap:wrap;gap:6px;padding:4px;background:var(--bg);border:1px solid var(--edge);border-radius:11px;margin:0 0 16px}
+.map-choice button{flex:1 1 152px;min-height:42px;border-radius:8px;color:var(--muted);font-weight:600;padding:7px 10px}
+.map-choice button:hover{color:var(--light)}
+.map-choice button[aria-pressed=true]{background:rgba(var(--shine),.16);box-shadow:inset 0 0 0 1px var(--glow);color:var(--light)}
+.map-route{padding-left:0;list-style:none}
+.map-route li+li{margin-top:8px}
+.map-route b{color:var(--gold)}

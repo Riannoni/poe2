@@ -149,15 +149,44 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
     if(id==='07' && i>=5){
      assert.equal(await count('#skills .skill'),i>=6?9:8,name);
      const cards=await page.$$eval('#skills .skill h3',nodes=>nodes.map(el=>el.textContent));
-     assert.match(cards[0],/Наступление.*RB/,name);
+     if(i===6){
+      assert.match(cards[0],/Наступление.*A/,name);
+      assert.match(cards[1],/Потрошение.*X/,name);
+      assert.match(cards[2],/Прорыв сквозь реальность.*Y/,name);
+      assert.match(cards.join(' '),/Оздоровление.*L1/);
+      assert.match(cards.join(' '),/Шёпот проклятых.*R1/);
+      assert.match(cards.join(' '),/Шок и трепет.*R2/);
+      assert.match(cards.join(' '),/Проводящий клинок.*L2/);
+      const current=await page.$$eval('#skills .skill',nodes=>nodes.map(el=>el.textContent));
+      assert.match(current[1],/Разъярение II.*Сияние Иш.*Возвышенные заряды/);
+      assert.match(current[2],/Очищающее пламя/);
+      assert.equal(current.filter(x=>x.includes('Губительное прикосновение')).length,2);
+      assert.match(await txt('#skills'),/142 . 148/);
+      assert.doesNotMatch(cards.join(' '),/Час нужды/);
+      assert.match(await txt('#tree'),/Крепкий барьер/);
+      assert.equal(await count('#tree .callout [data-step]'),8);
+      await click('#tree .callout [data-step="105"]');
+      assert.match(await txt('#peek'),/Крепкий барьер/);
+      await click('#popup [data-op=close]');
+      const n=await value('#points');
+      await click('#skills [data-level="76"]');
+      assert.match(await txt('#skills'),/Эффективность II/);
+      assert.match(await txt('#skills'),/Час нужды/);
+      assert.doesNotMatch(await txt('#skills'),/Разъярение II/);
+      await click('#overview [data-level="83"]');
+      assert.equal(await value('#points'),n);
+      await click('#gear [data-slot="0"]');
+      assert.match(await txt('#item'),/Мучительный рассекатель/);
+      await page.$eval('#shopping',e=>e.open=true);
+     } else assert.match(cards[0],i>=7?/Наступление.*A/:/Наступление.*RB/,name);
      assert.match(cards[1],/Потрошение.*X/,name);
      assert.match(await page.$$eval('#skills .skill',nodes=>nodes[1].textContent),/Сияние Иш/,name);
      const allLinks=await page.$$eval('#skills .skill',nodes=>nodes.map(el=>el.textContent));
-     assert.match(allLinks[1],/Эффективность II/,name);
+     assert.match(allLinks[1],i===6?/Разъярение II/:/Эффективность II/,name);
      assert.match(allLinks.find(t=>t.includes('Шок и трепет')),/Тяжёлые снаряды II/,name);
      assert.match(allLinks.find(t=>t.includes('Вестник грома')),/Увеличенная область II/,name);
      if(i>=6){
-      assert.match(cards.join(' '),/Шёпот проклятых.*LT.*X/,name);
+      assert.match(cards.join(' '),i>=6?/Шёпот проклятых.*R1/:/Шёпот проклятых.*LT.*X/,name);
       assert.match(allLinks.find(t=>t.includes('Шёпот проклятых')),/Свирепый клич/,name);
       assert.match(allLinks[0],/Поиск уязвимости/,name);
       assert.match(allLinks.find(t=>t.includes('Богохульство')),/Возвышенное проклятие/,name);
@@ -169,13 +198,14 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
       assert.match(allLinks[1],/Возвышенные заряды/,name);
      }
      assert.match(cards[2],/Прорыв сквозь реальность.*Y/,name);
-     assert.match(cards.find(t=>t.includes('Проводящий клинок')),/Проводящий клинок.*LT.*RB/,name);
+     assert.match(cards.find(t=>t.includes('Проводящий клинок')),i>=6?/Проводящий клинок.*L2/:/Проводящий клинок.*LT.*RB/,name);
      {
-      assert.match(cards.join(' '),/Шок и трепет.*LB/,name);
+      assert.match(cards.join(' '),i>=6?/Шок и трепет.*R2/:/Шок и трепет.*LB/,name);
       assert.match(cards.join(' '),/Вестник грома/,name);
       assert.doesNotMatch(cards.join(' '),/Измор/,name);
      }
-     assert.doesNotMatch(cards.join(' '),/Оздоровление|Пронзание|Разрывающий рывок|Заряженный разрез/,name);
+     if(i!==6)assert.doesNotMatch(cards.join(' '),/Оздоровление/,name);
+     assert.doesNotMatch(cards.join(' '),/Пронзание|Разрывающий рывок|Заряженный разрез/,name);
      assert.doesNotMatch(await txt('#sections'),/LT\s*\+\s*LB|LT\s*\+\s*Y/,name);
      assert.match(await page.$eval('#skills',e=>e.textContent),/Как двигаться быстрее/,name);
     }
@@ -208,7 +238,7 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
     });
     assert.deepEqual(assets,[],name);
     assert.doesNotMatch(await txt('#sections'),/07M|06RL|06J\.build|undefined|NaN|Интерлюди/);
-    const widths=id==='10'||i===7||i===8||item.standalone?[320,360,390,580,600,740,768,980,1024,1191,1440]:[360,1440];
+    const widths=id==='10'||(i===6&&id==='07')||i===7||i===8||item.standalone?[320,360,390,580,600,740,768,980,1024,1191,1440]:[360,1440];
     for(const w of widths){await size(w,850);await width(name+' '+w);checked++}
    }
    console.log(id+' · '+item.stages.length+' stages OK');

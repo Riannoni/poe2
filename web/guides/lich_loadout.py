@@ -77,6 +77,10 @@ def pack(plan):
     return json.dumps(plan,ensure_ascii=False,separators=(',',':')).encode()
 
 
+def controls(text):
+    return text.replace('LT+RB','L2').replace('LT+X','R1').replace('RB','A').replace('LB','R2')
+
+
 def setup(level):
     """Both the guide and the game's gem IDs come from the same PoB export."""
     folder = REPORT.parent/'v3.8'
@@ -89,7 +93,7 @@ def setup(level):
              'Оба камня 17/20. В третье гнездо добавь «Возвышенное проклятие». На 78-м при 137 интеллекта можно перейти на 18.' if level==76 else
              'Для полного комплекта оба камня 20/20.')
     tips = {
-        'Shock and Awe':'Обе пары. При 50 Славы нажми LB между сериями. Набирай Славу шоком и убийствами. Пока усиление активно, новая Слава для него не копится. На 16-м уровне нужно 52 маны. Начать можно с камня 13/0.',
+        'Shock and Awe':'Только I. При 50 Славы нажми LB между сериями. Набирай Славу шоком и убийствами. Пока усиление активно, новая Слава для него не копится. На 16-м уровне нужно 52 маны. Начать можно с камня 13/0.',
         'Herald of Thunder':'Обе пары. 30 духа вместо «Измора». Для камня 14 нужно 103 ловкости. Убей атакой врага под шоком, затем продолжай бить для разрядов. На одиночном боссе можно вернуть «Измор».',
         'Engage': ('Только II. Камень и амулет '+('+2' if level<90 else '+3')+
                    f' дают 16. При попадании получаешь три заряда ярости. Расход {rb} маны. Свирепость усиливает атаки отдельно.'),
@@ -109,19 +113,19 @@ def setup(level):
     order = ['Engage','Eviscerate','Blade Conduit','Tear Through Reality','Blasphemy','Attrition',
              'Withering Presence' if level==100 else 'Time of Need']
     if level>=76:
-        tips['Whispers of the Damned']=('Оба комплекта. В радиусе 6 м клич связывает врагов на 9,7 с. Бей хаосом по связанным целям. '
+        tips['Whispers of the Damned']=('Только I. В радиусе 6 м клич связывает врагов на 9,7 с. Бей хаосом по связанным целям. '
             '«Свирепый клич» даёт 4 свирепости за каждые 5 единиц угрозы. Затраты — 55 маны и 3% щита с «Горизонтом событий».')
         if level==76:
             tips['Engage']='Только II. Камень 15 и амулет +2 дают уровень 17. Попади двумя бивнями для зарядов. Расход 35 маны.'
             tips['Eviscerate']='Только I. С мечом +4 и амулетом +2 получишь уровень 23. Расход 97 маны. Сохрани Иш четвёртой, пятыми поставь «Возвышенные заряды».'
             tips['Time of Need']='Включи на обеих парах. В этом комплекте с тремя поддержками занимает 57 духа. Снимает проклятия и стихийные состояния.'
-            tips['Shock and Awe']='Обе пары. При 50 Славы нажми LB между сериями. Расход 45 маны.'
+            tips['Shock and Awe']='Только I. При 50 Славы нажми LB между сериями. Расход 45 маны.'
         tips['Engage']+=' Если гнёзд три, Большая сфера златокузнеца откроет четвёртое. «Поиск уязвимости» действует на задетых врагов с полным здоровьем.'
         tips['Blade Conduit']=f'Только I. По желанию один раз на стоячей цели. Расход {blade} маны. Если есть один «Поиск уязвимости», отдай его RB.'
 
     if level>=66:
         if level>=90:
-            tips['Shock and Awe']='Обе пары. При 50 Славы нажми LB между сериями. Усиление длится около 20,7 с, расход 48 маны. Пока оно действует, новая Слава для него не копится.'
+            tips['Shock and Awe']='Только I. При 50 Славы нажми LB между сериями. Усиление длится около 20,7 с, расход 48 маны. Пока оно действует, новая Слава для него не копится.'
         tips['Shock and Awe']+=' Третья поддержка усиливает сами разряды на 15%, но они летят на 30% медленнее. Если мешает, поставь ещё один экземпляр «Власти хаоса».'
         tips['Herald of Thunder']+=' С «Увеличенной областью II» радиус разряда растёт с 1 до 1,2 м. Дополнительный дух не нужен.'
         if level==66:
@@ -149,6 +153,12 @@ def setup(level):
             text = ' · '.join(filter(None,[title,key,tip]))
         plan.append(dict(id=gem.get('gemId'),additional_text=text,support_skills=[
             dict(id=t.get('gemId'),additional_text=NAMES[t.get('nameSpec')]) for t in links]))
+    if level>=90:
+        for card in cards+[granted]:
+            card['key']=controls(card['key'])
+            card['tip']=controls(card['tip'])
+        for skill in plan:
+            skill['additional_text']=controls(skill['additional_text'])
     return cards, granted, plan
 
 
@@ -257,7 +267,7 @@ def progression(doc):
             'BladeConduit':'Проводящий клинок · С 31-го RB. С 41-го LT+RB только на I. Необязателен. Если «Поиск уязвимости» один, с 76-го переставь его в RB.',
             'TimeOfNeed':'Час нужды · До 64-го уровень 10 без поддержек. С 64-го уровень 13. С 76-го в комплекте на 148 духа используй 14 на обеих парах.',
             'Despair':'Отчаяние · Вложи в «Богохульство» вручную. С 64-го оба камня 15, с 66-го 16, с 76-го 17/20. Включи на обеих парах. Вложение с 76-го — Отчаяние → Увеличенная область II → Возвышенное проклятие.',
-            'ShockAndAwe':'Шок и трепет · LB на обеих парах. Нажми при 50 Славы между сериями. Камень 15 стоит 45 маны, 16 — 52. Уже прокачанный камень можно оставить.',
+            'ShockAndAwe':'Шок и трепет · LB только на I. Нажми при 50 Славы между сериями. Камень 15 стоит 45 маны, 16 — 52. Уже прокачанный камень можно оставить.',
             'HeraldOfThunder':'Вестник грома · 30 духа на обеих парах вместо «Измора». Убей атакой цель под шоком. Продолжай бить для разрядов. Уровень 13–14 по ловкости.',
         }[name]
     assert len(upgrades)==1
@@ -269,8 +279,10 @@ def progression(doc):
 
 def finalize(site, entry):
     route=route_data('hybrid-path.json')
+    from atlas07 import VERSION, atlas_stage, extend_plan
+    budget_route=route_data('hybrid-budget.json')
     final=route_data('hybrid-peak.json')
-    entry['budget'].update(nodes=route['nodes'][:110],edges=[e for e in route['edges'] if max(e)<=110])
+    entry['budget'].update(nodes=budget_route['nodes'],edges=budget_route['edges'])
     entry['peak'].update(nodes=final['nodes'],edges=final['edges'])
     act = entry['stages'][5]
     entry['peak']['stats'][0]='65 518 → 81 672'
@@ -295,23 +307,28 @@ def finalize(site, entry):
         stage=entry['stages'][i]
         rotation(stage,level)
         if level==90:
-            stage['goal']='07-200 · 110 очков, 8 Восхождения, три самоцвета и 142 духа. Оставь «Вестник грома» и «Шок и трепет» на обеих парах. Дерево повторяет первые 110 шагов 07. Сохрани Иш и «Эффективность II», оставь пятыми «Возвышенные заряды». Для «Часа нужды» 19 нужно 114 силы.'
+            stage['goal']='07-200 · 110 очков, 8 Восхождения, три самоцвета и 142 духа. Сравнительный профиль PoB. Шаги 103–105 отличаются от основного маршрута. Если сохраняешь защиту и «Оздоровление», продолжай 07. Сохрани Иш и «Эффективность II», оставь пятыми «Возвышенные заряды». Для «Часа нужды» 19 нужно 114 силы.'
         else:
             stage['goal']=('07-max · 123 очка, 8 Восхождения и 142 духа. Оставь «Вестник грома» и LB. Замени «Час нужды» на «Истощающее присутствие», '
                            'а «Возвышенные заряды» на «Свирепость III» в X. На амулете нужна «Чакра мысли», в дереве — «Призма убеждений» с +3 к «Потрошению».')
+        for field in ('boss','clear','goal','spiritOrder'):
+            stage[field]=controls(stage[field])
     for stage in entry['stages'][4:]:
         stage['gear'][1][2]+=' · '+SWORD
+    maps['t12']=atlas_stage(maps)
+    entry['intro']=INTRO+' На Т12–Т13 включи «Оздоровление» и проверь, что «Потрошение» всегда возвращает комплект I.'
+    entry['traits']=[entry['traits'][0], 'Добудь заряды попаданием «Наступления». Привязку каждого боевого умения к оружию проверь в игре вручную.']
     for file,level in [('07.build',64),('07-200.build',90),('07-max.build',100)]:
         path=site/'plans'/file
         doc=json.loads(path.read_bytes())
         basic=level==64
-        doc['name']={64:'07 · Гибридный потрошитель · 3.8',90:'07-200 · Гибридный потрошитель · 90',100:'07-max · Гибридный потрошитель · 100'}[level]
+        doc['name']={64:'07 · Гибридный потрошитель · '+VERSION,90:'07-200 · Гибридный потрошитель · 90',100:'07-max · Гибридный потрошитель · 100'}[level]
         if file=='07.build':
             doc['passives']=route['passives']
         elif level==90:
             # Keep the jewel recommendations attached to their physical socket IDs.
             notes={p['id']:p['additional_text'].partition(chr(10))[2] for p in doc['passives'] if p['id'].startswith('jewel_slot')}
-            doc['passives']=[p.copy() for p in route['passives'][:110]+route['passives'][-8:]]
+            doc['passives']=[p.copy() for p in budget_route['passives']]
             for point in doc['passives']:
                 if point['id'] in notes:
                     point['additional_text']=point['additional_text'].splitlines()[0]+'\n'+notes[point['id']]
@@ -320,23 +337,15 @@ def finalize(site, entry):
         if basic:
             progression(doc)
             doc['link']='https://xavoks-oura.jo3.org/poe2/#07/7/skills'
-            prefix=('07 · 3.8 · На 76-м против толпы — RB → LT+X → X. На одиночной цели хватит RB → X. '
-                    'Клич на обеих парах. В RB четвёртым «Поиск уязвимости», в X пятыми «Возвышенные заряды». '
-                    'С 66-го оставь Иш, «Эффективность II», «Вестник грома» и LB. С 76-го вложи «Возвышенное проклятие» в «Богохульство». Сохрани 6 очков Восхождения. ')
         else:
             doc['skills']=setup(level)[2]
-            prefix=f'{level}-й уровень · '+('110 очков, 8 Восхождения. ' if level==90 else '123 очка, 8 Восхождения. ')+'Нужно 142 духа. На обеих парах включи «Вестник грома». При 50 Славы нажми LB между сериями за 48 маны. На одиночной цели можно заменить вестника на «Измор». На X оставь Иш четвёртой, возьми «Эффективность II». '
-        if basic:
-            prefix+='На 99 очках возьми от шага 80 ветку 86–88 и 98 «Спагеттификация». Гнёзда на 49, 65 и 110. '
-        else:
-            prefix+='В толпе нажми LT+X после удачного RB и сразу X. '
-        if level==90:
-            prefix+='Сохрани первые 110 очков 07, гнёзда 49, 65 и 110. '
-        example=76 if basic else level
-        pair=sum(COST[example][:2])
-        doc['description']=(prefix+'Только II — RB. Только I — X, Y, LT+RB. Попади RB, дождись зарядов, нажми X и дай серии закончиться. '
-                            f'На {example}-м в примере нужно {pair} маны на RB и X. LT+RB по желанию один раз перед боем с боссом. '+SWORD+
-                            ' Включи постоянные эффекты на обеих парах, «Отчаяние» вложи в «Богохульство». Держи ману выше 35%.')
+            extra=('У 07-200 на 110 очков шаги 103–105 отличаются от 07 версии 3.9. Сверь дерево перед переходом. Гнёзда на 49, 65 и 110. ' if level==90 else '123 очка. ')
+            pair=sum(COST[level][:2])
+            doc['description']=(f'{level}-й уровень · '+extra+'8 Восхождения, 142 духа. Раскладка профиля PoB. Только II — RB. Только I — X, Y, LT+RB, LT+X и LB. '
+                                'Постоянные эффекты включи на обеих парах. Вложи «Отчаяние» в «Богохульство». При 50 Славы нажми LB между сериями. '
+                                f'В толпе нажми LT+X после удачного RB и сразу X. На RB и X вместе нужно {pair} маны. '+SWORD)
+        if not basic:
+            doc['description']=controls(doc['description'])
         for item in list(doc['inventory_slots']):
             slot=item['inventory_id']
             lo,hi=item.get('level_interval',[1,100])
@@ -365,6 +374,8 @@ def finalize(site, entry):
             if slot=='Weapon1' and hi>=65:
                 item['additional_text']+=('\nПотрошение · С 65-го «Сияние Иш» в четвёртое гнездо на X. Урон хаосом от X может наложить шок.' if basic else
                                           '\nПотрошение · «Сияние Иш» в четвёртом гнезде позволяет наложить шок уроном хаосом. После убийства атакой врага под шоком следующие удары запускают Вестника грома.')
+        if basic:
+            extend_plan(doc, maps['t12'], SLOTS)
         path.write_bytes(pack(doc))
         if file=='07.build':
             (site/'witch'/file).write_bytes(path.read_bytes())

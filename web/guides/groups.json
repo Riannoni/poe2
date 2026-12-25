@@ -56,5 +56,8 @@
   "Поиск уязвимости": "SupportIntFindWeakness",
   "Славная резня": "SupportGloriousCarnage",
   "Тяжёлые снаряды II": "SupportHeavyProjectiles",
-  "Свирепый клич": "SupportRagingCry"
+  "Свирепый клич": "SupportRagingCry",
+  "Губительное прикосновение": "SupportWitheringTouch",
+  "Разъярение II": "SupportRageforged",
+  "Очищающее пламя": "SupportScouringFlame"
 }

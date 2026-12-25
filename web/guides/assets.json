@@ -738,5 +738,17 @@
   "ItemLuxuriousSlippers.webp": [
     "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
     "419ad8cb499dc69723a560e28927a41a6b2af635994e0e2dce8281fa6014f8d8"
+  ],
+  "SupportWitheringTouch.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/witheringtouchsupport.webp",
+    "0e8423bca2f93abd5ad32fd9787fd474bbc2e8b34938c2165586086c5dc5beaf"
+  ],
+  "SupportRageforged.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/rageforgedsupport.webp",
+    "2d4297ea61fe77b4147013b5b577d9912e1b6e9499135371720f4026974b7c54"
+  ],
+  "SupportScouringFlame.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/expeditionscouringflame.webp",
+    "1b381be6c43c0665131a1c22d8fe6e316aa5b3c5bdc96ea521ba23de822f464e"
   ]
 }
