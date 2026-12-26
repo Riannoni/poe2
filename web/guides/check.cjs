@@ -218,6 +218,16 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.match(await txt('#skills'),/Уязвимость к стихиям/);
      assert.match(await txt('#skills'),/Власть молний/);
      assert.match(await txt('#skills'),/168 . 169/);
+     assert.match(await txt('#skills'),/Третье гнездо оставь пустым/);
+     const links = await page.$$eval('#skills article.skill',els=>Object.fromEntries(els.map(e=>[
+       e.querySelector('h3 span').firstChild.textContent.trim(),
+       Array.from(e.querySelectorAll('li span'),el=>el.textContent.trim())
+     ])));
+     assert.deepEqual(links['Час нужды'],['Ускорение перезарядки II','Знамение Утреда']);
+     assert.deepEqual(links['Слияние стихий'],['Мастерство молнии','Ясность ума I']);
+     assert.deepEqual(links['Богохульство'],['Уязвимость к стихиям','Увеличенная область II','Мастерство холода']);
+     assert.equal(links['Разрывающий рывок'].length,4);
+     assert.equal(links['Шок и трепет'].length,4);
      assert.match(await txt('#gear'),/Brimstone Skewer/);
      assert.match(await txt('#jewels'),/Honour Creed/);
      assert.match(await txt('#jewels'),/Eagle Ruin/);

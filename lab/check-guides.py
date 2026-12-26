@@ -48,7 +48,10 @@ def validate_comparison(folder):
             skill = by_id.pop(key.lower())
             if meta:
                 assert gems[1].get('nameSpec') in ('Despair', 'Vulnerability', 'Elemental Weakness')
-                assert not skill['support_skills']
+                if code == '10':
+                    assert [s['id'] for s in skill['support_skills']] == [g.get('gemId') for g in gems[2:]]
+                else:
+                    assert not skill['support_skills']
                 continue
             assert len(skill['support_skills']) == len(gems)-1 <= 5
             assert len({g['id'] for g in skill['support_skills']}) == len(skill['support_skills'])
@@ -115,7 +118,7 @@ def validate_storm(folder, entry, groups, assets, check_tree):
         assert len(stage['runes']) == 6 and stage['spirit'] == '168 / 169'
         assert stage['stats']['SpiritUnreserved']==1 and stage['stats']['Spirit']==169
         assert stage['stats']['ManaCost'] == (253 if i==0 else 270)
-        assert stage['stats']['AverageDamage'] == (27925 if i==0 else 35423)
+        assert stage['stats']['AverageDamage'] == (28391 if i==0 else 36002)
         assert plan['link'].endswith(f'#10/{i+1}/tree')
         assert len(stage['gear'])==10 and len(stage['gems'])==len(slots)
         inventory = {g['inventory_id']:g['additional_text'] for g in plan['inventory_slots']}
@@ -155,6 +158,11 @@ def validate_storm(folder, entry, groups, assets, check_tree):
         assert '50% increased Attack Damage against Rare or Unique Enemies' in items['80']
         assert 'Honour Creed' in items['940'] and 'Eagle Ruin' in items['501']
         assert cards['SkillGemEviscerate']==['Власть молний','Бой вплотную II','Разъярение II','Стихийное оружие II','Возвышенные заряды']
+        assert cards['SkillGemTimeOfNeed'] == ['Ускорение перезарядки II', 'Знамение Утреда']
+        assert cards['SkillGemElementalConflux'] == ['Мастерство молнии', 'Ясность ума I']
+        assert cards['SkillGemBlasphemy'] == ['Уязвимость к стихиям', 'Увеличенная область II', 'Мастерство холода']
+        assert cards['SkillGemRendingDash'] == ['Эффективность I', 'Ускорение перезарядки II', 'Быстрые атаки II', 'Власть молний']
+        assert cards['SkillGemShockAndAwe'] == ['Продление II', 'Славная резня', 'Концентрация стихий', 'Стихийное оружие II']
         assets.update(cards)
         assert all(n in groups for links in cards.values() for n in links)
         skills = [s for s in xml.findall('Skills/SkillSet/Skill') if not s.get('source') and s.get('enabled')!='false']
@@ -166,10 +174,15 @@ def validate_storm(folder, entry, groups, assets, check_tree):
             assert (skill.get('set1'),skill.get('set2')) == hands[gem.get('nameSpec')]
             key = gem.get('gemId')
             if gem.get('nameSpec')=='Blasphemy':
-                assert cards.pop(key.rsplit('/',1)[1]) == ['Уязвимость к стихиям']
-                assert len(links)==1 and links[0].get('nameSpec')=='Elemental Weakness'
-                assert native.pop(links[0].get('gemId'))['support_skills']==[]
+                curse,*supports = links
+                assert curse.get('nameSpec')=='Elemental Weakness'
+                assert [g.get('nameSpec') for g in supports] == ['Magnified Area II','Cold Mastery']
+                planned = native.pop(curse.get('gemId'))['support_skills']
+                assert [g['id'] for g in planned] == [g.get('gemId') for g in supports]
+                assert cards.pop(key.rsplit('/',1)[1])[1:] == [g['additional_text'] for g in planned]
                 continue
+            if gem.get('nameSpec') in ('Time of Need', 'Rending Dash'):
+                assert (gem.get('level'),gem.get('quality')) == ('15','20')
             if gem.get('nameSpec')=='Eviscerate':
                 assert gem.get('level')==('19' if i==0 else '20')
             if gem.get('nameSpec')=='Herald of Thunder':

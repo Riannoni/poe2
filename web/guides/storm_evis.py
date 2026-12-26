@@ -8,7 +8,7 @@ from lich_loadout import SLOTS, SWAP, pack
 from storm_final_skills import BOSS, CLEAR, SPIRIT, SPIRIT_ORDER, skills
 
 UI = Path(__file__).parent
-LAB = UI.parents[1] / 'lab/results/v4.0'
+LAB = UI.parents[1] / 'lab/results/v4.1'
 TITLE = 'Грозовой потрошитель'
 STEPS = [
     ('Переход', '85–89', '10.build', 85, 'На 105 очках закончи ветку «Общая электрификация». До 90-го играй с «Потрошением» 18/20 или 19/20.'),
@@ -67,9 +67,9 @@ def storm_guide(site):
                            goal=goal, treeHint=SWITCH, clear=CLEAR, boss=BOSS, skills=cards, gear=gear,
                            gems=jewels, flasks=FLASKS, runes=RUNES, stats=stats))
         plan = json.loads((site/'plans/07-200.build').read_text())
-        plan.update(name=f'10 · {TITLE} · 4.0 · {label}',
+        plan.update(name=f'10 · {TITLE} · 4.1 · {label}',
                     description=f'{n} обычных очков, 8 Восхождения. '+goal+' '+SWITCH+
-                    ' II только A. I только X, Y, L2, R2. На обеих парах 168 духа. Вложи «Уязвимость к стихиям» в «Богохульство» вручную. Вестник грома 13/20. Час нужды и Слияние стихий включены. Проверь наборы оружия в умениях.',
+                    ' II только A. I только X, Y, L2, R2. На обеих парах 168 духа. Вложи «Уязвимость к стихиям» в «Богохульство» вручную. Вестник грома 13/20. В «Часе нужды» третье гнездо пустое. «Ясность ума I» поставь в «Слияние стихий».',
                     link=f'https://xavoks-oura.jo3.org/poe2/#10/{i+1}/tree',
                     passives=path['passives'][:n]+path['passives'][-8:], skills=links)
         for obj in plan['inventory_slots']:

@@ -60,5 +60,7 @@
   "Губительное прикосновение": "SupportWitheringTouch",
   "Разъярение II": "SupportRageforged",
   "Очищающее пламя": "SupportScouringFlame",
-  "Уязвимость к стихиям": "SkillGemElementalWeakness"
+  "Уязвимость к стихиям": "SkillGemElementalWeakness",
+  "Мастерство холода": "SupportIntColdMastery",
+  "Знамение Утреда": "SupportUhtredsOmen"
 }

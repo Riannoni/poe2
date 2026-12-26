@@ -762,5 +762,13 @@
   "ItemSekhemaSandals.webp": [
     "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt06.webp",
     "25ab595ac207cfef1776b8e7ec2d11704e4139eea210bde46378a9b8478271fc"
+  ],
+  "SupportIntColdMastery.webp": [
+    "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/coldmasterysupport.webp",
+    "099a5e92ce0946a48f608ee4d18c46dca505fdedf97be25e0a0accd184a9c0fc"
+  ],
+  "SupportUhtredsOmen.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUhtredStandard.webp",
+    "5534b3a293208cf70d1ec12afcb0ccf4a76978d96df6936ff82e82ab89d6ac9b"
   ]
 }

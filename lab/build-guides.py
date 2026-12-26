@@ -258,7 +258,7 @@ def main():
         shutil.copyfile(path,site/'v2/maximum'/path.name)
     for level in (85, 90, 95):
         filename = f'Storm-{level}.xml'
-        shutil.copyfile(current.parent/'v4.0'/filename, site/'v2/budget'/filename)
+        shutil.copyfile(current.parent/'v4.1'/filename, site/'v2/budget'/filename)
     comparison = ROOT/'lab/results/v2.8'
     from comparison import render_comparison
     shutil.copytree(UI/'compare', site/'compare')
