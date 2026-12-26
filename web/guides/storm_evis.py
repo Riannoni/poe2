@@ -1,123 +1,90 @@
-"""One storm progression. Use the same XML for skill cards and game plan IDs."""
-from copy import deepcopy
+"""Generate all three milestones from the same Lich respec and native PoB profiles."""
 import json
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-from lich_loadout import KEY, NAMES, SLOTS, SWAP, pack
+from atlas07 import EQUIPMENT
+from lich_loadout import SLOTS, SWAP, pack
+from storm_final_skills import BOSS, CLEAR, SPIRIT, SPIRIT_ORDER, skills
 
 UI = Path(__file__).parent
-LAB = UI.parents[1] / 'lab/results'
-TITLES = {**NAMES, 'Rending Dash':'Разрывающий рывок','Elemental Conflux':'Слияние стихий',
-          'Elemental Armament II':'Стихийное оружие II'}
-BUTTON = {**KEY, 'Rending Dash':'Y'}
+LAB = UI.parents[1] / 'lab/results/v4.0'
 TITLE = 'Грозовой потрошитель'
 STEPS = [
-    ('Первые карты','66–89','10.build','Storm-66.xml',29,86,52,'145 / 148'),
-    ('Эндгейм','90+','10-90.build','Storm-90.xml',35,125,52,'140 / 145'),
-    ('Максимум','90+','10-target.build','Storm-90-Target.xml',30,132,44,'140 / 145'),
+    ('Переход', '85–89', '10.build', 85, 'На 105 очках закончи ветку «Общая электрификация». До 90-го играй с «Потрошением» 18/20 или 19/20.'),
+    ('Т15', '90–94', '10-90.build', 90, 'На 106–107 возьми «Предел разрушения», на 108–110 «Неистовство». С 90-го подними «Потрошение» до 20/20.'),
+    ('Финал', '95+', '10-target.build', 95, 'Продолжай с первого пропущенного шага. На 111–113 возьми «Внутреннюю веру», на 114–115 «Жизнь из смерти».'),
 ]
-GOALS = [
-    'Пробный переход с 07 при 80 обычных очках и 4 очках Восхождения. Нужен второй редкий меч. В модели он равен первому. Если второго меча ещё нет, продолжай играть гибридом.',
-    'Два меча с +4 к ближнему бою, амулет +3 и три самоцвета. Собери 110 обычных очков, 8 Восхождения и 140 духа. Проверь 200 интеллекта на первой паре.',
-    'Открой четвёртое гнездо только с готовыми самоцветами. Сначала собери «Манию величия» с обоими нужными узлами и проверь запас маны, затем ставь Призму +3.',
+SWITCH = ('Сравни с основным 07 версии 3.9 по числу обычных очков. Возвращай очки с концов веток. '
+          'На старом шаге 96 смени силу на интеллект, это новый шаг 65. Сними В6 «Вечная жизнь» и В5 перед ней. '
+          'От старта Лича возьми два независимых узла по 20% щита. Сохрани «Разрыв души».')
+FLASKS = ['Совершенный флакон жизни · Используй при потере здоровья даже под щитом.',
+          'Совершенный флакон маны · Не допускай падения маны ниже 35%.',
+          'Оберег от яда · Вариант в PoB — Arakaali’s Gift.',
+          'Оберег от заморозки · Вариант в PoB — Nascent Hope.',
+          'Оберег от кровотечения · Вариант в PoB — Sanguis Heroum. Проверь третью ячейку за награду акта II.']
+RUNES = [
+    ['Первый меч · Мучительный рассекатель', 'При переходе на молнию замени руну агонии Фенумы на руну охоты Фаррул. Она даёт 50% увеличения урона атак по редким и уникальным целям. Сначала проверь характеристики на обоих комплектах.'],
+    ['Второй меч · Brimstone Skewer', 'Оставь установленное ядро на 40% увеличения стихийного урона атаками. У самого меча ещё 97%. Сохрани оба меча с качеством 20%.'],
+    ['Перчатки · Dragon Grip', 'Идол кабана даёт 1 свирепость за попадание в ближнем бою. Он нужен в новых перчатках для «Разъярения II». Проверь гнездо перед заменой.'],
+    ['Сапоги · Pandemonium Slippers', 'Сохрани +11 духа. Если гнездо свободно и сопротивления закрыты, поставь большую руну железа на 18% защиты или безупречную на 20%. В расчёте стоит большая.'],
+    ['Шлем, нагрудник и комплект II', 'Сохрани текущие вставки и рунический барьер. Проверь по 75% всех четырёх сопротивлений на каждой паре. Если есть недобор, сначала закрой его. Оба «Зелёных бивня» остаются на II.'],
+    ['Солнечный амулет · Воля Вириди', 'Помазание на Doom Locket — разбавленный жидкий гнев → жидкая паранойя → жидкое отчаяние. Умения, поглотившие заряд ярости, получают 15% дополнительного урона молнией.'],
 ]
-TREE = [
-    'С базового 07 при 80 очках заменяются 29 обычных узлов. Первые четыре очка Восхождения оставь. Сравнение ниже использует основной план 07 версии 3.8.',
-    'С грозового плана на 66-й сохрани первые 80 узлов. После переодевания на шагах 3–5 поменяй ловкость на интеллект, на 56 и 58 интеллект на силу. С 07-200 меняются 38 обычных узлов и последние 2 очка Восхождения. В конце возьми «Очерневшее сердце» вместо «Разрыва души».',
-    'С грозового этапа «Эндгейм» верни очки за шаг 101 и ветку 68 → 67 → 66. На этом дереве открой 66–69. Восхождение остаётся тем же. С 07-200 меняются 34 обычных узла и последние 2 очка Восхождения.',
-]
 
 
-def skills(profile, phase, rb, x, lb):
-    root = ET.parse(LAB/('v3.6' if not phase else 'v3.5/storm')/profile)
-    groups = {g[0].get('nameSpec'):g for g in root.findall('Skills/SkillSet/Skill')
-              if g.get('enabled')!='false' and not g.get('source')}
-    tips = {
-        'Engage': f'Только II. Попади двумя бивнями, проверь три заряда ярости. Расход {rb} маны.',
-        'Eviscerate': f'Только I. Одна серия стоит {x} маны. Живая молния выходит от самого X. '+
-            ('Не прерывай серию нажатием RB.' if phase else 'С пятым гнездом повысь «Эффективность» до II и поставь «Стихийное оружие II» перед «Живой молнией II».'),
-        'Rending Dash': 'Только I. Оставь для выхода из опасной зоны. У редкого меча нет «Прорыва сквозь реальность».',
-        'Blade Conduit':'Только I. По желанию перед боссом. '+('Поставь у цели вблизи.' if phase else 'Для проекции укажи цель правым стиком.'),
-        'Shock and Awe':f'Обе пары. При 50 Славы нажми между сериями. Усиление длится около 17,6 с и стоит {lb} маны.',
-        'Herald of Thunder':'Обе пары. Убей атакой цель под шоком, продолжай бить для разрядов. На одиночной цели можно заменить «Измором».',
-        'Elemental Conflux':'Обе пары. Усиление меняет стихию, максимальный удар приходится на фазу молнии.',
-        'Time of Need':'Обе пары. Для периодического восстановления и снятия проклятий и стихийных состояний.',
-    }
-    assert set(groups)==set(tips)
-    cards, plan = [], []
-    for name, hint in tips.items():
-        gem,*links=groups[name]
-        title,key=TITLES[name],BUTTON.get(name,'')
-        tip=f"Камень {gem.get('level')}/{gem.get('quality')}. {hint}"
-        supports=[dict(id=g.get('gemId'),additional_text=TITLES[g.get('nameSpec')]) for g in links]
-        plan.append(dict(id=gem.get('gemId'),additional_text=' · '.join(filter(None,[title,key,tip])),support_skills=supports))
-        cards.append(dict(name=title,key=key,id=gem.get('gemId').split('/')[-1],tip=tip,
-                          supports=[s['additional_text'] for s in supports]))
-    return cards, plan
-
-
-def equipment(source, phase):
-    gear=deepcopy(source['stages'][7 if phase else 5]['gear'])
-    if phase:
-        gear[0][2]='Cataclysm Bite · +4 к ближнему бою, 23% скорости атаки, 1–212 молнией, 69–127 огнём, 19–31 физического. Ядро душ Ситаквалотля.'
-        gear[1]=[gear[0][0],gear[0][1],'Cataclysm Fang · +4 к ближнему бою, 23% скорости атаки, 2–183 молнией, 41–71 огнём. Обязательно 9% эффективности затрат атак. Руна охоты Фаррул.',False]
-        gear[4][2]+=' Руна когтей Великого волка.'
-        gear[7][2]=gear[7][2].split(' С «Древней')[0]
-        for i in [7,8,9]:
-            gear[i][2]+=' Доведи качество до 20% Невральным катализатором. Регенерация указана до качества.'
-    else:
-        gear[0][2]='Honour Stinger · +4 к ближнему бою, 25% скорости атаки, 18–29 физического, 73–105 огнём, 6–89 молнией, 15% бонуса критического урона. Руна агонии Фенумы.'
-        gear[1]=[gear[0][0],gear[0][1],'Второй редкий меч с теми же свойствами. Руна охоты Фаррул. Сохрани «Благослонность» для гибрида 07.',False]
-    for k,slot in enumerate(('Weapon2','Offhand2')):
-        gear[k][2]+=' · Набор II · '+('«Зелёный бивень» с 16 ловкости для «Наступления».' if phase else SWAP[slot])
+def equipment():
+    gear = [[name, icon, desc, False] for name, icon, desc in EQUIPMENT]
+    gear[0][2] = gear[0][2].split(' · Руна')[0] + ' · Руна охоты Фаррул вместо Фенумы. · Набор II · ' + SWAP['Weapon2']
+    gear[1] = ['Имперский меч', 'ItemImperialSword',
+               'Brimstone Skewer · 20% качества, 1,81 атаки/с, +4 к ближнему бою · 97–131 физического урона, 3–158 молнией · 97% стихийного урона атаками и 40% от ядра · Похищает 9,24% физического урона в виде здоровья. · Набор II · ' + SWAP['Offhand2'], False]
+    gear[4] = ['Перчатки ваал', 'ItemVaalGloves',
+               'Dragon Grip · +2 к ближнему бою и 14% скорости атаки · +126 здоровья, +50 щита и 79% его увеличения · 18% увеличения шанса критического удара · Идол кабана для свирепости.', False]
+    gear[5] = ['Сандалии Сехемы', 'ItemSekhemaSandals',
+               'Pandemonium Slippers · +11 духа, 35% скорости движения · 113% увеличения щита · +42% холода, +17% молнии и +108 к порогу оглушения · Большая руна железа, если закрыты сопротивления.', False]
+    gear[7] = ['Солнечный амулет', 'ItemSolarAmulet',
+               'Doom Locket · +3 к ближнему бою, +58 духа суммарно · +53 щита, +31% огня · 19% полученного урона от ударов восполняется здоровьем · Помазание «Воля Вириди». Гнев → Паранойя → Отчаяние.', False]
     return gear
 
 
-def jewels(nodes, phase):
-    emerald=['Изумруд','ItemEmerald','11% урона атак, 3% скорости атак, 16% бонуса критического урона и 12% урона ударами по редким и уникальным целям.']
-    table={61419:emerald,22613:['Изумруд','ItemEmerald','10% урона атак, 3% скорости атак, 14% бонуса критического урона и 13% урона ударами по редким и уникальным целям.']}
-    if phase:
-        table={22613:['Сердце Колодца','ItemHeartOfTheWell','12% дополнительного урона молнией и 45% увеличения щита от нагрудника.'],
-               61419:[*emerald[:2],emerald[2]+' Следующее улучшение — Призма +2 к Потрошению.'],
-               31683:['Изумруд','ItemEmerald','11% урона атак, 3% скорости атак, 14% бонуса критического урона и 16% урона ударами по редким и уникальным целям.']}
-    if phase==2:
-        table={22613:['Сердце Колодца','ItemHeartOfTheWell','13% дополнительного урона молнией, 50% щита от нагрудника, 10% бонуса критического урона, 2% скорости атак.'],
-               61419:['Призма убеждений','ItemPrismOfBelief','Именно +3 к «Потрошению». Проверь ману после установки.'],
-               36130:table[31683],31683:['Мания величия','ItemMegalomaniac','Нужны одновременно Efficient Casting и Lightning Rod. Проверь обе пассивки конкретного экземпляра в PoB.']}
-    ids=[n[5] for n in nodes if n[0]=='Гнездо для самоцвета']
-    assert set(ids)==set(table)
-    return [table[k] for k in ids]
-
-
 def storm_guide(site):
-    paths=json.loads((UI/'storm-paths.json').read_text())
-    source=json.loads((site/'v2/guide-07.json').read_text())
-    stages=[]
-    for i,(label,level,file,profile,rb,x,lb,spirit) in enumerate(STEPS):
-        path=paths['target' if i==2 else 'main']
-        suffix='' if i else '66'
-        nodes,edges,passives=(path[k+suffix] for k in ('nodes','edges','passives'))
-        gear=equipment(source,i)
-        cards,links=skills(profile,i,rb,x,lb)
-        clear=f'Включи «Час нужды», «Слияние стихий» и «Вестник грома» на обеих парах. На II два бивня. Попади RB, дождись зарядов, нажми X один раз на I. Для RB → X оставь {rb+x} маны. LB при 50 Славы. Y для отхода.'
-        boss='Если рядом нет других врагов, смени Вестника на «Измор» за те же 30 духа. По желанию нажми LT+RB один раз. Дальше RB → X. «Живая молния II» в X останется активной.'
-        stages.append(dict(label=label,level=level,file=file,profile=profile,nodes=nodes,edges=edges,spirit=spirit,
-                           goal=GOALS[i],treeHint=TREE[i],clear=clear,boss=boss,skills=cards,gear=gear,gems=jewels(nodes,i)))
-        plan=json.loads((site/'plans/07-200.build').read_text())
-        plan.update(name=f"{file[:-6]} · {TITLE} · {label}",description=GOALS[i]+' '+clear+' '+boss+' '+TREE[i],
-                    link=f'https://xavoks-oura.jo3.org/poe2/#10/{i+1}/tree',passives=passives,skills=links)
+    path = json.loads((UI / 'storm-final-path.json').read_text())
+    gear = equipment()
+    jewels = []
+    for step, icon in zip(path['sockets'], ('HeartOfTheWell','Emerald','Sapphire','Emerald')):
+        name, desc = path['passives'][step-1]['additional_text'].splitlines()[1].split(' · ', 1)
+        jewels.append([name, 'Item' + icon, desc])
+    stages = []
+    for i, (label, level, file, lv, goal) in enumerate(STEPS):
+        n = lv + 20
+        profile = f'Storm-{lv}.xml'
+        cards, links = skills(LAB / profile)
+        stats = {x.get('stat'):round(float(x.get('value'))) for x in ET.parse(LAB / profile).findall('Build/PlayerStat')
+                 if x.get('stat') in ('AverageDamage','EnergyShield','Life','ManaCost','SpiritUnreserved','Spirit')}
+        assert (stats['Spirit'],stats['SpiritUnreserved']) == (169,1)
+        stages.append(dict(label=label, level=level, file=file, profile=profile, nodes=path['nodes'][:n],
+                           edges=[e for e in path['edges'] if max(e)<=n], spirit=SPIRIT, spiritOrder=SPIRIT_ORDER,
+                           goal=goal, treeHint=SWITCH, clear=CLEAR, boss=BOSS, skills=cards, gear=gear,
+                           gems=jewels, flasks=FLASKS, runes=RUNES, stats=stats))
+        plan = json.loads((site/'plans/07-200.build').read_text())
+        plan.update(name=f'10 · {TITLE} · 4.0 · {label}',
+                    description=f'{n} обычных очков, 8 Восхождения. '+goal+' '+SWITCH+
+                    ' II только A. I только X, Y, L2, R2. На обеих парах 168 духа. Вложи «Уязвимость к стихиям» в «Богохульство» вручную. Вестник грома 13/20. Час нужды и Слияние стихий включены. Проверь наборы оружия в умениях.',
+                    link=f'https://xavoks-oura.jo3.org/poe2/#10/{i+1}/tree',
+                    passives=path['passives'][:n]+path['passives'][-8:], skills=links)
         for obj in plan['inventory_slots']:
-            k=obj['inventory_id']
+            k = obj['inventory_id']
             if k in SLOTS:
-                row=gear[SLOTS.index(k)]
-                obj['additional_text']=row[0]+'\n'+row[2].split(' · Набор II · ')[0]
-            if not i and k in SWAP:
-                obj['additional_text']=SWAP[k]
+                row = gear[SLOTS.index(k)]
+                obj['additional_text'] = row[0]+'\n'+row[2].split(' · Набор II · ')[0]
+            elif k in SWAP:
+                obj['additional_text'] = SWAP[k]
+            elif k=='Flask1':
+                obj['additional_text'] = FLASKS[obj['slot_x']]
         (site/'plans'/file).write_bytes(pack(plan))
-    return dict(name=TITLE,origin='Ведьма',ascName='Лич',file=stages[0]['file'],stages=stages,
-                asc=paths['main']['asc'],trials=paths['main']['trials'],style='Два редких меча · молнии от X',
-                intro='Потрошение бьёт двумя редкими мечами. «Живая молния II» выпускает сферы от самой атаки, «Вестник грома» добавляет разряды при зачистке.',
-                defense='Держи ману выше 35% и дай щиту восстановиться между группами. Для отхода сохрани рывок на Y.',
-                traits=['Тот же цикл RB → X. Молнии от X работают и на боссе без прислужников.',
-                        'Нужны два сильных меча. Теряешь бесплатный рывок, часть щита и взрывы «Разрыва души» в эндгейме.'])
+    return dict(name=TITLE, origin='Ведьма', ascName='Лич', file=stages[0]['file'], stages=stages,
+                asc=path['asc'], trials=path['trials'], style='Два меча · молния · без Вечной жизни',
+                intro='Лич для Т15. «Наступление» набирает заряды, «Потрошение» тратит их на серию двумя мечами. «Разрыв души» и «Вестник грома» помогают чистить группы.',
+                defense='Два малых узла щита бери прямо от старта Лича. Из-за «Бездушной формы» и «Крепкого барьера» 15% урона обходит щит. Лечись флаконом при активном щите. Держи ману выше 35%.',
+                traits=['Восстановление здоровья работает под щитом. «Час нужды» и «Вестник грома» помещаются вместе.',
+                        'Остаётся 1 дух. При смене оружия следи за аурами и проверяй, что X возвращает оба редких меча.'])

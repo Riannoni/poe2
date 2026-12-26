@@ -30,7 +30,7 @@ def validate_comparison(folder):
         assert data['ascendancy'] == asc
         points = data['passives']
         assert len(points) == len({p['id'] for p in points}) == 118
-        assert sum(p['id'].startswith('jewel_slot') for p in points[:110]) == 3
+        assert sum(p['id'].startswith('jewel_slot') for p in points[:110]) == (4 if code=='10' else 3)
         assert all(p['id'].startswith('Ascendancy' + asc) for p in points[-8:])
         profile = folder/'compare'/(code+'.xml')
         doc = ET.parse(profile)
@@ -47,7 +47,7 @@ def validate_comparison(folder):
             key = 'SkillGem' + main.get('nameSpec').replace(' ', '').replace("'", '')
             skill = by_id.pop(key.lower())
             if meta:
-                assert gems[1].get('nameSpec') in ('Despair', 'Vulnerability')
+                assert gems[1].get('nameSpec') in ('Despair', 'Vulnerability', 'Elemental Weakness')
                 assert not skill['support_skills']
                 continue
             assert len(skill['support_skills']) == len(gems)-1 <= 5
@@ -55,8 +55,8 @@ def validate_comparison(folder):
         assert not by_id
         if code == '10':
             assert profile.read_bytes() == (folder/'v2/budget/Storm-90.xml').read_bytes()
-            assert len(skills) == 8
-            assert {'Rending Dash','Elemental Conflux'} <= {s[0].get('nameSpec') for s in skills}
+            assert len(skills) == 9
+            assert {'Rending Dash','Elemental Conflux','Time of Need','Herald of Thunder','Blasphemy'} <= {s[0].get('nameSpec') for s in skills}
         if code in ('01','06','07'):
             assert profile.read_bytes() == (folder/'v2/budget'/f'{code}-budget.xml').read_bytes()
     assert plans['06']['passives'][-8:] == plans['07']['passives'][-8:]
@@ -84,30 +84,38 @@ def validate_comparison(folder):
 
 
 def validate_storm(folder, entry, groups, assets, check_tree):
-    routes = json.loads((Path(__file__).resolve().parents[1]/'web/guides/storm-paths.json').read_bytes())
+    routes = json.loads((Path(__file__).resolve().parents[1]/'web/guides/storm-final-path.json').read_bytes())
     assert entry['file'] == '10.build' and len(entry['stages']) == 3
-    assert len(entry['asc']) == 4 and entry['trials'] == routes['main']['trials']
+    assert len(entry['asc']) == 4 and entry['trials'] == routes['trials']
+    slots = [43,53,78,93]
+    assert routes['sockets']==slots
     stages = [
-        ('10.build', 'Storm-66.xml', 66, 80, 4, [47,65]),
-        ('10-90.build', 'Storm-90.xml', 90, 110, 8, [47,65,96]),
-        ('10-target.build', 'Storm-90-Target.xml', 90, 110, 8, [47,65,69,97]),
+        ('10.build', 'Storm-85.xml', 85, 105, 8, slots),
+        ('10-90.build', 'Storm-90.xml', 90, 110, 8, slots),
+        ('10-target.build', 'Storm-95.xml', 95, 115, 8, slots),
     ]
     starts = {54447,23710}  # Witch and Lich start nodes are included in PoB.
     first_four = {26085,33141,33570,51142}
-    last_four = {2877,20772,28431,36696}
+    last_four = {39241,58751,62797,23352}
     hands = {'Engage':('false','true'), 'Eviscerate':('true','false'),
              'Rending Dash':('true','false'), 'Blade Conduit':('true','false'),
              'Time of Need':('true','true'), 'Herald of Thunder':('true','true'),
-             'Shock and Awe':('true','true'), 'Elemental Conflux':('true','true')}
+             'Shock and Awe':('true','false'), 'Elemental Conflux':('true','true'),
+             'Blasphemy':('true','true')}
     for i, (filename, profile, level, length, count, slots) in enumerate(stages):
         stage = entry['stages'][i]
-        assert (stage['file'],stage['profile'],stage['level']) == (filename,profile,'66–89' if level==66 else '90+')
+        assert (stage['file'],stage['profile'],stage['level']) == (filename,profile,('85–89','90–94','95+')[i])
         assert all(stage[key] for key in ('label','clear','boss','goal'))
-        route = routes['target' if i==2 else 'main']
-        suffix = '66' if level==66 else ''
-        assert stage['nodes'] == route['nodes'+suffix] and sorted(stage['edges']) == sorted(route['edges'+suffix])
-        plan = check_tree(stage, filename, length, entry['trials'][:count])
-        assert [p['id'] for p in plan['passives']] == [p['id'] for p in route['passives'+suffix]]
+        assert stage['nodes'] == routes['nodes'][:length]
+        assert sorted(stage['edges']) == sorted(e for e in routes['edges'] if max(e)<=length)
+        plan = check_tree(stage, filename, length, entry['trials'])
+        assert plan['passives'] == routes['passives'][:length] + routes['passives'][-8:]
+        assert plan['passives'][-4]['id']=='AscendancyWitch3Small7'
+        assert plan['passives'][-3]['id']=='AscendancyWitch3Small9'
+        assert len(stage['runes']) == 6 and stage['spirit'] == '168 / 169'
+        assert stage['stats']['SpiritUnreserved']==1 and stage['stats']['Spirit']==169
+        assert stage['stats']['ManaCost'] == (253 if i==0 else 270)
+        assert stage['stats']['AverageDamage'] == (27925 if i==0 else 35423)
         assert plan['link'].endswith(f'#10/{i+1}/tree')
         assert len(stage['gear'])==10 and len(stage['gems'])==len(slots)
         inventory = {g['inventory_id']:g['additional_text'] for g in plan['inventory_slots']}
@@ -132,7 +140,7 @@ def validate_storm(folder, entry, groups, assets, check_tree):
         jewels = {int(x.get('nodeId')):x.get('itemId') for x in spec.findall('Sockets/Socket')}
         assert set(jewels) == {stage['nodes'][j-1][5] for j in slots}
         kinds = {'ItemEmerald':'Emerald','ItemHeartOfTheWell':'Heart of the Well',
-                 'ItemPrismOfBelief':'Prism of Belief','ItemMegalomaniac':'Megalomaniac'}
+                 'ItemSapphire':'Sapphire'}
         for j, (name, icon, text) in zip(slots, stage['gems']):
             item = items[jewels[stage['nodes'][j-1][5]]]
             assert kinds[icon] in item.splitlines(), (filename,j,name)
@@ -141,18 +149,31 @@ def validate_storm(folder, entry, groups, assets, check_tree):
                                        if x.get('name') in ('Weapon 1 Swap','Weapon 2 Swap')}
         cards = {g['id']:g['supports'] for g in stage['skills']}
         keys = {g['id']:g['key'] for g in stage['skills'] if g['key']}
-        assert keys == {'SkillGemEngage':'RB','SkillGemEviscerate':'X','SkillGemRendingDash':'Y',
-                        'SkillGemBladeConduit':'LT+RB','SkillGemShockAndAwe':'LB'}
+        assert keys == {'SkillGemEngage':'A','SkillGemEviscerate':'X','SkillGemRendingDash':'Y',
+                        'SkillGemBladeConduit':'L2','SkillGemShockAndAwe':'R2'}
+        assert 'Brimstone Skewer' in items['81'] and '40% increased Elemental Damage with Attacks' in items['81']
+        assert '50% increased Attack Damage against Rare or Unique Enemies' in items['80']
+        assert 'Honour Creed' in items['940'] and 'Eagle Ruin' in items['501']
+        assert cards['SkillGemEviscerate']==['Власть молний','Бой вплотную II','Разъярение II','Стихийное оружие II','Возвышенные заряды']
         assets.update(cards)
         assert all(n in groups for links in cards.values() for n in links)
         skills = [s for s in xml.findall('Skills/SkillSet/Skill') if not s.get('source') and s.get('enabled')!='false']
         native = {s['id']:s for s in plan['skills']}
-        assert len(cards)==len(stage['skills'])==len(native)==len(plan['skills'])==len(skills)==8
+        assert len(cards)==len(stage['skills'])==len(native)==len(plan['skills'])==len(skills)==9
         assert {s[0].get('nameSpec') for s in skills} == hands.keys()
         for skill in skills:
             gem,*links = [g for g in skill.findall('Gem') if g.get('enabled')!='false']
             assert (skill.get('set1'),skill.get('set2')) == hands[gem.get('nameSpec')]
             key = gem.get('gemId')
+            if gem.get('nameSpec')=='Blasphemy':
+                assert cards.pop(key.rsplit('/',1)[1]) == ['Уязвимость к стихиям']
+                assert len(links)==1 and links[0].get('nameSpec')=='Elemental Weakness'
+                assert native.pop(links[0].get('gemId'))['support_skills']==[]
+                continue
+            if gem.get('nameSpec')=='Eviscerate':
+                assert gem.get('level')==('19' if i==0 else '20')
+            if gem.get('nameSpec')=='Herald of Thunder':
+                assert gem.get('level')=='13' and gem.get('quality')=='20'
             supports = native.pop(key)['support_skills']
             assert [g['id'] for g in supports] == [g.get('gemId') for g in links], (filename,key)
             assert cards.pop(key.rsplit('/',1)[1]) == [g['additional_text'].split(' · ')[0] for g in supports], (filename,key)
@@ -179,7 +200,7 @@ def validate_catalog(folder, files, data):
         plan = json.loads((folder/path).read_bytes())
         points = plan['passives']
         assert len(points) == len({p['id'] for p in points}) == length+len(trials), path
-        assert len(trials) == (4 if filename == '10.build' else 8)
+        assert len(trials) == 8
         for i,(p,name) in enumerate(zip(points[length:],trials),1):
             assert p['id'].startswith('Ascendancy' + plan['ascendancy'])
             assert p['additional_text'].splitlines()[0] == f'В{i} · {name}', (path,i)

@@ -1,0 +1,66 @@
+"""Skills for the two-sword Lich. Share sockets between the guide and the native plan."""
+from xml.etree import ElementTree as ET
+
+from lich_loadout import NAMES
+
+TITLES = {
+    **NAMES, 'Rending Dash': 'Разрывающий рывок', 'Elemental Conflux': 'Слияние стихий',
+    'Elemental Armament II': 'Стихийное оружие II', 'Rageforged II': 'Разъярение II',
+    'Clarity I': 'Ясность ума I', 'Elemental Focus': 'Концентрация стихий',
+    'Elemental Weakness': 'Уязвимость к стихиям',
+}
+KEYS = {'Engage': 'A', 'Eviscerate': 'X', 'Rending Dash': 'Y', 'Blade Conduit': 'L2', 'Shock and Awe': 'R2'}
+SPIRIT = '168 / 169'
+SPIRIT_ORDER = (
+    'На обеих парах включи «Богохульство» с «Уязвимостью к стихиям» (50), «Час нужды» с «Ясностью ума I» (36) '
+    'и «Слияние стихий» (55). Итого 141 духа. Для карт добавь «Вестник грома» (27). '
+    'С полным деревом занято 168 из 169. Если духа меньше, сначала отключи вестника, затем сними «Ясность ума I». '
+    'Проверь значки после смены оружия.'
+)
+CLEAR = (
+    'На II оставь только A. Попади двумя «Зелёными бивнями», дождись зарядов ярости и один раз нажми X. '
+    'Проверь, что X вернул пару I. Дай серии закончиться. При 50 Славы нажми R2 между сериями. '
+    'Для отхода оставь Y. Все четыре постоянных умения включи на I и II.'
+)
+BOSS = (
+    'Подойди вплотную, чтобы босс попал под проклятие. По желанию поставь L2 у его ног, затем повторяй A → X. '
+    'На одиночном боссе без прислужников заряды вестника не пополняются. На A → X оставь 289 маны с камнем X уровня 18, 305 с уровнем 19 и 322 с уровнем 20.'
+)
+TIPS = {
+    'Engage': 'Только II. Попадание двумя бивнями даёт три заряда ярости. Расход 52 маны. При промахе подойди ближе и повтори A. Во время X дождись конца серии.',
+    'Eviscerate': 'Только I. Сними отметку II. Два меча по +4, амулет +3 и перчатки +2 дают суммарно +13. На 84-м подними камень до 19 (итог 32), на 90-м до 20 (итог 33). Пока нет нужного камня, оставь 18/20. При нехватке маны временно замени «Разъярение II» на «Эффективность II».',
+    'Rending Dash': 'Только I. Поставь на Y вместо «Прорыва сквозь реальность» от старого меча. Расход 115 маны. Если рывок добил врага и уже есть заряды, сразу жми X.',
+    'Blade Conduit': 'Только I. Умение создаёт заряженную землю вокруг тебя. Подойди к боссу, нажми L2 один раз и начни серию. Расход 72 маны. «Астральная проекция» не нужна.',
+    'Shock and Awe': 'Только I. Когда накопится 50 Славы, нажми R2 между сериями. Расход 48 маны.',
+    'Blasphemy': 'Обе пары. Вручную вложи «Уязвимость к стихиям» 18/20 вместо «Отчаяния». Убери остальные поддержки из старой связки. Проклятие действует на врагов рядом.',
+    'Time of Need': 'Обе пары. Лечит и снимает проклятия и стихийные состояния. Оставь «Ясность ума» на I ступени. Третье гнездо оставь свободным для экономии духа.',
+    'Elemental Conflux': 'Обе пары. Бонус к урону меняет стихию по кругу. Для обычной зачистки не жди фазы молнии.',
+    'Herald of Thunder': 'Обе пары. Оставь уровень 13 при 102 ловкости. Для 14 нужно 103. Убей атакой цель под шоком, затем продолжай бить для разрядов. «Концентрацию стихий» ставь сюда, чтобы X сохранил возможность накладывать шок.',
+}
+
+
+def skills(profile):
+    """Read the exact active gem groups from the final PoB profile."""
+    groups = {g[0].get('nameSpec'): g for g in ET.parse(profile).findall('Skills/SkillSet/Skill')
+              if not g.get('source') and g.get('enabled') != 'false'}
+    assert groups.keys() == TIPS.keys(), groups.keys() ^ TIPS.keys()
+    cards, plan = [], []
+    for name, hint in TIPS.items():
+        group = groups[name]
+        sets = (group.get('set1'), group.get('set2'))
+        assert sets == ('false' if name == 'Engage' else 'true',
+                        'false' if name in KEYS and name != 'Engage' else 'true'), (name, sets)
+        gem, *links = [g for g in group.findall('Gem') if g.get('enabled') != 'false']
+        title, key = TITLES[name], KEYS.get(name, '')
+        tip = f"Камень {gem.get('level')}/{gem.get('quality')}. {hint}"
+        supports = [TITLES[g.get('nameSpec')] for g in links]
+        cards.append(dict(name=title, key=key, id=gem.get('gemId').split('/')[-1], tip=tip, supports=supports))
+        if name == 'Blasphemy':
+            # BuildPlanner lists the curse separately. The player inserts it into the meta gem.
+            gem, = links
+            assert gem.get('nameSpec') == 'Elemental Weakness'
+            title, links = supports[0], []
+            tip = 'Вручную вложи в «Богохульство» вместо «Отчаяния». Оба камня 18/20. Включи на I и II.'
+        plan.append(dict(id=gem.get('gemId'), additional_text=' · '.join(filter(None, [title, key, tip])),
+                         support_skills=[dict(id=g.get('gemId'), additional_text=TITLES[g.get('nameSpec')]) for g in links]))
+    return cards, plan

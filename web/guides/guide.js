@@ -47,7 +47,7 @@ const pane=byId('popup'),endgame=7,repo='https://github.com/Riannoni/poe2';
 let tipTimer,index,hero,chapter,code,nodes,edges,points,stage,selected,dagger,peak,maps,kit,budget;
 let requestId=0,current='overview',zoom=1,slot=0,sections=[];
 const cache=new Map();
-const pointsKey=()=>code==='10'?'10.'+chapter+'.points':code+(code==='07'&&peak?'.max37':code==='07'&&budget?'.budget37':peak?'.max26':budget?'.budget27':maps?'.maps':code==='06'?'.pair':'')+'.points';
+const pointsKey=()=>code==='10'?'10.40.'+chapter+'.points':code+(code==='07'&&peak?'.max37':code==='07'&&budget?'.budget37':peak?'.max26':budget?'.budget27':maps?'.maps':code==='06'?'.pair':'')+'.points';
 const planFile=()=>code==='10'?stage.file:peak?hero.peak.file:budget?budget.file:maps?hero.respec:hero.file;
 const solo=id=>id==='08'||id==='09';
 const route=(anchor='',n=chapter,id=code)=>'#'+id+'/'+(solo(id)?8:n+1)+(anchor?'/'+anchor:'')+(maps&&id===code&&n===7?'&route=maps':'');
@@ -145,7 +145,7 @@ function install(){
 function calculator(){
  return `<details id="calculator"><summary>Калькулятор урона ${dagger?'кинжала':'меча'}</summary>
  <p>Введи числа из верхних строк одного оружия. Качество уже учтено. Если стихии нет, оставь её поле пустым.</p>
- <div id="numbers">${['Физический','Молния','Огонь','Холод',...(kit?['Хаос']:[]),'Атак в сек.'].map((l,i)=>'<label>'+l+'<input maxlength="20" value="'+(highMaps()?['84–155','7–159','','79–111','','1.81']:kit?(chapter>=4?['40–54','','','','115–319','1,45']:['45–75','1–20','','','','1,60']):['45–75','1–20','','','1,60'])[i]+'" placeholder="—"></label>').join('')}</div>
+ <div id="numbers">${['Физический','Молния','Огонь','Холод',...(kit?['Хаос']:[]),'Атак в сек.'].map((l,i)=>'<label>'+l+'<input maxlength="20" value="'+(code==='10'?['97–131','3–158','','','1,81']:highMaps()?['84–155','7–159','','79–111','','1.81']:kit?(chapter>=4?['40–54','','','','115–319','1,45']:['45–75','1–20','','','','1,60']):['45–75','1–20','','','1,60'])[i]+'" placeholder="—"></label>').join('')}</div>
  <output id="result"></output><small>Сумма до применения навыка, критов и общих бонусов. ${kit?'Учитывается добавленный хаос. Впиши характеристики одной руки без повторного добавления свойств.':'Урон хаосом сюда не входит.'}</small></details>`;
 }
 
@@ -242,25 +242,25 @@ function budgetOverview(){
 }
 function reaverIntro(){
  if(code==='10'){
-   const [hit,es,mana,info]=[
-     ['10 380','2 768','115','Четыре поддержки X. С пятым гнездом и «Эффективностью II» получается 12 274 за 89 маны на X. Даже так гибрид с Иш на старте карт сильнее.'],
-     ['37 768','4 673','160','Среднее по трём фазам «Слияния стихий». Удар меняется от 32 585 до 47 024. Запас маны при непрерывных атаках +83/с. С Призмой +2 получается 41 582 и +28/с, а с +3 на этом дереве уже −10/с.'],
-     ['45 705','4 708','162','Среднее по трём фазам, от 39 371 до 57 098. При непрерывных атаках остаётся +75 маны/с. Показатели зависят от точных свойств уникальных самоцветов.']
-   ][chapter];
-   return `<div class="stats"><div>Удар по боссу<b>${hit}</b></div><div>Щит<b>${es}</b></div><div>Мана на RB → X<b>${mana}</b></div></div>
-   <div class="callout">${info} ${jump('transition','Сравнить деревья')}</div>
-   <p class="hint">PoB · один удар одной рукой в начале боя. Срабатывания молний и вся серия в число не входят.</p>
-   <p><a class="link" href="#07/${chapter?8:7}/overview">Открыть гибрид 07 на этом этапе</a> · ${jump('links','Скачать PoB')}</p>`;
+   const stats=stage.stats, fmt=n=>n.toLocaleString('ru-RU');
+   return `<div class="stats"><div>Удар X · одна рука<b>${fmt(stats.AverageDamage)}</b></div><div>Щит<b>${fmt(stats.EnergyShield)}</b></div><div>Мана на A → X<b>${52+stats.ManaCost}</b></div></div>
+   <div class="callout"><strong>10 · 4.0 · Переход с 07</strong>
+   <p>Оставь 07 для возврата. В игре выбери «10 · Грозовой потрошитель · 4.0 · Финал» и иди по числу доступных очков. На всех трёх этапах один порядок шагов.</p>
+   <ol><li>${jump('transition','Сравни деревья')} и проверь ${jump('asc','8 очков Лича')}. Убери «Вечную жизнь» и предшествующий узел здоровья.</li>
+   <li>В комплект I поставь оба редких меча. Проверь 86 силы, 102 ловкости и 137 интеллекта, затем ${jump('storm-runes','вставки и амулет')} и ${jump('jewels','четыре самоцвета')}.</li>
+   <li>Собери ${jump('skills','связки камней')}. Выставь ${jump('play','наборы оружия')}. После A нажми X и проверь возврат на I.</li></ol></div>
+   <details><summary>Расчёт в PoB и запас характеристик</summary>
+   <p>В этом профиле ${fmt(stats.Life)} здоровья, 88 силы, 102 ловкости и 173 интеллекта. На I нет запаса ловкости. В обеих парах проверь сопротивления по 75% и 1 свободный дух из 169. Барьер от ковки в расчёт не входит.</p>
+   <p>Босс 82-го уровня в 2 м, без шока и запаса свирепости. Один удар одной рукой после расхода заряда, с поправкой на «Волю Вириди», недавним критом и средней фазой «Слияния стихий». Вестник и повторные удары серии считаются отдельно.</p>
+   <p><a class="link" href="#07/7/tree">Исходное дерево 07</a> · ${jump('links','Скачать профиль PoB')}</p></details>`;
  }
  if(code!=='07'||chapter<5)return '';
  const early=chapter<7;
  return `<div class="callout">${early?'В игре выбирай «07 · Гибридный потрошитель · 3.9». Это гибрид с Иш. '+(jump('atlas','Переход с 3.7')):
  'Сохрани «Шок и трепет» и «Вестник грома». «Измор» пригодится вместо вестника на одиночной цели.'}</div>
  <details><summary>Когда переходить на грозового потрошителя</summary>
- <p>На 66-м гибрид с Иш даёт 14 311 за удар и 2 965 щита. Грозовой с двумя редкими мечами даёт 10 380 и 2 768. Пока оставь меч с конверсией в хаос и рывком.</p>
- <p>На 90-м с готовой парой мечей у грозового 37 768 за удар в среднем против 37 024 у 07-200. Щит снижается с 4 962 до 4 673. Теряешь взрывы от проклятия и меняешь рывок на Y.</p>
- <p class="hint">Расчёт PoB для одного удара X одной рукой по боссу. В числах гибрида учтена расчётная поправка на Иш, у грозового усреднены фазы «Слияния стихий».</p>
- ${chapter===7?'<p>С «Призмой» +3 в 07 на 90-м получается 46 951 за удар с Иш. Мана при непрерывном X растёт на 28/с, при потере маны падает на 34/с. <a class="link" download href="./v2/budget/07-Prism-90.xml">Сверить в PoB</a></p>':''}
+ <p>Переходи на этапе Т15 с 8 очками Восхождения, двумя редкими мечами +4 и четырьмя самоцветами. Понадобятся 168 духа на обеих парах и 102 ловкости на I. «Разрыв души» остаётся, для лечения под щитом убираем «Вечную жизнь».</p>
+ <p>План 10 версии 4.0 рассчитан на 105–115 очков. Уровни, зачарование, экипировка и условия расчёта отличаются от профиля 07-200.</p>
  <a class="link" href="#10/${early?1:2}/overview">Грозовой потрошитель →</a></details>`;
 }
 const onMaps07=()=>code==='07'&&chapter===6;
@@ -316,7 +316,9 @@ function activeSkills(cards){
 }
 
 function atlasHint(){
- if(code==='10')return `<p class="callout">${esc(stage.treeHint)}</p>`;
+ if(code==='10')return `<p class="callout">${esc(stage.treeHint)}</p>
+ <p>На 105 и 110 очках с основного 07 возвращаются по 32 обычных очка. Если уже менял характеристики, сверяй итоговые значения на обеих парах.</p>
+ <div class="line files">${[43,53,78,83,92,93,96,99,102,105,107,110,113,115].filter(n=>n<=nodes.length).map(n=>`<button class="link" data-step="${n}">${n} · ${esc(nodes[n-1][0])}</button>`).join('')}</div>`;
  if(code!=='07'||chapter<5||chapter>6)return '';
  return `<details id="atlas"><summary>Переход с 3.7 · четыре очка на 76-м уровне</summary>
  <p><b>Для старого 07 версии 3.7 с 99 обычными очками.</b> Переключись на I и II, проверь требования вещей. Номера для снятия относятся только к старому плану.</p>
@@ -353,6 +355,9 @@ function overview(){
  return section('overview','Обзор',body,`<span class="tag">${stageNames()[chapter]} · ур. ${levelLabel(chapter)}</span>`);
 }
 function pairSetup(){
+ if(code==='10')return `<details><summary>Как закрепить наборы на геймпаде</summary><p>В меню привязки удерживай A на назначенной кнопке. Открой настройки умения и проверь «Используется с набором оружия». План только подсказывает назначения.</p>
+ <p>${mark('Только II · A Наступление. Только I · X Потрошение, Y Разрывающий рывок, L2 Проводящий клинок, R2 Шок и трепет. На Xbox L2 и R2 соответствуют LT и RT.')}</p>
+ <p>При смене оружия все четыре постоянных эффекта должны оставаться включёнными. Проверь меткость «Наступления» на II.</p></details>`;
  if(highMaps()||(code==='07'&&chapter>=7))return `<div class="callout"><strong>Оружие и кнопки</strong>
  <p>${mark('II · A — Наступление на двух бивнях. Не отмечай I.')}</p>
  <p>${mark('I · X — Потрошение, Y — Прорыв сквозь реальность, L2 — Проводящий клинок, R1 — Шёпот проклятых, R2 — Шок и трепет. Сними II у каждого из пяти умений.')}</p>
@@ -369,7 +374,7 @@ function pairSetup(){
  </details>`;
 }
 function play(){
- const note=(highMaps()||(code==='07'&&chapter>=7))?'':code==='10'?`<div class="callout swap">${img('ItemGreentusk')}<span>${mark('Только II — RB. Только I — X, Y, LT+RB. На обеих парах — LB и постоянные умения. Вручную проверь меткость на II.')}</span></div>`:code==='07'&&chapter>=2?`<div class="callout swap">${img('ItemGreentusk')}<span><b>Два бивня на II</b> · ${mark(stage.granted?'Только RB переключает на бивни. X и Y возвращают на I. Выбери наборы вручную один раз.':'С 41-го закрепи RB за II. Остальные атаки оставь на I.')}</span></div>`:'';
+ const note=(highMaps()||(code==='07'&&chapter>=7))?'':code==='10'?`<div class="callout swap">${img('ItemGreentusk')}<span>${mark('Только II · A. Только I · X, Y, L2 и R2. Постоянные умения на обеих парах. У X сними галочку II.')}</span></div>`:code==='07'&&chapter>=2?`<div class="callout swap">${img('ItemGreentusk')}<span><b>Два бивня на II</b> · ${mark(stage.granted?'Только RB переключает на бивни. X и Y возвращают на I. Выбери наборы вручную один раз.':'С 41-го закрепи RB за II. Остальные атаки оставь на I.')}</span></div>`:'';
  return section('play','Как играть',`<div class="fights"><div><h3>Зачистка</h3><p>${mark(stage.clear)}</p></div><div><h3>Босс</h3><p>${mark(stage.boss)}</p></div></div>${note}${pairSetup()}`, '<span class="tag">Геймпад</span>');
 }
 function jewelSection(){
@@ -385,7 +390,7 @@ function jewelSection(){
  (peak?'<p class="hint">Для четырёх изумрудов нужны «Голоса» с четырьмя гнёздами. Это один самоцвет в дереве.</p>':''));
 }
 function equipment(){
- const priority=code==='09'?[0,1,4,7,2,5,3,6,8,9]:code==='08'?[0,1,3,4,2,7,5,6,8,9]:budget?[1,4,8,6,3,2,9,7,5,0]:kit&&chapter>=4?[1,0,7,2,8,9,5,4,3,6]:chapter>=5?[0,1,4,2,7,8,9,5,3,6]:[0,1,5,2,8,9,7,6,3,4];
+ const priority=code==='10'?[0,1,7,4,5,2,3,6,8,9]:code==='09'?[0,1,4,7,2,5,3,6,8,9]:code==='08'?[0,1,3,4,2,7,5,6,8,9]:budget?[1,4,8,6,3,2,9,7,5,0]:kit&&chapter>=4?[1,0,7,2,8,9,5,4,3,6]:chapter>=5?[0,1,4,2,7,8,9,5,3,6]:[0,1,5,2,8,9,7,6,3,4];
  const buttons=stage.gear.map(([name,p,,unique],i)=>`
   <button type="button" class="slot s${i}${unique?' unique':''}" data-slot="${i}" title="${slots[i]} · ${esc(name)}" aria-label="${slots[i]} · ${esc(name)}">
    ${img(p)}<span>${priority.indexOf(i)+1}</span>
@@ -417,6 +422,8 @@ function selectSlot(n){
  document.querySelectorAll('[data-slot]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.slot===n)));
 }
 function sockets(){
+ if(code==='10')return `<details open id="storm-runes"><summary>Руны, идол и помазание</summary>
+ ${stage.runes.map(([title,text])=>'<p><b>'+esc(title)+'</b><br>'+esc(text)+'</p>').join('')}</details>`;
  if(highMaps())return `<details><summary>Руны, поджог и рунический барьер</summary>
  <p>Оставь уникальный меч с конверсией и редкий короткий меч с +4 к ближнему бою. На обоих 20% качества. В редком мече стоит руна агонии Фенумы. Дополнительное кольцо конверсии этой паре не требуется.</p>
  <p>На шлеме 160 барьера, на перчатках 80, на сапогах 139. После перековки с помощью везириума проверь итог на предмете и во вкладке защиты. Замена ради одного только барьера может снизить щит и сопротивления.</p></details>`;
@@ -442,19 +449,24 @@ function skills(){
    </details>`:'';
  const sorted=(highMaps()||(code==='07'&&chapter>=7))?[...stage.skills.slice(0,2),stage.granted,...stage.skills.slice(2)]:stage.granted?[...stage.skills.filter(s=>s.key==='RB'||s.key==='X'),stage.granted,...stage.skills.filter(s=>s.key!=='RB'&&s.key!=='X')]:stage.skills;
  const cards=sorted.map((s,i)=>`
-  <article class="skill"><h3>${img(s.id)}<span>${esc(s.name)}</span>${mark(s.key)}</h3>
+  <article class="skill"><h3>${img(s.id)}<span>${esc(s.name)}${code==='10'?'<small> · '+esc(s.tip.split('.')[0].replace('Камень ',''))+'</small>':''}</span>${mark(s.key)}</h3>
    ${s===stage.granted?'<small>От меча «Благослонность» · без отдельного камня</small>':''}
    <ol>${s.supports.map(n=>`<li>${img(index.groups[n])}<span>${esc(n)}${code==='07'&&n==='Сияние Иш'&&chapter===5?'<small> · с 65-го</small>':''}</span></li>`).join('')||'<li class="hint">Без поддержек</li>'}</ol>
    ${s.tip?`<details><summary>Как использовать</summary><p>${mark(s.tip)}</p></details>`:''}
   </article>`).join('');
  if(highMaps())return activeSkills(cards);
+ if(code==='10')return section('skills','Умения и поддержки',`
+   <div class="line"><small>Поддержки по порядку установки</small><button class="link" data-op="tips">Все подсказки</button></div>
+   <p class="callout">${esc(stage.spiritOrder)}</p>
+   <p>${mark('Из X убери «Сияние Иш» и поддержки хаоса. «Концентрацию стихий» оставь Вестнику. В «Богохульство» вложи «Уязвимость к стихиям» вручную. «Оздоровление» и «Шёпот проклятых» убери.')}</p>
+   <div class="cards">${cards}</div>`,`<span class="tag">Дух ${esc(stage.spirit)}</span>`);
  if(code==='07'&&chapter>=7)return section('skills','Умения и поддержки',`
    <div class="line"><small>Камни расчётного профиля ${planFile().replace('.build','')}</small><button class="link" data-op="tips">Все подсказки</button></div>
    <p>${esc(stage.spiritOrder)}</p><div class="cards">${cards}</div>
    <details><summary>Как двигаться быстрее</summary><p>Быстрые атаки II ускоряют выпад, а Ускорение перезарядки II сокращает откат Y. Если нужен поджог от рывка, смотри <a class="link" href="#07/7/skills">комплект Т12–Т13</a>.</p></details>
    <details><summary>Чем отличается основной вариант</summary><p>Это расчёт для другого комплекта предметов. Для игры с «Оздоровлением», «Разъярением II» и усиленным поджогом продолжай обычный 07. Назначение оружия сохраняется. Профили PoB отражают старые настройки клича и «Шока и трепета», поэтому проверь их привязку к I в клиенте.</p></details>`, '<span class="tag">Дух · свободно '+(budget||hero.peak).spirit+'</span>');
  const spirit=code==='10'?'Дух '+stage.spirit:code==='07'&&chapter===6?'Дух 147 / 148':peak||budget||hero.standalone?('Свободно '+(budget||hero.peak||hero).spirit+' духа'):stage.spiritOrder?'Дух 145 / 148':'';
- const charge=(code==='10'||code==='07'&&chapter>=2)?`
+ const charge=(code==='07'&&chapter>=2)?`
    <details><summary>Как получить заряды для «Потрошения»</summary>
    <p>${mark('На II левый бивень накладывает «Парирован» при попадании RB. Правый позволяет удару засчитать поглощение этого эффекта. Парировать вручную не нужно. Проверь итоговый уровень «Наступления» в комплекте II. С 16-го успешное попадание даёт три заряда.')}</p>
    <p>${mark('Во время X новые заряды не появляются. Не прерывай серию через RB. Убил врага «Разрывающим рывком» до начала серии и видишь заряды — можно сразу нажать X. При промахе подойди ближе и повтори RB.')}</p>
@@ -483,7 +495,7 @@ function skills(){
    <p><b>С 66-го для первых карт хватит четырёх поддержек X.</b> Иш позволяет накладывать шок хаосом. После убийства атакой врага под шоком продолжай бить следующую группу. Разряды вызывает вестник. Если шок не успевает появиться, проверь на более живучих целях.</p>
    <p><b>LB — «Шок и трепет».</b> Закрепи только за I. Усиление выпускает цепные снаряды от попаданий в ближнем бою. На 66-м в профиле 16/20 с «Продлением II» PoB даёт 20,7 с за 52 маны. На 76-м LB стоит 45 маны, на 90-м и 100-м — 48 маны. Для проверки нажми LB, затем RB → X и посмотри, сохраняется ли значок при смене пары. Пока усиление действует, Слава не накапливается.</p>
    <p>Если на боссе нет других врагов, замени вестника «Измором» за те же 30 духа. В 07-200 и 07-max по умолчанию включён вестник.</p>
-   <p>На гибриде оставь «Живую молнию II» в вестнике. В грозовом гайде она стоит в самом X. Вклад разрядов в скорость зачистки в игре отдельно не замерялся.</p>
+   <p>На гибриде оставь «Живую молнию II» в вестнике. В грозовом плане 4.0 используется «Власть молний». Вклад разрядов в скорость зачистки в игре отдельно не замерялся.</p>
   </details>`:'';
  const extra=stage.skills.some(s=>s.id==='SkillGemSkewer')?'<details><summary>Что означают отметки «Пронзания»</summary><p>С двумя мечами ты отмечаешь два участка по 8% здоровья, при тяжёлом оглушении по 16%. Внутри отметки урон повышен на 20%. Новые отметки можно поставить после следующего тяжёлого оглушения.</p></details>':'';
  return section('skills','Умения и поддержки',`
@@ -510,7 +522,7 @@ function tree(){
  <button class="visual" data-op="expand" aria-label="Открыть маршрут по шагам" id="preview"></button>
  <div class="line"><small><span class="dot">●</span> Вложено　<span class="dot future">●</span> До ${planned} очков　<span class="dot socket">●</span> Гнездо</small><button class="link" data-op="expand">Все шаги ${icon("expand")}</button></div>
  <div id="next" aria-live="polite"></div>
- ${hasDiff?`<details id="transition"><summary>${code==='10'?(chapter===2?'Переход с трёх гнёзд на четыре':'Что поменять после гибрида 07'):peak||budget||maps?'Что поменять в дереве прокачки':code==='01'?'Переход со старого плана 01':'Как перейти с Грозового лича'}</summary>
+ ${hasDiff?`<details id="transition"><summary>${code==='10'?'Что снять и взять после основного 07':peak||budget||maps?'Что поменять в дереве прокачки':code==='01'?'Переход со старого плана 01':'Как перейти с Грозового лича'}</summary>
  <p>Укажи число обычных очков, которое хочешь сравнить. Отметки в гайде сохраняются отдельно.</p>
  <label class="diff-label">Сравнить до шага <input type="number" inputmode="numeric" id="compareCount" min="1" max="${nodes.length}" value="${peak||budget||maps?nodes.length:points||planned}"></label>
  <div id="delta"></div></details>`:''}${swapLink}`,btn('expand','Открыть всё дерево','expand'));
@@ -520,7 +532,7 @@ async function differences(){
  if(!target||!byId('transition').open)return;
  const count=clamp(byId('compareCount').value,nodes.length,1);
  target.textContent='Сверяю узлы…';
- const source=code==='10'?(chapter===2?hero.stages[1]:chapter===1?(await getHero('07')).budget:await getHero('07')):
+ const source=code==='10'?await getHero('07'):
    peak||budget||maps?hero:code==='01'?{nodes:hero.previous,file:'01.build'}:await getHero('01');
  if(!target.isConnected)return;
  const later=nodes.slice(source.nodes.length,count);
@@ -585,10 +597,10 @@ function links(){
  ${code==='07'&&chapter===5?'<p><a class="link" href="./v2/budget/07-act6.xml" download>Акт VI · PoB на 64-й уровень</a></p>':''}
  ${code==='07'&&(chapter===5||chapter===6)?'<p>Иш в X · <a class="link" href="./v2/budget/07-65.xml" download>PoB 65</a> · <a class="link" href="./v2/budget/07-66.xml" download>PoB 66 · Шок и трепет + Вестник грома</a></p>':''}
  ${code==='07'&&chapter===6?'<p><a class="link" href="./v2/budget/07-76.xml" download>PoB 76 · Шёпот проклятых</a> · '+ext(repo+'/tree/main/lab/results/v3.8','Расчёты и проверка')+'</p>':''}
- ${code==='10'?`<p>${['Пятое гнездо X','Улучшение с Призмой +2','Теоретический предел с другим мечом и деревом'][chapter]} · <a class="link" href="./v2/budget/Storm-${['66-five','90-Prism','90-Messer'][chapter]}.xml" download>Открыть расчёт PoB</a></p>`:''}
- <details><summary>Что изменилось · ${code==='07'?'25':code==='10'?'23':'22'} декабря 2026</summary>
+ ${code==='10'?`<p>${ext(repo+'/tree/main/lab/results/v4.0','Расчёты и профили 4.0')}</p>`:''}
+ <details><summary>Что изменилось · ${code==='07'?'25':code==='10'?'26':'22'} декабря 2026</summary>
  ${code==='07'?'<p>07 · Версия 3.9. Карты Т12–Т13, раскладка оружия, восстановление щита, поджог от рывка и ветка защиты на шагах 103–105. Профили PoB на 76, 90 и 100 сохранены для сравнения.</p>':''}
- ${code==='10'?'<p>10 · Отдельный путь со старта карт до четырёх самоцветов. У каждого этапа свой игровой план и PoB.</p>':''}
+ ${code==='10'?'<p>10 · Версия 4.0. Два редких меча, лечение под щитом, четыре самоцвета и 168 духа. Этапы на 105, 110 и 115 очков.</p>':''}
  ${kit?'<p>С шестого акта доступны новые поиски торговли для уровней 64–66 с ценами комплектов и проверкой требований.</p>':''}
  ${code==='08'?'<p>В «Перфорации» стоят «Точечные критические удары». Второй изумруд можно перенести с Лича. Профиль и план на 90-й обновлены.</p>':''}
  ${hero.budget?'<p>С 90-го уровня в «Эндгейме» есть комплект с отдельным деревом, файлом для игры и профилем PoB. Перед покупкой сверь цены.</p>':''}
@@ -696,7 +708,7 @@ async function resolve(){
    byId('page').hidden=false;byId('loading').hidden=true;
    render();
   }
-  const dest=[...sections.map(x=>x[0]),'rings','transition','calculator','shopping','atlas'].includes(anchor)&&byId(anchor)?anchor:'';
+  const dest=[...sections.map(x=>x[0]),'rings','transition','calculator','shopping','atlas','storm-runes'].includes(anchor)&&byId(anchor)?anchor:'';
   history.replaceState(null,'',route(dest));
   target(dest);
  }catch(e){fail(e)}
@@ -762,7 +774,7 @@ document.addEventListener('click',e=>{
    if(d.jump)return navigate(b.hash);
    if(d.hero){
      const n=d.hero==='10'?(code==='10'?chapter:chapter>=7?1:0):
-       code==='10'&&d.hero==='07'?(chapter?7:6):hero.standalone||code==='10'?(Number(read('chapter'))||1)-1:chapter;
+       code==='10'&&d.hero==='07'?6:hero.standalone||code==='10'?(Number(read('chapter'))||1)-1:chapter;
      return navigate(route('',n,d.hero));
    }
    return changeStage(+d.stage);

@@ -104,7 +104,8 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
  await size(390,844);
  // Reflow changes which card is visible. Switch stages from the skills section.
  await page.$eval('#skills',e=>e.scrollIntoView({block:'start'}));
- await page.waitForFunction(()=>document.querySelector('#skills').getBoundingClientRect().top<=112);
+ await page.waitForFunction(()=>document.querySelector('#skills').getBoundingClientRect().top<=112 &&
+   document.querySelector('#toc [aria-current="true"]')?.dataset.jump==='skills',{timeout:4500});
  await click('[data-op=stages]');await click('dialog [data-stage="8"]');
  await page.waitForFunction(()=>location.hash.startsWith('#07/9/skills'));
  await click('[data-op=contents]');await click('dialog [data-jump="gear"]');
@@ -210,11 +211,17 @@ assert.ok(fs.existsSync(path.join(root,'v2/heroes.json')));
      assert.match(await page.$eval('#skills',e=>e.textContent),/Как двигаться быстрее/,name);
     }
     if(id==='10'){
-     assert.equal(await count('.jewel'),[2,3,4][i]);
+     assert.equal(await count('.jewel'),4);
      assert.equal(await count('#links [href="./v2/budget/'+stage.profile+'"]'),1);
-     assert.equal(await page.$eval('#points',e=>e.max),i?'110':'80');
+     assert.equal(await page.$eval('#points',e=>e.max),String(105+i*5));
      assert.match(await txt('#skills'),/Разрывающий рывок/);
-     assert.match(await txt('#skills'),/Живая молния II/);
+     assert.match(await txt('#skills'),/Уязвимость к стихиям/);
+     assert.match(await txt('#skills'),/Власть молний/);
+     assert.match(await txt('#skills'),/168 . 169/);
+     assert.match(await txt('#gear'),/Brimstone Skewer/);
+     assert.match(await txt('#jewels'),/Honour Creed/);
+     assert.match(await txt('#jewels'),/Eagle Ruin/);
+     assert.match(await txt('#play'),/Только II · A/);
      await page.$eval('#transition',e=>e.open=true);
      await page.waitForFunction(()=>document.querySelector('#transition .delta'));
     }

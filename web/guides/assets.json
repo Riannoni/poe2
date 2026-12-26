@@ -750,5 +750,17 @@
   "SupportScouringFlame.webp": [
     "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/expeditionscouringflame.webp",
     "1b381be6c43c0665131a1c22d8fe6e316aa5b3c5bdc96ea521ba23de822f464e"
+  ],
+  "ItemImperialSword.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12.webp",
+    "b447eb50ffb36c9743653ea59a43db0d7b74ba0d93d67cd6a8e55685125eb1f1"
+  ],
+  "ItemSolarAmulet.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/SolarAmulet.webp",
+    "185139604916df32a0bbaf851bf2af2e72badd8c4c9ec9cae94a570ba7287951"
+  ],
+  "ItemSekhemaSandals.webp": [
+    "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt06.webp",
+    "25ab595ac207cfef1776b8e7ec2d11704e4139eea210bde46378a9b8478271fc"
   ]
 }
